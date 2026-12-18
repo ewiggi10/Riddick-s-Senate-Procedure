@@ -1,0 +1,223 @@
+{
+ "config": {
+  "running_head": [
+   "SENATE PROCEDURE",
+   "REORGANIZATION PLANS"
+  ],
+  "part": 118,
+  "title": "Reorganization Plans",
+  "kw_main": "reorganization",
+  "keywords": [
+   [
+    "reorganization",
+    "[Rr]eorganization|REORGANIZATION"
+   ]
+  ],
+  "page_start": {
+   "1170": 225
+  },
+  "force": {
+   "Executive Reorganization: 5 U.S.C., 903-12 as Amended": "topic",
+   "through Public Law 98-614": "topic"
+  },
+  "toc_opening": [
+   "Executive Reorganization"
+  ],
+  "word_fixes": {
+   "1170": [
+    [
+     ",.",
+     "",
+     null,
+     294.6
+    ],
+    [
+     ",.",
+     "",
+     null,
+     294.8
+    ],
+    [
+     "*",
+     "* * * * * * *",
+     null,
+     301.8
+    ]
+   ]
+  },
+  "text_links": [
+   [
+    "5 U\\.S\\.C\\., 903-12 as Amended",
+    [
+     "usc-5-903_912"
+    ]
+   ]
+  ]
+ },
+ "cite_fixes": {},
+ "extra_notes": {
+  "1.0": "On p. 11521 (August 16, 1949) the Senate agrees by unanimous consent to take up the resolution disapproving a reorganization plan; Mr. Wherry asks: “As I understand, no amendment can be offered to the resolution. Is that correct?” The Vice President: “That is correct.”",
+  "1.1": "A House precedent. On p. 7482 (June 27, 1953), in the Committee of the Whole on a resolution disapproving a reorganization plan, the Chairman rules: “The resolution is not amendable and, therefore, the preferential motion is not in order.”",
+  "2.0": "On p. 2145 (March 12, 1952) the Vice President states the question on S. Res. 285, disapproving Reorganization Plan No. 1 of 1952; Mr. McFarland says he did not know the resolution had been called up, and the Vice President: “It has not come up on motion.” Mr. McFarland then moves to proceed to its consideration, and the motion is agreed to.",
+  "3.0": "On p. 6148 (May 2, 1950) the Vice President observes “that in regard to the Reorganization Plans, under the Reorganization Act and the rules of the Senate, they are highly privileged, and any Senator may move to consider any one of them at any time, no matter what else is pending; and that motion is voted on without debate.”",
+  "3.1": "On p. 7790 (June 27, 1947), while a motion to proceed to another bill is pending, Mr. Lucas asks “whether or not it is possible for the motion to be made to take up the concurrent resolution disapproving the reorganization bill, even though this motion might be pending and being debated?” The President pro tempore: “It is in order at any time.”",
+  "4.0": "On p. 6792 (May 10, 1950), under “Reorganization Plan No. 12,” Mr. Lehman has the floor; Mr. Taft makes a point of order that he may present “a highly privileged resolution” on the plan at any time. The Presiding Officer: “The Parliamentarian has advised the Chair that a Senator must obtain recognition. The Chair has recognized the Senator from New York.”",
+  "6.0": "Journal p. 306 (May 16, 1939): Mr. Byrnes introduces S. J. Res. 138, “providing that reorganization plans Nos. I and II shall take effect on July 1, 1939.” Journal p. 318 (May 19): the joint resolution is read the third time and passed.",
+  "6.1": "Record p. 5572 (May 16, 1939): Mr. Byrnes introduces S. J. Res. 138, providing that reorganization plans Nos. I and II shall take effect on July 1, 1939. Record p. 5796 (May 19), under “Effective Date of Reorganization Plans Nos. I and II”: the Senate considers the joint resolution and passes it.",
+  "9.0": "On p. 6886 (May 11, 1950), after the vote on S. Res. 248 (disapproving Reorganization Plan No. 12), Mr. Taft asks: “Is a motion to reconsider in order?” The Vice President: “It is not. Under the act and the rule, it is not in order.” On the same page the Chair notes that at least 49 votes are needed to adopt the resolution.",
+  "10.0": "On p. 7235 (May 18, 1950) the Chair puts the question on S. Res. 263, disapproving plan 4 (Department of Agriculture), “[Putting the question.]” by voice, and announces: “A majority of the authorized membership of the Senate having voted in the affirmative, the resolution is agreed to.” (The scanned text reads “reorganizing,” not “reorganization,” which is why the keyword count is zero.)",
+  "10.1": "A House precedent. On p. 11314 (August 11, 1949), on a resolution disapproving Reorganization Plan No. 2, Mr. Halleck asks whether the resolution would need 218 votes, and the Speaker: “That is correct; that is the law,” and reads section 6 of the Reorganization Act of 1949."
+ },
+ "footnote_pages": {
+  "1174": [
+   [
+    1,
+    "91 Stat. 35 (Pub. L. 95-17, sec. 912(b)); see Aug. 16, 1949, 81-1, Record, p. 11521; see also House precedent, June 27, 1953, 83-1, Record, p. 7482."
+   ],
+   [
+    2,
+    "Mar. 12, 1952, 82-2, Record, p. 2145."
+   ],
+   [
+    3,
+    "May 2, 1950, 81-2, Record, p. 6148; see also June 27, 1947, 80-1, Record, p. 7790."
+   ],
+   [
+    4,
+    "May 10, 1950, 81-2, Record, p. 6792."
+   ],
+   [
+    5,
+    "91 Stat. 35 (Pub. L. 95-17, sec. 912(c))."
+   ],
+   [
+    6,
+    "May 16-19, 1939, 76-1, Journal, pp. 306, 318, Record, pp. 5572, 5796."
+   ],
+   [
+    7,
+    "91 Stat. 35 (Pub. L. 95-17, sec. 912(b))."
+   ]
+  ],
+  "1175": [
+   [
+    8,
+    "Ibid."
+   ],
+   [
+    9,
+    "See May 11, 1950, 81-2, Record, p. 6886."
+   ],
+   [
+    10,
+    "May 18, 1950, 81-2, Record, p. 7235; see also House precedent, Aug. 11, 1949, 81-1, Record, p. 11314."
+   ]
+  ]
+ },
+ "tokens": {
+  "H(b)": "\"(b)",
+  "\"Cb)": "\"(b)",
+  "903Cb)": "903(b)",
+  "\"Cb)For": "\"(b) For",
+  "sball": "shall",
+  "otber": "other",
+  "consideratIOn": "consideration",
+  "H(d)": "\"(d)"
+ },
+ "seqs": [
+  [
+   [
+    "reorganiza-",
+    ".",
+    "tion"
+   ],
+   [
+    "reorganization"
+   ]
+  ],
+  [
+   [
+    "numbered",
+    "transmitted"
+   ],
+   [
+    "numbered",
+    "________",
+    "transmitted"
+   ]
+  ],
+  [
+   [
+    "on",
+    ",",
+    "19",
+    ".',"
+   ],
+   [
+    "on",
+    "________,",
+    "19__.’,"
+   ]
+  ]
+ ],
+ "para_split": [
+  "\"(c) Any time during",
+  "\"(1) creating a new",
+  "\"(2) continuing an agency",
+  "\"(3) continuing a function",
+  "\"(4) authorizing an",
+  "\"(5) creating a new agency",
+  "\"(6) increasing the",
+  "\"(7) dealing with",
+  "\"§ 906. Effective",
+  "\"(a) Except as provided",
+  "\"(1) continuity of",
+  "\"(2) the days",
+  "\"(c) Under provisions",
+  "\"(d) A reorganization plan which",
+  "\"§ 908. Rules",
+  "\"(1) as an exercise",
+  "\"(2) with full",
+  "\"§ 910. Introduction",
+  "\"(a) No later",
+  "\"§ 911. Discharge",
+  "\"§ 912. Procedure",
+  "\"(c) Immediately following",
+  "\"(e) If, prior",
+  "\"(1) the procedure",
+  "\"(2) the vote"
+ ],
+ "para_join": [
+  "reorganization plans",
+  "vote on final passage"
+ ],
+ "centre": [
+  "\"§ 906.",
+  "\"§ 908.",
+  "\"§ 910.",
+  "\"§ 911.",
+  "\"§ 912."
+ ],
+ "day_cites": {
+  "6": [
+   {
+    "span": "Journal, pp. 306, 318",
+    "kind": "journal",
+    "dates": "May 16, 17, 18, 19, 1939",
+    "sess": "76-1",
+    "pages": "pp. 306, 318"
+   },
+   {
+    "span": "Record, pp. 5572, 5796",
+    "kind": "record",
+    "dates": "May 16, 17, 18, 19, 1939",
+    "sess": "76-1",
+    "pages": "pp. 5572, 5796"
+   }
+  ]
+ },
+ "page_notes": {
+  "7482": "This is a page of the House’s proceedings: Riddick’s cites it on purpose, as a “House precedent.”",
+  "11314": "This is a page of the House’s proceedings: Riddick’s cites it on purpose, as a “House precedent.”"
+ }
+}

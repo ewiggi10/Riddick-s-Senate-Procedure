@@ -1,0 +1,38 @@
+{
+ "config": {
+  "running_head": [
+   "SENATE PROCEDURE",
+   "INTERPRETATION OF LEGISLATION"
+  ],
+  "part": 71,
+  "title": "Interpretation of Legislation",
+  "kw_main": "interpret",
+  "keywords": [
+   [
+    "interpret",
+    "[Ii]nterpret|INTERPRET|[Cc]onstrue|[Aa]mendment|[Dd]ivision"
+   ]
+  ],
+  "page_cut": {
+   "881": [
+    [
+     550,
+     638
+    ]
+   ]
+  }
+ },
+ "tokens": {},
+ "seqs": [],
+ "cite_fixes": {},
+ "markers": {},
+ "extra_notes": {
+  "1.0": "August 5, 1966. On a parliamentary inquiry by Mr. Williams of Delaware (the Senate having agreed to part of an amendment, what is the effect on the rest of it, and is a division now in order?), the Acting President pro tempore answers in the right-hand column: “The Parliamentarian informs the Chair that the Chair cannot interpret legislation.”",
+  "1.1": "July 8, 1969, on concurring in the House amendment to S. 1647. At the top of the left-hand column the Vice President answers an inquiry: “The Parliamentarian advises the Chair that it is not within the province of the Chair to interpret the law.”",
+  "1.2": "November 19, 1970, an appropriation bill. In the right-hand column the Presiding Officer tells Mr. Cotton: “this is an interpretation, and the Chair is not in a position to interpret.” Mr. Cotton answers that he does not ask the Chair to interpret but asks unanimous consent.",
+  "1.3": "October 13, 1972, the debate on the spending-ceiling amendments (Hartke, Jordan, Taft). At the top of the right-hand column of p. 35933 the Presiding Officer (Mr. Mondale): “The Parliamentarian advises the Presiding Officer that the Presiding Officer does not interpret pending bills or legislation,” and repeats it at Mr. Mathias’s request. P. 35934 carries on the same debate.",
+  "1.4": "October 12, 1979, the continuing appropriations resolution and the House amendment on pay (Magnuson and Weicker amendments). These six pages hold a run of parliamentary inquiries; on p. 28028 the Presiding Officer says “The Chair will not interpret the law” and, twice, “the Chair does not interpret law.” Riddick cites the pages with “see.”",
+  "2.0": "December 9, 1985. Mr. Kennedy asks whether he may demand a division of the amendment; the Presiding Officer rules it divisible (it contains two separate subsections). Asked whether deferring the increase in the deductible is part of division A, the Presiding Officer answers (top of the left-hand column): “The Chair does not interpret the effect of the amendment.”"
+ },
+ "page_notes": {}
+}

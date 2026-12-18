@@ -1,0 +1,744 @@
+{
+ "home": {
+  "slug": "399f866b-fccf-44b1-a490-99534fc292b4",
+  "url": "https://claude.ai/artifact/87hiW6ARzYdRLaLfUNR2H1"
+ },
+ "chapters": {
+  "139": {
+   "url": "https://claude.ai/artifact/UA6tuiuDo56Ed3tuzENKXf",
+   "slug": "dbec1216-e773-4cc5-ac96-2ca0e0db75b2",
+   "topics": 71,
+   "footnotes": 389
+  },
+  "6": {
+   "url": "https://claude.ai/artifact/6f35u6UeSmDxH6VPWVkLFR",
+   "slug": "2dcd3dbb-ec84-4d51-ac5e-7f65dad4f308",
+   "topics": 56,
+   "footnotes": 129
+  },
+  "7": {
+   "url": "https://claude.ai/artifact/4DTogvwHDUsHAG23QNFWxm",
+   "slug": "1a08dc41-510a-423b-923c-f1e93f8c2b96",
+   "topics": 163,
+   "footnotes": 768
+  },
+  "8": {
+   "url": "https://claude.ai/artifact/NePxKAsTaFKCfSgGjuKtVG",
+   "slug": "af4893b9-f07e-49ea-995a-59a628fa1723",
+   "topics": 37,
+   "footnotes": 147
+  },
+  "9": {
+   "url": "https://claude.ai/artifact/ARgUAk42kRyDvPJGy8PzPb",
+   "slug": "4c546bf4-200f-4a85-b7b1-73e2b8fe2042",
+   "topics": 14,
+   "footnotes": 24
+  },
+  "11": {
+   "url": "https://claude.ai/artifact/W1AjQKdvXCozR6Y69UU41u",
+   "slug": "eadf04a3-d6da-47dc-83d1-f4baaf74d548",
+   "topics": 22,
+   "footnotes": 60
+  },
+  "10": {
+   "topics": 111,
+   "footnotes": 374,
+   "parts": [
+    {
+     "url": "https://claude.ai/artifact/EX7W7RRCy4vSf7bKoepY9K",
+     "slug": "6d7b1f64-40a6-4bdd-86a4-1da2bc68a026",
+     "first": 150,
+     "last": 197,
+     "topics": 95,
+     "footnotes": 248
+    },
+    {
+     "url": "https://claude.ai/artifact/Lo6KerKMKjjmTbpLz97tTT",
+     "slug": "a04d20a4-8058-4cee-baf8-67713abe647a",
+     "first": 197,
+     "last": 213,
+     "topics": 16,
+     "footnotes": 126
+    }
+   ]
+  },
+  "12": {
+   "url": "https://claude.ai/artifact/7UZaqgNebjtRFqbbj72Rnx",
+   "slug": "346ffe77-2af6-4ff0-8f17-1369386aa811",
+   "topics": 63,
+   "footnotes": 143
+  },
+  "13": {
+   "url": "https://claude.ai/artifact/JQYCw5PHJ7xQsNb2rKUr2o",
+   "slug": "8cf4b1f4-f85f-4444-aa05-d36292727d84",
+   "topics": 3,
+   "footnotes": 3
+  },
+  "14": {
+   "url": "https://claude.ai/artifact/NuwCB14qYrsHGTkwzS5vRT",
+   "slug": "NuwCB14qYrsHGTkwzS5vRT",
+   "topics": 3,
+   "footnotes": 0
+  },
+  "15": {
+   "url": "https://claude.ai/artifact/SHnvM6VpGvU9g89rXJPUfy",
+   "slug": "SHnvM6VpGvU9g89rXJPUfy",
+   "topics": 41,
+   "footnotes": 91
+  },
+  "16": {
+   "url": "https://claude.ai/artifact/7sbN1VWr1R89pqeZ5aXres",
+   "slug": "7sbN1VWr1R89pqeZ5aXres",
+   "topics": 1,
+   "footnotes": 2
+  },
+  "17": {
+   "url": "https://claude.ai/artifact/BUv9ehbULcybHyHFyBVfe5",
+   "slug": "BUv9ehbULcybHyHFyBVfe5",
+   "topics": 11,
+   "footnotes": 29
+  },
+  "18": {
+   "url": "https://claude.ai/artifact/SDtz4519se2SFJuchnyV53",
+   "slug": "SDtz4519se2SFJuchnyV53",
+   "topics": 1,
+   "footnotes": 2
+  },
+  "19": {
+   "url": "https://claude.ai/artifact/Y2JH2dccmxbqxCACcbBDoA",
+   "slug": "Y2JH2dccmxbqxCACcbBDoA",
+   "topics": 14,
+   "footnotes": 25
+  },
+  "20": {
+   "url": "https://claude.ai/artifact/29TD6Br45d8uzrfVDEgsaB",
+   "slug": "29TD6Br45d8uzrfVDEgsaB",
+   "topics": 72,
+   "footnotes": 396
+  },
+  "21": {
+   "url": "https://claude.ai/artifact/EFiUhTsL5zY5PgAkFFehan",
+   "slug": "EFiUhTsL5zY5PgAkFFehan",
+   "topics": 1,
+   "footnotes": 0
+  },
+  "22": {
+   "url": "https://claude.ai/artifact/M6xcjUg9E9oQiLN4ngQtrp",
+   "slug": "a2cbc444-be9a-4498-875b-5d0eae6ce5dd",
+   "topics": 1,
+   "footnotes": 2
+  },
+  "23": {
+   "url": "https://claude.ai/artifact/Kqz87RSWnYmvUqp9hKcs78",
+   "slug": "Kqz87RSWnYmvUqp9hKcs78",
+   "topics": 3,
+   "footnotes": 0
+  },
+  "24": {
+   "url": "https://claude.ai/artifact/GLP1w56ea6M39XMKoXtWxH",
+   "slug": "GLP1w56ea6M39XMKoXtWxH",
+   "topics": 18,
+   "footnotes": 14
+  },
+  "25": {
+   "url": "https://claude.ai/artifact/FJ8XhxFkLKRBVZngXXGxxC",
+   "slug": "FJ8XhxFkLKRBVZngXXGxxC",
+   "topics": 4,
+   "footnotes": 0
+  },
+  "26": {
+   "url": "https://claude.ai/artifact/Rxr57CXkaeoxKpZsH9RyRH",
+   "slug": "Rxr57CXkaeoxKpZsH9RyRH",
+   "topics": 10,
+   "footnotes": 1
+  },
+  "27": {
+   "url": "https://claude.ai/artifact/KQMw6r6R6LPNJpggEt8REH",
+   "slug": "KQMw6r6R6LPNJpggEt8REH",
+   "topics": 5,
+   "footnotes": 0
+  },
+  "28": {
+   "url": "https://claude.ai/artifact/3phoNt3D1pRHsDabk3Dm7L",
+   "slug": "3phoNt3D1pRHsDabk3Dm7L",
+   "topics": 46,
+   "footnotes": 164
+  },
+  "29": {
+   "url": "https://claude.ai/artifact/8mVaszMCcSjS68GNK7nhQt",
+   "slug": "8mVaszMCcSjS68GNK7nhQt",
+   "topics": 35,
+   "footnotes": 60
+  },
+  "30": {
+   "url": "https://claude.ai/artifact/T8EJknQTZzJRqrnGcFxiUG",
+   "slug": "T8EJknQTZzJRqrnGcFxiUG",
+   "topics": 17,
+   "footnotes": 29
+  },
+  "31": {
+   "url": "https://claude.ai/artifact/SvyT7fPXqk6AR1DGtmji5X",
+   "slug": "d1fdaccd-dc1f-4553-aab6-a5eacadafbba",
+   "topics": 92,
+   "footnotes": 319
+  },
+  "32": {
+   "url": "https://claude.ai/artifact/RjcRgasgvzKcJnvnZ76NLu",
+   "slug": "RjcRgasgvzKcJnvnZ76NLu",
+   "topics": 4,
+   "footnotes": 11
+  },
+  "33": {
+   "url": "https://claude.ai/artifact/FYDHAYP1MM65cSoAPtRzrk",
+   "slug": "FYDHAYP1MM65cSoAPtRzrk",
+   "topics": 5,
+   "footnotes": 9
+  },
+  "34": {
+   "url": "https://claude.ai/artifact/4hLQwPCGDobYQijZMCkGAv",
+   "slug": "4hLQwPCGDobYQijZMCkGAv",
+   "topics": 41,
+   "footnotes": 277
+  },
+  "35": {
+   "url": "https://claude.ai/artifact/45yDQoNTaFoKqZwsxMJ8CE",
+   "slug": "45yDQoNTaFoKqZwsxMJ8CE",
+   "topics": 36,
+   "footnotes": 65
+  },
+  "36": {
+   "url": "https://claude.ai/artifact/3jmBfZYHrx6pUzXzP7rqpC",
+   "slug": "3jmBfZYHrx6pUzXzP7rqpC",
+   "topics": 71,
+   "footnotes": 158
+  },
+  "37": {
+   "url": "https://claude.ai/artifact/EAs9pm46dMj9eEKsG46vrH",
+   "slug": "EAs9pm46dMj9eEKsG46vrH",
+   "topics": 9,
+   "footnotes": 17
+  },
+  "38": {
+   "url": "https://claude.ai/artifact/VcLPdKgNCW3CH3p3RRjtG9",
+   "slug": "VcLPdKgNCW3CH3p3RRjtG9",
+   "topics": 7,
+   "footnotes": 7
+  },
+  "39": {
+   "url": "https://claude.ai/artifact/ULUW8LYXsswKSE2D4WJgJh",
+   "slug": "ULUW8LYXsswKSE2D4WJgJh",
+   "topics": 1,
+   "footnotes": 4
+  },
+  "40": {
+   "url": "https://claude.ai/artifact/GmedbBmneNtgiSVGKRLTcQ",
+   "slug": "7fb4ff22-3eb9-49a0-be4d-73818a44b825",
+   "topics": 1,
+   "footnotes": 1
+  },
+  "41": {
+   "url": "https://claude.ai/artifact/3vcJPFbnHuWwiV82sPC7ZH",
+   "slug": "3vcJPFbnHuWwiV82sPC7ZH",
+   "topics": 1,
+   "footnotes": 2
+  },
+  "42": {
+   "url": "https://claude.ai/artifact/2Ph7pcagwa4i6vazF4dkUm",
+   "slug": "2Ph7pcagwa4i6vazF4dkUm",
+   "topics": 2,
+   "footnotes": 1
+  },
+  "43": {
+   "url": "https://claude.ai/artifact/6R4K3EsfXLyTdz2xspehGS",
+   "slug": "6R4K3EsfXLyTdz2xspehGS",
+   "topics": 31,
+   "footnotes": 89
+  },
+  "44": {
+   "url": "https://claude.ai/artifact/J8seS9KCHzZ2aa971M7bmy",
+   "slug": "J8seS9KCHzZ2aa971M7bmy",
+   "topics": 3,
+   "footnotes": 9
+  },
+  "45": {
+   "url": "https://claude.ai/artifact/9wg1v3v15xkcfnTLKF2895",
+   "slug": "9wg1v3v15xkcfnTLKF2895",
+   "topics": 12,
+   "footnotes": 13
+  },
+  "46": {
+   "url": "https://claude.ai/artifact/A4jHt76bV2SV2oYzMUzAPb",
+   "slug": "A4jHt76bV2SV2oYzMUzAPb",
+   "topics": 141,
+   "footnotes": 703
+  },
+  "47": {
+   "url": "https://claude.ai/artifact/1eQnvVebCBAp4CQfXnYMGb",
+   "slug": "1eQnvVebCBAp4CQfXnYMGb",
+   "topics": 1,
+   "footnotes": 13
+  },
+  "48": {
+   "url": "https://claude.ai/artifact/Q3chj9vmtjKTh1Dyj5d3qP",
+   "slug": "Q3chj9vmtjKTh1Dyj5d3qP",
+   "topics": 1,
+   "footnotes": 2
+  },
+  "49": {
+   "url": "https://claude.ai/artifact/VYUH2fACQidNyGaA9Qu96i",
+   "slug": "e724bfbe-81e2-4a91-b67a-aaaa343c29bb",
+   "topics": 2,
+   "footnotes": 9
+  },
+  "50": {
+   "url": "https://claude.ai/artifact/7okKH4zxXvcgF1fUwJqwBD",
+   "slug": "7okKH4zxXvcgF1fUwJqwBD",
+   "topics": 13,
+   "footnotes": 35
+  },
+  "51": {
+   "url": "https://claude.ai/artifact/UHi1hnbDqyX5AekGtzkSHC",
+   "slug": "UHi1hnbDqyX5AekGtzkSHC",
+   "topics": 4,
+   "footnotes": 42
+  },
+  "52": {
+   "url": "https://claude.ai/artifact/URJeNehNDqJxdSk7VNor9F",
+   "slug": "URJeNehNDqJxdSk7VNor9F",
+   "topics": 1,
+   "footnotes": 3
+  },
+  "53": {
+   "url": "https://claude.ai/artifact/UHukEkepmmmdkeKPw1Pgwh",
+   "slug": "UHukEkepmmmdkeKPw1Pgwh",
+   "topics": 1,
+   "footnotes": 8
+  },
+  "54": {
+   "url": "https://claude.ai/artifact/KpPFJNuWWGv329AjsosDPf",
+   "slug": "KpPFJNuWWGv329AjsosDPf",
+   "topics": 4,
+   "footnotes": 2
+  },
+  "55": {
+   "url": "https://claude.ai/artifact/UreDGhe5J8rNF9gpZyHfu2",
+   "slug": "UreDGhe5J8rNF9gpZyHfu2",
+   "topics": 2,
+   "footnotes": 0
+  },
+  "56": {
+   "url": "https://claude.ai/artifact/9YZCp26Tq55NUovAnB8qwX",
+   "slug": "9YZCp26Tq55NUovAnB8qwX",
+   "topics": 13,
+   "footnotes": 15
+  },
+  "57": {
+   "url": "https://claude.ai/artifact/SmSG67C6mbyLWt8qdQ4jzz",
+   "slug": "SmSG67C6mbyLWt8qdQ4jzz",
+   "topics": 19,
+   "footnotes": 48
+  },
+  "58": {
+   "url": "https://claude.ai/artifact/DJgnsH7kmtKGvZR7Yd2fNb",
+   "slug": "DJgnsH7kmtKGvZR7Yd2fNb",
+   "topics": 40,
+   "footnotes": 50
+  },
+  "59": {
+   "url": "https://claude.ai/artifact/C5dECFrLnghjaSHsiyqcgf",
+   "slug": "C5dECFrLnghjaSHsiyqcgf",
+   "topics": 2,
+   "footnotes": 3
+  },
+  "60": {
+   "url": "https://claude.ai/artifact/FCPdjfbm711hwEitr4VF1u",
+   "slug": "FCPdjfbm711hwEitr4VF1u",
+   "topics": 4,
+   "footnotes": 0
+  },
+  "61": {
+   "url": "https://claude.ai/artifact/MHSSkdnLQsx4B1PHHKcCNg",
+   "slug": "MHSSkdnLQsx4B1PHHKcCNg",
+   "topics": 7,
+   "footnotes": 18
+  },
+  "62": {
+   "url": "https://claude.ai/artifact/UUhPGhmdNwob9vkQ6zVJRf",
+   "slug": "UUhPGhmdNwob9vkQ6zVJRf",
+   "topics": 2,
+   "footnotes": 5
+  },
+  "63": {
+   "url": "https://claude.ai/artifact/4FuQnuXRc3oeHJ62LnzRtw",
+   "slug": "4FuQnuXRc3oeHJ62LnzRtw",
+   "topics": 2,
+   "footnotes": 4
+  },
+  "64": {
+   "url": "https://claude.ai/artifact/EwahvwepcyQjd5ECBKZeB3",
+   "slug": "EwahvwepcyQjd5ECBKZeB3",
+   "topics": 6,
+   "footnotes": 12
+  },
+  "65": {
+   "url": "https://claude.ai/artifact/4Nc6LbA4Unu3ZGRRJV6Z7Y",
+   "slug": "4Nc6LbA4Unu3ZGRRJV6Z7Y",
+   "topics": 1,
+   "footnotes": 1
+  },
+  "66": {
+   "url": "https://claude.ai/artifact/6McqThnFyvB3986gVDBqSR",
+   "slug": "6McqThnFyvB3986gVDBqSR",
+   "topics": 1,
+   "footnotes": 51
+  },
+  "67": {
+   "url": "https://claude.ai/artifact/GANNBpiPCtNKnEtLmaea9s",
+   "slug": "7ac7f0ce-c878-4943-bb12-3a66bf2eaf3e",
+   "topics": 6,
+   "footnotes": 6
+  },
+  "68": {
+   "url": "https://claude.ai/artifact/PCsW52XGWdg3UAT2XcuB3k",
+   "slug": "PCsW52XGWdg3UAT2XcuB3k",
+   "topics": 3,
+   "footnotes": 0
+  },
+  "69": {
+   "url": "https://claude.ai/artifact/1kb1jHJD4J4zcTCV4FjsFL",
+   "slug": "1kb1jHJD4J4zcTCV4FjsFL",
+   "topics": 38,
+   "footnotes": 37
+  },
+  "70": {
+   "url": "https://claude.ai/artifact/HU4BRc4zTgPV5kr1obxAWs",
+   "slug": "HU4BRc4zTgPV5kr1obxAWs",
+   "topics": 1,
+   "footnotes": 1
+  },
+  "71": {
+   "url": "https://claude.ai/artifact/Rq8MgcP2hkjQJpcoPSWHtj",
+   "slug": "Rq8MgcP2hkjQJpcoPSWHtj",
+   "topics": 4,
+   "footnotes": 2
+  },
+  "72": {
+   "url": "https://claude.ai/artifact/HJe2AsfY5Z5rS1hxG1jkwH",
+   "slug": "HJe2AsfY5Z5rS1hxG1jkwH",
+   "topics": 13,
+   "footnotes": 23
+  },
+  "73": {
+   "url": "https://claude.ai/artifact/H9akRuUM6RxsRmSLBirCNa",
+   "slug": "H9akRuUM6RxsRmSLBirCNa",
+   "topics": 3,
+   "footnotes": 4
+  },
+  "74": {
+   "url": "https://claude.ai/artifact/3FMuPTRs8gavebZ3qYbPMV",
+   "slug": "3FMuPTRs8gavebZ3qYbPMV",
+   "topics": 3,
+   "footnotes": 5
+  },
+  "75": {
+   "url": "https://claude.ai/artifact/S51WRmik4DvLEwXEe2y7eS",
+   "slug": "S51WRmik4DvLEwXEe2y7eS",
+   "topics": 26,
+   "footnotes": 61
+  },
+  "76": {
+   "url": "https://claude.ai/artifact/8pPkBpmwTzn9Y1rEmqKkP8",
+   "slug": "8pPkBpmwTzn9Y1rEmqKkP8",
+   "topics": 10,
+   "footnotes": 17
+  },
+  "77": {
+   "url": "https://claude.ai/artifact/EKX8aeeZgHQbgYbF2pYhVr",
+   "slug": "EKX8aeeZgHQbgYbF2pYhVr",
+   "topics": 1,
+   "footnotes": 2
+  },
+  "78": {
+   "url": "https://claude.ai/artifact/8doxbisDXaNbkPeywtkwtC",
+   "slug": "8doxbisDXaNbkPeywtkwtC",
+   "topics": 4,
+   "footnotes": 1
+  },
+  "79": {
+   "url": "https://claude.ai/artifact/FbfPX5P9m16JCzwcyzJw2E",
+   "slug": "FbfPX5P9m16JCzwcyzJw2E",
+   "topics": 1,
+   "footnotes": 1
+  },
+  "80": {
+   "url": "https://claude.ai/artifact/A5tdAXDiCvMac6vJwYvAs8",
+   "slug": "A5tdAXDiCvMac6vJwYvAs8",
+   "topics": 7,
+   "footnotes": 13
+  },
+  "81": {
+   "url": "https://claude.ai/artifact/YLQP3YLeuFWGkxjZ61m4Ph",
+   "slug": "YLQP3YLeuFWGkxjZ61m4Ph",
+   "topics": 10,
+   "footnotes": 8
+  },
+  "82": {
+   "url": "https://claude.ai/artifact/FC8H3at3Dv7W2oLuYhYXto",
+   "slug": "FC8H3at3Dv7W2oLuYhYXto",
+   "topics": 4,
+   "footnotes": 1
+  },
+  "83": {
+   "url": "https://claude.ai/artifact/TF16mTrhACzzozQyemUGtv",
+   "slug": "TF16mTrhACzzozQyemUGtv",
+   "topics": 10,
+   "footnotes": 10
+  },
+  "84": {
+   "url": "https://claude.ai/artifact/YUdzMxVngse7vgkxxKGSwh",
+   "slug": "YUdzMxVngse7vgkxxKGSwh",
+   "topics": 7,
+   "footnotes": 3
+  },
+  "85": {
+   "url": "https://claude.ai/artifact/VJpn4AZhHWkEWPAztTErLj",
+   "slug": "e53cf856-8c48-4eb5-9fb8-35edadb985a4",
+   "topics": 21,
+   "footnotes": 36
+  },
+  "86": {
+   "url": "https://claude.ai/artifact/B98W3yFwvQ8AqyQwW6tz6Q",
+   "slug": "B98W3yFwvQ8AqyQwW6tz6Q",
+   "topics": 20,
+   "footnotes": 32
+  },
+  "87": {
+   "url": "https://claude.ai/artifact/6hgPFztLEGhwwCqwMieQgt",
+   "slug": "6hgPFztLEGhwwCqwMieQgt",
+   "topics": 16,
+   "footnotes": 16
+  },
+  "88": {
+   "url": "https://claude.ai/artifact/SiG5QaS2k1qtVKostbuWFc",
+   "slug": "SiG5QaS2k1qtVKostbuWFc",
+   "topics": 41,
+   "footnotes": 95
+  },
+  "89": {
+   "url": "https://claude.ai/artifact/B9ygWNon5NNkDaXhZDFxyW",
+   "slug": "B9ygWNon5NNkDaXhZDFxyW",
+   "topics": 3,
+   "footnotes": 7
+  },
+  "90": {
+   "url": "https://claude.ai/artifact/3Bf2ASRwGgNaf6QwS5sDfY",
+   "slug": "3Bf2ASRwGgNaf6QwS5sDfY",
+   "topics": 4,
+   "footnotes": 6
+  },
+  "91": {
+   "url": "https://claude.ai/artifact/PyVM152JaDNWJLWo1LKQKs",
+   "slug": "PyVM152JaDNWJLWo1LKQKs",
+   "topics": 2,
+   "footnotes": 1
+  },
+  "92": {
+   "url": "https://claude.ai/artifact/13zpHvD1xhrRmbtHTNnojf",
+   "slug": "13zpHvD1xhrRmbtHTNnojf",
+   "topics": 1,
+   "footnotes": 4
+  },
+  "93": {
+   "url": "https://claude.ai/artifact/5CFckV9TFqS3ZzGtrrzD6s",
+   "slug": "5CFckV9TFqS3ZzGtrrzD6s",
+   "topics": 21,
+   "footnotes": 78
+  },
+  "94": {
+   "url": "https://claude.ai/artifact/17oE9N5HZSZJtKD4uirW6s",
+   "slug": "00f2f366-ed20-495a-90cc-bf3319b680e0",
+   "topics": 7,
+   "footnotes": 15
+  },
+  "95": {
+   "url": "https://claude.ai/artifact/2soM6rFqMixsaFQXreAqa6",
+   "slug": "2soM6rFqMixsaFQXreAqa6",
+   "topics": 14,
+   "footnotes": 41
+  },
+  "96": {
+   "url": "https://claude.ai/artifact/Tsh8zSKZgEX7r5o4ZbP2EJ",
+   "slug": "Tsh8zSKZgEX7r5o4ZbP2EJ",
+   "topics": 11,
+   "footnotes": 27
+  },
+  "97": {
+   "url": "https://claude.ai/artifact/4MowLfmMDH96xq2irpkFQK",
+   "slug": "4MowLfmMDH96xq2irpkFQK",
+   "topics": 5,
+   "footnotes": 2
+  },
+  "98": {
+   "url": "https://claude.ai/artifact/QpkvT6y328pQyBoVA2q4ju",
+   "slug": "QpkvT6y328pQyBoVA2q4ju",
+   "topics": 1,
+   "footnotes": 1
+  },
+  "99": {
+   "url": "https://claude.ai/artifact/NsorRV9DjcmgPv9uHsdNfN",
+   "slug": "NsorRV9DjcmgPv9uHsdNfN",
+   "topics": 2,
+   "footnotes": 1
+  },
+  "100": {
+   "url": "https://claude.ai/artifact/FRx3SDZ8hz3ecAE4io4wtW",
+   "slug": "FRx3SDZ8hz3ecAE4io4wtW",
+   "topics": 9,
+   "footnotes": 12
+  },
+  "101": {
+   "url": "https://claude.ai/artifact/TaFffHEPqfRWvuPyD7jmtK",
+   "slug": "TaFffHEPqfRWvuPyD7jmtK",
+   "topics": 1,
+   "footnotes": 3
+  },
+  "109": {
+   "url": "https://claude.ai/artifact/VyaZrJmV9dLyuLkYoGJPRA",
+   "slug": "VyaZrJmV9dLyuLkYoGJPRA",
+   "topics": 2,
+   "footnotes": 4
+  },
+  "112": {
+   "url": "https://claude.ai/artifact/KHtmtQ9xk4yFSxtUoXcsST",
+   "slug": "KHtmtQ9xk4yFSxtUoXcsST",
+   "topics": 4,
+   "footnotes": 1
+  },
+  "125": {
+   "url": "https://claude.ai/artifact/HAgYrgybqFHJgt6skrjbb6",
+   "slug": "HAgYrgybqFHJgt6skrjbb6",
+   "topics": 1,
+   "footnotes": 1
+  },
+  "126": {
+   "url": "https://claude.ai/artifact/LnNgL45aZ57aszKashkeEF",
+   "slug": "LnNgL45aZ57aszKashkeEF",
+   "topics": 1,
+   "footnotes": 2
+  },
+  "129": {
+   "url": "https://claude.ai/artifact/5VbVs9CuVEuGs8nPXAStks",
+   "slug": "5VbVs9CuVEuGs8nPXAStks",
+   "topics": 10,
+   "footnotes": 1
+  },
+  "130": {
+   "url": "https://claude.ai/artifact/FYTiJfkEbsiNSxb5gxSCaf",
+   "slug": "FYTiJfkEbsiNSxb5gxSCaf",
+   "topics": 3,
+   "footnotes": 2
+  },
+  "144": {
+   "url": "https://claude.ai/artifact/S3hgeMs7VvJ62S7XtLK9Bc",
+   "slug": "S3hgeMs7VvJ62S7XtLK9Bc",
+   "topics": 3,
+   "footnotes": 3
+  },
+  "136": {
+   "url": "https://claude.ai/artifact/RWqCXSSYhWrr8Z5ir5EEau",
+   "slug": "RWqCXSSYhWrr8Z5ir5EEau",
+   "topics": 5,
+   "footnotes": 0
+  },
+  "104": {
+   "url": "https://claude.ai/artifact/8pDZBUME7veCpF78oDvCgq",
+   "slug": "8pDZBUME7veCpF78oDvCgq",
+   "topics": 1,
+   "footnotes": 7
+  },
+  "118": {
+   "url": "https://claude.ai/artifact/1PCymTnDvhX3e5yWDbqB1q",
+   "slug": "1PCymTnDvhX3e5yWDbqB1q",
+   "topics": 9,
+   "footnotes": 10
+  },
+  "123": {
+   "url": "https://claude.ai/artifact/SA1DUqRrkr7xwKTc8adUHz",
+   "slug": "SA1DUqRrkr7xwKTc8adUHz",
+   "topics": 13,
+   "footnotes": 10
+  },
+  "124": {
+   "url": "https://claude.ai/artifact/Asvv3XsMB7a2hNEmQ9tcK5",
+   "slug": "Asvv3XsMB7a2hNEmQ9tcK5",
+   "topics": 5,
+   "footnotes": 11
+  },
+  "133": {
+   "url": "https://claude.ai/artifact/WcPnqijGsDqyBWn4gnwJSk",
+   "slug": "WcPnqijGsDqyBWn4gnwJSk",
+   "topics": 1,
+   "footnotes": 3
+  },
+  "137": {
+   "url": "https://claude.ai/artifact/KBTt2bNPHHcCwXLG35jp6h",
+   "slug": "933a7fb3-a88d-4765-ab93-1680af799836",
+   "topics": 1,
+   "footnotes": 3
+  },
+  "132": {
+   "url": "https://claude.ai/artifact/Mi5VD83vZY6YUytfAC6Y76",
+   "slug": "a7b30857-b941-4a7b-9c79-8bc18d3b5cd5",
+   "topics": 2,
+   "footnotes": 1
+  },
+  "105": {
+   "url": "https://claude.ai/artifact/VxTjg6E9zBZWUmeC92SUoX",
+   "slug": "ea7e442d-f10f-4d08-8787-a9b6114e5c8e",
+   "topics": 10,
+   "footnotes": 17
+  },
+  "128": {
+   "url": "https://claude.ai/artifact/WPu8DaBLdKiHBFXH8GbVRM",
+   "slug": "ee0b81c4-239e-4fa2-a569-1f8d4f714314",
+   "topics": 32,
+   "footnotes": 15
+  },
+  "110": {
+   "url": "https://claude.ai/artifact/63gzmxZw1z94NZzbNLGHwk",
+   "slug": "28ddd44e-bf16-4808-a002-033533122e4f",
+   "topics": 3,
+   "footnotes": 16
+  },
+  "107": {
+   "url": "https://claude.ai/artifact/LsMnob5HpK1gX6jGU7d3NB",
+   "slug": "a0e5a299-79c8-49d9-9f06-0c147d8726b4",
+   "topics": 16,
+   "footnotes": 30
+  },
+  "131": {
+   "url": "https://claude.ai/artifact/2aVb17GnFBzpMZXNP9Z5BD",
+   "slug": "0cc64cca-8de5-4217-a298-ff49116b6a60",
+   "topics": 20,
+   "footnotes": 46
+  },
+  "103": {
+   "url": "https://claude.ai/artifact/9MyybF3HVAaAWCaFHXYg5c",
+   "slug": "43b718e2-1df5-4565-827c-adf57e25b93f",
+   "topics": 23,
+   "footnotes": 54
+  },
+  "106": {
+   "url": "https://claude.ai/artifact/5egAwvDUL9xPqPyb3UCHgv",
+   "slug": "25a736e4-6ccb-4609-aeab-133067e62d73",
+   "topics": 26,
+   "footnotes": 39
+  },
+  "127": {
+   "url": "https://claude.ai/artifact/RAzfLhUm7QcqHvfUGXv7ob",
+   "slug": "c3c08e80-026e-4867-b71d-c6896f66c4ae",
+   "topics": 6,
+   "footnotes": 51
+  }
+ }
+}

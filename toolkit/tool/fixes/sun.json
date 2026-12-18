@@ -1,0 +1,132 @@
+{
+ "config": {
+  "running_head": [
+   "SENATE PROCEDURE",
+   "SUBSTITUTE AMENDMENTS"
+  ],
+  "part": 133,
+  "title": "Sunday Sessions of Senate",
+  "kw_main": "sunday",
+  "keywords": [
+   [
+    "sunday",
+    "[Ss]unday|SUNDAY"
+   ]
+  ],
+  "page_start": {
+   "1265": 280
+  },
+  "page_cut": {
+   "1265": [
+    [
+     580,
+     620
+    ]
+   ]
+  }
+ },
+ "cite_fixes": {
+  "3.5": {
+   "pages": [
+    [
+     28770,
+     28770
+    ]
+   ],
+   "note": "Riddick’s gives only the day, November 22, 1981, a Sunday, with no page. The Senate’s proceedings of that day are on pp. 28770–28791; the first, p. 28770, is shown: “SENATE—Sunday,” the Senate met at 1:30 p.m. and was called to order by the President pro tempore (Mr. Thurmond)."
+  },
+  "3.6": {
+   "pages": [
+    [
+     32407,
+     32407
+    ]
+   ],
+   "note": "Riddick’s gives only the day, December 19, 1982, a Sunday, with no page. The Senate’s proceedings of that day are on pp. 32407–32518; the first, p. 32407, is shown: “SENATE—Sunday,” the Senate met at 2 p.m. and was called to order by the President pro tempore (Mr. Thurmond)."
+  },
+  "3.7": {
+   "pages": [
+    [
+     26314,
+     26314
+    ]
+   ],
+   "note": "Riddick’s gives only the day, October 6, 1985, a Sunday, with no page. The Senate’s proceedings of that day are on pp. 26314–26344; the first, p. 26314, is shown: “SENATE—Sunday,” the Senate met at 3 p.m. and was called to order by the President pro tempore (Mr. Thurmond)."
+  },
+  "3.8": {
+   "pages": [
+    [
+     36686,
+     36686
+    ]
+   ],
+   "note": "Riddick’s gives only the day, December 20, 1987, a Sunday, with no page. The Senate’s proceedings of that day are on pp. 36686–36697; the first, p. 36686, is shown: “SENATE—Sunday,” the Senate met at 6 p.m. and was called to order by Senator Timothy E. Wirth of Colorado."
+  },
+  "3.9": {
+   "pages": [
+    [
+     30118,
+     30118
+    ]
+   ],
+   "note": "Riddick’s gives only the day, November 19, 1989, a Sunday, with no page. The Senate’s proceedings of that day are on pp. 30118–30211; the first, p. 30118, is shown: “SENATE—Sunday,” the Senate met at 1 p.m. and was called to order by the President pro tempore (Mr. Byrd)."
+  },
+  "3.10": {
+   "pages": [
+    [
+     26669,
+     26669
+    ]
+   ],
+   "note": "Riddick’s gives only the day, September 30, 1990, a Sunday, with no page. The Senate’s proceedings of that day are on pp. 26669–26680; the first, p. 26669, is shown: “SENATE—Sunday,” the Senate met at 6:30 p.m. and was called to order by Senator Richard H. Bryan of Nevada."
+  },
+  "3.11": {
+   "pages": [
+    [
+     27941,
+     27941
+    ]
+   ],
+   "note": "Riddick’s gives only the day, October 7, 1990, a Sunday, with no page. The Senate’s proceedings of that day are on pp. 27941–27942; the first, p. 27941, is shown: “SENATE—Sunday,” the Senate met at 6 p.m. and was called to order by Senator David Pryor of Arkansas."
+  },
+  "3.4": {
+   "nofile": true,
+   "source": "Congressional Globe",
+   "copy": "Cong. Globe, 36th Cong., 2d Sess. 1374 (1861)",
+   "note": "This citation is to the Congressional Globe, which printed the debates of Congress before the Congressional Record began in 1873. govinfo.gov does not have the Globe, so the page cannot be shown here.",
+   "check": "The Congressional Globe of 1861 is not on govinfo.gov."
+  },
+  "3.0": {
+   "note": "Riddick’s dates p. 39085 November 30, 1973, but the page is in the proceedings of Sunday, December 2, 1973 (the Senate’s order of November 30 for that Sunday session is on p. 38901). On p. 39085 the Senate, meeting on Sunday, finishes a roll-call vote and a new cloture motion is sent to the desk."
+  }
+ },
+ "extra_notes": {
+  "1.0": "On p. 4903 (Saturday, February 26, 1927) the Vice President rules: “In the ordinary business of the Senate, Sunday is not regarded as a day. The Senate adjourns from Thursday to Monday, which is four days, and if Sunday were counted as a day, it would be in violation of that provision of the Constitution …. The Senate when it adjourns in the usual course of business on a Saturday adjourns until Monday, and sessions on Sundays are always by special order or motion.” (Riddick’s quotes “sessions on Sunday.”)",
+  "2.0": "On p. 4903 the Vice President goes on: a session will be held the next day, Sunday, for memorial exercises, and since the cloture rule reads “one hour after the Senate meets on the following calendar day but one,” that Sunday counts as a day for the cloture votes.",
+  "2.1": "On p. 4975 (Monday, February 28, 1927) Senators recall the Chair’s Saturday ruling: “If there is no session on Sunday it is not counted as a calendar day. If there is a session, it is so counted,” and the Chair confirms which cloture motion is voted on that day.",
+  "3.1": "Pages 39076–39090: the Senate’s Sunday session of December 2, 1973 (“SENATE—Sunday, December 2, 1973. The Senate met at 10 a.m.”), with the cloture vote; Mr. Kennedy recalls that “the last time the Senate met in extraordinary Sunday session was more than 100 years ago, on the eve of the Civil War” (p. 39079). Page 39090 is the first page of the Extensions of Remarks.",
+  "3.2": "On p. 5169: “Sunday, March 3, 1929. The Senate met at 11.10 o’clock a. m., on the expiration of the recess.”",
+  "3.3": "On p. 5574: “Sunday, March 4, 1923. The Senate met at 10 o’clock a. m., on the expiration of the recess.” Riddick’s prints this citation with the session after “Record” (“Record, 67-4”)."
+ },
+ "day_cites": {
+  "3": [
+   {
+    "span": "Mar. 3, 1861, 36-2, Globe, p. 1374",
+    "kind": "record",
+    "dates": "Mar. 3, 1861",
+    "sess": "36-2",
+    "pages": "p. 1374"
+   },
+   "Nov. 22, 1981",
+   "Dec. 19, 1982",
+   "Oct. 6, 1985",
+   "Dec. 20, 1987",
+   "Nov. 19, 1989",
+   "Sept. 30, 1990",
+   "Oct. 7, 1990"
+  ]
+ },
+ "page_notes": {
+  "39090": "The last of the cited pages, p. 39090, is the first page of the day’s Extensions of Remarks, which follow the Senate’s proceedings; it is part of the range Riddick’s cites."
+ }
+}

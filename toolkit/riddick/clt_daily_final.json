@@ -1,0 +1,461 @@
+{
+ "37.0": {
+  "label": "Oct. 1, 1987, 100-1, Record, p. S 13320",
+  "date": "1987-10-01",
+  "began": null,
+  "pieces": [
+   {
+    "pfx": "S",
+    "s_first": 13320,
+    "s_last": 13320,
+    "match_page": 26119,
+    "rpos": 0.25,
+    "first": 26118,
+    "last": 26119,
+    "phrase": "underlying",
+    "context": "s-Leahy if we vote cloture on the Byrd-Nunn amendment, No. 1, what happens to cloture the underlying amendment if it is nonhave germane? No. 2, what happens to the stand SALT amendment as it is presently constituted if we vote cloture on the we bill?",
+    "confidence": "matched",
+    "gid": "GPO-CRECB-1987-pt19-1-2",
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1987-pt19/pdf/GPO-CRECB-1987-pt19-1-2.pdf",
+    "gfirst": 26064,
+    "glast": 26207,
+    "gdate": "1987-10-01",
+    "gtitle": "Senate: October 1, 1987",
+    "volume": 133,
+    "part": "GPO-CRECB-1987-pt19"
+   }
+  ]
+ },
+ "52.0": {
+  "label": "Apr. 9, 1987, 100-1, Record, p. S 4944",
+  "date": "1987-04-09",
+  "began": null,
+  "pieces": [
+   {
+    "pfx": "S",
+    "s_first": 4944,
+    "s_last": 4944,
+    "match_page": 8715,
+    "rpos": 0.28,
+    "first": 8714,
+    "last": 8715,
+    "phrase": "falls",
+    "context": "nt that is pending and subsequently called up. The Weicker amendment germane 97 is nonand falls. Amendment 94, offered by Senator HUMPHREY, is nongermane and falls. Amendment 93, offered by Senator BYRD, is nongermane and falls. Amendment 94, of",
+    "confidence": "matched",
+    "gid": "GPO-CRECB-1987-pt7-1-2",
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1987-pt7/pdf/GPO-CRECB-1987-pt7-1-2.pdf",
+    "gfirst": 8672,
+    "glast": 8903,
+    "gdate": "1987-04-09",
+    "gtitle": "Senate: April 9, 1987",
+    "volume": 133,
+    "part": "GPO-CRECB-1987-pt7"
+   }
+  ]
+ },
+ "54.0": {
+  "label": "May 16, 1988, 100-2, Record, p. S 5920",
+  "date": "1988-05-16",
+  "began": null,
+  "pieces": [
+   {
+    "pfx": "S",
+    "s_first": 5920,
+    "s_last": 5920,
+    "match_page": 11129,
+    "rpos": 0.05,
+    "first": 11128,
+    "last": 11129,
+    "phrase": "germane",
+    "context": "ake a parliamentary inquiry of the Chair as to whether or not the underlying amendment is germane to the bill. The PRESIDING OFFICER. The Chair will consult. In response to the Senator's inquiry the Chair will state, as the Senator from Michigan k",
+    "confidence": "probable",
+    "gid": "GPO-CRECB-1988-pt8-4-1",
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1988-pt8/pdf/GPO-CRECB-1988-pt8-4-1.pdf",
+    "gfirst": 11084,
+    "glast": 11188,
+    "gdate": "1988-05-16",
+    "gtitle": "Senate: May 16, 1988",
+    "volume": 134,
+    "part": "GPO-CRECB-1988-pt8"
+   }
+  ]
+ },
+ "81.0": {
+  "label": "Sept. 14, 1989, 101-1, Record, p. S 11064",
+  "date": "1989-09-14",
+  "began": null,
+  "pieces": [
+   {
+    "pfx": "S",
+    "s_first": 11064,
+    "s_last": 11064,
+    "match_page": 20457,
+    "rpos": 0.21,
+    "first": 20456,
+    "last": 20457,
+    "phrase": "germaneness",
+    "context": "at the pending seconddegree amendment must fall because it does not satisfy the technical germaneness rules under cloture. I ask the Parliamentarian whether that is so or not. The PRESIDING OFFICER. The Senator from New Jersey is correct. The amendmen",
+    "confidence": "matched",
+    "gid": "GPO-CRECB-1989-pt15-2-2",
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1989-pt15/pdf/GPO-CRECB-1989-pt15-2-2.pdf",
+    "gfirst": 20444,
+    "glast": 20579,
+    "gdate": "1989-09-14",
+    "gtitle": "Senate: September 14, 1989",
+    "volume": 135,
+    "part": "GPO-CRECB-1989-pt15"
+   }
+  ]
+ },
+ "114.0": {
+  "label": "Mar. 15, 1988, 100-2, Record, pp. S 2240-44",
+  "date": "1988-03-15",
+  "began": null,
+  "pieces": [
+   {
+    "pfx": "S",
+    "s_first": 2240,
+    "s_last": 2244,
+    "match_page": 3877,
+    "rpos": 0.04,
+    "first": 3876,
+    "last": 3881,
+    "phrase": "desk",
+    "context": "n invoked by a very large majority. There are some amendments that have been filed at the desk prior to the vote on cloture and I know that there are at least some Senators who intend to call up those amendments. do I not know if all Senators c",
+    "confidence": "matched",
+    "gid": "GPO-CRECB-1988-pt3-8-2",
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1988-pt3/pdf/GPO-CRECB-1988-pt3-8-2.pdf",
+    "gfirst": 3871,
+    "glast": 3964,
+    "gdate": "1988-03-15",
+    "gtitle": "Senate: March 15, 1988",
+    "volume": 134,
+    "part": "GPO-CRECB-1988-pt3"
+   }
+  ]
+ },
+ "123.0": {
+  "label": "Apr. 8, 1987, 100-1, Record, p. S 4831",
+  "date": "1987-04-08",
+  "began": null,
+  "pieces": [
+   {
+    "pfx": "S",
+    "s_first": 4831,
+    "s_last": 4831,
+    "match_page": 8452,
+    "rpos": 0.18,
+    "first": 8451,
+    "last": 8452,
+    "phrase": "killer",
+    "context": "ence, that is the last we will hear of it I am afraid. The amendment by Mr. HUMPHREY is a killer amendment. killer amendment. It is a Therefore I am offering a cloture motion so that the bill will not be subject to nongermane amendments. I hope w",
+    "confidence": "probable",
+    "gid": "GPO-CRECB-1987-pt6-9-2",
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1987-pt6/pdf/GPO-CRECB-1987-pt6-9-2.pdf",
+    "gfirst": 8390,
+    "glast": 8526,
+    "gdate": "1987-04-08",
+    "gtitle": "Senate: April 8, 1987",
+    "volume": 133,
+    "part": "GPO-CRECB-1987-pt6"
+   }
+  ]
+ },
+ "159.0": {
+  "label": "July 18, 1990, 101-2, Record, p. S 9900",
+  "date": "1990-07-18",
+  "began": null,
+  "pieces": [
+   {
+    "pfx": "S",
+    "s_first": 9900,
+    "s_last": 9900,
+    "match_page": 17981,
+    "rpos": 0.02,
+    "first": 17980,
+    "last": 17981,
+    "phrase": "two-speech",
+    "context": "estion? Mr. KENNEDY. Sure. Mrs. KASSEBAUM. It was my understanding that under cloture the two-speech rule does not apply; is that wrong? The PRESIDING OFFICER <Mr. SHELBY). In a situation where there is restricted debate such as this, we do not think",
+    "confidence": "matched",
+    "gid": "GPO-CRECB-1990-pt12-7-2",
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1990-pt12/pdf/GPO-CRECB-1990-pt12-7-2.pdf",
+    "gfirst": 17965,
+    "glast": 18116,
+    "gdate": "1990-07-18",
+    "gtitle": "Senate: July 18, 1990",
+    "volume": 136,
+    "part": "GPO-CRECB-1990-pt12"
+   }
+  ]
+ },
+ "194.0": {
+  "label": "Oct. 4, 1988, 100-2, Record, p. S 14433",
+  "date": "1988-10-04",
+  "began": null,
+  "pieces": [
+   {
+    "pfx": "S",
+    "s_first": 14433,
+    "s_last": 14433,
+    "match_page": 28006,
+    "rpos": 0.84,
+    "first": 28006,
+    "last": 28007,
+    "phrase": "manager",
+    "context": "BYRD. There is no objection in order. The Senator has a right to yield 30 minutes to the manager and, if you are the manager on that side-- on Mr. COCHRAN. Mr. President, does the distinguished Senator-did the distinguished Senator from Arkansas",
+    "confidence": "matched",
+    "gid": "GPO-CRECB-1988-pt19-3-1",
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1988-pt19/pdf/GPO-CRECB-1988-pt19-3-1.pdf",
+    "gfirst": 27994,
+    "glast": 28113,
+    "gdate": "1988-10-04",
+    "gtitle": "Senate: October 4, 1988",
+    "volume": 134,
+    "part": "GPO-CRECB-1988-pt19"
+   }
+  ]
+ },
+ "196.0": {
+  "label": "Oct. 20, 1987, 100-1, Record, p. S 14571",
+  "date": "1987-10-20",
+  "began": null,
+  "pieces": [
+   {
+    "pfx": "S",
+    "s_first": 14571,
+    "s_last": 14571,
+    "match_page": 28387,
+    "rpos": 0.34,
+    "first": 28386,
+    "last": 28387,
+    "phrase": "germane",
+    "context": "s has yielded the floor. The Senator is operating under cloture. Debate is required to be germane except by unanimous consent. Mr. HUMPHREY. Mr. President, I ask unanimous consent that I be permitted to respond to the remarks of tne Senator from A",
+    "confidence": "matched",
+    "gid": "GPO-CRECB-1987-pt20-6-1",
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1987-pt20/pdf/GPO-CRECB-1987-pt20-6-1.pdf",
+    "gfirst": 28364,
+    "glast": 28444,
+    "gdate": "1987-10-20",
+    "gtitle": "Senate: October 20, 1987",
+    "volume": 133,
+    "part": "GPO-CRECB-1987-pt20"
+   }
+  ]
+ },
+ "201.0": {
+  "label": "Feb. 5, 1987, 100-1, Record, pp. S 1835-37",
+  "date": "1987-02-05",
+  "began": null,
+  "pieces": [
+   {
+    "pfx": "S",
+    "s_first": 1835,
+    "s_last": 1837,
+    "match_page": 3002,
+    "rpos": 0.82,
+    "first": 3002,
+    "last": 3005,
+    "phrase": "dilatory",
+    "context": "Journal when a quorum has been established is out of order in that such quorum calls are dilatory and in violation of the intent of that provision in . Senate Resolution 28, 99th Congress, which authorized this new motion, and that the Chair shoul",
+    "confidence": "matched",
+    "gid": "GPO-CRECB-1987-pt3-1-2",
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1987-pt3/pdf/GPO-CRECB-1987-pt3-1-2.pdf",
+    "gfirst": 2993,
+    "glast": 3160,
+    "gdate": "1987-02-05",
+    "gtitle": "Senate: February 5, 1987",
+    "volume": 133,
+    "part": "GPO-CRECB-1987-pt3"
+   }
+  ]
+ },
+ "201.1": {
+  "label": "May 13, 1987, Record, pp. S 6346-50",
+  "date": "1987-05-13",
+  "began": null,
+  "pieces": [
+   {
+    "pfx": "S",
+    "s_first": 6346,
+    "s_last": 6350,
+    "match_page": 12252,
+    "rpos": 0.82,
+    "first": 12252,
+    "last": 12257,
+    "phrase": "dilatory",
+    "context": "r. Mr. BYRD. I make a point of order that in this situation, in which there are obviously dilatory actions being taken to prevent a vote on the motion to approve the Journal, an appeal is in order. Mr. DOLE. A point of order is not in order during",
+    "confidence": "matched",
+    "gid": "GPO-CRECB-1987-pt9-7-1",
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1987-pt9/pdf/GPO-CRECB-1987-pt9-7-1.pdf",
+    "gfirst": 12251,
+    "glast": 12328,
+    "gdate": "1987-05-13",
+    "gtitle": "Senate: May 13, 1987",
+    "volume": 133,
+    "part": "GPO-CRECB-1987-pt9"
+   }
+  ]
+ },
+ "208.0": {
+  "label": "May 24, 1988, 100-2, Record, p. S 6505",
+  "date": "1988-05-24",
+  "began": null,
+  "pieces": [
+   {
+    "pfx": "S",
+    "s_first": 6505,
+    "s_last": 6505,
+    "match_page": 12079,
+    "rpos": 0.03,
+    "first": 12078,
+    "last": 12079,
+    "phrase": "nondilatory",
+    "context": "e and second-degree amendments to the treaty provided the amendments are both germane and nondilatory? The PRESIDING OFFICER. Provided that the amendments are germane, nondilatory, and properly drafted. Mr. HELMS. Well, obviously. I thank the Chair. \u00b7",
+    "confidence": "matched",
+    "gid": "GPO-CRECB-1988-pt9-2-1",
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1988-pt9/pdf/GPO-CRECB-1988-pt9-2-1.pdf",
+    "gfirst": 12040,
+    "glast": 12102,
+    "gdate": "1988-05-24",
+    "gtitle": "Senate: May 24, 1988",
+    "volume": 134,
+    "part": "GPO-CRECB-1988-pt9"
+   }
+  ]
+ },
+ "288.0": {
+  "label": "Oct. 4, 1988, 100-2, Record, p. S 14433",
+  "date": "1988-10-04",
+  "began": null,
+  "pieces": [
+   {
+    "pfx": "S",
+    "s_first": 14433,
+    "s_last": 14433,
+    "match_page": 28006,
+    "rpos": 0.84,
+    "first": 28006,
+    "last": 28007,
+    "phrase": "manager",
+    "context": "BYRD. There is no objection in order. The Senator has a right to yield 30 minutes to the manager and, if you are the manager on that side-- on Mr. COCHRAN. Mr. President, does the distinguished Senator-did the distinguished Senator from Arkansas",
+    "confidence": "matched",
+    "gid": "GPO-CRECB-1988-pt19-3-1",
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1988-pt19/pdf/GPO-CRECB-1988-pt19-3-1.pdf",
+    "gfirst": 27994,
+    "glast": 28113,
+    "gdate": "1988-10-04",
+    "gtitle": "Senate: October 4, 1988",
+    "volume": 134,
+    "part": "GPO-CRECB-1988-pt19"
+   }
+  ]
+ },
+ "291.0": {
+  "label": "Mar. 23, 1988, 100-2, Record, p. S 2939",
+  "date": "1988-03-23",
+  "began": null,
+  "pieces": [
+   {
+    "pfx": "S",
+    "s_first": 2939,
+    "s_last": 2939,
+    "match_page": 4844,
+    "rpos": 0.54,
+    "first": 4844,
+    "last": 4845,
+    "phrase": "amendents pending",
+    "context": "nse, to give us some indication of what he would like to do. Mr. METZENBAUM. We have four amendents pending. They have to do with modifying the bill, making it more acceptable to the small business community and making it more acceptable to the Agriculture",
+    "confidence": "probable",
+    "gid": "GPO-CRECB-1988-pt4-2-1",
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1988-pt4/pdf/GPO-CRECB-1988-pt4-2-1.pdf",
+    "gfirst": 4835,
+    "glast": 4987,
+    "gdate": "1988-03-23",
+    "gtitle": "Senate: March 23, 1988",
+    "volume": 134,
+    "part": "GPO-CRECB-1988-pt4"
+   }
+  ]
+ },
+ "309.0": {
+  "label": "Sept. 7, 1988, 100-2, Record, p. S 11794",
+  "date": "1988-09-07",
+  "began": null,
+  "pieces": [
+   {
+    "pfx": "S",
+    "s_first": 11794,
+    "s_last": 11794,
+    "match_page": 22439,
+    "rpos": 0.32,
+    "first": 22438,
+    "last": 22439,
+    "phrase": "debatable",
+    "context": "Mr. President, it was my understanding that points of order under cloture were not Since debatable. We the distinguished Senator from South Carolina spoke at would like length, I to state very simply one thing and then relinquish the floor. Mr. Pre",
+    "confidence": "matched",
+    "gid": "GPO-CRECB-1988-pt16-1-1",
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1988-pt16/pdf/GPO-CRECB-1988-pt16-1-1.pdf",
+    "gfirst": 22417,
+    "glast": 22597,
+    "gdate": "1988-09-07",
+    "gtitle": "Senate: September 7, 1988",
+    "volume": 134,
+    "part": "GPO-CRECB-1988-pt16"
+   }
+  ]
+ },
+ "354.0": {
+  "label": "Sept. 30, 1988, 100-2, Record, p. S 13814",
+  "date": "1988-09-30",
+  "began": null,
+  "pieces": [
+   {
+    "pfx": "S",
+    "s_first": 13814,
+    "s_last": 13814,
+    "match_page": 26892,
+    "rpos": 0.7,
+    "first": 26892,
+    "last": 26893,
+    "phrase": "postpone",
+    "context": "perfect right to enter that motion. I seriously question that he can tie into a motion to postpone, a date and hour for a vote. If a point of order were raised, I doubt not that it would be sustained. On a motion to postpone to a date certain, I se",
+    "confidence": "matched",
+    "gid": "GPO-CRECB-1988-pt19-1-1",
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1988-pt19/pdf/GPO-CRECB-1988-pt19-1-1.pdf",
+    "gfirst": 26857,
+    "glast": 27137,
+    "gdate": "1988-09-30",
+    "gtitle": "Senate: September 30, 1988",
+    "volume": 134,
+    "part": "GPO-CRECB-1988-pt19"
+   }
+  ]
+ },
+ "381.0": {
+  "label": "Sept. 15, 1987, 100-1, Record, p. S 12063",
+  "date": "1987-09-15",
+  "began": null,
+  "pieces": [
+   {
+    "pfx": "S",
+    "s_first": 12063,
+    "s_last": 12063,
+    "match_page": 23950,
+    "rpos": 0.91,
+    "first": 23950,
+    "last": 23951,
+    "phrase": "vitiated",
+    "context": "motion that was entered on the Department of Defense authorization bill automatically is vitiated, is it not, by virtue of the fact that the Senate has taken up that bill? The PRESIDING OFFICER. It is vitiated. Mr. BYRD. I thank the Chair. NATIONA",
+    "confidence": "matched",
+    "gid": "GPO-CRECB-1987-pt17-7-2",
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1987-pt17/pdf/GPO-CRECB-1987-pt17-7-2.pdf",
+    "gfirst": 23936,
+    "glast": 24019,
+    "gdate": "1987-09-15",
+    "gtitle": "Senate: September 15, 1987",
+    "volume": 133,
+    "part": "GPO-CRECB-1987-pt17"
+   }
+  ]
+ }
+}

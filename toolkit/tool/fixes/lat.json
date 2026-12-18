@@ -1,0 +1,236 @@
+{
+ "config": {
+  "running_head": [
+   "SENATE PROCEDURE",
+   "LAY ASIDE TEMPORARILY"
+  ],
+  "part": 76,
+  "title": "Lay Aside Temporarily",
+  "kw_main": "aside",
+  "keywords": [
+   [
+    "aside",
+    "[Aa]side|ASIDE|[Ll]aid|[Ll]ay"
+   ]
+  ],
+  "page_start": {
+   "902": 235
+  },
+  "word_fixes": {
+   "902": [
+    [
+     "ness,l",
+     "ness,1",
+     null
+    ],
+    [
+     "anytime.",
+     "any time.",
+     null
+    ]
+   ],
+   "903": [
+    [
+     "IS",
+     "16",
+     null
+    ],
+    [
+     "time-is",
+     "time—is",
+     null
+    ]
+   ],
+   "904": [
+    [
+     "Up.17",
+     "up.17",
+     null
+    ],
+    [
+     "997-1063.",
+     "997-1003.",
+     null
+    ]
+   ]
+  }
+ },
+ "seqs": [
+  [
+   [
+    "Order-Unanimous"
+   ],
+   [
+    "Order—Unanimous"
+   ]
+  ],
+  [
+   [
+    "LEGISLATION-APPROPRIATION"
+   ],
+   [
+    "LEGISLATION—APPROPRIATION"
+   ]
+  ]
+ ],
+ "para_join": [
+  "up."
+ ],
+ "cite_fixes": {
+  "6.0": {
+   "dates": [
+    [
+     1945,
+     3,
+     13
+    ],
+    [
+     1945,
+     3,
+     19
+    ],
+    [
+     1945,
+     3,
+     23
+    ]
+   ],
+   "pages": [
+    [
+     2107,
+     2107
+    ],
+    [
+     2390,
+     2390
+    ],
+    [
+     2398,
+     2398
+    ],
+    [
+     2652,
+     2652
+    ]
+   ],
+   "note": "Footnote 6 prints “Mar. 19 and 23, 1945” with pp. 2107 and 2652, but p. 2107 is in the Record of March 13, 1945, not March 19. It is shown, because it fits the sentence: there Mr. Lucas says that taking up the nomination of Aubrey Williams while the Mexican water treaty is pending would need “a motion to be made temporarily or permanently to lay aside the pending business,” and the Presiding Officer answers that such a motion, if agreed to, “would set aside consideration of the treaty.” The March 19 pages are added: p. 2390, where the question is “on the motion of the Senator from Alabama [Mr. BANKHEAD] that the pending treaty be temporarily laid aside, and that the Senate proceed to the consideration of the nomination of Aubrey W. Williams,” and p. 2398, where the motion is agreed to, yeas 52, nays 33. P. 2652 (March 23) is as printed: the Vice President says “the Chair is informed by the parliamentarian that a motion temporarily to lay aside is not in order.”"
+  },
+  "1.1": {
+   "pages": [
+    [
+     2054,
+     2055
+    ]
+   ],
+   "note": "The page Riddick’s cites, p. 2054, ends with Mr. Johnson of California’s motion “that the pending bill be temporarily laid aside and that the Senate proceed to the consideration of House bill 5726.” The ruling is at the top of the next page, p. 2055, which is added: “The Chair is of the opinion that it is only by unanimous consent that the unfinished business may be laid aside. A motion may be made to take up any other bill.”"
+  },
+  "3.5": {
+   "pages": [
+    [
+     2054,
+     2055
+    ]
+   ],
+   "note": "The page Riddick’s cites, p. 2054, ends with Mr. Johnson of California’s motion “that the pending bill be temporarily laid aside and that the Senate proceed to the consideration of House bill 5726.” The ruling is at the top of the next page, p. 2055, which is added: “The Chair is of the opinion that it is only by unanimous consent that the unfinished business may be laid aside. A motion may be made to take up any other bill.”"
+  },
+  "9.1": {
+   "pages": [
+    [
+     2054,
+     2055
+    ]
+   ],
+   "note": "The page Riddick’s cites, p. 2054, ends with Mr. Johnson of California’s motion “that the pending bill be temporarily laid aside and that the Senate proceed to the consideration of House bill 5726.” The ruling is at the top of the next page, p. 2055, which is added: “The Chair is of the opinion that it is only by unanimous consent that the unfinished business may be laid aside. A motion may be made to take up any other bill.”"
+  },
+  "1.13": {
+   "pages": [
+    [
+     2005,
+     2005
+    ],
+    [
+     2054,
+     2055
+    ]
+   ],
+   "note": "P. 2054 (January 26) ends with Mr. Johnson of California’s motion to lay the pending bill aside temporarily; the Vice President’s ruling that “it is only by unanimous consent that the unfinished business may be laid aside” is at the top of the next page, p. 2055, which is added."
+  },
+  "1.8": {
+   "pages": [
+    [
+     1887,
+     1888
+    ]
+   ],
+   "note": "The page Riddick’s cites, p. 1887, holds only Mr. Blackburn’s request for unanimous consent to lay the bankruptcy bill (the unfinished business) aside informally and Mr. Hoar’s objection. The motion and the ruling are at the top of the next page, p. 1888, which is added: “The Chair will state that he can not entertain that motion. The motion is not in order.”"
+  },
+  "5.0": {
+   "pages": [
+    [
+     1887,
+     1888
+    ]
+   ],
+   "note": "The page Riddick’s cites, p. 1887, holds only Mr. Blackburn’s request for unanimous consent to lay the bankruptcy bill (the unfinished business) aside informally and Mr. Hoar’s objection. The motion and the ruling are at the top of the next page, p. 1888, which is added: “The Chair will state that he can not entertain that motion. The motion is not in order.”"
+  },
+  "15.0": {
+   "pages": [
+    [
+     3279,
+     3282
+    ]
+   ],
+   "note": "The page Riddick’s cites, p. 3279, holds only the opening of the day, where the President pro tempore lays the unfinished business (S. 33) before the Senate after a recess taken without a quorum. The question is argued on p. 3281 and decided at the top of p. 3282: “The Chair has now decided that the unfinished business does not come automatically before the Senate, but that any Senator may ask that the unfinished business be laid before the Senate.” Pp. 3280–3282 are added."
+  },
+  "16.0": {
+   "note": "The Journal page Riddick’s cites, p. 316 (April 24, 1916), ends with the good-roads bill (H. R. 7617), the unfinished business, being laid before the Senate at 2 o’clock. The entry finishes at the top of the next page, p. 317, which is added: “By unanimous consent, the further consideration thereof was temporarily laid aside,” and the Senate resumed the rural-credits bill (S. 2986)."
+  }
+ },
+ "extra_notes": {
+  "1.0": "December 11, 1919. In the lower part of the right column of p. 396, Mr. McNary moves “that the Senate temporarily lay aside the pending measure” (the railroad bill, the unfinished business) and take up S. 3284; the Presiding Officer (Mr. Brandegee in the chair) rules: “In the opinion of the Chair there is no such motion as to temporarily lay aside a measure. The pending bill may be temporarily laid aside by unanimous consent …” Near the top of the left column of p. 397 the Chair asks Mr. McNary whether he moved to proceed to the bill “or whether he asked unanimous consent temporarily to lay aside the unfinished business,” and Mr. McNary then moves to take up S. 3284.",
+  "1.1": "January 26, 1921. At the bottom of the right column of p. 2054, after the Vice President lays the emergency tariff bill (the unfinished business) before the Senate, Mr. Johnson of California moves “that the pending bill be temporarily laid aside and that the Senate proceed to the consideration of House bill 5726.” The ruling comes over the page: at the top of the left column of p. 2055 Mr. Smith of Georgia asks “Can a motion be made to temporarily lay aside?” and the Vice President answers: “The Chair thinks not. The Chair is of the opinion that it is only by unanimous consent that the unfinished business may be laid aside.”",
+  "1.2": "July 5, 1921 (Senate Journal). In the right column, about three-quarters down, under “ADJUSTED COMPENSATION FOR VETERANS OF WORLD WAR,” on Mr. McCumber’s motion that the maternity bill (the unfinished business) “be temporarily laid aside,” the Journal records: “Mr. Brandegee raised a question of order, viz, … that there is no such motion as to temporarily lay aside the unfinished business, and that the motion is out of order. The Vice President sustained the question of order.”",
+  "1.3": "July 5, 1921. In the left column, Mr. Brandegee says of Mr. McCumber’s motion: “There is no such motion known to the Senate. He can ask unanimous consent to temporarily lay aside the unfinished business … but he can not move to temporarily lay aside the unfinished business. That requires unanimous consent.” Near the bottom of the left column he makes the point of order, and “The VICE PRESIDENT. The point of order is well taken. There is no such motion.”",
+  "1.4": "September 29, 1917. In the right column, about three-quarters down, after Mr. Husting objects to laying aside the export bill (the unfinished business), Mr. Pomerene moves “that the unfinished business be temporarily laid aside”; the Presiding Officer rules: “A motion to lay aside the unfinished business is not in order, but a motion to take up another bill would be in order.”",
+  "1.5": "July 5, 1916. In the right column, a little below the middle, Mr. Johnson of Maine moves “that the unfinished business be temporarily laid aside”; Mr. Overman says “That can not be done,” and the Vice President rules: “The Senator from Maine can move to take up the pension bill; he can not move that the unfinished business be laid aside.”",
+  "1.6": "March 2, 1914. In the upper part of the left column, after Mr. Ashurst objects to the request “that the unfinished business be temporarily laid aside,” Mr. Lea of Tennessee moves “that the Senate resolution 254 be temporarily laid aside”; Mr. Lodge makes the point of order “that that can not be done,” and the Presiding Officer rules: “The Chair holds that such a motion can not be made.”",
+  "1.7": "March 3, 1903. At the bottom of the right column, under “PURE FOOD BILL,” Mr. McCumber moves “that the unfinished business be temporarily laid aside” and that the Senate take up H. R. 3109; Mr. Lodge makes the point of order “that a motion can not be made to temporarily lay aside. That must be granted by unanimous consent,” and the Presiding Officer rules: “The Senator can move to take up any bill he desires, but to temporarily lay aside is not in order. The point of order is well taken.”",
+  "1.8": "February 7, 1895. At the bottom of the right column of p. 1887, the bankruptcy bill having been laid before the Senate as the unfinished business, Mr. Blackburn asks “unanimous consent that the unfinished business may be laid aside informally” to take up the appropriation bill; Mr. Hoar objects, and Mr. Blackburn moves to proceed to the appropriation bill. The ruling is over the page: at the top of the left column of p. 1888 Mr. Blackburn moves “that the unfinished business be informally laid aside temporarily,” and the Presiding Officer answers: “The Chair will state that he can not entertain that motion. The motion is not in order.”",
+  "1.9": "February 20, 1895. Near the bottom of the right column, after the Vice President lays the silver bill (the unfinished business) before the Senate, Mr. Jones of Arkansas asks: “Let the unfinished business be laid aside informally”; Mr. Gorman instead moves to proceed to the Indian appropriation bill, and the Vice President explains that Mr. Jones “asked unanimous consent that it be laid aside for the present.” (The objection, by Mr. Higgins, follows at the top of p. 2430.) The page shows laying aside handled by unanimous-consent request, though there is no ruling on a motion to lay aside.",
+  "1.10": "November 27, 1950 (see also). In the right-hand column of p. 15778, a little below the middle, after Mr. Lucas moves “that the Senate temporarily lay aside Senate bill 3295” and take up H. R. 331, Mr. Russell asks “Is a motion to lay aside a bill temporarily in order?” and the Vice President answers: “No, it is not in order. That can only be done by unanimous consent.” On p. 15779, middle column under “STATEHOOD FOR ALASKA,” the Vice President repeats: “The motion to set aside is not in order. The proper motion is to take up consideration of another bill.”",
+  "1.11": "April 19, 1950 (see also). On p. 5379 Mr. Hickenlooper asks “unanimous consent that the unfinished business be temporarily laid aside” to take up H. R. 4569; on p. 5380, under “ORDER OF BUSINESS—PARLIAMENTARY PROCEDURE,” Mr. Wherry questions the effect of such consent. Near the top of the middle column of p. 5381 the Presiding Officer says “the proper approach is not to make a motion to lay aside the pending matter” and “The precedents are that a motion to lay aside temporarily the unfinished business would not be in order.”",
+  "1.12": "June 12, 1952 (see also). In the lower part of the middle column of p. 7115, Mr. Humphrey moves to lay aside the pending joint resolution “until we get printed copies of it”; in the left column of p. 7116, about halfway down, the Presiding Officer says “his motion was not in order, under the present parliamentary situation. It would have to be a motion to lay aside to a day certain.” The matter laid aside here is a pending joint resolution, not the unfinished business, so it is related rather than on point.",
+  "1.13": "January 25 and 26, 1921 (see also). On January 25, p. 2005, at 2 o’clock, Mr. Walsh of Montana moves to proceed to the District of Columbia leases bill, which Mr. McCumber calls a motion “to displace that as the unfinished business” (left column, lower half). On January 26, at the bottom of the right column of p. 2054, Mr. Johnson of California moves “that the pending bill be temporarily laid aside and that the Senate proceed to the consideration of House bill 5726”; the Vice President’s answer (“it is only by unanimous consent that the unfinished business may be laid aside”) is at the top of p. 2055, not on the cited page.",
+  "2.0": "August 5, 1886. In the right column, a little above the middle, Mr. Conger moves to lay aside the pending adjournment resolution; Mr. Edmunds objects “It is not in order to move to lay aside the pending resolution”; asked to postpone to when, Mr. Conger says “To lay it aside informally,” and the President pro tempore rules: “There is no such motion provided for by the rules.” When Mr. Conger tries “Postpone it for the time being,” the President pro tempore adds: “To postpone without a time named would not be in order.”",
+  "3.0": "March 11, 1940. At the bottom of the right column of p. 2630, under “AGRICULTURAL DEPARTMENT APPROPRIATIONS,” Mr. Russell asks unanimous consent that the pending business be temporarily laid aside to take up H. R. 8202; after Mr. Harrison objects, in the upper part of the left column of p. 2631 Mr. Russell moves “that the pending business be temporarily laid aside and that the Senate proceed to the consideration of House bill 8202.” Mr. Barkley says such a motion “is not in order,” and the President pro tempore: “That is correct. The Chair was about to make that announcement.”",
+  "3.1": "December 11, 1919. In the lower part of the right column of p. 396, Mr. McNary moves “that the Senate temporarily lay aside the pending measure and proceed to the consideration of the bill (S. 3284)”; the Presiding Officer (Mr. Brandegee in the chair) rules that “there is no such motion as to temporarily lay aside a measure,” which may be done only by unanimous consent, “or the Senator can make the direct motion to proceed to the consideration of the other measure.” At the top of p. 397 Mr. McNary does so.",
+  "3.2": "July 5, 1921 (Senate Journal). In the right column, about three-quarters down, under “ADJUSTED COMPENSATION FOR VETERANS OF WORLD WAR”: “On motion by Mr. McCumber that the bill be temporarily laid aside and that the Senate proceed to the consideration of the bill (S. 506) …, Mr. Brandegee raised a question of order, viz, that there are two motions involved, that there is no such motion as to temporarily lay aside the unfinished business, and that the motion is out of order. The Vice President sustained the question of order.”",
+  "3.3": "July 5, 1921. Near the bottom of the left column, Mr. McCumber states his motion: “that the unfinished business be temporarily laid aside and that the Senate proceed to the consideration of Senate bill 506”; Mr. Brandegee makes the point of order that “There is no such motion as to temporarily lay aside the unfinished business,” and “The VICE PRESIDENT. The point of order is well taken. There is no such motion.”",
+  "3.4": "September 22, 1921. Near the top of the right column, under “AMENDMENT OF NATIONAL PROHIBITION ACT—CONFERENCE REPORT,” Mr. Sterling, wishing to take up the conference report, asks unanimous consent to lay aside the unfinished business; Mr. Brandegee objects, Mr. Sterling moves “that the unfinished business be temporarily laid aside,” and on Mr. Brandegee’s point of order the Vice President rules: “The point is well taken. The Senator from South Dakota can move to proceed to the consideration of a measure.”",
+  "3.5": "January 26, 1921. At the bottom of the right column of p. 2054, Mr. Johnson of California moves “that the pending bill be temporarily laid aside and that the Senate proceed to the consideration of House bill 5726.” The ruling is at the top of the left column of p. 2055: asked “Can a motion be made to temporarily lay aside?”, the Vice President answers: “The Chair thinks not. The Chair is of the opinion that it is only by unanimous consent that the unfinished business may be laid aside. A motion may be made to take up any other bill.”",
+  "3.6": "September 29, 1917. In the right column, about three-quarters down, after unanimous consent to lay aside the export bill is refused, Mr. Pomerene moves “that the unfinished business be temporarily laid aside” (so as to take up another bill); the Presiding Officer rules: “A motion to lay aside the unfinished business is not in order, but a motion to take up another bill would be in order.”",
+  "3.7": "July 5, 1916. In the right column, a little below the middle, Mr. Johnson of Maine, wanting to take up a pension bill, moves “that the unfinished business be temporarily laid aside”; the Vice President rules: “The Senator from Maine can move to take up the pension bill; he can not move that the unfinished business be laid aside,” and Mr. Johnson then moves to take up H. R. 54.",
+  "3.8": "March 2, 1914. In the upper part of the left column, after objection to laying the unfinished business aside by unanimous consent and Mr. Ashurst’s motion to proceed to S. J. Res. 1, Mr. Lea of Tennessee moves “that the Senate resolution 254 be temporarily laid aside”; on Mr. Lodge’s point of order the Presiding Officer rules: “The Chair holds that such a motion can not be made.”",
+  "4.0": "Journal, March 11, 1940. In the lower half of the left column, under “APPROPRIATION FOR THE DEPARTMENT OF AGRICULTURE,” Mr. Russell moves “that the bill be temporarily laid aside” and that the Senate take up H. R. 8202; Mr. Barkley raises the question of order that such a motion “was not in order,” and “The PRESIDENT pro tempore sustained the point of order.”",
+  "4.1": "March 11, 1940. At the foot of the right column of p. 2630 Mr. Russell asks unanimous consent “that the pending business be temporarily laid aside”; Mr. Harrison objects. Near the top of the left column of p. 2631 Mr. Russell so moves, Mr. Barkley says “A motion temporarily to lay aside a pending bill for the consideration of another bill is not in order,” and the President pro tempore answers: “That is correct. The Chair was about to make that announcement.”",
+  "5.0": "February 7, 1895. At the foot of the right column of p. 1887 Mr. Blackburn asks unanimous consent that the unfinished business “be laid aside informally” so the Senate may take up the pending appropriation bill; Mr. Hoar objects. The ruling comes at the top of the left column of p. 1888: Mr. Blackburn moves “that the unfinished business be informally laid aside temporarily, and that the Senate proceed with the consideration of the pending appropriation bill,” and the Presiding Officer answers: “The Chair will state that he can not entertain that motion. The motion is not in order.”",
+  "7.0": "February 12, 1931. Near the foot of the left column, Mr. Wheeler moves “that the pending conference report be temporarily laid aside and that the Senate proceed to the consideration of the so-called Howell bill”; Mr. Robinson of Arkansas objects that “We can not temporarily lay aside a measure on a motion,” and the Presiding Officer rules: “The Senator from Montana can move to proceed to the consideration of the Howell bill, but not to lay aside temporarily the conference report.” An earlier motion of the same kind, higher in the column, is also ruled out: “The point of order is well taken.”",
+  "8.0": "July 24, 1947. In the right column, the President pro tempore tells Mr. George that “another motion to take up is not in order so long as the unfinished business is a motion to take up”; Mr. George then moves “to lay aside the unfinished business and that the Senate proceed to the consideration of House bill 2181,” and the President pro tempore answers that “the two subject matters cannot be joined in the same motion,” and “The only motion that can be made is to lay on the table, or to postpone to a day or an hour certain.”",
+  "9.0": "December 11, 1919. In the lower part of the right column of p. 396, Mr. McNary moves “that the Senate temporarily lay aside the pending measure and proceed to the consideration of the bill (S. 3284)”; the Presiding Officer (Mr. Brandegee) rules: “In the opinion of the Chair there is no such motion as to temporarily lay aside a measure. The pending bill may be temporarily laid aside by unanimous consent, or the Senator can make the direct motion to proceed to the consideration of the other measure.” Debate on the resulting motion to proceed continues on p. 397.",
+  "9.1": "January 26, 1921 (66th Congress, 3d session; Riddick prints “63-3”). At the foot of the right column of p. 2054, Mr. Johnson of California moves “that the pending bill be temporarily laid aside and that the Senate proceed to the consideration of House bill 5726.” The ruling is at the top of the left column of p. 2055: asked “Can a motion be made to temporarily lay aside?”, the Vice President answers: “The Chair thinks not. The Chair is of the opinion that it is only by unanimous consent that the unfinished business may be laid aside. A motion may be made to take up any other bill.”",
+  "9.2": "September 22, 1921. Near the top of the right column, Mr. Brandegee objects to Mr. Sterling's request; Mr. Sterling then moves “that the unfinished business be temporarily laid aside”; Mr. Brandegee says “no such motion can be made. It takes unanimous consent to lay aside the unfinished business,” and the Vice President rules: “The point is well taken. The Senator from South Dakota can move to proceed to the consideration of a measure.”",
+  "9.3": "July 6, 1939. In the upper part of the left column, Mr. Byrnes asks “that the unfinished business be temporarily laid aside”; Mr. Neely asks whether the request requires unanimous consent, and the Presiding Officer answers: “It requires unanimous consent to lay aside temporarily the unfinished business.” Mr. Neely then objects.",
+  "10.0": "December 10, 1941. In the upper part of the middle column, Mr. Barkley asks “at what time may the Senator from North Carolina or any other Senator ask unanimous consent that the unfinished business be temporarily laid aside for the consideration of Senate Joint Resolution 117?”; the Vice President answers: “Such a request may be made at any time.” Mr. Reynolds then makes the request, and Mr. Johnson of California objects.",
+  "11.0": "June 12, 1952. Near the foot of the middle column of p. 7115, Mr. Humphrey moves “to lay it aside until we get printed copies of it as it passed the House, printed copies of the joint resolution in the nature of a substitute … and a printed copy of the report.” In the left column of p. 7116, the Presiding Officer tells him “his motion was not in order, under the present parliamentary situation. It would have to be a motion to lay aside to a day certain. So the motion of the Senator from Minnesota is not in order.”",
+  "12.0": "January 13, 1921. In the right column, Mr. New moves “that the nitrate bill … be temporarily laid aside until the hour of 3.30 this afternoon in order that the Senate may proceed until that hour with the consideration of Senate joint resolution 236”; Mr. Underwood makes the point of order “that that motion is not in order,” and the Presiding Officer finds “the motion is out of order under the peculiar rules of the Senate” and rules: “The Chair is inclined on first impression to say that the point of order is good, and it is therefore sustained.”",
+  "13.0": "August 5, 1886. In the upper half of the right column, Mr. Conger moves “To lay it aside informally”; Mr. Edmunds says “That is not in order,” and the President pro tempore answers: “There is no such motion provided by the rules.” When Mr. Conger asks to “Postpone it for the time being,” the President pro tempore rules: “It is in order to move to postpone to a time certain or to postpone indefinitely. Either would be in order. To postpone without a time named would not be in order.”",
+  "14.0": "December 16, 1920. Page 424 holds the end of the Senate's day and the start of the House's. In the upper right column, after the Chair has announced “There is not a quorum present,” Mr. Smith of South Carolina asks: “If a motion to adjourn were made and carried without the unfinished business being laid before the Senate after the consideration of the pending bill, would that change the status of the bill which is now the unfinished business?”; the Presiding Officer answers: “The Chair rules that it would not,” and Mr. Smoot adds: “The unfinished business was temporarily laid aside and we can adjourn now without affecting its status as the unfinished business.” A quorum then appears and the Senate takes a recess, so the ruling answers a question asked in the absence of a quorum rather than an adjournment actually taken.",
+  "15.0": "February 9, 1925. Page 3279 shows only the opening of the day: after a recess taken without a quorum, the President pro tempore lays the unfinished business (S. 33) before the Senate. The question is argued in the right column of p. 3281 — Mr. Swanson: “There was a unanimous-consent agreement that the unfinished business should be temporarily laid aside … Then Senate Resolution 329 came before the Senate” — and decided in the upper left column of p. 3282: “The Chair has now decided that the unfinished business does not come automatically before the Senate, but that any Senator may ask that the unfinished business be laid before the Senate.” On Mr. Watson's demand for the regular order, S. 33 is laid before the Senate as the unfinished business.",
+  "16.0": "Journal, April 24, 1916 (p. 316 is headed “APRIL 24”). At the foot of the right column of p. 316 the Presiding Officer lays before the Senate at 2 o'clock “the unfinished business at its last adjournment, viz, the bill (H. R. 7617)” (the good-roads bill), after the Senate had taken up the rural-credits bill (S. 2986). The entry finishes at the top of the left column of p. 317: “By unanimous consent, the further consideration thereof was temporarily laid aside,” and the Senate “resumed … the consideration of the bill S. 2986.” The Journal for April 25 is not cited.",
+  "16.1": "April 24, 1916 (p. 6698, lower right column): at 2 o'clock the Chair lays the road bill (H. R. 7617) before the Senate; Mr. Hollis asks “unanimous consent that the unfinished business be laid aside,” and the rural-credits bill (S. 2986) is taken up. April 25, 1916: at the foot of the right column of p. 6785 the Chair lays S. 2986 before the Senate as the unfinished business and Mr. Smith of Georgia objects: “We have temporarily laid aside the unfinished business”; at the top of the right column of p. 6786 the Presiding Officer finds “the Senate temporarily laid aside the then unfinished business, being the good-roads bill,” and rules: “Accordingly the good-roads bill has preserved its character as the unfinished business before the Senate.” (The rural-credits bill's own laying aside by unanimous consent on April 24 is on p. 6701, which is not cited.)",
+  "17.0": "February 23, 1948. At the top of the left column, after Mr. Smith of New Jersey's motion to recommit the St. Lawrence seaway joint resolution (S. J. Res. 111), the President pro tempore says: “Under the unanimous-consent agreement, the motion will come before the Senate for a vote on the 27th instant,” and later: “The Senator's motion will come up automatically on February 27.” The joint resolution was being taken up that day only for motions and amendments under a unanimous-consent agreement, with the rent-control bill to follow, so the vote date is fixed by that agreement."
+ },
+ "page_notes": {
+  "424": "Page 424 of December 16, 1920 holds the end of the Senate’s proceedings for that day (top of the page) and the beginning of the House’s, so it carries the House running head."
+ }
+}

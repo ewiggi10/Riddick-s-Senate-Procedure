@@ -1,0 +1,370 @@
+{
+ "config": {
+  "running_head": [
+   "SENATE PROCEDURE",
+   "JOURNAL",
+   "LAID BEFORE SENATE HOUSE-PASSED BILLS AND MESSAGES"
+  ],
+  "part": 75,
+  "title": "Journal",
+  "kw_main": "journal",
+  "keywords": [
+   [
+    "journal",
+    "[Jj]ournal|JOURNAL"
+   ]
+  ],
+  "page_end": {
+   "902": 235
+  },
+  "toc_opening": [
+   "Constitution",
+   "Rule "
+  ],
+  "force": {
+   "[Journal of Proceedings Kept by Each Housel": "label",
+   "[Journal Read Each Legislative Day and Entries Made": "label",
+   "Therein]": "label",
+   "Approval of the Journal:": "topic",
+   "900.": "text"
+  },
+  "law_infos": {
+   "rule-IV": "Paragraph 1, which Riddick’s quotes at the top of the chapter, begins on the first page below Rule III and ends with subparagraph (d) at the top of the second, in the same words (the 1995 Manual notes that paragraph 1(a) was “amended by S. Res. 28, 99–2, Feb. 27, 1986”). In the chapter’s opening paragraphs Riddick’s quotes paragraph 1(c) as “titles of bills and joint resolutions”; the rule, and the chapter’s own quotation of it, read “titles of bills and resolutions.”",
+   "rule-VII": "Paragraph 6, which footnote 38 cites, is at the foot of the first page (section 7.6): “Senators having petitions, memorials, bills, or resolutions to present after the morning hour may deliver them in the absence of objection to the Presiding Officer’s desk, … they shall be entered on the Journal … and in the absence of objection shall be considered as having been read twice and referred to the appropriate committees …”"
+  }
+ },
+ "tokens": {
+  "TheJounzal": "The Journal",
+  "0/": "of",
+  "o/America": "of America",
+  "con·sists": "consists",
+  "Ha)": "1(a)",
+  "Hc)": "1(c)",
+  "I(d)": "1(d)",
+  "Housel": "House]",
+  "Memhers": "Members",
+  "legislativeJournal": "legislative Journal",
+  "ExecutiveJounzal": "Executive Journal",
+  "Journal.·": "Journal",
+  ".a": "a",
+  "for·": "for",
+  "HOUSE·PASSED": "HOUSE-PASSED",
+  "LANGUAGE,DISORDERLY": "LANGUAGE, DISORDERLY"
+ },
+ "seqs": [
+  [
+   [
+    "date?'",
+    "\""
+   ],
+   [
+    "date?’”"
+   ]
+  ]
+ ],
+ "cite_fixes": {
+  "15.0": {
+   "pages": [
+    [
+     3156,
+     3157
+    ]
+   ],
+   "note": "Footnote 15 gives only the resolution and its date. The pages shown are the Record of February 27, 1986, where the Senate agreed to S. Res. 28 as amended (p. 3156, after the roll call: “So the resolution (S. Res. 28) as amended, was agreed to, as follows”) and printed its text; section 12, on p. 3157, amends Rule IV, paragraph 1(a), by adding after “the Journal of the preceding day shall be read” the words “unless by nondebatable motion the reading shall be waived, the question being, ‘Shall the Journal stand approved to date?’”"
+  },
+  "18.1": {
+   "law": "rule-IV",
+   "note": "Footnotes 18 and 41 print “Rule III,” the number the Journal rule had in the years they cite. On January 25, 1966 (Record p. 1048, shown with footnote 41) the Vice President reads it out as “rule III”: “The Presiding Officer having taken the chair, and a quorum being present, the Journal of the preceding day shall be read, and any mistake made in the entries corrected.” The Senate later renumbered its rules: in the 1995 Senate Manual this provision is Rule IV, paragraph 1(a) (“Commencement of daily sessions”), shown here, as footnote 18 itself says and as the chapter prints it at the top. Rule III there is a different rule, on the oath of office."
+  },
+  "41.1": {
+   "law": "rule-IV",
+   "note": "Footnotes 18 and 41 print “Rule III,” the number the Journal rule had in the years they cite. On January 25, 1966 (Record p. 1048, shown with footnote 41) the Vice President reads it out as “rule III”: “The Presiding Officer having taken the chair, and a quorum being present, the Journal of the preceding day shall be read, and any mistake made in the entries corrected.” The Senate later renumbered its rules: in the 1995 Senate Manual this provision is Rule IV, paragraph 1(a) (“Commencement of daily sessions”), shown here, as footnote 18 itself says and as the chapter prints it at the top. Rule III there is a different rule, on the oath of office."
+  },
+  "37.0": {
+   "law": "usc-3-15_18",
+   "note": "Riddick’s prints “2 U.S.C., sec. 15.” The provision the sentence describes is in title 3 of the Code, not title 2: 3 U.S.C. 15 (Counting electoral votes in Congress) says that the President of the Senate “shall announce the state of the vote, which announcement shall be deemed a sufficient declaration of the persons, if any, elected President and Vice President of the United States, and, together with a list of the votes, be entered on the Journals of the two Houses.” That section is shown here, from the 1994 edition of the Code."
+  },
+  "12.0": {
+   "dates": [
+    [
+     1941,
+     3,
+     24
+    ]
+   ],
+   "note": "Footnote 12 dates this March 20, 1941, the day of the vote that was corrected. The correction of the Journal was made on Monday, March 24, 1941 (the Senate did not sit on March 21–23): p. 2490 opens “MONDAY, MARCH 24, 1941” (govinfo files that page with the House proceedings of March 21, which end at its top), and on p. 2491 Mr. Barkley’s motion to amend the Journal, striking out “It was determined in the negative, yeas 32, nays 32” and inserting “It was determined in the affirmative, yeas 33, nays 32,” is agreed to. The pages are the ones cited; only the date is off."
+  },
+  "25.0": {
+   "dates": [
+    [
+     1985,
+     6,
+     24
+    ],
+    [
+     1985,
+     7,
+     9
+    ]
+   ],
+   "note": "Footnote 25 dates both pages July 9, 1985, but p. 16983 is in the Record of June 24, 1985: it holds the unanimous-consent agreement on S. 49 (“Amendment offered by Senator Metzenbaum or Senator Symms … 1 hour”). The ruling is on July 9, p. 18169, where a Senator asks whether that agreement as printed on the Calendar of Business controls, and the Presiding Officer answers: “The Senate Journal is the final arbiter of Senate procedure.” Both days’ pages are shown."
+  },
+  "14.1": {
+   "pages": [
+    [
+     7990,
+     7992
+    ]
+   ],
+   "note": "Page 7990, the cited page, holds only the start of the matter: in the right column, under “THE JOURNAL,” Mr. Edmunds moves to amend the Journal by inserting the names of the Senators who answered the quorum call, and the debate runs on. The outcome the sentence describes is two pages later, on p. 7992: “The question recurs upon agreeing to the motion of the Senator from Vermont to amend the Journal. The motion was not agreed to.” Pages 7990–7992 are shown."
+  },
+  "43.1": {
+   "pages": [
+    [
+     1589,
+     1589
+    ],
+    [
+     1654,
+     1654
+    ],
+    [
+     1663,
+     1663
+    ]
+   ],
+   "note": "The cited pages hold the dispute but not the ruling the sentence states: p. 1589 (January 21, 1891) has the start of that day’s dispute over correcting the Journal, and on p. 1654 (January 22, right column) Mr. Harris makes the point of order that the motion to correct the Journal of “day before yesterday” is unfinished business. The Vice President’s ruling is on p. 1663 (January 22, right column): “The Chair does not find any rule bearing upon the question of amending or approving any other Journal than that of the preceding day.” All three pages are shown."
+  },
+  "50.15": {
+   "pages": [
+    [
+     8961,
+     8961
+    ]
+   ],
+   "note": "Riddick’s prints “Record, p. 8691,” a page of the debate of May 15, 1928 on prohibition, with nothing on the Journal; the digits look transposed. The approval this footnote cites for May 17, 1928 is on p. 8961 (left column), under “APPROVAL OF JOURNAL”: “Mr. CURTIS. I ask unanimous consent that the Journal be approved for the calendar days May 11, May 12, May 14, and May 15. The VICE PRESIDENT. Without objection, it is so ordered.” Page 8961 is shown."
+  },
+  "39.0": {
+   "note": "The cited Journal page, p. 462, shows only the President’s veto message on S. 1898 being received and read (right column, under “COMPENSATION OF POSTMASTERS AND POSTAL EMPLOYEES”); it records no ruling on spreading the message upon the Journal. The Journal’s entry of the dispute is on p. 470, also shown: “Mr. Robinson raised a question of order, viz, that the transaction of morning business was the regular order of the Senate, …” and “The President pro tempore sustained the question of order.” The statement that reading the message is not spreading it upon the Journal is in the Record, pp. 11127–11130, the other citation of this footnote."
+  },
+  "32.0": {
+   "note": "The cited Journal pages, pp. 252–253, hold the start of the day (Mr. Reed of Pennsylvania’s question of order that the reading of the Journal was not in order, cloture having been ordered), but nothing about a quorum call, a recess or a message from the House during the reading. Those rulings are on the next page, p. 254 (left column), also shown: the Presiding Officer “held that the reading of the Journal could not be interrupted by a quorum call.”"
+  },
+  "53.4": {
+   "note": "The cited Journal pages, pp. 252–253, end with the question of order on Mr. Reed of Missouri’s motion that the further reading of the Journal be dispensed with. The ruling is at the top of the next page, p. 254, also shown: “The Vice President sustained the point of order, holding that, under Rule III, the reading of the Journal could only be dispensed with by unanimous consent.”"
+  },
+  "48.3": {
+   "note": "These pages do not show the point of the sentence. On July 27, 1962 the Senate met after a recess and the Journal was not read; pp. 14892–14893 record the tabling, 62 to 2, of Mr. Dirksen’s appeal from the July 26 ruling on Journal amendments, and Mr. Morse’s amendment to the Journal. The objection followed by the reading of the Journal is on July 26, 1962, p. 14857, the footnote’s previous citation."
+  },
+  "60.1": {
+   "note": "Nothing on these pages (July 27, 1962, pp. 14892–14893: the tabling of Mr. Dirksen’s appeal and Mr. Morse’s amendment to the Journal) concerns how fast or how loudly the clerk reads. The ruling is on July 26, 1962, p. 14857 (right-hand column), the footnote’s first citation: “There is nothing in the rules which prescribes the rate at which the clerk shall read or how loudly he shall read.”"
+  },
+  "55.1": {
+   "note": "These pages do not show the point of the sentence. On March 4, 1975 (p. 4994) the Journal is read in full after objection, and pp. 4994–4997 then record Mr. Allen’s amendments to the Journal and the votes tabling them; no later request to dispense with its further reading appears. A further reading dispensed with by unanimous consent is shown at the footnote’s other citation, Aug. 21, 1961, p. 16426."
+  },
+  "18.0": {
+   "note": "These pages show the Journal read, not corrected: on March 3, 1975, after Mr. Allen objects to dispensing with the reading (p. 4973, right-hand column: “Objection is heard. The clerk will read the Journal”), the clerks read the Journals of February 22 through March 3, and the Senate adjourns (p. 4974). No correction is offered. The words the sentence quotes, “any mistake made in the entries corrected,” are the rule’s, not these pages’ (see Rule IV, paragraph 1(a))."
+  }
+ },
+ "markers": {
+  "1": {
+   "page": 894,
+   "replace": "1"
+  }
+ },
+ "extra_notes": {
+  "59.0": "February 18, 1885. In the left column, a roll call shows no quorum and the President pro tempore says the Journal is to be read only “when a quorum has appeared”; Mr. Hale asks unanimous consent to dispense with the reading, and the Chair answers: “That request is not in order, no quorum being present.”",
+  "53.10": "February 28, 1887. At the top of the right column, under “THE JOURNAL,” Mr. Butler moves “that the further reading of the Journal be dispensed with”; the President pro tempore answers: “It can only be done by unanimous consent.” Mr. Edmunds objects and the reading is concluded.",
+  "53.9": "March 1, 1887. At the top of the right column, under “THE JOURNAL,” Mr. Cameron moves that the reading be dispensed with and Mr. Edmunds objects; later Mr. Sherman suggests the same, Mr. Edmunds objects again, and the President pro tempore says: “Unanimous consent being necessary, the reading of the Journal will proceed.”",
+  "13.0": "April 4, 1888. In the left column, after the bill passes, Mr. Dawes asks unanimous consent to add a proviso; the President pro tempore says “The Journal will be so arranged that it shall state that the bill was amended and then read the third time and passed, the amendment being now made by unanimous consent,” and “it is so ordered.”",
+  "14.0": "August 1, 1890. In the right column, under “FRIDAY, AUGUST 1, 1890” (the running head reads “July 31,” the date of the entries earlier on the page), Mr. Edmunds moves “to amend the Journal … by inserting the names of the Senators then present and who responded to the call of the roll”; “After debate, It was determined in the negative.”",
+  "43.0": "January 22, 1891. In the right column, under “THURSDAY, JANUARY 22, 1891,” Mr. Harris raises a question of order about Mr. Gorman’s motion to correct “the Journal of the day before yesterday”; the Vice President overrules it, stating that “he did not find any rule bearing upon the question of amending or approving any other Journal than that of the preceding day.”",
+  "29.0": "March 5, 1901. In the left column, under “THE JOURNAL,” Mr. Money asks that the Senator-elect from Mississippi be sworn; the Vice President says “That will be done as soon as the Journal has been read” and “the reading of the Journal takes precedence even over that question of privilege.” The oath is given after the Journal is approved.",
+  "32.7": "April 22, 1910. The Senate’s proceedings begin at the foot of the left column; Mr. Bacon makes the point of order that no quorum is present while the Journal is being read. At the top of the right column the Vice President rules: “The rules provide that nothing can interrupt the reading of the Journal when it has once been begun. The point of no quorum can not be raised before the reading of the Journal is concluded.”",
+  "53.8": "April 22, 1910. At the top of the right column the Vice President rules that “the reading of the Journal, after it has been commenced, must be concluded, except by unanimous consent,” and Mr. Burrows reads Rule III: “The reading of the Journal shall not be suspended, except by unanimous consent.”",
+  "32.2": "March 3, 1911. In the left column, under “THE JOURNAL,” Mr. Stone objects to dispensing with the reading and says there are only 15 or 20 Senators present; the Vice President answers: “That question can be raised when the Secretary has concluded the reading of the Journal. Nothing can interrupt the reading of the Journal, unless the reading is dispensed with.”",
+  "34.0": "March 3, 1911. In the left column, under “THE JOURNAL,” the Vice President tells Mr. Stone that the quorum question “can be raised when the Secretary has concluded the reading of the Journal,” adding: “Nothing can interrupt the reading of the Journal, unless the reading is dispensed with; but before action is taken upon it the question of a quorum will be put.”",
+  "53.7": "June 10, 1913. In the left column, Mr. Lewis, after unanimous consent was refused, says he has “made a motion” to dispense with the further reading; the President pro tempore answers that “It requires unanimous consent” and “The Journal must be read unless by unanimous consent it is otherwise directed. The motion is not in order.”",
+  "56.0": "June 10, 1913. In the left column, Mr. Catron’s request to dispense with “the further reading of the Journal” is objected to; Mr. Lewis then offers it as a motion, and the President pro tempore rules: “The Journal must be read unless by unanimous consent it is otherwise directed. The motion is not in order.”",
+  "26.0": "April 30, 1914. In the right column, Mr. Smith of Georgia says the Record shows no motion to reconsider; the Vice President reads the Journal entry and says: “That is the entry in the Journal, not the CONGRESSIONAL RECORD. The Journal of the Senate was read this morning and approved. The action must be in accordance with the Journal.”",
+  "38.0": "July 25, 1914. In the right column of p. 12725 the Vice President says that under Rule VII “certain bills, petitions, and memorials could be left with the Secretary of the Senate,” and Mr. Smoot reads the rule: Senators with such papers “to present after the morning hour may deliver them to the Secretary of the Senate” and they are “entered on the Journal … as having been read twice and referred.” In the left column of p. 12726 the Vice President repeats: “They can be left with the Secretary of the Senate.”",
+  "53.2": "March 1, 1917. In the right column, under “THE JOURNAL,” the Vice President says “It takes unanimous consent to dispense with the reading of the Journal”; when Mr. Poindexter moves that the reading be dispensed with, he answers that such a motion “can not be entertained. It is the right of any Senator to have the Journal read.”",
+  "32.4": "October 31, 1918. In the lower half of the left column, Mr. Smith of Georgia suggests the absence of a quorum while the Journal is being read; Mr. Brandegee makes the point of order that the suggestion “can not be made until the reading of the Journal has been completed,” and the Presiding Officer says “The Chair thinks the point of order is well taken.”",
+  "32.3": "October 31, 1918. In the right column, under “READING OF THE JOURNAL,” Mr. Smith of Georgia raises the question of a quorum; Mr. Brandegee raises the question of order “that the suggestion of the absence of a quorum can not be made until the reading of the Journal has been completed,” and “The Presiding Officer sustained the question of order.”",
+  "53.6": "March 2, 1921. At the foot of the left column Mr. Lodge moves “that the reading of the Journal be dispensed with”; at the top of the right column Mr. Borah objects and the Vice President rules that “the only way to dispense with the reading of the Journal is by unanimous consent, it being the right of each Senator or any particular Senator to have the Journal read.”",
+  "2.0": "November 28, 1922. On p. 326 Mr. Harrison moves to amend the Journal. In the left column of p. 327 Mr. Underwood argues that a motion to amend the Journal “is privileged” and is debatable, Rule III is read (“it shall be deemed a privileged question and proceeded with until disposed of”), and the President pro tempore says: “The Chair is of the opinion that the question is debatable.”",
+  "32.6": "November 28, 1922. In the right column, while the Journal is being read, Mr. Harrison suggests the absence of a quorum; Mr. Curtis makes the point of order “that the reading of the Journal can not be interrupted by a call for a quorum,” and the President pro tempore says “The point of order is sustained.”",
+  "32.5": "November 28, 1922. In the right column, under “THE JOURNAL,” Mr. Harrison raises the question of a quorum during the reading; “Mr. Curtis raised a question of order, viz, that the reading of the Journal could not be interrupted by a call for a quorum. The President pro tempore sustained the point of order,” and on appeal “the decision of the Chair was sustained.”",
+  "27.1": "November 29, 1922. In the right column of p. 388 Mr. Underwood moves to adjourn and Mr. Curtis makes the point of order that “the next thing in order is the reading of the Journal.” In the left column of p. 392 the Vice President rules that “nothing but unanimous consent can suspend the reading of the Journal” and the point of order “is well taken”; in the right column the Senate sustains him, 41 to 24.",
+  "27.0": "November 29, 1922. In the lower left column, under “THE JOURNAL,” on Mr. Underwood’s motion to adjourn, Mr. Curtis raises a question of order “that the next thing in order was the reading of the Journal and that nothing else was to be proceeded with under Rule III until it had been read”; “The Vice President sustained the point of order,” and Mr. Underwood appeals.",
+  "47.0": "December 1, 1922. In the left column, under “THE JOURNAL,” Mr. Harrison notes that the Journal of Tuesday has not been approved; the President pro tempore states that “the first business this morning is the reading of the Journal of the proceedings of the last legislative session,” and the Journal of Wednesday is read.",
+  "51.0": "December 4, 1922. In the lower left column, under “AT 10 O’CLOCK A. M. (CALENDAR DAY, MONDAY, DECEMBER 4, 1922)” (the running head reads “December 2,” the legislative day), under “APPROVAL OF THE JOURNAL,” on motion by Mr. Lodge “and by unanimous consent, The Journal of the proceedings of Tuesday, November 28, 1922; Wednesday, November 29, 1922; and Friday, December 1, 1922, respectively, was approved as read.”",
+  "39.1": "June 7, 1924. The veto message is read on p. 11127. At the top of the right column of p. 11130 a point of order is made “that the objections have not been entered upon the Journal,” the message having “just reached the Senate”; the President pro tempore holds that “the bill shall not be reconsidered until the objections of the President shall have been entered on the Journal.”",
+  "40.1": "February 25, 1927. In the left column, after the veto message is read, Mr. McNary seeks to move its reference to committee; Mr. Robinson of Arkansas asks “Let the message be spread upon the Journal of the Senate” and demands the regular order, and the Vice President says: “The regular order is the spreading of the message upon the Journal of the Senate.”",
+  "40.0": "February 25, 1927. At the top of the right column the President’s veto message on Senate bill 4808 is laid before the Senate, “which was read, as follows,” and its full text is set out in the Journal. The Vice President’s words on the regular order are in the Record, p. 4779.",
+  "32.1": "March 1, 1927. In the left column of p. 5175 the Presiding Officer holds that “the reading of the Journal can not be interrupted with a quorum call” and that Mr. McMaster’s motion to take a recess “is not in order at this time, during the reading of the Journal”; at the top of the right column, on Mr. Reed’s question about a House messenger, he rules “the reading of the Journal can not be interrupted.”",
+  "53.5": "March 1, 1927. In the left column of p. 5175 Mr. Reed of Missouri moves “that the further reading of the Journal be dispensed with”; Mr. Reed of Pennsylvania says the motion “is not in order,” and the Vice President rules: “The point of order is well taken. Under Rule III the reading of the Journal can only be dispensed with by unanimous consent.”",
+  "28.0": "March 2, 1927. In the lower left column, under “THE JOURNAL,” after a request to dispense with the reading is objected to, “Mr. Hale rose to a question of personal privilege”; Mr. Reed of Pennsylvania raises the question of order “that the reading of the Journal could not be interrupted,” and “The Vice President held that, under the rule, the Journal would have to be read.”",
+  "33.1": "March 2, 1927. In the left column, under “THE JOURNAL,” Mr. Hale rises “to a question of personal privilege”; Mr. Reed of Pennsylvania makes the point of order that “The reading of the Journal can not be interrupted,” and the Vice President says: “Under the rule the Journal will have to be read.”",
+  "33.0": "March 2, 1927. In the lower left column, under “THE JOURNAL,” “Mr. Hale rose to a question of personal privilege”; Mr. Reed of Pennsylvania raises the question of order “that the reading of the Journal could not be interrupted,” and “The Vice President held that, under the rule, the Journal would have to be read.”",
+  "50.17": "May 11, 1928. In the right column, under “APPROVAL OF JOURNAL,” Mr. Curtis asks “unanimous consent for the approval of the Journal for the calendar days from Thursday, May 3, up to and including Thursday, May 10”; the Vice President hears no objection, “and it is so ordered.”",
+  "50.16": "May 11, 1928. In the lower left column, under “APPROVAL OF JOURNAL,” “On motion by Mr. Curtis, and by unanimous consent, The Journals of the proceedings of the calendar days of May 3 to 10, 1928, inclusive, were approved.” The page carries no date of its own.",
+  "50.14": "May 17, 1928. In the lower left column, under “APPROVAL OF JOURNALS OF CERTAIN CALENDAR DAYS,” “On motion by Mr. Curtis, and by unanimous consent, The Journals of the proceedings of the calendar days of May 11, 12, 14, and 15, 1928, respectively, were approved.” The page carries no date of its own.",
+  "36.1": "December 20, 1928. At the top of the right column the Vice President, “According to the unanimous-consent agreement,” lays the joint resolution (S. J. Res. 182) before the Senate; Mr. Curtis objects that nothing has been done with the Journal, and the Vice President rules: “The joint resolution is in order before the reading of the Journal” and “the unanimous-consent agreement sets aside all rules of the Senate.”",
+  "36.0": "December 20, 1928. In the right column, under “THURSDAY, DECEMBER 20, 1928,” the joint resolution (S. J. Res. 182) is laid before the Senate first, “In accordance with the unanimous-consent agreement of Tuesday, the 18th instant”; only after that, under “THE JOURNAL,” is the Journal approved by unanimous consent.",
+  "50.13": "June 10, 1929 (legislative day of June 4). At the foot of the left column, under “THE JOURNAL,” Mr. Jones asks “unanimous consent for the approval of the Journal for the calendar days of June 4 to June 8, inclusive”; at the top of the right column the Vice President says “Without objection, it is so ordered.”",
+  "50.12": "June 10, 1929. In the right column, under “AT 12 O’CLOCK M. (CALENDAR DAY, MONDAY, JUNE 10, 1929)” (the running head reads “June 4,” the legislative day), on motion by Mr. Jones and by unanimous consent, “The Journal of the proceedings of the calendar days of Tuesday, June 4, to Saturday, June 8, inclusive, 1929, was approved.”",
+  "50.11": "June 19, 1929. In the right column, under “APPROVAL OF THE JOURNAL,” Mr. Jones asks “that the Journal of the proceedings of the calendar days of June 17 and 18 may be considered as approved”; the Vice President: “Without objection, it is so ordered.”",
+  "50.10": "June 19, 1929. In the left column, under “APPROVAL OF THE JOURNAL,” on motion by Mr. Jones and by unanimous consent, “The Journal of the proceedings of the calendar days of Monday, June 17, and Tuesday, June 18, 1929, was approved.” The running head “September 4” is the date of the last entry in the right column.",
+  "50.1": "September 16, 1929. In the right column, under “THE JOURNAL,” Mr. Jones says “in the interest of a proper handling of the Journal, I ask that it may be approved for the calendar days of September 9 to 14, both inclusive”; the Vice President: “Without objection, it is so ordered.”",
+  "50.0": "September 16, 1929. In the lower left column, under “AT 12 O’CLOCK M. (CALENDAR DAY, MONDAY, SEPTEMBER 16, 1929),” after a quorum call, “The Journal of the proceedings of the calendar days of Monday, September 9, to and including Saturday, September 14, 1929, was approved.”",
+  "50.3": "September 23, 1929. In the right column, under “THE JOURNAL,” Mr. Jones asks “unanimous consent that the Journal for the calendar days of September 16 to September 21, inclusive, be approved”; the Vice President: “Without objection, it is so ordered.”",
+  "50.2": "September 23, 1929. In the lower left column, under “AT 11 O’CLOCK A. M. (CALENDAR DAY, MONDAY, SEPTEMBER 23, 1929),” under “APPROVAL OF JOURNAL,” on motion by Mr. Jones and by unanimous consent, “The Journal of the proceedings of the calendar days of Monday, September 16, to and including Saturday, September 21, 1929, was approved.”",
+  "50.5": "September 26, 1929. In the right column, under “THE JOURNAL,” Mr. Jones asks “unanimous consent that the Journal for Monday, September 23, Tuesday, September 24, and Wednesday, September 25, may be approved”; the Vice President: “Without objection, it is so ordered.”",
+  "50.4": "September 26, 1929. At the top of the right column, under “AT 11 O’CLOCK A. M. (CALENDAR DAY, THURSDAY, SEPTEMBER 26, 1929)” (the running head reads “September 9,” the legislative day), under “THE JOURNAL,” on motion by Mr. Jones and by unanimous consent, the Journal of “the calendar days of Monday, September 23, to and including Wednesday, September 25, 1929, was approved.”",
+  "50.9": "January 13, 1931. In the right-hand column of p. 2040, Mr. Fess asks unanimous consent “for the approval of the legislative Journal for the calendar days of January 5 to 10, both inclusive,” explaining that the Senate is “still in the legislative day of Monday, January 5”; the Vice President says the Journal “for the period indicated is approved.”",
+  "50.8": "January 13, 1931 (legislative day of January 5). In the right-hand column of Journal p. 90, under “Legislative business … by unanimous consent,” the entry reads: “The Journal of the proceedings of the calendar days of Monday, January 5, to Saturday, January 10, 1931, inclusive, was approved.”",
+  "50.7": "January 29, 1931. In the left column of p. 3425, under “The Journal,” Mr. Fess says: “I ask unanimous consent that the Journal for the calendar days of January 26, 27, and 28 may be approved”; the Vice President: “the Journal for the days indicated will stand approved.”",
+  "50.6": "January 29, 1931. In the left column of Journal p. 141: “On motion by Mr. Fess, and by unanimous consent, The Journal of the proceedings for the calendar days of January 26, 27, and 28, 1931, inclusive, was approved.”",
+  "1.0": "January 6, 1932. In the left column of Journal p. 126, overruling a point of order by Mr. Norris, the Vice President says: “There are only three questions mentioned in the Senate rules which are to be proceeded with until disposed of: First. Motions to amend or correct the Journal—Rule III.”",
+  "44.0": "June 12, 1935. At the top of the left column of p. 9088, after Mr. Gore asks whether the rule requires the reading of the Journal, the Vice President answers: “The rule requires the reading of the Journal only following an adjournment.”",
+  "45.0": "January 7, 1938. At the top of the right-hand column of p. 135, Mr. Connally asks “what became of the reading of the Journal?” and the Vice President answers: “The Journal does not have to be read, the Senate having taken a recess last evening.”",
+  "2.1": "November 17, 1942. In the middle column of p. 8921, Mr. Thomas of Oklahoma asks of Mr. Russell’s pending motion to correct the Journal, “Is that motion debatable?” and the Presiding Officer replies, “It is. It has been debated for some hours.”",
+  "3.0": "November 17, 1942. In the right-hand column of p. 8899, during the reading of the Journal Mr. Russell wishes to move to amend it; the Vice President rules the motion “is not in order at this time. It will not be in order until the Journal has been read,” and that the Senator “should refrain from offering his amendments or corrections until the reading is completed.”",
+  "19.0": "November 17, 1942. In the left column of p. 8900, answering Mr. Barkley, the Presiding Officer (Mr. La Follette) says that “in view of the fact that rule III makes no provision for approval of the Journal, such action by the Senate is not necessary,” and later that “no such action is required by the rule.”",
+  "23.0": "November 17, 1942. Beginning at the foot of the right-hand column of p. 8920 and continuing at the top of p. 8921, the Presiding Officer says “there is nothing in the rules of the Senate which provides for approval of the Journal” and that “when there are no further motions pending concerning the Journal, and an adjournment is taken, the Journal of the preceding day would stand.”",
+  "35.0": "November 17, 1942. On p. 8919 (right-hand column) the Presiding Officer holds that until the correction of the Journal is concluded credentials may not be presented; on p. 8920 (middle column), asked by Mr. McNary about an order assigning Senators-elect to committees once the Journal is disposed of, he rules “that the assignment of a Senator-elect to committees is a privileged matter, and that a Senator having the floor could yield for that purpose without losing the floor.”",
+  "43.2": "November 17, 1942. At the top of p. 8921 the Presiding Officer notes the rule’s provision “that the Journal of the preceding day shall be read and corrected”; lower in the same column Mr. Barkley adds: “Of course, the rule applies to the Journal of the previous day. It does not apply to any other Journal.”",
+  "45.1": "December 8, 1942. In the left column of p. 9370, Mr. McCarran objects to approving the Journal without reading, and the Vice President rules: “Under the rule, the Journal is not read on the next day following a recess.”",
+  "46.0": "December 19, 1944. In the middle column of p. 9671, after Mr. La Follette objects to dispensing with the Journal, the Vice President says: “Under the rules, the Legislative Journal does not have to be read in executive session,” and “In an executive session it is not necessary to deal with the Legislative Journal.”",
+  "9.0": "January 21, 1946. In the left column of p. 136, Mr. Ball asks whether reading the President’s message is “privileged above the approval of the Journal”; the President pro tempore answers, “No; it can be read now only by unanimous consent,” since “the approval of the Journal is the question before the Senate.” Mr. Russell is assured the reading will not prejudice “the pending motion.”",
+  "30.0": "January 30, 1946. In the middle column of p. 557, after Mr. Langer objects to his request, Mr. Barkley asks whether, “Under the present legislative status in the Senate,” it is “possible to introduce this joint resolution without unanimous consent?”; the President pro tempore: “In the opinion of the Chair, it would not be at this time.” (The business then pending, shown on p. 560, was Mr. Hoey’s motion to amend the Journal of January 17.)",
+  "45.2": "July 23, 1946. In the middle column of p. 9699, after Mr. Reed objects to approving the Journal without reading, the Presiding Officer says: “The Senate having met this morning after a recess, under the rule, the Journal does not have to be approved.”",
+  "19.1": "March 17, 1949. In the middle column of p. 2711, the Vice President recalls Senator La Follette’s 1942 ruling “that there was no requirement that the Journal be approved by the Senate” and concludes “that the positive, affirmative approval of the Journal is not required.”",
+  "24.0": "March 17 and 18, 1949. In the middle column of p. 2711, the Vice President is advised that a motion to approve the Journal “would not be in order if a point of order were made against it,” “the proper request being that the reading of the Journal be dispensed with.” On p. 2744 (March 18), Mr. Lucas asks “that the reading of the Journal be dispensed with,” and it is so ordered.",
+  "11.0": "September 15, 1949. At the foot of the left column of p. 12929, the Vice President announces that “the Secretary advises the Chair that in the tabulation of the last vote he made an error, and that the vote was 40 yeas and 41 nays”; pp. 12929–32 record the debate over correcting the vote. The words quoted in the text (“It can be entered by unanimous consent or by motion”) are on p. 12961 of September 16.",
+  "11.1": "September 16, 1949. In the right-hand column of p. 12961, under “Correction of the Journal and the Record,” Mr. Wherry asks whether the order correcting the Journal of September 15 is a unanimous-consent request; the Vice President replies: “It is an order. It can be entered by unanimous consent or by motion.”",
+  "10.0": "May 10, 1950. In the middle column of p. 6769, under “Correction of Vote,” Mr. Brewster says the Record of May 5 shows him “as not having voted” though he voted yea; the Vice President adds the Journal, and after Mr. Lucas’s reservation rules: “Without objection, the RECORD and the Journal will be corrected accordingly.”",
+  "3.1": "May 2, 1951 (second sitting, after a 5 p.m. adjournment). In the middle column of p. 4705, when Mr. McFarland moves to correct the Journal during its reading, the Vice President says: “The Chair would suggest to the Senator that the reading of the Journal be concluded before a motion is made to correct.”",
+  "53.0": "May 2, 1951. At the foot of the left column of p. 4705, Mr. Wherry asks “unanimous consent that the reading of the Journal be dispensed with”; Mr. Neely objects, and the Vice President rules: “Objection is heard. The clerk will read the Journal.”",
+  "54.0": "May 2, 1951. At the foot of the left column of p. 4705, Mr. Neely objects to Mr. Wherry’s request to dispense with the reading, and the Vice President rules: “Objection is heard. The clerk will read the Journal”; the middle column records that the clerk “resumed and concluded the reading of the Journal.”",
+  "54.1": "March 11, 1953. In the right-hand column of p. 1838, Mr. Taft asks unanimous consent to dispense with reading the Journal of March 9; Mr. Morse objects, and the President pro tempore says, “The clerk will proceed to read the Journal”; at the top of p. 1839, “The legislative clerk read the Journal of the proceedings of Monday, March 9, 1953.”",
+  "53.3": "March 13, 1953. On p. 1917, Mr. Taft asks unanimous consent to dispense with reading the Journal of March 11 and 12; Mr. Morse says, “I object to the unanimous-consent request,” and the Acting President pro tempore rules, “The clerk will read the Journal.”",
+  "31.0": "September 5, 1959. In the right-hand column of p. 18200, during the reading of the Journal, Mr. Johnson of Texas asks whether it is proper “to have the bill read the second time now”; the Acting President pro tempore: “It will be proper to do so as soon as the reading of the Journal has been disposed of.”",
+  "52.0": "September 5, 1959. At the foot of p. 18200 Mr. Morse objects “to any omission or failure to read any part of the official Journal”; at the top of p. 18201 the Acting President pro tempore rules: “The Chair is advised that objection has been made; therefore, the Journal is to be read in full.”",
+  "57.0": "February 29, 1960 (legislative day of February 15). In the middle column of p. 3708, Mr. Russell objects to dispensing with the reading while granting that “when the Senate is in recess, the reading of the Journal is not an essential condition to the Senate’s proceeding with its sessions”; Mr. Johnson adds that “it is not necessary for the Journal to be approved when the Senate recesses from time to time.”",
+  "54.2": "March 8, 1960. In the middle column of p. 4860, Mr. Johnson of Texas asks “that the reading of the Journal be dispensed with”; Mr. Long of Louisiana objects, and the Presiding Officer rules: “Objection is heard. The Clerk will read the Journal.”",
+  "53.11": "March 7, 1961. In the left column of p. 3296, Mr. Mansfield asks unanimous consent “that the reading of the Journal be dispensed with”; Mr. Morse objects, and the Vice President rules: “Under the rule, the Secretary will read the Journal.”",
+  "53.12": "August 21, 1961. In the middle column of p. 16426, Mr. Mansfield asks that the reading of the Journal of August 18 be dispensed with; Mr. Clark objects, and the Acting President pro tempore rules: “Objection is heard, and the Journal will be read.”",
+  "55.0": "August 21, 1961. In the middle column of p. 16426, the Chair says that “At any time during the reading of the Journal a unanimous-consent request to dispense with the further reading of the Journal would be in order”; after objection the reading begins, and then: “During the reading, on request of Mr. CLARK, and by unanimous consent, the further reading of the Journal was dispensed with.”",
+  "6.0": "July 26, 1962. On p. 14858, Mr. Morse makes the point of order that Mr. Mansfield’s motion to take up H.R. 11040, made right after the quorum call that followed the reading of the Journal, is not in order; the Presiding Officer (right-hand column) rules: “The Senator from Oregon had no opportunity to present a motion to amend or correct … Therefore, the point of order is sustained.” Mr. Dirksen’s appeal is debated through p. 14869.",
+  "48.2": "July 26, 1962. In the middle column of p. 14857, Mr. Mansfield asks that the reading of the Journal of yesterday be dispensed with; Mr. Morse objects, and the President pro tempore rules: “Objection is heard. The clerk will proceed to read the Journal of the proceedings of yesterday.”",
+  "60.0": "July 26, 1962. In the right-hand column of p. 14857, Mr. Dirksen asks whether anything in the rules indicates “how fast or how slowly the reading clerk shall read”; the Presiding Officer answers: “There is nothing in the rules which prescribes the rate at which the clerk shall read or how loudly he shall read.”",
+  "6.1": "July 27, 1962. On p. 14892, the pending question is Mr. Dirksen’s appeal from the decision of the Chair sustaining Mr. Morse’s point of order that the motion to take up the communications satellite bill “was not in order at that time”; the Vice President says tabling the appeal will “leave the ruling of the Chair standing.” On p. 14893 the appeal is tabled, 62 to 2, and Mr. Morse then offers an amendment to the Journal.",
+  "3.3": "October 3, 1963. At the top of the left column of p. 18620, Mr. Russell asks whether an amendment to the Journal is in order when the clerk reaches the passage, or after the reading; the Vice President: “An amendment to the Journal should be offered after the entire Journal has been read.”",
+  "5.0": "October 3, 1963. In the left column of p. 18620, Mr. Russell asks about a quorum call “after the Journal has been read, but before an amendment to the Journal is proposed”; the Vice President: “A quorum call would be in order at that time, and the Senator would not lose his right to propose an amendment to the Journal by suggesting the absence of a quorum at that time.”",
+  "48.1": "October 3, 1963. At the foot of the right-hand column of p. 18619, Mr. Mansfield asks that the reading of the Journal of yesterday be dispensed with; Mr. Talmadge objects, and the Vice President rules: “Objection is heard, and the clerk will proceed to read the Journal.”",
+  "3.2": "March 9, 1964. In the right-hand column of p. 4742, Mr. Russell states that amendments to correct the Journal “are not in order until the clerk has concluded the reading of the Journal”; the Acting President pro tempore: “The clerk must complete the reading of the Journal. The Senator is correct.”",
+  "22.0": "March 9, 1964. In the middle column of p. 4754, Mr. Russell withdraws his amendment to the Journal, and the Presiding Officer says: “The pending amendment being withdrawn, if there be no further amendment to be proposed, the Journal will stand as approved.” (The amendment is offered on p. 4743; the debate fills pp. 4743–54.)",
+  "48.0": "March 9, 1964. In the right-hand column of p. 4742, Mr. Mansfield asks unanimous consent to dispense with the reading of the Journal; Mr. Russell says, “I object to dispensing with the reading of the Journal,” and the Acting President pro tempore rules: “Objection is heard. The clerk will read the Journal.”",
+  "41.0": "January 25, 1966. Mr. Mansfield’s request (p. 1047) that the Journal “be considered as read” draws objections from Mr. Dirksen and Mr. Ervin at the top of p. 1048, and the Journal is read. In the middle column of p. 1048, the Presiding Officer says: “The reading of the Journal is of the highest privilege, and that must be completed first.”",
+  "42.0": "January 25, 1966. In the right-hand column of p. 1047, Mr. Dirksen says: “Before the Journal is read, it is my understanding that it is subject to a point of order if there is no quorum present, and the request for a quorum is made.” The Vice President: “The Senator is correct in his observation.” (The quorum call follows on p. 1048.)",
+  "3.4": "January 26, 1966. In the left column of p. 1160, Mr. Dirksen asks “at what point is the Journal subject to amendment?”; the Vice President: “The Journal is subject to amendment, as the Chair indicated yesterday, after it has been read.”",
+  "7.0": "January 26, 1966. On p. 1161, Mr. Ervin moves to amend the Journal of January 25 to include the Chaplain’s prayer in full; Mr. Bass makes a point of order against it, and the Vice President (middle column) “rules that the point of order is not well taken; that the prayer is a part of the proceedings of the Senate.”",
+  "21.0": "January 26, 1966. In the left column of p. 1160, Mr. Dirksen asks whether, “if the Journal is read, no other action on the part of the Senate is required?”; the Vice President: “After the Journal is read, if not amended, no further action is required.” On pp. 1161–62 an amendment to the Journal, once offered, becomes the pending business.",
+  "20.0": "January 27, 1966. In the right-hand column of p. 1263, Mr. Dirksen recalls that “Yesterday we had some corrections for Tuesday’s Journal” and asks its status; the Acting President pro tempore: “When the Senate moved on to other business yesterday, after the discussion on the Journal, that concluded any action on the Journal.”",
+  "49.0": "January 27, 1966. In the right-hand column of p. 1263, the Acting President pro tempore says “that if the reading is waived, that concludes action on the Journal,” and to Mr. Dirksen: “If the reading is waived, the Journal stands as approved … Action on the Journal is concluded if its reading is waived.”",
+  "61.0": "January 29, 1966. In the right-hand column of p. 1481, Mr. Mansfield asks “that the Journal be considered as approved”; Mr. Fannin objects, and the Acting President pro tempore says: “Objection is heard. However, the Parliamentarian informs the Chair that, the Senate having met this morning on the expiration of a recess, the Journal will not have to be read.”",
+  "4.0": "March 4, 1975. In the left column of p. 4995, after Mr. Allen’s first amendment to the Journal is tabled, the Acting President pro tempore announces that “The first order of morning business is the presentation of petitions and memorials”; Mr. Allen seeks the floor, and “The Chair recognizes the Senator from Alabama,” who offers “another amendment to offer to the Journal.”",
+  "58.0": "May 28, 1976. In the right-hand column of p. 15904, after the clerk begins reading the Journal of May 27, Mr. Allen suggests the absence of a quorum; the Acting President pro tempore rules: “The reading of the Journal, which has begun, may not be interrupted by a quorum call.”",
+  "8.0": "September 23, 1976. On p. 32173 Mr. Allen moves to amend the Journal of September 22 by adding the tributes to Senator Mansfield, and Mr. Robert C. Byrd makes a point of order. On p. 32174 the Acting President pro tempore rules: “Under rule IV, paragraph 1, the amendment of the Senator does not contain material described in that rule as being includable in the Journal. Therefore, the point of the Senator from West Virginia is well taken”; Mr. Allen’s appeal is tabled.",
+  "15.0": "February 27, 1986. In the right-hand column of p. 3156 the Senate agrees to S. Res. 28 as amended, and in its text on p. 3157 (right-hand column), Sec. 12 amends Rule IV, paragraph 1(a), by adding after “the Journal of the preceding day shall be read” the words “unless by nondebatable motion the reading shall be waived, the question being, ‘Shall the Journal stand approved to date?’”",
+  "16.0": "February 5, 1987 (daily edition S 1835–37 = bound pp. 2994–96). On p. 2995 Mr. Byrd makes the point of order “that a quorum call that delays a vote on this new motion to approve the Journal when a quorum has been established is out of order in that such quorum calls are dilatory”; the Senate upholds it, and on p. 2996 the Vice President, “Pursuant to the decision of the Senate on the point of order,” puts “the question forthwith on the motion to approve the Journal.”",
+  "17.0": "May 13, 1987 (daily edition S 6346–50 = bound pp. 12252–56). On pp. 12255–56 the Senate votes, 46 to 54, against the Chair’s ruling that a point of order is not in order during a roll call; on p. 12256 the Chair says “a point of order is in order” and rules on Mr. Byrd’s point of order “that a Senator may not decline to vote on the motion to approve the Journal when it is done for the purpose of delaying the announcement of that vote.”",
+  "53.1": "January 18, 1946. In the left column of p. 114, during the reading of the Journal Mr. Langer moves “that the further reading of the Journal be suspended”; Mr. Overton objects that “Such action can only be had by unanimous consent,” and the President pro tempore rules: “The motion is not in order under the rule.”"
+ },
+ "joins": [
+  [
+   "con·",
+   "sists"
+  ],
+  [
+   "HOUSE·",
+   "PASSED"
+  ],
+  [
+   "899-",
+   "900"
+  ]
+ ],
+ "fn_replace": {
+  "18": [
+   [
+    "Rule 111",
+    "Rule III"
+   ]
+  ],
+  "41": [
+   [
+    "Rule 111",
+    "Rule III"
+   ]
+  ],
+  "37": [
+   [
+    "^U\\.S\\.C\\.",
+    "2 U.S.C."
+   ]
+  ],
+  "29": [
+   [
+    "57 -Special",
+    "57-Special"
+   ]
+  ],
+  "50": [
+   [
+    "\\.71-1",
+    "71-1"
+   ],
+   [
+    "P\\. 2586",
+    "p. 2586"
+   ]
+  ]
+ },
+ "day_cites": {
+  "15": [
+   "Feb. 27, 1986"
+  ],
+  "37": [
+   {
+    "span": "2 U.S.C., sec. 15",
+    "kind": "law",
+    "id": "usc-3-15_18"
+   }
+  ]
+ },
+ "daily_phrases": {
+  "16.0": {
+   "S": "dilatory and in violation"
+  },
+  "17.0": {
+   "S": "purpose of delaying the conclusion"
+  }
+ },
+ "daily_pick": {
+  "16.0.S": 2995,
+  "17.0.S": 12252
+ },
+ "daily_span": {
+  "16.0.S": [
+   2994,
+   2996
+  ],
+  "17.0.S": [
+   12252,
+   12256
+  ]
+ }
+}

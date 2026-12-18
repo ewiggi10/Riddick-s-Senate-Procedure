@@ -1,0 +1,258 @@
+{
+ "config": {
+  "running_head": [
+   "PAPERS",
+   "SENATE PROCEDURE",
+   "SEN ATE PROCEDURE"
+  ],
+  "part": 95,
+  "title": "Papers",
+  "kw_main": "paper",
+  "keywords": [
+   [
+    "paper",
+    "[Pp]aper|PAPER|[Rr]ead|[Dd]ocument"
+   ]
+  ],
+  "toc_opening": [
+   "Rule "
+  ],
+  "force": {
+   "[Papers-Withdrawal, Printing, Reading of. and": "label",
+   "Reference]": "label",
+   "Application of Rule XI:": "subhead",
+   "Congressional Record, Papers Printed in:": "subhead",
+   "Printing of Papers:": "subhead"
+  }
+ },
+ "tokens": {
+  "[Papers-Withdrawal,": "[Papers—Withdrawal,",
+  "obt.ain": "obtain",
+  "thu": "the",
+  "sarne.": "same.",
+  "6~": "6.",
+  "'Where": "Where",
+  ".and": "and",
+  "resolutions-Senate": "resolutions—Senate",
+  "House-presented": "House—presented",
+  "sarv": "sary"
+ },
+ "seqs": [
+  [
+   [
+    "Reading",
+    "of.",
+    "and"
+   ],
+   [
+    "Reading",
+    "of,",
+    "and"
+   ]
+  ]
+ ],
+ "para_split": [
+  "6. Every bill and",
+  "Resolved, That the"
+ ],
+ "fn_replace": {
+  "23": [
+   [
+    "\\.Jan\\.",
+    "Jan."
+   ]
+  ],
+  "33": [
+   [
+    "^3\\. ",
+    ""
+   ]
+  ],
+  "37": [
+   [
+    "A\\.pr\\.",
+    "Apr."
+   ]
+  ],
+  "38": [
+   [
+    "Feb\\. 9, 1983",
+    "Feb. 9, 1933"
+   ],
+   [
+    ",$",
+    "."
+   ]
+  ],
+  "39": [
+   [
+    ",$",
+    "."
+   ]
+  ],
+  "40": [
+   [
+    ",$",
+    "."
+   ]
+  ]
+ },
+ "joins": [
+  [
+   "coun",
+   "t"
+  ]
+ ],
+ "cite_fixes": {
+  "5.1": {
+   "pages": [
+    [
+     800,
+     801
+    ]
+   ],
+   "note": "Riddick cites p. 800; p. 801 is added, because the vote is there. On June 9, 1919, Mr. Borah reads the text of the draft peace treaty; a point of order against putting it in the Record is overruled, and Mr. Walsh of Montana objects to the reading under Rule XI. Mr. Borah answers “that rule applies to matters which it is asked to have read by the Secretary.” On p. 801 the Senate votes, yeas 42, nays 24, that the reading go on."
+  },
+  "11.0": {
+   "pages": [
+    [
+     19,
+     21
+    ]
+   ],
+   "note": "Riddick cites p. 19; pp. 20–21 are added. On March 17, 1905, p. 19 has only the opening: Mr. Morgan rises to a question of privilege and has a newspaper article read at the desk. His resolution is read on p. 20, and the rulings are on p. 21: any Senator may “move that the doors be closed,” and “the Senator can not be prevented from reading his resolution except by proceeding under this rule.”"
+  },
+  "18.0": {
+   "pages": [
+    [
+     1082,
+     1083
+    ]
+   ],
+   "note": "Riddick cites p. 1082; p. 1083 is added. On February 3, 1886, p. 1082 has only Mr. Blair’s request to print 1,000 copies of hearing notes. On p. 1083 Mr. Morgan argues that Rule XI covers only a paper that “has come into the possession of the Senate under its rules,” and the Chair holds “that the rule extends to any paper proposed to be read.”"
+  },
+  "18.8": {
+   "pages": [
+    [
+     313,
+     314
+    ]
+   ],
+   "note": "Riddick cites p. 313; p. 314 is added. On December 18, 1893, p. 313 shows Mr. Chandler calling for the reading of papers that came with the President’s Hawaii message and Mr. Butler objecting. On p. 314 Mr. Manderson says the rule “applies to papers which are in the nature of public documents,” and the Vice-President says that is the rule the Chair adheres to."
+  },
+  "22.1": {
+   "pages": [
+    [
+     800,
+     801
+    ]
+   ],
+   "note": "Riddick cites p. 800; p. 801 is added, because the vote is there. On June 9, 1919, as Mr. Borah reads the draft peace treaty, Mr. Walsh of Montana invokes Rule XI: “I object to the reading of this document”; Mr. Borah answers that the rule “applies to matters which it is asked to have read by the Secretary.” On p. 801 the Vice President puts “Shall the reading proceed?” and the Senate votes yeas 42, nays 24."
+  },
+  "23.3": {
+   "pages": [
+    [
+     1579,
+     1580
+    ]
+   ],
+   "note": "Riddick cites p. 1579; p. 1580 is added. On January 11, 1933, Mr. Long sends a bankers’ resolution to the desk “and ask[s] to have read”; p. 1579 ends at “Without objection, the clerk—”. On p. 1580 Mr. Glass objects, the question “whether the document shall be read by the clerk” is put, “The noes appear to have it,” and after a division Mr. Long reads it himself."
+  },
+  "26.1": {
+   "pages": [
+    [
+     9176,
+     9179
+    ]
+   ],
+   "note": "Riddick cites p. 9176; pp. 9177–9179 are added. On June 12, 1935, Mr. Schall asks the clerk to read his remarks, saying “If I had my eyes I could have the benefit of my notes”; Mr. McKellar objects, and Mr. McNary pleads “the physical condition of the Senator.” On p. 9178 Mr. McNary moves “that the clerk be directed to read the remarks of the Senator from Minnesota,” and on p. 9179 “Mr. McNARY’s motion was agreed to” and the Chief Clerk reads the speech."
+  },
+  "41.0": {
+   "pages": [
+    [
+     2464,
+     2466
+    ]
+   ],
+   "note": "Riddick cites pp. 2464–65; p. 2466 is added. On July 18, 1913, an editorial sent up by Mr. Works is read without objection, and Mr. Stone and Mr. Brandegee protest against printing newspaper editorials in the Record (pp. 2464–65). On p. 2466 Mr. Works asks “leave to withdraw the editorial,” Mr. Clark of Wyoming objects, and the Vice President holds that “it can not be withdrawn without unanimous consent.”"
+  }
+ },
+ "extra_notes": {
+  "1.0": "On April 30, 1894, Mr. Vest makes the point of order that “bringing in newspaper reports and interviews and reading them to the Senate is a violation of the rule”; Mr. Aldrich proposes “to read the interview as part of my remarks.” The Vice-President rules that “where a Senator reads, as part of his remarks, newspaper articles or anything else, the Chair has no authority to interfere.”",
+  "2.0": "On March 3, 1927, Mr. Neely makes the point of order that a Member may read a paper prepared by someone else “only by unanimous consent,” and asks whether the Senator from Arizona is its author. The Chair overrules him: “When a Senator is referring to manuscript, the presumption is that it is his own manuscript.”",
+  "4.0": "On May 13, 1908, Mr. Clarke of Arkansas asks to read remarks prepared by his colleague Mr. Davis, absent from the city, on an amendment Davis had offered and printed; the Vice-President rules that he “may read the remarks as a part of his own,” and Clarke reads them, disclaiming “any responsibility for the statement.”",
+  "6.0": "On February 27, 1929, Mr. McKellar asks whether it is in order for Mr. Dill “to read from a book”; the Chair answers that the rule covers a book sent to the clerk’s desk, “but the Chair does not understand that the rule applies to a Senator himself reading from a book.”",
+  "7.0": "On May 8, 1941, while Mr. Kilgore reads from the record of a hearing he is discussing, Mr. Clark of Missouri makes the point of order that “anything to be read shall be read from the desk by permission of the Senate”; the Chair rules: “The point of order is overruled.”",
+  "8.0": "On July 30, 1886, Mr. Blair moves to print pension committee reports in the Record; Mr. Kenna objects. The Chair holds that the motion “is in the nature of a resolution, and therefore upon objection being made it must go over one day, or the report can be read.”",
+  "9.0": "On May 8, 1941, Mr. Clark of Missouri makes the point of order that “anything to be read shall be read from the desk by permission of the Senate” while Mr. Kilgore reads from a hearing record; the Chair overrules it, and Kilgore goes on reading.",
+  "10.0": "On July 3, 1926, Mr. Neely objects to Mr. Cameron reading a paper. The Vice President rules: “A Senator has a right to read anything he pleases. A point of order can be made against the clerk’s reading, but not against a Senator reading.”",
+  "12.0": "On October 14, 1949, Mr. Johnson of Colorado reads a speech by Mr. McCarran, who is “unavoidably absent in Europe.” Johnson explains that “the Senator from Nevada asked me to read this speech into the RECORD” and that he does not feel bound by its views.",
+  "13.0": "On April 20, 1950, Mr. Hendrickson says his colleague Mr. Smith of New Jersey, “convalescing from a recent emergency appendix operation,” asked him to present a tribute to Admiral Lewis L. Strauss. With no objection, he reads “the brief address prepared by my colleague.”",
+  "14.1": "On March 2, 1927, Mr. McKellar makes the point of order that it is not in order “to read the speeches of another Senator”; the point of order is overruled while Mr. Reed of Pennsylvania reads from one. McKellar appeals and then withdraws the appeal on p. 5361.",
+  "15.0": "On January 29, 1915, Mr. Perkins says he has prepared an address on the bill, “and if I were in good health I would deliver it,” and asks Mr. Crawford to read it; the Vice President assumes no objection, and “Senator CRAWFORD read Mr. PERKINS’s speech.”",
+  "16.0": "On December 9, 1920, during the eulogies to the late Senator Bankhead, the Senator speaking (apparently Mr. Townsend, whose speech starts on p. 116) says Mr. Jones of Washington “is unavoidably absent. He has, however, sent his remarks to me and asked me to read them,” and Jones’s remarks follow.",
+  "17.0": "On January 17, 1910, at the presentation of the statue of George L. Shoup, Mr. Flint says: “I have been requested by my colleague [Mr. PERKINS], who is ill, to read the remarks he had prepared for this occasion,” and reads them.",
+  "18.3": "On July 26, 1947, Mr. Brewster asks that the clerk read an excerpt from the Record; on objection the Senate votes under Rule XI that it be read. Later the Chair holds that what the Senate orders by majority “it can undo by majority vote,” and on Mr. McClellan’s motion “the Senate ordered the reading discontinued” (p. 10431).",
+  "18.4": "On July 24, 1947, Mr. McCarran moves that the clerk read committee hearings; the Chair puts the question under Rule XI, “Shall the paper be read?”, and on p. 10013 the result is “yeas 30, nays 41.”",
+  "18.5": "On November 18, 1937, Mr. Pepper asks that Mr. Barkley’s speech made in France be read, and Mr. Minton objects. The Chair submits the question under Rule XI, and on p. 127 “the Senate refused to order the reading of the paper from the desk.” The pages fit, but November 18, 1937 was the 75th Congress, 2d session, not “75-3”.",
+  "18.7": "On October 13, 1893, Mr. Teller objects to the reading of a memorial (a Senate miscellaneous document) that Mr. Peffer sent to the desk. Mr. Manderson argues Rule XI covers only Senate files and public documents. On p. 2473 the Vice-President agrees “that the rule must of necessity refer to public documents, not to newspaper articles or books,” and puts the question to a vote.",
+  "19.1": "On June 5, 1929, Mr. McKellar objects under Rule XI to Mr. Bingham reading a Congressman’s speech. The Chair (Mr. La Follette) holds that Rule XI “applies to the reading of papers from the desk by the Secretary or clerk” and that “Senators may read from papers in connection with their arguments on the floor,” so the point of order is not well taken.",
+  "19.3": "On March 21, 1914, during the morning hour, Mr. Smith of Georgia objects to the reading of a Washington Post article, and Mr. Jones says he will read it himself. The Vice President puts “Shall the paper be read?” and holds: “When an objection is made to a Senator reading a paper, it is the same as though objection were made to the Secretary reading it.”",
+  "19.5": "On March 3, 1923, Mr. Curtis objects to Mr. Harris reading the House proceedings from the Record. The Vice President rules that on objection “the question of the reading shall be determined by a vote of the Senate,” and by yeas 21, nays 42 “the Senate decided that the reading from the report of yesterday’s proceedings of the House was not in order” (p. 5351).",
+  "20.0": "On February 27, 1929, while Mr. Dill reads from a magazine article, Mr. McKellar asks whether a Senator may read from a book; the Presiding Officer answers that a book sent to the desk “could not be read, if anyone objected”, but “the Chair does not understand that the rule applies to a Senator himself reading from a book.”",
+  "21.1": "On October 13, 1893, Mr. Peffer sends a commercial convention memorial to the desk and Mr. Teller objects to its reading; after a long debate on Rule XI (pp. 2469–73), the Vice-President holds that the rule “must of necessity refer to public documents, not to newspaper articles or books,” and puts the question, “Shall the document presented by the Senator from Kansas be read at the desk?” The roll is then called.",
+  "23.0": "On May 14, 1913, the Secretary is reading a letter that Mr. Ransdell sent up when Mr. Reed says “I object to the further reading of it”; the Vice President states, “The question is, Shall the document be read? [Putting the question.] The ayes have it,” and adds that a single objection does not stop the reading because the Senate “decides whether or not a document shall be read.”",
+  "23.1": "On May 19, 1913, Mr. Swanson objects to a second reading of a Committee on Rules report; the Vice President rules: “Objection being made to the reading of the report, the question is, Shall the report be again read? [Putting the question.] The ayes have it.”",
+  "23.4": "On July 26, 1947, Mr. Brewster asks the clerk to read an excerpt from the Record and Mr. Maybank objects; the question “Shall the excerpt from the RECORD be read by the clerk” carries, yeas 41, nays 38 (pp. 10421–22). Later Mr. McClellan moves to dispense with further reading, and that carries, 44 to 35: “So the Senate ordered the reading discontinued” (p. 10431).",
+  "23.5": "On July 24, 1947, Mr. McCarran asks for the clerk to read the Judiciary Committee hearings, Mr. Moore objects, and Mr. McCarran moves that the clerk read them; the Presiding Officer reads Rule XI and puts “Shall the paper be read?”, and the Senate refuses, yeas 30, nays 41 (p. 10013).",
+  "23.7": "On November 18, 1937, Mr. Pepper asks that a speech of Senator Lewis be read, and Mr. Minton objects; the Presiding Officer cites Rule XI and puts “Shall the paper be read?” The Senate refuses on a roll call, yeas 25, nays 43.",
+  "23.9": "On January 18, 1933, Mr. Glass asks the clerk to read telegrams from New York and Mr. Thomas of Oklahoma objects; the Presiding Officer rules: “Objection being interposed, the question is, Does the Senate desire to have the telegrams read? [Putting the question.] The ayes appear to have it.”",
+  "23.11": "On May 20, 1932, Mr. Long objects to the clerk’s reading an editorial for Mr. Tydings; the Presiding Officer says the proper procedure is “to submit to the Senate the question of its reading, which shall be decided without debate,” and Mr. Lewis’s motion to have the extract read carries (“The ayes have it”).",
+  "23.12": "On March 10, 1926, Mr. Reed of Missouri objects to the reading of a prohibition-poll article sent up by Mr. Willis. The Vice President reads Rule XI and says “The practice is to put the question without a motion under this rule”; the Senate votes “The ayes have it” (p. 5310).",
+  "23.14": "On June 9, 1919, pp. 781–89 give Mr. Borah’s motion to print the draft treaty in the Record (yeas 47, nays 24) and the debate on that motion. On pp. 799–801, Mr. Walsh of Montana objects under Rule XI while Mr. Borah reads the treaty, and the Vice President puts “Shall the reading proceed?”; the reading continues on a vote of yeas 42, nays 24. Page 802 has a further roll call, yeas 26, nays 41.",
+  "23.15": "On June 18, 1959, Mr. Kuchel asks that the clerk read a page of the Strauss hearings, Mr. Mansfield objects, and Mr. Kuchel asks that the question “be determined by a vote of the Senate, under rule XI.” The Chair says the request “must be determined by a vote of the Senate without debate”; Mr. Johnson of Texas moves to table it, and the tabling motion is agreed to (p. 11194).",
+  "24.1": "On March 10, 1926, after the Senate votes for the reading of an article, Mr. Willis starts reading it himself. Mr. Wadsworth makes the point of order that “Under Rule XI this article should be read, not by the Senator from Ohio, but by the Clerk of the Senate”; the Vice President rules that “the point is well taken,” and the Chief Clerk finishes the reading.",
+  "25.0": "On February 1, 1956, Mr. Langer says “I ask that my speech may be read by the clerk”; there is no objection, and “The Chief Clerk read Mr. LANGER’S speech.” The page does not say the Senator was blind; the blind Senator in this footnote is Mr. Schall of Minnesota (the 1934 citation).",
+  "25.1": "On June 16, 1934, Mr. Schall of Minnesota has the floor (p. 12034). On p. 12036 he says “This is just a short address,” and the Vice President rules: “Without objection, the clerk will read the address. The Chief Clerk read as follows.”",
+  "27.0": "On August 6, 1958, Mr. Mansfield says that Mr. Fulbright, under doctor’s orders, cannot use his voice, and he obtains unanimous consent that his prepared speech “be read by the Clerk.” The legislative clerk reads it on p. 16317. On August 8 (p. 16625), the clerk reads another Fulbright speech by unanimous consent.",
+  "28.0": "On June 29, 1886, a letter from Mr. Morrill asks that his remarks be read for him because he “shall be unable to be present,” and on Mr. Hoar’s request leave is granted for Mr. Manderson to read them. On June 30 (p. 6308), Mr. Manderson reads them during the open-executive-sessions resolution, with the footnote: “By leave of the Senate, Senator MANDERSON read these remarks for Mr. MORRILL, who, in consequence of illness, was unable to be present.”",
+  "29.1": "On June 17, 1929, after the Chief Clerk has read Mr. Blease’s resolution, Mr. Edge calls under Rule XI for “a vote of the Senate upon the reading of the paper”; the Vice President holds “that it is too late to do so,” because the matter has already been read as part of the resolution.",
+  "30.1": "On January 18, 1933, the telegrams Mr. Glass asked for are being read under order of the Senate when he moves to discontinue the reading. The Chair holds the motion in order because the telegrams are being read “not under a unanimous-consent agreement … but upon motion,” and “the motion prevails.” Over Mr. Thomas’s point of order, a motion to note the telegrams in the Record is then agreed to (p. 2013).",
+  "30.2": "On July 26, 1947, while the clerk reads a paper ordered read by vote, Mr. McClellan asks whether “a motion to dispense with the further reading of the document” is in order. The Chair says it is, and on a roll call (yeas 44, nays 35) “the Senate ordered the reading discontinued” (pp. 10430–31). No printing of the remainder is ordered here.",
+  "31.0": "On April 19, 1928, during the reading of Mr. Guevara’s statement, Mr. Heflin moves that “the further reading be dispensed with.” When Mr. Walsh of Montana begins to discuss it, the Presiding Officer rules “The motion is not debatable”; the motion is rejected on a division.",
+  "33.0": "On April 29, 1914, Mr. Gore tries to object to a telegram being read by unanimous consent and is told “It is too late.” The Vice President rules that such a document “must be read by the Secretary, unless in the course of the reading of the document there appears some statement which is in violation of the rules of the Senate,” and in that case the question of the reading “would be put to the Senate” (p. 7409).",
+  "34.1": "On January 30, 1900, Mr. Gallinger objects to Mr. Pettigrew’s request to print a paper as a document (p. 1295). On January 31 (p. 1328), Mr. Aldrich calls Pettigrew’s resolution “a clear and palpable evasion of the Senate rules” to put in the Record a paper that “must go to the Committee on Printing.” Mr. Spooner objects, the resolution “goes over under the rule,” and the Chair “sustains the point of order.”",
+  "35.0": "On November 17, 1983, Mr. Baker asks “unanimous consent that the Secretary of the Senate be authorized to request the House to return the official papers on S. 2040”; the next column records “Without objection, it is so ordered.”",
+  "36.0": "On June 25, 1930, Mr. Thomas of Oklahoma asks unanimous consent for the Pensions Committee to return data furnished by Jacob Amberg on an adversely reported bill. The Vice President notes the rule that “if there is an adverse report the papers can not be returned,” then hears no objection: “it is so ordered.”",
+  "37.0": "On July 21, 1953, Mr. Case explains that the District of Columbia Committee “issued a subpena duces tecum to Robert J. Barrett” and obtained his papers; by unanimous consent the Senate orders the committee “to return the papers to Robert J. Barrett, or his attorney.”",
+  "37.1": "On December 1, 1954, Mr. Case obtains an order (“There being no objection, the order was considered and agreed to”) authorizing the District of Columbia Committee “to return to Mr. William L. Taylor” papers he produced to its crime subcommittee in 1952; the list runs onto p. 16246. These pages do not mention a subpoena.",
+  "37.2": "On April 28, 1955, Mr. Neely presents an order authorizing the District of Columbia Committee “to return to Mr. Hialmar H. Carper” documents “produced by the said Hialmar H. Carper in 1952,” and asks unanimous consent that it be approved. The page does not mention a subpoena.",
+  "38.1": "On February 9, 1933, the Senate agrees to S. Res. 341 (Mr. Vandenberg), instructing the Secretary to make photostatic copies of Michigan statehood papers and then “to transmit the originals to the Michigan State Library in the capitol building at Lansing, Mich.” The printed “72-2” is correct, since February 1933 falls in the 72d Congress, 2d session.",
+  "39.0": "On April 14, 1949, the Senate agrees to S. Res. 97, directing the Secretary to make photostatic copies of certain Senate papers and transmit the originals “to the Detroit Historical Commission at Detroit, Mich.”",
+  "40.0": "On June 7, 1974, after Mr. McClellan reads Special Prosecutor Jaworski’s request, the Senate agrees to S. Res. 336, authorizing the President pro tempore to transmit “a copy of the transcript of the hearings, and related materials” of the Subcommittee on Intelligence Operations on the CIA’s “purported role … in the Pentagon Papers Case and the Watergate Affair.”",
+  "3.0": "The Journal of March 2, 1927: Mr. Reed of Pennsylvania, addressing the Senate, reads an extract from a speech Mr. Underwood delivered in the Senate on November 28, 1922; Mr. McKellar makes the point of order that it is not in order to read it; the Chair overrules him, and on appeal “the decision of the Chair was sustained” (top of p. 265).",
+  "5.0": "The Journal of June 9, 1919: Mr. Walsh of Montana enters an objection to the further reading of the treaty document Mr. Borah is reading; the Vice President puts the question, the Senate votes, and “Mr. Borah thereupon resumed … the reading of the document.”",
+  "18.1": "The Journal of January 11, 1933: “Mr. Long called for the reading of a paper. An objection having been interposed by Mr. Glass, The President pro tempore submitted the question of its reading” to the Senate.",
+  "18.2": "The Journal of January 18, 1933: Mr. Thomas of Oklahoma objects to reading the names and addresses of the signers of telegrams about the banking bill; the Presiding Officer submits to the Senate the question “Shall the telegrams be read,” and the Secretary then reads them.",
+  "18.6": "The Journal of October 13, 1893: Mr. Teller objects to the reading of a memorial printed as a Senate miscellaneous document, and the Vice-President submits the question to the Senate “under Rule XI” (pp. 71–72).",
+  "19.0": "The Journal of June 5, 1929: Mr. McKellar, under Rule XI, objects to the further reading of a speech by Representative Merritt; the Chair (Mr. La Follette) overrules the point of order: “Rule XI applies to the reading of papers from the desk by the Secretary or clerk.”",
+  "19.2": "The Journal of July 14, 1870: Mr. Sumner, while reading a paper on the claim of Esteban G. Montano, is called to order by Mr. Davis because the paper “had no reference to the subject before the Senate”; the President (Mr. Pomeroy) decides that “the senator from Massachusetts had the right to read the paper as a part of his remarks,” and on appeal the decision is sustained (pp. 1072–73).",
+  "19.4": "The Journal of March 3, 1923: Mr. Curtis objects to the further reading of matter from the Congressional Record; on the question “Shall the Senator from Georgia be permitted to continue the reading,” the Senate “refused to consent to the further reading of the matter.”",
+  "23.2": "The Journal of January 11, 1933: on Mr. Glass’s objection to the reading of a paper Mr. Long called for, the President pro tempore submits the question of its reading to the Senate.",
+  "23.6": "The Journal of November 18, 1937: Mr. Minton objects to the reading of an address; the Presiding Officer, under Rule XI, submits the question “Shall the address be read?”, and on the yeas and nays “the Senate refused to order the reading of the address” (pp. 13–14).",
+  "23.10": "The Journal of May 20, 1932: Mr. Tydings asks unanimous consent to have an article read by the Secretary; Mr. Long objects, and on motion by Mr. Lewis the Senate orders “That leave be granted” for the reading.",
+  "23.13": "The Journal of June 9, 1919: while Mr. Borah reads the purported copy of the treaty of peace, Mr. Swanson raises a question of order under the rules, and the Senate votes on Mr. Borah’s motion to print the document in the Record.",
+  "23.16": "The Journal of January 9, 1861: Mr. King objects to the reading of a paper presented by Mr. Davis (the South Carolina commissioners’ letter to the President); the Chair decides that the question must be determined by a vote of the Senate, then under the 14th rule; the decision is sustained, and on “Shall the paper presented by Mr. Davis be read?” the Senate votes yes (pp. 83–84).",
+  "24.0": "The Journal of March 10, 1926 (the legislative day of March 9) begins this matter at the foot of p. 218, so p. 219 is added: Mr. Willis asks to have read an article from the Hamilton Daily News; on Mr. Reed of Missouri’s objection the Vice President, under Rule XI, submits the question and the Senate votes to read it; Mr. Wadsworth then makes the point of order that it “should be read, not by Mr. Willis, but by the clerk,” which the Vice President sustains, and the Chief Clerk finishes the reading.",
+  "26.0": "The Journal of June 12, 1935: Mr. Schall asks unanimous consent “that an address prepared by him be read from the desk by the clerk,” and Mr. McKellar objects; Mr. McNary asks unanimous consent that the clerk read the remarks, Mr. La Follette objects, and Mr. McNary then moves that the clerk read them.",
+  "29.0": "The Journal of June 17, 1929: after Mr. Blease’s resolution (S. Res. 93) is read, Mr. Edge, under Rule XI, demands a vote on the reading; the Vice President holds that, the paper being a Senate resolution already read, “the demand was made too late.”",
+  "30.0": "The Journal of January 18, 1933: during the reading of the telegrams ordered read by the Senate, Mr. Glass moves “that the further reading of the telegrams be dispensed with” and that they be inserted in the Congressional Record; Mr. Thomas of Oklahoma demands a division of the question.",
+  "32.0": "The Journal of February 7, 1930: Mr. Heflin obtains unanimous consent to have certain language read; during the reading Mr. Copeland objects to its further reading; the Presiding Officer (Mr. Fess) submits the question “Shall the reading of the language be continued?”, and “It was determined in the affirmative.”",
+  "34.0": "The Journal of January 30 and 31, 1900: on January 31 (p. 111) the Senate takes up the resolution embodying the contents of the paper entitled “The Authentic Review of the Philippine Revolution,” to which objection had been made the day before (p. 107) to its being printed as a document.",
+  "38.0": "The Journal of February 9, 1933: the Senate agrees to the resolution (S. Res. 341) authorizing the transmittal to the Michigan State Library of certain original papers relating to the admission of Michigan into the Union.",
+  "14.0": "The Journal of March 2, 1927: Mr. Reed of Pennsylvania, addressing the Senate, reads an extract from a speech Mr. Underwood delivered in the Senate on November 28, 1922; Mr. McKellar makes the point of order that it is not in order to read it; the Chair overrules him, and on appeal “the decision of the Chair was sustained” (top of p. 265).",
+  "21.0": "The Journal of October 13, 1893: Mr. Teller objects to the reading of a memorial printed as a Senate miscellaneous document, and the Vice-President submits the question to the Senate “under Rule XI” (pp. 71–72).",
+  "22.0": "The Journal of June 9, 1919: Mr. Walsh of Montana enters an objection to the further reading of the treaty document Mr. Borah is reading; the Vice President puts the question, the Senate votes, and “Mr. Borah thereupon resumed … the reading of the document.”",
+  "23.8": "The Journal of January 18, 1933: Mr. Thomas of Oklahoma objects to reading the names and addresses of the signers of telegrams about the banking bill; the Presiding Officer submits to the Senate the question “Shall the telegrams be read,” and the Secretary then reads them."
+ }
+}

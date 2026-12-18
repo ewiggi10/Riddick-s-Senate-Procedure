@@ -1,0 +1,121 @@
+{
+ "config": {
+  "running_head": [
+   "SENATE PROCEDURE",
+   "DAY",
+   "DAY'S NOTICE TO SUSPEND, MODIFY, OR AMEND RULES"
+  ],
+  "part": 45,
+  "kw_main": "day",
+  "keywords": [
+   [
+    "day",
+    "[Ll]egislative day|[Cc]alendar day|\\bday\\b"
+   ]
+  ],
+  "page_start": {
+   "712": 460
+  },
+  "page_cut": {
+   "712": [
+    [
+     600,
+     665
+    ]
+   ]
+  },
+  "word_fixes": {
+   "713": [
+    [
+     ".",
+     "",
+     null,
+     461.684332
+    ],
+    [
+     "thatday.3",
+     "that day.3",
+     null,
+     null
+    ],
+    [
+     "anyone",
+     "any one",
+     null,
+     230.1243
+    ]
+   ],
+   "714": [
+    [
+     "-",
+     "",
+     null,
+     653.826232
+    ],
+    [
+     "..",
+     "",
+     null,
+     653.826232
+    ],
+    [
+     "_.",
+     "",
+     null,
+     653.826232
+    ],
+    [
+     "C<llitinuod",
+     "",
+     null,
+     653.826232
+    ]
+   ]
+  },
+  "text_links": [
+   [
+    "Legislative Reorganization Act of 1946",
+    [
+     "stat-60-833"
+    ]
+   ]
+  ]
+ },
+ "tokens": {
+  "Rules-Definition": "Rules—Definition",
+  "2-a": "2—a",
+  "day-it": "day—it",
+  "12-a": "12—a"
+ },
+ "seqs": [],
+ "cite_fixes": {
+  "12.1": {
+   "sess": "66-3",
+   "note": "Riddick’s prints the session as “63-3,” but March 2, 1921 fell in the third session of the 66th Congress (66-3); the 63d Congress ended in 1915. Footnote 5 cites the same day and page as “Mar. 2, 1921, 66-3, Journal, p. 159.” This page is from the 66th Congress’s third-session Journal."
+  },
+  "12.10": {
+   "note": "Riddick’s says “see also under ‘Reports,’ p. 520-31” but pages 520–531 of this edition are in the chapter “Congressional Budget” (the text of the Congressional Budget Act) and say nothing about reports lying over. The chapter “Reports” is on pages 1176–1201; its topic “Lie Over One Day, Reports Required To” begins on page 1186. The printed page numbers may be left over from an earlier edition. The reference is kept as printed; like other references to other chapters, it is not linked yet."
+  },
+  "8.0": {
+   "pages": [
+    [
+     357,
+     357
+    ],
+    [
+     1150,
+     1151
+    ]
+   ],
+   "note": "Riddick’s gives two days, “Jan. 16 and Feb. 6, 1939,” but only the pages of the second: pages 1150–1151 are the Senate’s proceedings of February 6, 1939, where the resolution defining “one day’s notice” in the rule on suspending the rules was taken up and debated. On January 16, 1939, under the heading “Suspension of the Rules—Calendar Day’s Notice,” Senator Pittman submitted that resolution (S. Res. 58), providing that the notice “shall be deemed to mean a calendar day’s notice,” and it was referred to the Committee on Rules; that is page 357, which is shown first."
+  }
+ },
+ "markers": {},
+ "extra_notes": {
+  "4.1": "This Journal page is headed “January 16” because the Senate was still in the legislative day of Saturday, January 16, 1926, which ran on over several calendar days by recesses. On it, Mr. Lenroot raised a question of order that the resolution “could not be brought before the Senate at this time, inasmuch as it must lie over for one day, and that to-day is the same legislative day as yesterday”; the Vice President sustained the point of order.",
+  "5.0": "This Journal page is headed “February 24” because the Senate was then in the legislative day of Thursday, February 24, 1921, which ran on through February 28 and March 1 by recesses. On it, Mr. Poindexter raised a question of order that the bill, reported from the Committee on Finance that day, should upon objection lie over one day under Rule XXVI, paragraph 2; the Presiding Officer sustained it.",
+  "12.8": "This Journal page is headed “February 24” because the Senate was then in the legislative day of Thursday, February 24, 1921, which ran on through February 28 and March 1 by recesses. On it, Mr. Poindexter raised a question of order that the bill, reported from the Committee on Finance that day, should upon objection lie over one day under Rule XXVI, paragraph 2; the Presiding Officer sustained it.",
+  "12.7": "These Journal pages are headed “March 2” because the Senate was in the legislative day of Wednesday, March 2, 1927, which ran on through March 3 and 4 by recesses. On them, points of order were raised that Mr. Warren’s motion to take up the deficiency bill was not in order because the bill had been reported “during this legislative day, and must go over, if objection is made, for one legislative day”; the Vice President sustained the point of order.",
+  "13.0": "Page 362 is headed “April 20” because the Senate’s legislative day of Thursday, April 20, 1922 was still running on August 2: the Senate had met each day after a recess, not an adjournment. On page 363 the Senate adjourned at the end of August 2, and the next entry is headed “Thursday, August 3, 1922.”"
+ }
+}

@@ -1,0 +1,874 @@
+{
+"xrefs": [
+{
+"kind": "riddick",
+"title": "Amendments Between Houses",
+"pages": [
+{
+"pfx": null,
+"first": 126,
+"last": 143
+}
+],
+"block": 1,
+"text": "See also \"Amendments Between Houses,\" pp. 126-143.",
+"span": [
+9,
+49
+],
+"pages_list": [
+126,
+127,
+128,
+129,
+130,
+131,
+132,
+133,
+134,
+135,
+136,
+137,
+138,
+139,
+140,
+141,
+142,
+143
+],
+"internal": false
+},
+{
+"kind": "riddick",
+"title": "Amendments Between Houses",
+"pages": [
+{
+"pfx": null,
+"first": 126,
+"last": 143
+}
+],
+"block": 24,
+"text": "See \"Amendments Between Houses,\" pp. 126-143, particularly sections on \"Concur,\" pp. 133-134; \"Disagree,\" p. 137; \"Insist,\" pp. 139-140; \"Recede,\" pp. 141-142.",
+"span": [
+4,
+44
+],
+"pages_list": [
+126,
+127,
+128,
+129,
+130,
+131,
+132,
+133,
+134,
+135,
+136,
+137,
+138,
+139,
+140,
+141,
+142,
+143
+],
+"internal": false
+},
+{
+"kind": "riddick",
+"title": "Concur",
+"pages": [
+{
+"pfx": null,
+"first": 133,
+"last": 134
+}
+],
+"block": 24,
+"text": "See \"Amendments Between Houses,\" pp. 126-143, particularly sections on \"Concur,\" pp. 133-134; \"Disagree,\" p. 137; \"Insist,\" pp. 139-140; \"Recede,\" pp. 141-142.",
+"span": [
+71,
+92
+],
+"pages_list": [
+133,
+134
+],
+"internal": false
+},
+{
+"kind": "riddick",
+"title": "Disagree",
+"pages": [
+{
+"pfx": null,
+"first": 137,
+"last": 137
+}
+],
+"block": 24,
+"text": "See \"Amendments Between Houses,\" pp. 126-143, particularly sections on \"Concur,\" pp. 133-134; \"Disagree,\" p. 137; \"Insist,\" pp. 139-140; \"Recede,\" pp. 141-142.",
+"span": [
+94,
+112
+],
+"pages_list": [
+137
+],
+"internal": false
+},
+{
+"kind": "riddick",
+"title": "Insist",
+"pages": [
+{
+"pfx": null,
+"first": 139,
+"last": 140
+}
+],
+"block": 24,
+"text": "See \"Amendments Between Houses,\" pp. 126-143, particularly sections on \"Concur,\" pp. 133-134; \"Disagree,\" p. 137; \"Insist,\" pp. 139-140; \"Recede,\" pp. 141-142.",
+"span": [
+114,
+135
+],
+"pages_list": [
+139,
+140
+],
+"internal": false
+},
+{
+"kind": "riddick",
+"title": "Recede",
+"pages": [
+{
+"pfx": null,
+"first": 141,
+"last": 142
+}
+],
+"block": 24,
+"text": "See \"Amendments Between Houses,\" pp. 126-143, particularly sections on \"Concur,\" pp. 133-134; \"Disagree,\" p. 137; \"Insist,\" pp. 139-140; \"Recede,\" pp. 141-142.",
+"span": [
+137,
+158
+],
+"pages_list": [
+141,
+142
+],
+"internal": false
+},
+{
+"kind": "riddick",
+"title": "Division of Pending Question",
+"pages": [
+{
+"pfx": null,
+"first": 807,
+"last": 812
+}
+],
+"block": 45,
+"text": "See also \"Division of Pending Question,\" pp. 807-812.",
+"span": [
+9,
+52
+],
+"pages_list": [
+807,
+808,
+809,
+810,
+811,
+812
+],
+"internal": false
+},
+{
+"kind": "riddick",
+"title": "Amendments Between Houses",
+"pages": [
+{
+"pfx": null,
+"first": 126,
+"last": 143
+}
+],
+"block": 98,
+"text": "See also \"Amendments Between Houses,\" pp. 126-143; \"Points of Order Against a Conference Report,\" pp. 483-485.",
+"span": [
+9,
+49
+],
+"pages_list": [
+126,
+127,
+128,
+129,
+130,
+131,
+132,
+133,
+134,
+135,
+136,
+137,
+138,
+139,
+140,
+141,
+142,
+143
+],
+"internal": false
+},
+{
+"kind": "riddick",
+"title": "Points of Order Against a Conference Report",
+"pages": [
+{
+"pfx": null,
+"first": 483,
+"last": 485
+}
+],
+"block": 98,
+"text": "See also \"Amendments Between Houses,\" pp. 126-143; \"Points of Order Against a Conference Report,\" pp. 483-485.",
+"span": [
+51,
+109
+],
+"pages_list": [
+483,
+484,
+485
+],
+"internal": true
+},
+{
+"kind": "riddick",
+"title": "Amendments Between Houses",
+"pages": [
+{
+"pfx": null,
+"first": 126,
+"last": 143
+}
+],
+"block": 129,
+"text": "See also \"Amendments Between Houses,\" pp. 126-143.",
+"span": [
+9,
+49
+],
+"pages_list": [
+126,
+127,
+128,
+129,
+130,
+131,
+132,
+133,
+134,
+135,
+136,
+137,
+138,
+139,
+140,
+141,
+142,
+143
+],
+"internal": false
+},
+{
+"kind": "riddick",
+"title": "Points of Order Against a Conference Report",
+"pages": [
+{
+"pfx": null,
+"first": 483,
+"last": 485
+}
+],
+"block": 141,
+"text": "See also \"Points of Order Against a Conference Report,\" pp. 483-485; \"Recommit: With or Without Instructions,\" pp. 486-488.",
+"span": [
+9,
+67
+],
+"pages_list": [
+483,
+484,
+485
+],
+"internal": true
+},
+{
+"kind": "riddick",
+"title": "Recommit: With or Without Instructions",
+"pages": [
+{
+"pfx": null,
+"first": 486,
+"last": 488
+}
+],
+"block": 141,
+"text": "See also \"Points of Order Against a Conference Report,\" pp. 483-485; \"Recommit: With or Without Instructions,\" pp. 486-488.",
+"span": [
+69,
+122
+],
+"pages_list": [
+486,
+487,
+488
+],
+"internal": true
+},
+{
+"kind": "riddick",
+"title": "Amendments Reported in Disagreement by Conferees",
+"pages": [
+{
+"pfx": null,
+"first": 131,
+"last": 133
+}
+],
+"block": 170,
+"text": "See also \"Amendments Reported in Disagreement by Conferees,\" pp. 131-133; \"Concur,\" pp. 133-134 and \"Amendments Reported in Disagreement,\" pp. 453-454.",
+"span": [
+9,
+72
+],
+"pages_list": [
+131,
+132,
+133
+],
+"internal": false
+},
+{
+"kind": "riddick",
+"title": "Concur",
+"pages": [
+{
+"pfx": null,
+"first": 133,
+"last": 134
+}
+],
+"block": 170,
+"text": "See also \"Amendments Reported in Disagreement by Conferees,\" pp. 131-133; \"Concur,\" pp. 133-134 and \"Amendments Reported in Disagreement,\" pp. 453-454.",
+"span": [
+74,
+95
+],
+"pages_list": [
+133,
+134
+],
+"internal": false
+},
+{
+"kind": "riddick",
+"title": "Amendments Reported in Disagreement",
+"pages": [
+{
+"pfx": null,
+"first": 453,
+"last": 454
+}
+],
+"block": 170,
+"text": "See also \"Amendments Reported in Disagreement by Conferees,\" pp. 131-133; \"Concur,\" pp. 133-134 and \"Amendments Reported in Disagreement,\" pp. 453-454.",
+"span": [
+100,
+150
+],
+"pages_list": [
+453,
+454
+],
+"internal": true
+},
+{
+"kind": "riddick",
+"title": "Conference Reports, Debate of",
+"pages": [
+{
+"pfx": null,
+"first": 731,
+"last": 733
+}
+],
+"block": 175,
+"text": "See also \"Conference Reports, Debate of,\" pp. 731-733.",
+"span": [
+9,
+53
+],
+"pages_list": [
+731,
+732,
+733
+],
+"internal": false
+},
+{
+"kind": "riddick",
+"title": "Report of Disagreement",
+"pages": [
+{
+"pfx": null,
+"first": 489,
+"last": 490
+}
+],
+"block": 180,
+"text": "See \"Report of Disagreement,\" pp. 489-490.",
+"span": [
+4,
+41
+],
+"pages_list": [
+489,
+490
+],
+"internal": true
+},
+{
+"kind": "riddick",
+"title": "Printing of Report",
+"pages": [
+{
+"pfx": null,
+"first": 486,
+"last": 486
+}
+],
+"block": 195,
+"text": "See \"Printing of Report,\" p. 486.",
+"span": [
+4,
+32
+],
+"pages_list": [
+486
+],
+"internal": true
+},
+{
+"kind": "riddick",
+"title": "Conference Reports, Debate of",
+"pages": [
+{
+"pfx": null,
+"first": 731,
+"last": 733
+}
+],
+"block": 198,
+"text": "See also \"Conference Reports, Debate of,\" pp. 731-733.",
+"span": [
+9,
+53
+],
+"pages_list": [
+731,
+732,
+733
+],
+"internal": false
+},
+{
+"kind": "riddick",
+"title": "When Consideration Not in Order, Including When Not in Possession of Papers",
+"pages": [
+{
+"pfx": null,
+"first": 477,
+"last": 478
+}
+],
+"block": 208,
+"text": "See \"When Consideration Not in Order, Including When Not in Possession of Papers,\" pp. 477-478.",
+"span": [
+4,
+94
+],
+"pages_list": [
+477,
+478
+],
+"internal": true
+},
+{
+"kind": "riddick",
+"title": "Table",
+"pages": [
+{
+"pfx": null,
+"first": 491,
+"last": 492
+}
+],
+"block": 223,
+"text": "See \"Table,\" pp. 491-492.",
+"span": [
+4,
+24
+],
+"pages_list": [
+491,
+492
+],
+"internal": true
+},
+{
+"kind": "riddick",
+"title": "Conference Reports, Debate of",
+"pages": [
+{
+"pfx": null,
+"first": 731,
+"last": 733
+}
+],
+"block": 253,
+"text": "See \"Conference Reports, Debate of,\" pp. 731-733.",
+"span": [
+4,
+48
+],
+"pages_list": [
+731,
+732,
+733
+],
+"internal": false
+},
+{
+"kind": "riddick",
+"title": "Report of Disagreement",
+"pages": [
+{
+"pfx": null,
+"first": 489,
+"last": 490
+}
+],
+"block": 255,
+"text": "See \"Report of Disagreement,\" pp. 489-490.",
+"span": [
+4,
+41
+],
+"pages_list": [
+489,
+490
+],
+"internal": true
+},
+{
+"kind": "riddick",
+"title": "Appointment of Conferees",
+"pages": [
+{
+"pfx": null,
+"first": 454,
+"last": 459
+}
+],
+"block": 259,
+"text": "See \"Appointment of Conferees,\" pp. 454-459.",
+"span": [
+4,
+43
+],
+"pages_list": [
+454,
+455,
+456,
+457,
+458,
+459
+],
+"internal": true
+},
+{
+"kind": "riddick",
+"title": "When Senate 'Agrees to' Conference",
+"pages": [
+{
+"pfx": null,
+"first": 466,
+"last": 467
+}
+],
+"block": 289,
+"text": "See also \"When Senate 'Agrees to' Conference,\" pp. 466-467.",
+"span": [
+9,
+58
+],
+"pages_list": [
+466,
+467
+],
+"internal": true
+},
+{
+"kind": "riddick",
+"title": "A Second Conference, as a Result of Recommittal. Rejection, or Tabling of Report",
+"pages": [
+{
+"pfx": null,
+"first": 465,
+"last": 466
+}
+],
+"block": 305,
+"text": "See also \"A Second Conference, as a Result of Recommittal. Rejection, or Tabling of Report,\" pp. 465-466; \"Recommit: With or Without Instructions,\" pp. 486-488.",
+"span": [
+9,
+104
+],
+"pages_list": [
+465,
+466
+],
+"internal": true
+},
+{
+"kind": "riddick",
+"title": "Recommit: With or Without Instructions",
+"pages": [
+{
+"pfx": null,
+"first": 486,
+"last": 488
+}
+],
+"block": 305,
+"text": "See also \"A Second Conference, as a Result of Recommittal. Rejection, or Tabling of Report,\" pp. 465-466; \"Recommit: With or Without Instructions,\" pp. 486-488.",
+"span": [
+106,
+159
+],
+"pages_list": [
+486,
+487,
+488
+],
+"internal": true
+},
+{
+"kind": "riddick",
+"title": "Amendments Between Houses",
+"pages": [
+{
+"pfx": null,
+"first": 126,
+"last": 143
+}
+],
+"block": 327,
+"text": "See \"Amendments Between Houses,\" pp. 126-143.",
+"span": [
+4,
+44
+],
+"pages_list": [
+126,
+127,
+128,
+129,
+130,
+131,
+132,
+133,
+134,
+135,
+136,
+137,
+138,
+139,
+140,
+141,
+142,
+143
+],
+"internal": false
+},
+{
+"kind": "riddick",
+"title": "Consideration of Conference Report",
+"pages": [
+{
+"pfx": null,
+"first": 469,
+"last": 478
+}
+],
+"block": 329,
+"text": "See also \"Consideration of Conference Report,\" pp. 469-478; \"Privileged Business and Immediate Consideration,\" pp. 471-475.",
+"span": [
+9,
+58
+],
+"pages_list": [
+469,
+470,
+471,
+472,
+473,
+474,
+475,
+476,
+477,
+478
+],
+"internal": true
+},
+{
+"kind": "riddick",
+"title": "Privileged Business and Immediate Consideration",
+"pages": [
+{
+"pfx": null,
+"first": 471,
+"last": 475
+}
+],
+"block": 329,
+"text": "See also \"Consideration of Conference Report,\" pp. 469-478; \"Privileged Business and Immediate Consideration,\" pp. 471-475.",
+"span": [
+60,
+122
+],
+"pages_list": [
+471,
+472,
+473,
+474,
+475
+],
+"internal": true
+},
+{
+"kind": "riddick",
+"title": "A Second Conference as a Result of Recommittal, Rejection, or Tabling of Report",
+"pages": [
+{
+"pfx": null,
+"first": 465,
+"last": 466
+}
+],
+"block": 332,
+"text": "See also \"A Second Conference as a Result of Recommittal, Rejection, or Tabling of Report,\" pp. 465-466; \"Points of Order",
+"span": [
+9,
+103
+],
+"pages_list": [
+465,
+466
+],
+"internal": true
+},
+{
+"kind": "riddick",
+"title": "Reconsideration",
+"pages": [
+{
+"pfx": null,
+"first": 1124,
+"last": 1149
+}
+],
+"block": 342,
+"text": "See also \"Reconsideration,\" pp. 1124-1149.",
+"span": [
+9,
+41
+],
+"pages_list": [
+1124,
+1125,
+1126,
+1127,
+1128,
+1129,
+1130,
+1131,
+1132,
+1133,
+1134,
+1135,
+1136,
+1137,
+1138,
+1139,
+1140,
+1141,
+1142,
+1143,
+1144,
+1145,
+1146,
+1147,
+1148,
+1149
+],
+"internal": false
+},
+{
+"kind": "riddick",
+"title": "Nominations",
+"pages": [
+{
+"pfx": null,
+"first": 938,
+"last": 953
+}
+],
+"block": 382,
+"text": "See \"Nominations,\" pp. 938-953.",
+"span": [
+4,
+30
+],
+"pages_list": [
+938,
+939,
+940,
+941,
+942,
+943,
+944,
+945,
+946,
+947,
+948,
+949,
+950,
+951,
+952,
+953
+],
+"internal": false
+}
+],
+"files": {}
+}

@@ -1,0 +1,346 @@
+{
+ "config": {
+  "running_head": [
+   "CONGRESSIONAL RECORD"
+  ],
+  "part": 35,
+  "kw_main": "record",
+  "keywords": [
+   [
+    "record",
+    "\\b[Rr][Ee][Cc][Oo][Rr][Dd]\\b"
+   ],
+   [
+    "print",
+    "\\b[Pp]rint"
+   ]
+  ],
+  "toc_opening": [
+   "Congressional Record, Law on",
+   "Rule "
+  ],
+  "subhead_h": [
+   9.3,
+   10.1
+  ],
+  "word_fixes": {
+   "646": [
+    [
+     "1",
+     "10",
+     null,
+     257.5416
+    ]
+   ],
+   "654": [
+    [
+     "ruled-\"by",
+     "ruled by"
+    ]
+   ]
+  },
+  "force": {
+   "See also \"Revision of Remarks,\" pp. 651-652.": "see",
+   "&e also \"Disorderly Language, Use of, in Debate, and Restric-": "see",
+   "tions on,\" pp. 738-742; \"Reading by a Senator,\" pp. 768, 972-": "see",
+   "973.": "see",
+   "Matters Read Into the Record by Senators:": "subhead"
+  }
+ },
+ "tokens": {
+  "SUbstantially": "substantially",
+  "omISSIOns": "omissions",
+  "pUblication": "publication",
+  "Cd)": "(d)",
+  "&e": "See",
+  "Motion-Dispensed": "Motion—Dispensed",
+  "Adjournment-Order": "Adjournment—Order",
+  "Committee-Suspension": "Committee—Suspension",
+  "rule)": "rule,"
+ },
+ "seqs": [
+  [
+   [
+    "J",
+    "oint"
+   ],
+   [
+    "Joint"
+   ]
+  ],
+  [
+   [
+    "648-",
+    "649."
+   ],
+   [
+    "648-649."
+   ]
+  ],
+  [
+   [
+    "972-",
+    "973."
+   ],
+   [
+    "972-973."
+   ]
+  ],
+  [
+   [
+    "deli",
+    "vered"
+   ],
+   [
+    "delivered"
+   ]
+  ],
+  [
+   [
+    "With,\"pp."
+   ],
+   [
+    "With,\"",
+    "pp."
+   ]
+  ],
+  [
+   [
+    "Business,\"pp."
+   ],
+   [
+    "Business,\"",
+    "pp."
+   ]
+  ],
+  [
+   [
+    "a",
+    "a",
+    "letter,"
+   ],
+   [
+    "a",
+    "letter,"
+   ]
+  ],
+  [
+   [
+    "well-",
+    "fixed"
+   ],
+   [
+    "well-fixed"
+   ]
+  ],
+  [
+   [
+    "01'-",
+    "dered."
+   ],
+   [
+    "ordered."
+   ]
+  ]
+ ],
+ "fn_replace": {
+  "57": [
+   [
+    "Precedent;",
+    "Precedent:"
+   ]
+  ],
+  "64": [
+   [
+    "Sl-1",
+    "81-1"
+   ],
+   [
+    "2S07",
+    "2807"
+   ]
+  ],
+  "65": [
+   [
+    "July IS,",
+    "July 18,"
+   ]
+  ],
+  "23": [
+   [
+    "May I,",
+    "May 1,"
+   ]
+  ]
+ },
+ "para_split": [
+  "1. House and Senate Floor Proceedings"
+ ],
+ "day_cites": {
+  "12": [
+   "May 7, 1941"
+  ],
+  "21": [
+   "July 23, 1947"
+  ],
+  "55": [
+   {
+    "span": "Title 44, sec. 181, of U.S. Code",
+    "kind": "law",
+    "id": "usc-44-901_m"
+   }
+  ]
+ },
+ "cite_fixes": {
+  "21.6": {
+   "pages": [
+    [
+     9782,
+     9783
+    ]
+   ],
+   "note": "Riddick’s cites S. Res. 127 of the 80th Congress only by the day it was agreed to, July 23, 1947 (“op. cit.”: footnote 23 cites it with its Journal page and Record pp. 9782–83). These are those Record pages: under the heading “Printing of Senate Proceedings in the Record,” Senator Jenner has S. Res. 127, a redrafted version of S. Res. 121, taken up in its place; it forbids printing in the body of the Record, as part of a Senator’s remarks, matter not read on the floor unless it is set apart to show that it was not read.",
+   "sess": "80-1"
+  },
+  "55.0": {
+   "law": "usc-44-901_m",
+   "note": "Riddick’s cites “Title 44, sec. 181, of U.S. Code,” the number this provision had before title 44 was rewritten and renumbered in 1968 (Pub. L. 90-620). govinfo.gov has the U.S. Code from its 1994 edition on, where the same provision is 44 U.S.C. 901; the note printed under § 901 on this page says it is “Based on 44 U.S. Code, 1964 ed., § 181.” Its words are those Riddick’s quotes at the head of this chapter under “[Arrangement, Style, Contents and Indexes] (44 U.S.C. 901).”"
+  },
+  "15.0": {
+   "dates": [
+    [
+     1942,
+     11,
+     21
+    ]
+   ],
+   "pages": [
+    [
+     9042,
+     9043
+    ]
+   ],
+   "note": "Only the second of the two pages cited can be shown. P. 8839 is not in govinfo.gov’s scan of this volume of the Record (vol. 88, part 7): the scan’s pages for November 13, 1942, the sitting into which Saturday, November 14 fell (the bound Record prints no separate day for November 14), stop at p. 8836 and run on, after a second copy of earlier pages, with the House’s p. 8869. Pages 9042–43 (November 21, 1942) are shown: Senator Bunker, “relating to the proceedings of the Senate 1 week ago today,” reads a newspaper report that he had not been arrested, and on Senator McKellar’s request the Record is ordered corrected so that it does not show him arrested."
+  },
+  "50.0": {
+   "note": "Riddick’s text says “In 1936,” but the footnote’s date, June 4, 1935, is the one that fits: on this page, the first of that day, Senator Norris says the charts that went with his address of the day before were not printed with it in the Record; a request follows that the address be reproduced with the charts at their proper places, and Senator Norris answers that he is told this cannot be done yet, because the Government Printing Office is not ready with them, but that the permanent Record will be corrected so the charts appear where they belong."
+  },
+  "2.0": {
+   "dates": [
+    [
+     1950,
+     3,
+     30
+    ]
+   ],
+   "pages": [
+    [
+     4363,
+     4363
+    ]
+   ],
+   "note": "Riddick’s cites p. 4138 of the daily edition for March 27, 1950. The ruling is not in the bound Record for March 27; it is on p. 4363 of the bound Record for March 30, 1950, which is shown, under the heading “Correction of the Record—Procedure on Quorum Calls”: Senator Morse corrects the Record of March 29, and the Vice President rules that he “may correct the RECORD without unanimous consent.” The daily edition’s p. 4138 fits the daily issue of March 30, so the date printed in the footnote is probably the slip."
+  },
+  "8.0": {
+   "pages": [
+    [
+     2464,
+     2466
+    ]
+   ],
+   "note": "Riddick’s cites pp. 2464–65. On those pages Senator Works has an editorial read into the Record and Senator Stone objects to such readings; the request to withdraw it and the Vice President’s ruling that it “can not be withdrawn without unanimous consent” are on the next page, p. 2466. All three pages are shown."
+  },
+  "65.0": {
+   "pages": [
+    [
+     2464,
+     2466
+    ]
+   ],
+   "note": "Riddick’s cites pp. 2464–65. On those pages Senator Works has an editorial read into the Record and Senator Stone objects to such readings; the request to withdraw it and the Vice President’s ruling that it “can not be withdrawn without unanimous consent” are on the next page, p. 2466. All three pages are shown."
+  },
+  "41.0": {
+   "pages": [
+    [
+     1132,
+     1133
+    ]
+   ],
+   "note": "Riddick’s cites p. 1132, where Senator Platt asks to have the memorial of the Dakota constitutional convention printed in the Record and Senator Butler opposes it. The objection and the Chair’s ruling (“It is clearly in order for the Senator to move to print the memorial in the RECORD”) are on the next page, p. 1133. Both pages are shown."
+  },
+  "47.0": {
+   "pages": [
+    [
+     72,
+     72
+    ],
+    [
+     75,
+     77
+    ]
+   ],
+   "note": "Riddick’s cites pp. 72 and 77. P. 72 has Senator Hawley’s question of privilege about words left out of the Record. The resolution “That the Official Reporter of the Senate be instructed to correct the record of yesterday, so that it may be a faithful copy from his notes” is on pp. 75–76 and is agreed to on p. 76; p. 77 holds other business (probably a misprint for p. 76). Pages 72 and 75–77 are shown."
+  },
+  "18.1": {
+   "note": "The cited range is right to start at p. 2871, but the passage ends on p. 2874: p. 2871 notes “words were spoken which were subsequently expunged from the RECORD by order of the Senate,” and on p. 2874 the motion to expunge, amended to take in Senator Couzens’ reply, is agreed to. Pages 2875–79 hold the farm-loan bill (“79” is probably a misprint for “74”). All the pages cited are shown."
+  },
+  "6.0": {
+   "note": "This page does not hold what the footnote describes. P. 32512 is the last Senate page of September 17, 1970: the merchant marine bill (H.R. 15424) is passed, conferees are named, S. 4316 is taken up and the Senate adjourns. No motion to strike matter from the Record was found anywhere in that day’s Senate proceedings (pp. 32347–32512), on the days before and after, or on pages with the digits swapped. The page is shown as cited."
+  },
+  "23.10": {
+   "sess": "78-2",
+   "note": "Riddick’s prints the session as “78-1.” March 24, 1944 was in the 78th Congress’s 2d session. The page is the right one: Senator McKellar objects to Senator Downey’s unread remarks appearing “in RECORD type, as though they had been delivered on the floor of the Senate,” and they go in “in small type, so as to show they were not read.”"
+  },
+  "59.0": {
+   "nofile": true,
+   "check": "Not found in the bound (permanent) Record on govinfo.gov.",
+   "note": "Riddick’s cites p. 1711 of the daily edition for February 3, 1956. The daily edition of those years is not on govinfo.gov, and the bound Record, which govinfo has, leaves the speech out: that is what withdrawing it “from the permanent Record” did. Senator McCarthy does not speak on the bound Record’s Senate pages for February 1–3, 1956 (pp. 1929–2005 for February 3), and no request to withdraw a speech was found in the Senate’s proceedings from January 25 to March 10, 1956, so no page can be shown."
+  },
+  "12.2": {
+   "nofile": true,
+   "check": "No page found in the Record for May 7, 1941.",
+   "note": "Riddick’s cites this day without a page: “May 7, 1941, 77-1, debate between Senators Pepper and Tobey.” The bound Record for May 7, 1941 (pp. 3687–3717) holds no exchange between Senators Pepper and Tobey and no motion to strike remarks: Senator Pepper does not speak that day, and Senator Tobey only puts questions to Senators O’Mahoney and Hayden. Senator Pepper’s long speech of May 6 (pp. 3615–22) was answered by other Senators. Nothing was found by searching the Senate’s days from March to July 1941 for remarks expunged or stricken from the Record, so no page can be shown.",
+   "sess": "77-1"
+  }
+ },
+ "page_notes": {
+  "rec/1936-02-25_p2767.pdf#2767": "Page 2767 is in the House’s proceedings for February 25, 1936, so its running head reads “Congressional Record — House.” Riddick’s cites it on purpose, as a House precedent (“See House Precedent”): a Representative’s statement that he read in his “own words” is discussed under the Joint Committee on Printing’s rule that the Official Reporters’ text of debates is printed in 7½-point type and matter inserted in Members’ remarks in 6½-point type.",
+  "rec/1978-02-21_p3852.pdf#3852": "Page 3852 is the first page of the House’s proceedings for February 21, 1978, so its running head reads “Congressional Record — House.” It holds the Joint Committee on Printing’s notice amending the Laws and Rules for Publication of the Congressional Record: unspoken material to be marked with a “bullet” (•), with the variations for “House and Senate Floor Proceedings” and “Senate Only” that Riddick’s quotes.",
+  "rec/1890-03-11_p2112-2124.pdf#2124": "Page 2124 holds the end of the Senate’s proceedings for March 11, 1890, and the start of the House’s, so its running head reads “Congressional Record — House.” The Senate part is the debate’s close and the Senate’s adjournment, at the top of the page.",
+  "rec/1956-07-09_p12147-12150_12517-12518.pdf#12150": "Page 12150 holds the end of the Senate’s proceedings for July 9, 1956 and the start of the House’s, so its running head reads “Congressional Record — House.” It is shown because it closes the range of pages the matching passage falls in; the Senate part is at the top of the page.",
+  "rec/1956-07-09_p12147-12150_12517-12518.pdf#12518": "Page 12518 holds the end of the Senate’s proceedings for July 12, 1956 and the start of the House’s, so its running head reads “Congressional Record — House.” It is shown because it closes the range of pages the matching passage falls in; the Senate part is at the top of the page.",
+  "rec/1956-07-11_p12258-12261_12517-12518.pdf#12518": "Page 12518 holds the end of the Senate’s proceedings for July 12, 1956 and the start of the House’s, so its running head reads “Congressional Record — House.” It is shown because it closes the range of pages the matching passage falls in; the Senate part is at the top of the page."
+ },
+ "extra_notes": {
+  "45.0": "Riddick’s says the resolutions were ordered printed in the Appendix; in the bound Record they are printed here, on the Senate’s own page, after Senator Humphrey’s request, and referred to the Committee on Agriculture and Forestry.",
+  "60.0": "Riddick’s cites daily-edition pages, which govinfo.gov does not have; these are the matching pages of the bound Record, found by their wording. Senator Humphrey’s July 9 remarks (“Federal Aid to Education,” attacking the House Republicans: “there were 96 Congressmen …”) and Senator Neuberger’s July 11 remarks (“Defeat of the Federal Aid to Education Bill”) are still printed in the bound Record, at pp. 12147–49 and 12258–59, so at most part of them was withdrawn, or they were revised before binding. The only withdrawal found on July 12 is on p. 12517 (“Withdrawal of Unanimous Consent Request …”), made by Senator Clements and covering the Record of July 9.",
+  "60.1": "Riddick’s cites daily-edition pages, which govinfo.gov does not have; these are the matching pages of the bound Record, found by their wording. Senator Humphrey’s July 9 remarks (“Federal Aid to Education,” attacking the House Republicans: “there were 96 Congressmen …”) and Senator Neuberger’s July 11 remarks (“Defeat of the Federal Aid to Education Bill”) are still printed in the bound Record, at pp. 12147–49 and 12258–59, so at most part of them was withdrawn, or they were revised before binding. The only withdrawal found on July 12 is on p. 12517 (“Withdrawal of Unanimous Consent Request …”), made by Senator Clements and covering the Record of July 9."
+ },
+ "daily_phrases": {
+  "3.0": {
+   "S": "permanent CONGRESSIONAL RECORD im"
+  },
+  "19.0": {
+   "S": [
+    "livered by Mr. GLENN at this point",
+    "that in my remarks be expunged"
+   ]
+  },
+  "60.0": {
+   "S": [
+    "there were 96 Congressmen",
+    "WITHDRAWAL OF UNANIMOUS"
+   ]
+  },
+  "60.1": {
+   "S": [
+    "DEFEAT OF THE FEDERAL AID",
+    "WITHDRAWAL OF UNANIMOUS"
+   ]
+  }
+ },
+ "daily_confidence": {
+  "60.0.S": "probable",
+  "60.1.S": "probable"
+ }
+}

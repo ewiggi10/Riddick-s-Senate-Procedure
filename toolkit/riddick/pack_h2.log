@@ -1,0 +1,15 @@
+504 days of Record pages: packed into 448 files of at most 2 pages (a longer day keeps its own file)
+slimmed 480 files: 855.83 -> 846.20 MiB (saved 9.64 MiB, every page checked unchanged)
+rec/1979-11-09.pdf: 102 pages, cut into 2 files of at most 18.7 MiB
+retyped pages: 0 in 0 file(s) under rtp/, shown by 0 citations · packed pages that differ from their own file: 0
+originals checked 776 of 776 · mismatches 0
+files to publish 487 {'top': 2, 'jrn': 32, 'law': 1, 'lib': 3, 'rec': 449}
+total MB 890.6
+total MiB 849.4 of the 256 MiB one artifact version may hold
+TOO BIG to publish: over by 593.4 MiB
+largest [('rec/1979-11-09-part2.pdf', 19.63), ('rec/1979-11-09-part1.pdf', 19.09), ('rec/1969-12-15.pdf', 11.03), ('jrn/68-2_69-1.pdf', 10.29), ('jrn/68-1_68-2.pdf', 9.19)]
+jrn [('jrn/48-2_51-2.pdf', 6, 5.21), ('jrn/51-2_53-3.pdf', 6, 7.18), ('jrn/53-3_54-1.pdf', 6, 7.7), ('jrn/54-1_54-2.pdf', 6, 7.26), ('jrn/55-1_56-2.pdf', 6, 6.56), ('jrn/56-2_58-2.pdf', 6, 6.79), ('jrn/58-3_60-2.pdf', 6, 7.11), ('jrn/60-2_61-3.pdf', 6, 6.58), ('jrn/62-2_63-1.pdf', 6, 7.46), ('jrn/63-2_63-3.pdf', 6, 7.01), ('jrn/64-1_65-2.pdf', 6, 6.73), ('jrn/65-2_66-2.pdf', 6, 7.33), ('jrn/66-2_67-1.pdf', 6, 6.75), ('jrn/67-1_67-2.pdf', 5, 5.48), ('jrn/67-4_68-1.pdf', 6, 6.81), ('jrn/68-1_68-2.pdf', 6, 9.19), ('jrn/68-2_69-1.pdf', 6, 10.29), ('jrn/69-2_70-1.pdf', 6, 9.09), ('jrn/70-1_70-2.pdf', 6, 6.99), ('jrn/71-2_71-3.pdf', 6, 6.41), ('jrn/71-3_71-3.pdf', 6, 7.45), ('jrn/71-3_72-1.pdf', 6, 6.49), ('jrn/72-1_72-1.pdf', 6, 6.25), ('jrn/72-1_72-2.pdf', 6, 6.29), ('jrn/72-2_73-2.pdf', 6, 6.17), ('jrn/73-2_74-1.pdf', 6, 5.99), ('jrn/74-1_74-2.pdf', 6, 6.01), ('jrn/74-2_75-1.pdf', 6, 6.19), ('jrn/75-1_75-3.pdf', 5, 5.1), ('jrn/75-3_75-3.pdf', 5, 5.05), ('jrn/75-3_76-1.pdf', 6, 5.89), ('jrn/76-3_76-3.pdf', 2, 1.78)]
+law [('law/rules.pdf', 3, 0.16)]
+rid []
+citations with a page list 484 of 818
+kept a list of what went into each pack in /home/user/riddick-apr/site/h2/pack_groups.json

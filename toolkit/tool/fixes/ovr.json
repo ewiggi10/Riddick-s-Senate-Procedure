@@ -1,0 +1,712 @@
+{
+ "config": {
+  "running_head": [
+   "OVER UNDER THE RULE",
+   "SENATE PROCEDURE"
+  ],
+  "part": 93,
+  "title": "Over Under the Rule",
+  "kw_main": "under the rule",
+  "keywords": [
+   [
+    "under the rule",
+    "under\\s+the\\s+rules?"
+   ],
+   [
+    "go over / lie over",
+    "\\b(?:go|goes|going|went|gone|lie|lies|lying|lain|lay|laid|coming|come|comes|came|pass|passed)\\s+over\\b"
+   ],
+   [
+    "resolution",
+    "resolution"
+   ]
+  ],
+  "word_fixes": {
+   "961": [
+    [
+     "\"Oct.",
+     "35 Oct.",
+     null,
+     null
+    ]
+   ]
+  },
+  "toc_opening": [
+   "Rule "
+  ]
+ },
+ "markers": {
+  "17": {
+   "page": 959,
+   "replace": "17"
+  },
+  "18": {
+   "page": 959,
+   "replace": "18"
+  }
+ },
+ "tokens": {
+  "ajoint": "a joint",
+  "OIl": "on",
+  "Resolution-Objection": "Resolution—Objection"
+ },
+ "seqs": [
+  [
+   [
+    "over",
+    "I",
+    "legislative"
+   ],
+   [
+    "over",
+    "1",
+    "legislative"
+   ]
+  ],
+  [
+   [
+    "V",
+    "ote"
+   ],
+   [
+    "Vote"
+   ]
+  ],
+  [
+   [
+    "non",
+    "privileged"
+   ],
+   [
+    "nonprivileged"
+   ]
+  ],
+  [
+   [
+    "11,",
+    "To"
+   ],
+   [
+    "11.",
+    "To"
+   ]
+  ],
+  [
+   [
+    "965-",
+    "966."
+   ],
+   [
+    "965-966."
+   ]
+  ],
+  [
+   [
+    "llegisla-",
+    "tive"
+   ],
+   [
+    "1",
+    "legislative"
+   ]
+  ],
+  [
+   [
+    "preced-",
+    "ingday."
+   ],
+   [
+    "preceding",
+    "day."
+   ]
+  ],
+  [
+   [
+    "Senator-",
+    "elect"
+   ],
+   [
+    "Senator-elect"
+   ]
+  ]
+ ],
+ "fn_replace": {
+  "2": [
+   [
+    "92-· 1",
+    "92-1"
+   ],
+   [
+    "R'!cord",
+    "Record"
+   ],
+   [
+    "S\\. Res\\. 11\\. 12",
+    "S. Res. 11, 12"
+   ]
+  ],
+  "5": [
+   [
+    "16136-4i",
+    "16136-44"
+   ]
+  ],
+  "6": [
+   [
+    "3101C",
+    "31510"
+   ]
+  ],
+  "15": [
+   [
+    "197\\)",
+    "1971"
+   ]
+  ],
+  "26": [
+   [
+    "6~pecial Session",
+    "63—Special Session"
+   ]
+  ],
+  "27": [
+   [
+    "6~pecial Session",
+    "63—Special Session"
+   ]
+  ],
+  "39": [
+   [
+    "63-Special Session",
+    "63—Special Session"
+   ]
+  ],
+  "77": [
+   [
+    "63-Special Session",
+    "63—Special Session"
+   ]
+  ],
+  "67": [
+   [
+    "18\\(J4",
+    "1894"
+   ],
+   [
+    "831\\)3,",
+    "8363."
+   ]
+  ],
+  "68": [
+   [
+    ",$",
+    "."
+   ]
+  ],
+  "69": [
+   [
+    ",$",
+    "."
+   ]
+  ],
+  "71": [
+   [
+    ",$",
+    "."
+   ]
+  ],
+  "72": [
+   [
+    ",$",
+    "."
+   ]
+  ],
+  "74": [
+   [
+    ",$",
+    "."
+   ]
+  ],
+  "70": [
+   [
+    "7-3,$",
+    "7-8."
+   ]
+  ],
+  "73": [
+   [
+    "OcL16",
+    "Oct. 16"
+   ],
+   [
+    ",$",
+    "."
+   ]
+  ]
+ },
+ "day_cites": {
+  "2": [
+   {
+    "span": "Journal, pp. 1084-85, 1097",
+    "kind": "journal",
+    "dates": "Nov. 25, 1970",
+    "sess": "91-2",
+    "pages": "pp. 1084-85, 1097"
+   }
+  ],
+  "15": [
+   {
+    "span": "Journal, p. 1097",
+    "kind": "journal",
+    "dates": "Nov. 25, 1970",
+    "sess": "91-2",
+    "pages": "p. 1097"
+   }
+  ]
+ },
+ "jrn_search": {
+  "2.18": {
+   "pieces": [
+    {
+     "day": "1970-11-25",
+     "S": "S\\.\\s*Res\\.\\s*486\\)?,?\\s*which",
+     "pick": 38880,
+     "span": [
+      38880,
+      38880
+     ]
+    },
+    {
+     "day": "1970-11-25",
+     "S": "Res\\.\\s*486\\)\\s*by\\s*title",
+     "pick": 38927,
+     "span": [
+      38927,
+      38928
+     ]
+    },
+    {
+     "day": "1970-11-30",
+     "S": "resolution\\s+coming\\s+over\\s+under\\s+the\\s+rule",
+     "pick": 39128,
+     "span": [
+      39128,
+      39128
+     ]
+    }
+   ],
+   "note": "The Senate Journal of the 91st Congress is not on govinfo.gov, so the Record is shown for the two days these Journal pages cover. On November 25, 1970, Mr. Dole’s resolution on the Army-Air Force effort to liberate American prisoners of war (S. Res. 486) is submitted and “was ordered over under the rule” (p. 38880): asked for its immediate consideration, Mr. Fulbright objects, “If it is objected to, it has to go over under the rule, and that is what my objection is for” (pp. 38927–38928). On the next day of session, November 30, 1970, “the Chair lays before the Senate a resolution coming over under the rule” and, by unanimous consent, it is placed on the calendar (p. 39128). Riddick’s pp. 1084–85 seem to be November 25 and p. 1097 November 30."
+  },
+  "15.2": {
+   "S": "resolution\\s+coming\\s+over\\s+under\\s+the\\s+rule",
+   "pick": 39128,
+   "span": [
+    39128,
+    39128
+   ],
+   "days": [
+    "1970-11-30"
+   ],
+   "note": "The Senate Journal of the 91st Congress is not on govinfo.gov, so the Record is shown. Riddick’s footnote names November 25, 1970, the day S. Res. 486 was submitted and went over under the rule; the resolution came before the Senate on the next day of session, November 30, 1970, when “the Chair lays before the Senate a resolution coming over under the rule” (Record, p. 39128), which is what this Journal page records."
+  },
+  "58.0": {
+   "pieces": [
+    {
+     "day": "1877-10-17",
+     "S": "Senator-elect from tho State of Louisia",
+     "pick": 78,
+     "span": [
+      78,
+      80
+     ]
+    },
+    {
+     "day": "1877-10-17",
+     "S": "credentials of William Pitt Kellogg",
+     "pick": 83,
+     "span": [
+      83,
+      83
+     ]
+    }
+   ],
+   "note": "The Senate Journal of the 45th Congress, 1st session (the special session of October–December 1877) is not on govinfo.gov: its Serial Set lists Senate Journals for the 2d and 3d sessions only. So the Record of the same day, October 17, 1877, is shown. Mr. Thurman presents the credentials of Mr. Spofford, Senator-elect from Louisiana, and moves “that Mr. Spofford be now sworn in”; asked to put it in writing, he offers it as a resolution, Mr. Edmunds offers a substitute, and on p. 80 the Senators argue whether the matter is privileged under the seventh rule (“The presentation of the credentials of Senators-elect and other questions of privilege shall always be in order”) or must lie over a day under the thirty-third (“All resolutions shall lie over one day for consideration, unless by unanimous consent the Senate shall otherwise direct”). Govinfo’s scan of this day has two pages of the Record’s index in place of Record pp. 81–82, so those pages cannot be shown; p. 83 shows the debate going on."
+  }
+ },
+ "cite_fixes": {
+  "58.0": {
+   "why": "its Serial Set has no Senate Journal for the 45th Congress, 1st session (the special session of October–December 1877)"
+  },
+  "2.1": {
+   "nofile": true,
+   "source": "Congressional Globe",
+   "note": "In 1861 the Senate's debates were printed in the Congressional Globe; the Congressional Record, which Riddick's names here, began in 1873. govinfo.gov has the Record but not the Globe, so page 1015 cannot be shown here. The Library of Congress has the Globe online, in “A Century of Lawmaking for a New Nation.”",
+   "check": "The Congressional Globe (1833–1873) is not on govinfo.gov.",
+   "copy": "Cong. Globe, 36th Cong., 2d Sess. 1015 (1861)"
+  },
+  "9.0": {
+   "pages": [
+    [
+     2443,
+     2445
+    ]
+   ],
+   "note": "Riddick prints pp. 2343–45, but those are House pages of February 22, 1912. The ruling is in the Senate’s proceedings of the date Riddick gives, February 26, 1912, pp. 2443–45 (a 3 printed for a 4), shown here: Mr. Heyburn objects to Mr. Reed’s resolution (S. Res. 230) and moves to refer it; Mr. Clarke of Arkansas makes the point of order that after the objection “no motion could be made with reference to it, either to refer it or to lay it upon the table” (p. 2444), and the Vice President rules: “The Chair thinks the point of order raised by the Senator from Arkansas is well taken, and the resolution goes over” (p. 2445)."
+  },
+  "47.2": {
+   "pages": [
+    [
+     2443,
+     2445
+    ]
+   ],
+   "note": "Riddick prints pp. 2343–45, but those are House pages of February 22, 1912. The ruling is in the Senate’s proceedings of the date Riddick gives, February 26, 1912, pp. 2443–45 (a 3 printed for a 4), shown here: Mr. Heyburn objects to Mr. Reed’s resolution (S. Res. 230) and moves to refer it; Mr. Clarke of Arkansas makes the point of order that after the objection “no motion could be made with reference to it, either to refer it or to lay it upon the table” (p. 2444), and the Vice President rules: “The Chair thinks the point of order raised by the Senator from Arkansas is well taken, and the resolution goes over” (p. 2445)."
+  },
+  "62.3": {
+   "pages": [
+    [
+     2443,
+     2445
+    ]
+   ],
+   "note": "Riddick prints pp. 2343–45, but those are House pages of February 22, 1912. The ruling is in the Senate’s proceedings of the date Riddick gives, February 26, 1912, pp. 2443–45 (a 3 printed for a 4), shown here: Mr. Heyburn objects to Mr. Reed’s resolution (S. Res. 230) and moves to refer it; Mr. Clarke of Arkansas makes the point of order that after the objection “no motion could be made with reference to it, either to refer it or to lay it upon the table” (p. 2444), and the Vice President rules: “The Chair thinks the point of order raised by the Senator from Arkansas is well taken, and the resolution goes over” (p. 2445)."
+  },
+  "2.3": {
+   "pages": [
+    [
+     39128,
+     39128
+    ]
+   ],
+   "note": "Riddick dates this November 25, 1970, but p. 39128 is in the Senate’s proceedings of Monday, November 30, 1970, shown here. S. Res. 486 was submitted on November 25 and went over under the rule on Mr. Fulbright’s objection (pp. 38927–38928, shown with the Journal citation in footnote 2); on November 30 “the Chair lays before the Senate a resolution coming over under the rule” and it is placed on the calendar (p. 39128).",
+   "dates": [
+    [
+     1970,
+     11,
+     30
+    ]
+   ]
+  },
+  "15.1": {
+   "pages": [
+    [
+     39128,
+     39128
+    ]
+   ],
+   "note": "Riddick dates this November 25, 1970, but p. 39128 is in the Senate’s proceedings of Monday, November 30, 1970, shown here. S. Res. 486 was submitted on November 25 and went over under the rule on Mr. Fulbright’s objection (pp. 38927–38928, shown with the Journal citation in footnote 2); on November 30 “the Chair lays before the Senate a resolution coming over under the rule” and it is placed on the calendar (p. 39128).",
+   "dates": [
+    [
+     1970,
+     11,
+     30
+    ]
+   ]
+  },
+  "2.9": {
+   "pages": [
+    [
+     46060,
+     46067
+    ],
+    [
+     46069,
+     46069
+    ],
+    [
+     46124,
+     46125
+    ]
+   ],
+   "note": "Riddick cites pp. 46060–66 and 46124–25; pp. 46067 and 46069 are added. Mr. Magnuson’s S. Res. 212 and the request for its immediate consideration are on pp. 46061–66, but Mr. Griffin’s objection and the ruling, “Objection having been heard, the resolution will go over under the rule,” are on p. 46067, and the Chair says so again on p. 46069. Pp. 46124–25 have no searchable text in govinfo’s scan; read by eye, they hold the dental health bill (S. 1874) and a time agreement on the OEO veto, with nothing found on resolutions going over. They are shown as cited."
+  },
+  "8.4": {
+   "pages": [
+    [
+     18147,
+     18147
+    ]
+   ],
+   "note": "Riddick dates this August 26, 1960, but p. 18147 is in the Senate’s proceedings of Monday, August 29, 1960 (still the legislative day of August 24), shown here. Mr. Symington’s resolution was submitted on August 26; the ruling on August 29 reads: “the resolution is in its day of introduction and it must wait another legislative day, so if a recess is had the resolution will not be eligible for consideration except by unanimous consent.”",
+   "dates": [
+    [
+     1960,
+     8,
+     29
+    ]
+   ]
+  },
+  "10.1": {
+   "pages": [
+    [
+     2666,
+     2675
+    ]
+   ],
+   "note": "Riddick cites pp. 2666–74; p. 2675 is added. Pp. 2666–74 show S. Res. 336 laid before the Senate as coming over from a preceding day and debated in the morning hour. The ruling is on the next page, p. 2675: when Mr. Harrison moves to take up the resolution, Mr. Lenroot makes the point of order that the motion “is not a motion specially provided for under the rules,” and “The point of order is sustained.”"
+  },
+  "15.0": {
+   "pages": [
+    [
+     36936,
+     36938
+    ]
+   ],
+   "note": "Riddick cites p. 36938, which holds only newspaper articles Mr. Javits had printed during the debate; pp. 36936–37 are added. The Chair lays S. Res. 177 before the Senate on p. 36936: “Is there further morning business? If not, the Chair lays before the Senate a resolution coming over under the rule, which the clerk will state.”"
+  },
+  "19.1": {
+   "pages": [
+    [
+     36936,
+     36940
+    ]
+   ],
+   "note": "Riddick cites p. 36938, which holds only newspaper articles Mr. Javits had printed during the debate; pp. 36936–37 and 36939–40 are added. S. Res. 177 is laid before the Senate and debated from p. 36936, and when the morning business period ends it goes to the calendar: “It now goes to the calendar, since the period for morning business has transpired” (p. 36940)."
+  },
+  "24.0": {
+   "pages": [
+    [
+     4638,
+     4638
+    ],
+    [
+     4680,
+     4681
+    ],
+    [
+     4684,
+     4684
+    ]
+   ],
+   "note": "Riddick prints “Feb. 25 and 26, 1926, 68-2,” but the 68th Congress, 2d session, sat in 1924–25, and pp. 4680 and 4684 of 1926 (February 27, 1926) hold petitions and the agriculture appropriation bill. The year is 1925. On February 25, 1925, while Mr. Trammell’s resolution (S. Res. 341) was under consideration, the Senate adjourned on the death of Senator McCormick (p. 4638); on February 26, 1925 “The Chair lays before the Senate Senate Resolution 341” again (pp. 4680–81), and it is debated (p. 4684). Those 1925 pages are shown.",
+   "dates": [
+    [
+     1925,
+     2,
+     25
+    ],
+    [
+     1925,
+     2,
+     26
+    ]
+   ]
+  },
+  "28.1": {
+   "pages": [
+    [
+     1847,
+     1847
+    ],
+    [
+     1858,
+     1858
+    ]
+   ],
+   "note": "Riddick cites p. 1858, which is part of Mr. Swanson’s speech on the Fifteenth Amendment and says nothing about the resolution; p. 1847 is added. There Mr. Heflin’s S. Res. 110 is laid before the Senate as coming over from a previous day and the Chair treats it as the pending question: “If any Senator desires to speak it is in order to do so on this resolution.”"
+  },
+  "29.13": {
+   "pages": [
+    [
+     1858,
+     1859
+    ]
+   ],
+   "note": "Riddick cites p. 1858, the middle of Mr. Swanson’s speech; p. 1859 is added. There “The hour of 2 o’clock having arrived, the Chair lays before the Senate the unfinished business,” and Mr. Swanson goes on with his speech, keeping the floor (Riddick’s “but floor was held”)."
+  },
+  "48.5": {
+   "pages": [
+    [
+     4565,
+     4566
+    ]
+   ],
+   "note": "Riddick cites p. 4565, which holds the reading of the Journal and Mr. La Follette’s request about another bill; p. 4566 is added. The ruling is there: “Joint resolutions do not go over under the rule. When there is objection to unanimous consent for the consideration of a bill or joint resolution reported by a committee, it goes to the calendar.”"
+  },
+  "51.0": {
+   "pages": [
+    [
+     4565,
+     4566
+    ]
+   ],
+   "note": "Riddick cites p. 4565, which holds the reading of the Journal and Mr. La Follette’s request about another bill; p. 4566 is added. The ruling is there: “Joint resolutions do not go over under the rule. When there is objection to unanimous consent for the consideration of a bill or joint resolution reported by a committee, it goes to the calendar.”"
+  },
+  "59.0": {
+   "pages": [
+    [
+     4565,
+     4566
+    ]
+   ],
+   "note": "Riddick cites p. 4565, which holds the reading of the Journal and Mr. La Follette’s request about another bill; p. 4566 is added. The ruling is there: “Joint resolutions do not go over under the rule. When there is objection to unanimous consent for the consideration of a bill or joint resolution reported by a committee, it goes to the calendar.”"
+  },
+  "67.0": {
+   "pages": [
+    [
+     8363,
+     8366
+    ]
+   ],
+   "note": "Riddick cites p. 8363, which holds only Mr. Hill’s resolution being read and debated; pp. 8364–66 are added. The objections and the ruling are there, ending on p. 8366: “Mr. GRAY. I object, Mr. President. The VICE-PRESIDENT. There is objection, and the resolution will go over under the rule.”"
+  },
+  "1.0": {
+   "pages": [
+    [
+     181,
+     183
+    ]
+   ],
+   "note": "Riddick cites pp. 181–182; p. 183 is added, because the ruling runs onto it: “A Senate resolution is not covered by paragraph 1, but is covered by paragraph 6. If objection is heard, the resolution will lie over.”"
+  },
+  "29.17": {
+   "pages": [
+    [
+     701,
+     702
+    ]
+   ],
+   "note": "Riddick cites p. 701; p. 702 is added, because the ruling runs onto it: “if in any one morning during the morning hour a resolution had been considered and not completed, on the next day it would go to the Calendar”"
+  },
+  "39.1": {
+   "pages": [
+    [
+     27,
+     28
+    ]
+   ],
+   "note": "Riddick cites p. 27; p. 28 is added, because the ruling runs onto it: “the senior Senator from New Jersey had a right to modify his resolution, and he did so.”"
+  },
+  "77.0": {
+   "pages": [
+    [
+     27,
+     28
+    ]
+   ],
+   "note": "Riddick cites p. 27; p. 28 is added, because the ruling runs onto it: “The motion of the Senator from Colorado is in order. The question is on agreeing to the motion of the Senator from Colorado to lay the resolution on the table.”"
+  },
+  "48.1": {
+   "pages": [
+    [
+     11687,
+     11688
+    ]
+   ],
+   "note": "Riddick cites p. 11687; p. 11688 is added, because the ruling runs onto it: “The report will be placed on the calendar.”"
+  },
+  "52.0": {
+   "pages": [
+    [
+     1826,
+     1827
+    ]
+   ],
+   "note": "Riddick cites p. 1826; p. 1827 is added, because the ruling runs onto it: “The Chair sustains the point of order made by the Senator from Ohio, and recognizes the Senator from Alabama to make a motion, if he so desires, to proceed to the consideration of the joint resolution.”"
+  },
+  "65.1": {
+   "pages": [
+    [
+     7,
+     9
+    ]
+   ],
+   "note": "Riddick cites pp. 7–8; p. 9 is added, because the ruling runs onto it: “I ask that the resolution may go over under the rule. The VICE PRESIDENT. The resolution will go over under the rule.”"
+  },
+  "70.1": {
+   "pages": [
+    [
+     7,
+     9
+    ]
+   ],
+   "note": "Riddick cites pp. 7–8; p. 9 is added, because the ruling runs onto it: “I ask that the resolution may go over under the rule. The VICE PRESIDENT. The resolution will go over under the rule.”"
+  },
+  "74.0": {
+   "pages": [
+    [
+     6479,
+     6480
+    ]
+   ],
+   "note": "Riddick cites p. 6479; p. 6480 is added, because the ruling runs onto it: “The Chair is of the opinion that upon objection, the report of the committee must lie over under the rule.”"
+  },
+  "6.1": {
+   "pages": [
+    [
+     31137,
+     31137
+    ],
+    [
+     31510,
+     31510
+    ]
+   ],
+   "note": "Riddick cites p. 31510 for “Sept. 19 and 20, 1972”; p. 31137 is added. The objection that sent S. Res. 367 over under the rule came on September 19 (p. 31137); on September 20, after an adjournment, the Chair lays it before the Senate at the end of morning business and it goes to the Calendar under Rule XIV, paragraph 6 (p. 31510). Here Riddick’s citation also leaves out the session (92-2), and the pages show the resolution coming down after an adjournment; they say nothing about a recess.",
+   "dates": [
+    [
+     1972,
+     9,
+     19
+    ],
+    [
+     1972,
+     9,
+     20
+    ]
+   ]
+  },
+  "17.1": {
+   "pages": [
+    [
+     31137,
+     31137
+    ],
+    [
+     31510,
+     31510
+    ]
+   ],
+   "note": "Riddick cites p. 31510 for “Sept. 19 and 20, 1972”; p. 31137 is added. The objection that sent S. Res. 367 over under the rule came on September 19 (p. 31137); on September 20, after an adjournment, the Chair lays it before the Senate at the end of morning business and it goes to the Calendar under Rule XIV, paragraph 6 (p. 31510).",
+   "dates": [
+    [
+     1972,
+     9,
+     19
+    ],
+    [
+     1972,
+     9,
+     20
+    ]
+   ]
+  }
+ },
+ "extra_notes": {
+  "2.13": "Riddick gives only March 12, 1969, but p. 6592 is in the Record of March 17, 1969, the next legislative day. On p. 6193 Mr. Fulbright objects to Mr. Ervin’s S. Res. 164 and the Chair rules: “It goes over under the rule, and will come before the Senate, at the conclusion of the regular morning business, on the following legislative day”; on p. 6592 “The Chair lays before the Senate the resolution (S. Res. 164), which comes over under the rule.”",
+  "16.9": "Riddick gives only March 12, 1969, but p. 6592 is in the Record of March 17, 1969, the next legislative day. On p. 6193 Mr. Fulbright objects to Mr. Ervin’s S. Res. 164 and the Chair rules: “It goes over under the rule, and will come before the Senate, at the conclusion of the regular morning business, on the following legislative day”; on p. 6592 “The Chair lays before the Senate the resolution (S. Res. 164), which comes over under the rule.”",
+  "16.8": "Riddick gives only January 24, 1884, but p. 713 is in the Record of January 29, 1884. On p. 627 the Chair explains that as the hour of 2 o’clock arrived before resolutions were reached, “the Chair was unable under the rule to lay it before the Senate”; on p. 713 “It is the duty of the Chair to lay before the Senate the resolution offered by the Senator from Ohio.”",
+  "7.2": "April 18, 1951 was the legislative day of April 17, which is why Riddick prints “Apr. 17 and 18.” On p. 4055 the Chair states that the resolution could be called up only by unanimous consent: “if objection were made, it could not be called up on that particular legislative day.”",
+  "8.3": "April 18, 1951 was the legislative day of April 17, which is why Riddick prints “Apr. 17 and 18.” On p. 4055 the Chair states that the resolution could be called up only by unanimous consent: “if objection were made, it could not be called up on that particular legislative day.”",
+  "62.4": "April 18, 1951 was the legislative day of April 17, which is why Riddick prints “Apr. 17 and 18.” On p. 4055 the Chair states that the resolution could be called up only by unanimous consent: “if objection were made, it could not be called up on that particular legislative day.”",
+  "29.9": "On p. 8922 Mr. O’Mahoney states the rule (“If the resolution which we have been discussing this morning is not adopted by 2 o’clock, it then will, under the rule, go on the calendar”), but the resolution (S. Res. 195) was agreed to before 2 o’clock, so it never went to the Calendar that day.",
+  "38.0": "The ruling is on p. 4152: “The Chair will state to the Senator from Nebraska that the resolution has gone to the Calendar under the rule.” The vote that displaced the resolution on April 26 (p. 4111, not cited) was on a motion to proceed to a resolution changing the hour of meeting, not to a bill as the text says; the motion to take up the revenue bill came after.",
+  "41.0": "All of the matter is on p. 23737: “The Chair now lays before the Senate a resolution coming over under the rule,” and Mr. Robert C. Byrd moves “to postpone consideration of that resolution until September 15,” which is agreed to. P. 23736 holds executive communications.",
+  "48.2": "Riddick prints “p. 6579-80” for pp. 6579–80. The matter runs across both pages and ends on p. 6580: “The resolution will go to the calendar.”",
+  "73.1": "The ruling is on p. 2544: “The rule of the Senate requires that upon one objection to the introduction of a resolution, it must lie over until the following day.” P. 2549 is the last page of the Senate’s proceedings of October 16, 1893; the House’s begin lower on it, so its running head reads “House.”",
+  "76.1": "Pp. 4848–51 (May 17, 1894) hold the adoption of the resolution creating the special committee to investigate the bribery and sugar-trust charges: background to the resolutions on withholding certifications and arresting witnesses, which come on May 29 (the next citation).",
+  "49.0": "Journal p. 74 is headed “May 16”: May 23, 1929 fell in the legislative day of May 16. It reads: “Mr. Norris lodged a point of order against the resolution …”, the reported resolution that the Record’s p. 1792 shows went to the calendar.",
+  "57.0": "Journal p. 26 is headed “December 4”: December 5, 1929 fell in the legislative day of December 4. On it Mr. Shortridge submits the committee’s report on the Vare–Wilson contest; Mr. Blaine’s point of order that it must lie over a day is answered: “The Vice President held that the report in question was a privileged one, and that the rule did not apply to reports of that character.”",
+  "48.0": "Journal p. 532 is headed “July 25”: the Senate was still in the legislative day of July 25, 1916 (the page itself speaks of “this day (calendar day, July 25, 1916)”). On it Mr. Stone reports the Casement resolutions, the report the Record shows on July 27, p. 11687.",
+  "60.0": "Journal p. 532 is headed “July 25”: the Senate was still in the legislative day of July 25, 1916 (the page itself speaks of “this day (calendar day, July 25, 1916)”). On it Mr. Stone reports the Casement resolutions, the report the Record shows on July 27, p. 11687.",
+  "11.0": "Journal p. 104 is headed “January 16”: the Senate was still in the legislative day of January 16, 1926. On it a motion to consider a resolution submitted the day before meets the point of order that it “must lie over for one day, and that to-day is the same legislative day as yesterday. The Vice President sustained the point of order.”",
+  "63.0": "Journal p. 104 is headed “January 16”: the Senate was still in the legislative day of January 16, 1926. On it a motion to consider a resolution submitted the day before meets the point of order that it “must lie over for one day, and that to-day is the same legislative day as yesterday. The Vice President sustained the point of order.”"
+ },
+ "page_notes": {
+  "2549": "The last page of the Senate’s proceedings of October 16, 1893: the House’s proceedings begin lower on the page, so its running head reads “House.”",
+  "4988": "The last page of the Senate’s proceedings of June 7, 1888: the House’s proceedings begin lower on the page, so its running head reads “House.”",
+  "9": "The last page of the Senate’s proceedings of December 6, 1926: the House’s proceedings begin lower on the page, so its running head reads “House.” The resolution’s going over under the rule is at the top of the page.",
+  "4638": "The last page of the Senate’s proceedings of February 25, 1925, when the Senate adjourned on the death of Senator McCormick: the House’s proceedings begin lower on the page, so its running head reads “House.”",
+  "7": "The first page of the session of December 6, 1926, under the Record’s masthead."
+ }
+}

@@ -1,0 +1,74 @@
+{
+ "config": {
+  "running_head": [
+   "SENATE PROCEDURE",
+   "LEGISLATION ON SENATE RESOLUTION OUT OF ORDER"
+  ],
+  "part": 78,
+  "title": "Legislation Takes Precedence Over Treaties",
+  "kw_main": "treaty",
+  "keywords": [
+   [
+    "treaty",
+    "[Tt]reat|TREAT|[Uu]nanimous|[Bb]ill"
+   ]
+  ],
+  "page_start": {
+   "905": 300
+  },
+  "page_cut": {
+   "905": [
+    [
+     640,
+     660
+    ]
+   ],
+   "906": [
+    [
+     640,
+     700
+    ]
+   ]
+  },
+  "page_end": {
+   "906": 260
+  },
+  "title_override": {
+   "6": "Legislative Proposals\u2014Consideration of and Debate of"
+  }
+ },
+ "tokens": {},
+ "seqs": [
+  [
+   [
+    "PROPOSALS-",
+    "CONSIDERATION"
+   ],
+   [
+    "PROPOSALS\u2014CONSIDERATION"
+   ]
+  ]
+ ],
+ "cite_fixes": {
+  "1.0": {
+   "pages": [
+    [
+     374,
+     376
+    ]
+   ],
+   "note": "Riddick's cites pp. 374\u201375; p. 376 is added. The debate on the two orders (Muscle Shoals, H. R. 518, and the Isle of Pines treaty with Cuba) runs over pp. 374\u2013375, and the unanimous-consent agreement that the treaty be taken up only after the final disposition of the Muscle Shoals bill is read and agreed to at the top of p. 376 (\u201cThe Chair hears none, and the former unanimous-consent agreement is modified accordingly\u201d). No statement by the President pro tempore that, in the event of an adjournment, the bill would be laid before the Senate at the conclusion of the morning business was found on these pages or elsewhere in the day's Senate proceedings (pp. 373\u2013408), nor on December 11; the nearest is his remark on p. 375 that he \u201cwill rule in exact accordance with the unanimous-consent agreement asked for by the Senator from Idaho.\u201d"
+  }
+ },
+ "markers": {},
+ "extra_notes": {
+  "1.0": "December 10, 1924. On p. 374, under \u201cIsle of Pines Treaty,\u201d Mr. Curtis points out that two unanimous-consent orders are on the calendar: the Muscle Shoals bill's (June 4, 1924: \u201cThat this order shall not be set aside except by unanimous consent\u201d) and the Isle of Pines treaty's (June 3: to be taken up in open executive session \u201cimmediately after the conclusion of the routine morning business\u201d on December 10), and asks under Rule X whether the treaty does not follow the bill; Mr. Curtis: \u201cI think under the rules the Chair could decide that the Muscle Shoals measure has precedence.\u201d On p. 375 Mr. Borah asks unanimous consent that the treaty's order take effect upon the disposal of the Muscle Shoals bill."
+ },
+ "page_notes": {},
+ "joins": [
+  [
+   "716-",
+   "797"
+  ]
+ ]
+}

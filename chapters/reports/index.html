@@ -1,0 +1,1298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Riddick&#39;s: Reports</title>
+<meta name="claude:search" content="A reading edition of the Reports chapter of Riddick's Senate Procedure (1992). It opens on a contents page of the chapter's 63 topics; picking one starts the text there, and it runs on from topic to topic. Clicking any sentence shows what its footnote cites (Congressional Record and Senate Journal pages, Senate rules) as PDF pages beside the text. It also has a chapter search, a citation index and copy-ready citations.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121418);--ink:light-dark(#17191e,#e8e8e5);--mute:light-dark(#5c616a,#a4a9b0);--line:light-dark(#e4e6ea,#2a2e35);--line2:light-dark(#cdd1d8,#3b4049);--panel:light-dark(#f5f6f8,#1a1d22);--acc:light-dark(#1e44c0,#9cb1ff);--accink:light-dark(#ffffff,#0c1230);--hov:light-dark(#f1f4fc,#1c2234);--sel:light-dark(#e0e8fc,#283359);--warn:light-dark(#9a3412,#fdba74);--warnbg:light-dark(#fdf1e7,#2c1f15);--infobg:light-dark(#eef2fc,#1a2033);--ok:light-dark(#166534,#86efac);--flash:light-dark(#fff0a3,#5a4a00);--serif:"Source Serif 4",Georgia,"Times New Roman",serif;--sans:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;--gut:max(2.2vw,16px)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html{scroll-padding-top:68px;-webkit-text-size-adjust:100%}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 var(--sans);overflow-x:clip}
+button,input{font:inherit;color:inherit}
+a{color:var(--acc)}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+h1{font:600 clamp(34px,5.2vw,52px)/1.05 var(--serif);letter-spacing:-.012em;margin:0 0 20px;text-wrap:balance}
+.src{font:500 15px/1.4 var(--sans);color:var(--mute);margin:0 0 12px}
+.nw{white-space:nowrap}
+.lead{font:17px/1.6 var(--sans);color:var(--mute);max-width:62ch;margin:0 0 28px}
+.lead b{color:var(--ink);font-weight:600}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:8px 20px;border-radius:10px;border:1px solid var(--line2);background:var(--bg);color:var(--ink);font:500 16px/1.25 var(--sans);text-decoration:none;cursor:pointer;text-align:left}
+.btn:hover{background:var(--hov)}
+.btn.primary{background:var(--acc);border-color:var(--acc);color:var(--accink)}
+.btn.primary:hover{filter:brightness(1.1)}
+
+/* top bar */
+.bar{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
+.bar .in{max-width:1480px;margin:0 auto;padding:0 var(--gut);min-height:58px;display:flex;align-items:center;gap:16px}
+.bt{flex:1;display:flex;flex-direction:column;line-height:1.25;overflow:hidden}
+.bt span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#bk{font:500 13px var(--sans);color:var(--mute)}
+#tp{font:600 16px var(--serif)}
+.tabs{display:flex;gap:4px;flex:none}
+.tabs button{position:relative;min-height:44px;padding:0 14px;border:0;border-radius:8px;background:none;color:var(--mute);font:500 15px var(--sans);cursor:pointer;white-space:nowrap}
+.tabs button:hover{color:var(--ink);background:var(--hov)}
+.tabs button[aria-current=true]{color:var(--ink);font-weight:600}
+.tabs button[aria-current=true]::after{content:"";position:absolute;left:12px;right:12px;bottom:-7px;height:2px;border-radius:2px;background:var(--acc)}
+.tabs .sm{display:none}
+.homebtn{flex:none;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 12px 0 10px;margin-left:-10px;border-radius:8px;color:var(--ink);text-decoration:none;font:500 15px var(--sans);white-space:nowrap}
+.homebtn:hover{background:var(--hov)}
+.homebtn svg{width:20px;height:20px;flex:none}
+.homebtn + .bt{border-left:1px solid var(--line);padding-left:16px}
+@media(max-width:639px){.bt{display:none}.tabs{flex:1}.tabs button{flex:1;padding:0 6px}.tabs .lg{display:none}.tabs .sm{display:inline}}
+@media(max-width:639px){.bar .in{gap:6px}.homebtn{padding:0 12px;margin-left:-6px}.homebtn .hl{display:none}}
+
+/* views */
+body[data-view=home] .layout{display:none}
+body:not([data-view=home]) #home{display:none}
+body[data-view=index] #read{display:none}
+body[data-view=read] #ixview{display:none}
+body:not([data-view=read]) #back{display:none}
+
+/* contents page */
+#home{max-width:1000px;margin:0 auto;padding:clamp(32px,6vw,72px) var(--gut) 8px}
+.ctas{display:flex;flex-wrap:wrap;gap:10px;align-items:stretch}
+#cont{flex-direction:column;align-items:flex-start;max-width:100%}
+#cont .k{font-weight:600}
+#cont .v{font-size:14px;font-weight:400;opacity:.9;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#loadstate{font-size:14px;color:var(--mute);margin:12px 0 0}
+.stats{display:flex;flex-wrap:wrap;gap:8px 28px;list-style:none;margin:28px 0 0;padding:20px 0 0;border-top:1px solid var(--line);color:var(--mute);font-size:15px}
+.stats b{font:600 21px var(--serif);color:var(--ink);margin-right:6px}
+.find{margin:44px 0 0}
+.find label{display:block;font:600 16px var(--sans);margin:0 0 8px}
+.qwrap{position:relative}
+.qwrap svg{position:absolute;left:16px;top:50%;width:20px;height:20px;margin-top:-10px;color:var(--mute);pointer-events:none}
+#q{width:100%;min-height:52px;padding:10px 16px 10px 48px;font-size:17px;border:1px solid var(--line2);border-radius:12px;background:var(--bg)}
+#q:focus{border-color:var(--acc)}
+.lh{font:600 clamp(24px,2.6vw,28px)/1.2 var(--serif);margin:48px 0 0;padding:0 0 12px;border-bottom:1px solid var(--ink)}
+#nomatch{color:var(--mute);margin:14px 0 0}
+.az{columns:2 360px;column-gap:56px}
+.grp{break-inside:avoid;padding-top:20px}
+.grp.opening{padding-top:12px}
+.grp h3{font:600 24px/1 var(--serif);margin:0 0 6px;padding:0 0 8px;border-bottom:1px solid var(--line)}
+.tl{list-style:none;margin:0;padding:0}
+.tl a{display:flex;align-items:baseline;gap:16px;min-height:44px;padding:10px;margin:0 -10px;border-radius:8px;text-decoration:none;color:var(--ink)}
+.tl a:hover{background:var(--hov)}
+.tl .t{flex:1;font:17px/1.35 var(--serif)}
+.tl .pg{flex:none;font:500 14px var(--sans);color:var(--mute);font-variant-numeric:tabular-nums}
+.tl a[aria-current=true]{background:var(--sel)}
+.tl a[aria-current=true] .t{font-weight:600}
+.hd .tl li.mj{border-bottom:1px solid var(--line);margin:0 0 6px}
+.hd .tl li.mj .t{font:600 22px/1.25 var(--serif)}
+.tl li.sh a{padding-left:34px}
+.tl li.sh .t{font-size:16px}
+#results{margin:0 0 8px}
+#results .rc{font-size:15px;color:var(--mute);margin:12px 0 4px}
+#results ol{list-style:none;margin:0;padding:0}
+#results li button{display:block;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);padding:12px 8px;cursor:pointer;font:16px/1.5 var(--serif);color:var(--ink)}
+#results li button:hover{background:var(--hov)}
+#results .w{display:block;font:600 13px/1.4 var(--sans);color:var(--mute);margin-bottom:3px}
+mark{background:var(--flash);color:inherit;border-radius:2px;padding:0 1px}
+
+/* reading page and citation index */
+.layout{max-width:1480px;margin:0 auto;padding:0 var(--gut) 56px;display:grid;grid-template-columns:minmax(0,1fr);gap:clamp(28px,4vw,64px);align-items:start}
+@media(min-width:900px){.layout{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}#viewer{position:sticky;top:74px;max-height:calc(100vh - 90px);overflow:auto;margin-top:clamp(24px,4vw,48px)}}
+.chead{padding:clamp(24px,4vw,48px) 0 0;max-width:34em;font-size:18px}
+.chead h1{margin-bottom:32px}
+#text{max-width:34em;font-size:18px}
+#text section.sec+section.sec{margin-top:52px;padding-top:40px;border-top:1px solid var(--line)}
+#text h2{font:600 clamp(23px,2.1vw,27px)/1.2 var(--serif);margin:0 0 .8em;text-wrap:balance}
+#text p{font:1em/1.72 var(--serif);margin:0 0 1em;text-indent:1.5em}
+#text h2+p{text-indent:0}
+#text p.item{text-indent:-1em;padding-left:2.5em;margin-bottom:.5em}
+#text p.see{text-indent:0;font-size:.92em;font-style:italic;color:var(--mute)}
+p.cont{font-style:italic;color:var(--mute);margin:0 0 1em}p.cont a{color:var(--acc)}
+#text p.form{text-indent:0;padding-left:1.2em;border-left:2px solid var(--line2);font-size:.95em}
+#text p.form.ctr{text-align:center;padding-left:0;border-left:0;font-style:italic;color:var(--mute)}
+#text p.lab{text-indent:0;text-align:center;font-style:italic;color:var(--mute);margin:1.4em 0 .7em}
+#text p.lab.date{text-align:left;font-style:normal;font-weight:600;color:var(--ink);margin:1.3em 0 .5em}
+#text h2.major{font-size:clamp(27px,2.6vw,33px)}
+#text h2.sh{font-size:clamp(20px,1.8vw,22px)}
+#text section.sec+section.lv3{margin-top:2.4em;padding-top:0;border-top:0}
+#text section.gh+section.sec{margin-top:0;padding-top:0;border-top:0}
+#text figure.chart{margin:2em 0 2.2em;text-align:center}
+#text figure.chart img{display:block;width:100%;max-width:520px;height:auto;margin:0 auto;background:#fff;border-radius:6px;box-shadow:0 1px 2px rgba(0,0,0,.08),0 4px 16px rgba(0,0,0,.08)}
+#text figure.chart.wide img{max-width:100%}
+#text figure.chart figcaption{font:500 15px/1.4 var(--sans);color:var(--mute);margin:12px 0 0}
+#text figure.chart .fp{white-space:nowrap}
+hr.formrule{border:0;border-top:1px solid var(--line);margin:1.5em 30%}
+@media(max-width:600px){#text,.chead{font-size:17px}#text p{line-height:1.68}}
+.cl{cursor:pointer;border-radius:3px;padding:1px 0;box-decoration-break:clone;-webkit-box-decoration-break:clone;transition:background-color .12s}
+.cl:hover{background:var(--hov)}
+.cl[aria-pressed=true]{background:var(--sel);box-shadow:0 2px 0 var(--acc)}
+.cl sup{font:500 13px var(--sans);color:var(--mute);padding-left:2px;vertical-align:super;line-height:0}
+.pb{display:inline-block;font:500 13px/1 var(--sans);font-style:normal;color:var(--mute);border:1px solid var(--line2);border-radius:4px;padding:2px 5px;margin:0 4px;vertical-align:2px;text-indent:0}
+h2 .pb{margin:0 10px 0 0;vertical-align:4px}
+.law,.xref{font:inherit;color:var(--acc);background:none;border:0;padding:0;margin:0;cursor:pointer;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px;text-indent:0}
+.law[aria-pressed=true],.xref[aria-pressed=true]{background:var(--sel);color:var(--ink);text-decoration:none;border-radius:3px}
+#text h2 .law{color:inherit;text-decoration-color:var(--acc);text-decoration-thickness:2px;text-underline-offset:6px}
+#text h2 .law:hover{color:var(--acc)}
+a.xref{font-style:normal}
+.flash{animation:fl 2.2s ease-out}
+@keyframes fl{0%,40%{background:var(--flash)}100%{background:transparent}}
+
+/* sources panel */
+#viewer{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px 22px 24px}
+.vtop{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+.quote{font:italic 16px/1.5 var(--serif);margin:0 0 12px;color:var(--mute)}
+.close{flex:none;min-height:44px;padding:0 16px;border-radius:10px;border:1px solid var(--line2);background:var(--bg);font-weight:500;cursor:pointer}
+.fnlabel{font:600 14px var(--sans);color:var(--mute);margin:0 0 6px}
+.mq{font:italic 16px/1.5 var(--serif);margin:0 0 8px}
+.fntext{font:17px/1.85 var(--serif);margin:0 0 18px;padding-bottom:18px;border-bottom:1px solid var(--line2)}
+.ref{font:inherit;color:var(--acc);background:none;border:0;padding:3px 2px;margin:0;cursor:pointer;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px;text-align:left}
+.ref[aria-pressed=true]{color:var(--ink);background:var(--sel);border-radius:3px;text-decoration:none;box-shadow:0 2px 0 var(--acc)}
+.ibid{color:var(--mute)}
+#viewer h2{font:600 24px/1.2 var(--serif);margin:0 0 4px}
+.sub{color:var(--mute);margin:0 0 14px;font-size:15px}
+.flagnote,.infonote{font-size:15px;line-height:1.5;border-radius:8px;padding:10px 14px;margin:0 0 10px}
+.flagnote{color:var(--warn);background:var(--warnbg)}
+.infonote{background:var(--infobg)}
+.acts{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 8px}
+.acts a,.acts button{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:10px;font:500 15px var(--sans);text-decoration:none;border:1px solid var(--line2);color:var(--ink);background:var(--bg);cursor:pointer}
+.acts a:hover,.acts button:hover{background:var(--hov)}
+.acts .primary,.acts .primary:hover{background:var(--acc);border-color:var(--acc);color:var(--accink)}
+.said{font-size:14px;color:var(--mute);margin:0 0 8px;min-height:1.2em;overflow-wrap:anywhere}
+.said .sel{user-select:all;color:var(--ink);background:var(--bg);padding:2px 4px;border-radius:4px}
+.pstate{font-size:14px;color:var(--mute);margin:6px 0}
+.pages{display:grid;gap:16px}
+.pages figure{margin:0;overflow:auto;background:#fff;border-radius:6px;box-shadow:0 1px 2px rgba(0,0,0,.08),0 4px 16px rgba(0,0,0,.08)}
+.sheet{background:#fff;aspect-ratio:8.5/11;width:100%}
+.zoom .sheet{width:220%}
+.sheet canvas{display:block;width:100%;height:100%}
+.pages figcaption{font-size:13px;color:#5b5f66;padding:7px 12px;background:#fff;border-top:1px solid #e6e7ea;position:sticky;left:0}
+details{margin-top:16px;font-size:15px}
+summary{cursor:pointer;min-height:44px;display:flex;align-items:center;color:var(--mute);font-weight:500}
+ul.checks{list-style:none;padding:0;margin:4px 0 0}
+.checks li{padding:3px 0 3px 26px;position:relative}
+.checks li::before{position:absolute;left:0;font-weight:700}
+.checks .y::before{content:"✓";color:var(--ok)}
+.checks .n::before{content:"!";color:var(--warn);left:6px}
+.flaghint{color:var(--mute);margin:10px 0 0}
+.empty{color:var(--mute);margin:0}
+.scrim{display:none}
+@media(max-width:899px){
+ #viewer{position:fixed;left:0;right:0;bottom:0;height:88vh;height:88dvh;overflow:auto;z-index:30;border:0;border-radius:18px 18px 0 0;padding:12px 18px 28px;box-shadow:0 -12px 32px rgba(0,0,0,.25);transform:translateY(105%);transition:transform .25s ease;visibility:hidden}
+ #viewer.open{transform:none;visibility:visible}
+ #viewer::before{content:"";display:block;width:40px;height:4px;border-radius:2px;background:var(--line2);margin:0 auto 12px}
+}
+.scrim.open{display:block;position:fixed;inset:0;background:rgba(0,0,0,.35);z-index:29}
+@media(min-width:900px){.close,.quote{display:none}}
+
+/* back button */
+#back{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);z-index:25;min-height:46px;padding:0 20px;border-radius:23px;border:0;background:var(--ink);color:var(--bg);font:500 15px var(--sans);box-shadow:0 8px 24px rgba(0,0,0,.25);cursor:pointer;max-width:calc(100vw - 32px);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+
+/* citation index */
+#ixview{padding-top:clamp(24px,4vw,48px)}
+#ixview h2{font:600 clamp(32px,4vw,44px)/1.05 var(--serif);margin:0 0 14px}
+.ixfind{display:block;max-width:520px;margin:0 0 16px}
+.ixfind span{display:block;font:600 15px var(--sans);margin:0 0 6px}
+#ixq{width:100%;min-height:48px;font-size:16px;padding:8px 14px;border-radius:10px;border:1px solid var(--line2);background:var(--bg)}
+#ixq:focus{border-color:var(--acc)}
+.ixnav{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 8px;padding:0;list-style:none}
+.ixnav a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:1px solid var(--line2);border-radius:22px;text-decoration:none;color:var(--ink);font-size:15px}
+.ixnav a:hover{background:var(--hov)}
+#ixview h3{font:600 23px/1.2 var(--serif);margin:36px 0 8px;scroll-margin-top:72px}
+#ixview h3 span{color:var(--mute);font:500 14px var(--sans);margin-left:8px}
+table.ix{border-collapse:collapse;width:100%;font-size:15px}
+.ix th{text-align:left;font-size:13px;color:var(--mute);font-weight:600;border-bottom:1px solid var(--ink);padding:8px}
+.ix td{border-bottom:1px solid var(--line);padding:4px 8px;vertical-align:top}
+.ix td.d{white-space:nowrap;color:var(--mute);font-variant-numeric:tabular-nums;padding-top:10px}
+.ix .ixc{font:inherit;color:var(--acc);background:none;border:0;padding:6px 0;text-align:left;cursor:pointer;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px;min-height:36px}
+.ix .ixc[aria-pressed=true]{color:var(--ink);background:var(--sel);text-decoration:none}
+.ix .by a{display:inline-block;padding:6px 3px;min-width:24px}
+.ix tr[hidden]{display:none}
+@media(max-width:600px){.ix td.d{white-space:normal}table.ix{font-size:14px}}
+
+footer{max-width:1480px;margin:48px auto 0;padding:28px var(--gut) 72px;border-top:1px solid var(--line);color:var(--mute);font-size:14px;line-height:1.6}
+body[data-view=home] footer{max-width:1000px}
+footer p{margin:0 0 10px;max-width:90ch}
+footer a{color:inherit}
+.src a{color:inherit;text-decoration-color:var(--line2);text-underline-offset:3px}
+.src a:hover{color:var(--acc);text-decoration-color:currentColor}
+.endnav{max-width:34em;margin:64px 0 0;padding:28px 0 0;border-top:1px solid var(--line)}
+.endnav p{margin:0 0 16px;font:18px/1.5 var(--serif);color:var(--mute)}
+.endnav p b{color:var(--ink);font-weight:600}
+@media(prefers-reduced-motion:reduce){#viewer,.cl{transition:none}.flash{animation:none;outline:3px solid var(--acc)}}
+</style>
+</head>
+<body data-view="home">
+<header class="bar"><div class="in">
+ <a class="homebtn" href="https://claude.ai/artifact/87hiW6ARzYdRLaLfUNR2H1" aria-label="All chapters" title="All chapters of Riddick's Senate Procedure"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5.5 9v11h4.5v-6h4v6h4.5V9"/></svg><span class="hl">All chapters</span></a>
+ <div class="bt"><span id="bk">Riddick's Senate Procedure (1992)</span><span id="tp">Reports</span></div>
+ <nav class="tabs" aria-label="Views"><button id="tab-home" aria-current="true">Contents</button><button id="tab-read" aria-current="false">Read</button><button id="tab-index" aria-current="false"><span class="lg">Citation index</span><span class="sm">Index</span></button></nav>
+</div></header>
+
+<section id="home" aria-label="Contents">
+ <p class="src"><a href="https://claude.ai/artifact/87hiW6ARzYdRLaLfUNR2H1">Riddick's Senate Procedure (1992)</a> · <span class="nw">pages 1176–1201</span></p>
+ <h1>Reports</h1>
+ <p class="lead">Pick a topic to start reading there. The chapter runs on from one topic to the next, so you can keep scrolling. <b>Click any sentence</b> to see what its footnote cites, shown as the original printed pages beside the text.</p>
+ <div class="ctas"><button id="cont" class="btn primary" hidden><span class="k">Continue reading</span><span class="v" id="contv"></span></button><button id="start" class="btn primary">Start reading</button></div>
+ <p id="loadstate" role="status">Loading citations…</p>
+ <ul class="stats"><li><b>63</b>topics</li><li><b>102</b>footnotes</li><li><b>162</b>citations</li><li><b>139</b>source PDFs</li></ul>
+ <div class="find">
+  <label for="q">Search the chapter</label>
+  <div class="qwrap"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg><input id="q" type="search" placeholder="Words in the text or the footnotes" autocomplete="off" spellcheck="false"></div>
+ </div>
+ <h2 class="lh">Topics</h2>
+ <p id="nomatch" hidden>No topic titles match.</p>
+ <div id="toclist">
+<div class="az">
+<section class="grp opening" aria-label="Introduction"><ol class="tl"><li><a href="#introduction" data-id="introduction" data-full="Introduction"><span class="t">Introduction</span><span class="pg">1176</span></a></li></ol></section>
+<section class="grp"><h3>A</h3><ol class="tl"><li><a href="#additional-amendments-to-a-bill-reported-by-a-committee" data-id="additional-amendments-to-a-bill-reported-by-a-committee" data-full="Additional Amendments to a Bill Reported by a Committee"><span class="t">Additional Amendments to a Bill Reported by a Committee</span><span class="pg">1182</span></a></li><li><a href="#adjournment-filed-during" data-id="adjournment-filed-during" data-full="Adjournment, Filed During"><span class="t">Adjournment, Filed During</span><span class="pg">1183</span></a></li><li><a href="#adverse-report" data-id="adverse-report" data-full="Adverse Report"><span class="t">Adverse Report</span><span class="pg">1183</span></a></li><li><a href="#amendments-to-a-report-out-of-order" data-id="amendments-to-a-report-out-of-order" data-full="Amendments to a Report, Out of Order"><span class="t">Amendments to a Report, Out of Order</span><span class="pg">1183</span></a></li><li><a href="#appropriation-bills-reports-on" data-id="appropriation-bills-reports-on" data-full="Appropriation Bills, Reports on"><span class="t">Appropriation Bills, Reports on</span><span class="pg">1183</span></a></li></ol></section>
+<section class="grp"><h3>B</h3><ol class="tl"><li><a href="#bill-on-calendar-cannot-be-reported" data-id="bill-on-calendar-cannot-be-reported" data-full="Bill on Calendar Cannot Be Reported"><span class="t">Bill on Calendar Cannot Be Reported</span><span class="pg">1183</span></a></li></ol></section>
+<section class="grp"><h3>C</h3><ol class="tl"><li><a href="#calendar-reported-bills-placed-on" data-id="calendar-reported-bills-placed-on" data-full="Calendar, Reported Bills Placed on"><span class="t">Calendar, Reported Bills Placed on</span><span class="pg">1184</span></a></li><li><a href="#communications-reports-on" data-id="communications-reports-on" data-full="Communications, Reports on"><span class="t">Communications, Reports on</span><span class="pg">1184</span></a></li><li><a href="#congressional-record" data-id="congressional-record" data-full="Congressional Record"><span class="t">Congressional Record</span><span class="pg">1184</span></a></li><li><a href="#consideration-of-reported-bills-or-reports-in-order-only-after" data-id="consideration-of-reported-bills-or-reports-in-order-only-after" data-full="Consideration of Reported Bills or Reports—In Order Only After Lying Over One Day"><span class="t">Consideration of Reported Bills or Reports—In Order Only After Lying Over One Day</span><span class="pg">1184</span></a></li><li><a href="#contents-of-reports" data-id="contents-of-reports" data-full="Contents of Reports"><span class="t">Contents of Reports</span><span class="pg">1184</span></a></li><li><a href="#contingent-fund-expenditures-reports-on-such-resolutions" data-id="contingent-fund-expenditures-reports-on-such-resolutions" data-full="Contingent Fund Expenditures, Reports on Such Resolutions"><span class="t">Contingent Fund Expenditures, Reports on Such Resolutions</span><span class="pg">1185</span></a></li><li><a href="#credentials-on-contested-cases-reports-on" data-id="credentials-on-contested-cases-reports-on" data-full="Credentials on Contested Cases, Reports on"><span class="t">Credentials on Contested Cases, Reports on</span><span class="pg">1185</span></a></li></ol></section>
+<section class="grp"><h3>D</h3><ol class="tl"><li><a href="#debate-of-reports" data-id="debate-of-reports" data-full="Debate of Reports"><span class="t">Debate of Reports</span><span class="pg">1185</span></a></li></ol></section>
+<section class="grp"><h3>E</h3><ol class="tl"><li><a href="#estimated-costs-of-legislation" data-id="estimated-costs-of-legislation" data-full="Estimated Costs of Legislation"><span class="t">Estimated Costs of Legislation</span><span class="pg">1185</span></a></li><li><a href="#extension-of-time-for-filing-a-report" data-id="extension-of-time-for-filing-a-report" data-full="Extension of Time for Filing a Report"><span class="t">Extension of Time for Filing a Report</span><span class="pg">1185</span></a></li></ol></section>
+<section class="grp"><h3>F</h3><ol class="tl"><li><a href="#filed-during-recess-or-adjournment" data-id="filed-during-recess-or-adjournment" data-full="Filed During Recess or Adjournment"><span class="t">Filed During Recess or Adjournment</span><span class="pg">1185</span></a></li><li><a href="#filing-of-report" data-id="filing-of-report" data-full="Filing of Report"><span class="t">Filing of Report</span><span class="pg">1185</span></a></li></ol></section>
+<section class="grp"><h3>I</h3><ol class="tl"><li><a href="#investigation-reports-on" data-id="investigation-reports-on" data-full="Investigation, Reports on"><span class="t">Investigation, Reports on</span><span class="pg">1186</span></a></li></ol></section>
+<section class="grp"><h3>L</h3><ol class="tl"><li><a href="#lie-over-one-day-reports-required-to" data-id="lie-over-one-day-reports-required-to" data-full="Lie Over One Day, Reports Required To"><span class="t">Lie Over One Day, Reports Required To</span><span class="pg">1186</span></a></li><li><a href="#lie-over-two-days" data-id="lie-over-two-days" data-full="Lie Over Two Days"><span class="t">Lie Over Two Days</span><span class="pg">1188</span></a></li></ol></section>
+<section class="grp"><h3>M</h3><ol class="tl"><li><a href="#minority-report" data-id="minority-report" data-full="Minority Report"><span class="t">Minority Report</span><span class="pg">1188</span></a></li><li><a href="#morning-business-reports-made-during" data-id="morning-business-reports-made-during" data-full="Morning Business, Reports Made During"><span class="t">Morning Business, Reports Made During</span><span class="pg">1190</span></a></li><li><a href="#multiple-reports-on-a-bill" data-id="multiple-reports-on-a-bill" data-full="Multiple Reports on a Bill"><span class="t">Multiple Reports on a Bill</span><span class="pg">1190</span></a></li></ol></section>
+<section class="grp"><h3>N</h3><ol class="tl"><li><a href="#nominations-reports-on" data-id="nominations-reports-on" data-full="Nominations, Reports on"><span class="t">Nominations, Reports on</span><span class="pg">1190</span></a></li></ol></section>
+<section class="grp"><h3>O</h3><ol class="tl"><li><a href="#order-of-the-senate" data-id="order-of-the-senate" data-full="Order of the Senate"><span class="t">Order of the Senate</span><span class="pg">1190</span></a></li><li><a href="#original-bills-and-resolutions-reported-by-committees" data-id="original-bills-and-resolutions-reported-by-committees" data-full="Original Bills and Resolutions Reported by Committees"><span class="t">Original Bills and Resolutions Reported by Committees</span><span class="pg">1190</span></a></li></ol></section>
+<section class="grp"><h3>P</h3><ol class="tl"><li><a href="#placed-on-calendar" data-id="placed-on-calendar" data-full="Placed on Calendar"><span class="t">Placed on Calendar</span><span class="pg">1190</span></a></li><li><a href="#point-of-order-against" data-id="point-of-order-against" data-full="Point of Order Against"><span class="t">Point of Order Against</span><span class="pg">1190</span></a></li><li><a href="#poll-of-committees-to-approve-reports" data-id="poll-of-committees-to-approve-reports" data-full="Poll of Committees To Approve Reports"><span class="t">Poll of Committees To Approve Reports</span><span class="pg">1191</span></a></li><li><a href="#preamble-to-joint-resolution-amendments-to-reported" data-id="preamble-to-joint-resolution-amendments-to-reported" data-full="Preamble to Joint Resolution, Amendments to, Reported"><span class="t">Preamble to Joint Resolution, Amendments to, Reported</span><span class="pg">1191</span></a></li><li><a href="#preliminary-report-on-bill-filed" data-id="preliminary-report-on-bill-filed" data-full="Preliminary Report on Bill Filed"><span class="t">Preliminary Report on Bill Filed</span><span class="pg">1191</span></a></li><li><a href="#printing-of" data-id="printing-of" data-full="Printing of"><span class="t">Printing of</span><span class="pg">1191</span></a></li><li><a href="#print-report-in-record" data-id="print-report-in-record" data-full="Print Report in Record"><span class="t">Print Report in Record</span><span class="pg">1192</span></a></li><li><a href="#privileged-reports" data-id="privileged-reports" data-full="Privileged Reports"><span class="t">Privileged Reports</span><span class="pg">1192</span></a></li><li><a href="#proxies" data-id="proxies" data-full="Proxies"><span class="t">Proxies</span><span class="pg">1192</span></a></li></ol></section>
+<section class="grp"><h3>Q</h3><ol class="tl"><li><a href="#quorum-must-vote-to-approve-report" data-id="quorum-must-vote-to-approve-report" data-full="Quorum Must Vote To Approve Report"><span class="t">Quorum Must Vote To Approve Report</span><span class="pg">1192</span></a></li></ol></section>
+<section class="grp"><h3>R</h3><ol class="tl"><li><a href="#rule-vii-paragraph-1" data-id="rule-vii-paragraph-1" data-full="Rule VII, Paragraph 1"><span class="t">Rule VII, Paragraph 1</span><span class="pg">1176</span></a></li><li><a href="#rule-xi-paragraphs-4-through-6" data-id="rule-xi-paragraphs-4-through-6" data-full="Rule XI, Paragraphs 4 Through 6"><span class="t">Rule XI, Paragraphs 4 Through 6</span><span class="pg">1177</span></a></li><li><a href="#rule-xvii-paragraphs-4-and-5" data-id="rule-xvii-paragraphs-4-and-5" data-full="Rule XVII, Paragraphs 4 and 5"><span class="t">Rule XVII, Paragraphs 4 and 5</span><span class="pg">1177</span></a></li><li><a href="#rule-xxvi-paragraphs-7-through-13" data-id="rule-xxvi-paragraphs-7-through-13" data-full="Rule XXVI, Paragraphs 7 Through 13"><span class="t">Rule XXVI, Paragraphs 7 Through 13</span><span class="pg">1178</span></a></li><li><a href="#reading-of-reports" data-id="reading-of-reports" data-full="Reading of Reports"><span class="t">Reading of Reports</span><span class="pg">1192</span></a></li><li><a href="#recess-reports-filed-during" data-id="recess-reports-filed-during" data-full="Recess, Reports Filed During"><span class="t">Recess, Reports Filed During</span><span class="pg">1193</span></a></li><li><a href="#recommendations-of-reports" data-id="recommendations-of-reports" data-full="Recommendations of Reports"><span class="t">Recommendations of Reports</span><span class="pg">1193</span></a></li><li><a href="#reports-on-appropriations-annual-basis" data-id="reports-on-appropriations-annual-basis" data-full="Reports on Appropriations, Annual Basis"><span class="t">Reports on Appropriations, Annual Basis</span><span class="pg">1195</span></a></li><li><a href="#reports-on-bill-on-calendar-cannot-be-reported" data-id="reports-on-bill-on-calendar-cannot-be-reported" data-full="Reports on, Bill on Calendar Cannot Be Reported"><span class="t">Reports on, Bill on Calendar Cannot Be Reported</span><span class="pg">1195</span></a></li><li><a href="#reports-written-not-required" data-id="reports-written-not-required" data-full="Reports, Written Not Required"><span class="t">Reports, Written Not Required</span><span class="pg">1195</span></a></li><li><a href="#required-contents-of-reports" data-id="required-contents-of-reports" data-full="Required Contents of Reports"><span class="t">Required Contents of Reports</span><span class="pg">1196</span></a></li><li><a href="#resolutions-reported-to-senate" data-id="resolutions-reported-to-senate" data-full="Resolutions Reported to Senate"><span class="t">Resolutions Reported to Senate</span><span class="pg">1196</span></a></li><li><a href="#representatives" data-id="representatives" data-full="Representatives"><span class="t">Representatives</span><span class="pg">1201</span></a></li><li><a href="#reservation-of-objections" data-id="reservation-of-objections" data-full="Reservation of Objections"><span class="t">Reservation of Objections</span><span class="pg">1201</span></a></li><li><a href="#reservations-to-treaties" data-id="reservations-to-treaties" data-full="Reservations to Treaties"><span class="t">Reservations to Treaties</span><span class="pg">1201</span></a></li><li><a href="#resignations" data-id="resignations" data-full="Resignations"><span class="t">Resignations</span><span class="pg">1201</span></a></li></ol></section>
+<section class="grp"><h3>S</h3><ol class="tl"><li><a href="#special-committees-reports-by" data-id="special-committees-reports-by" data-full="Special Committees, Reports by"><span class="t">Special Committees, Reports by</span><span class="pg">1196</span></a></li><li><a href="#subcommittee-has-no-authority-to-report-to-senate" data-id="subcommittee-has-no-authority-to-report-to-senate" data-full="Subcommittee Has No Authority To Report to Senate"><span class="t">Subcommittee Has No Authority To Report to Senate</span><span class="pg">1196</span></a></li></ol></section>
+<section class="grp"><h3>U</h3><ol class="tl"><li><a href="#unanimous-consent-agreement-file-report-at-desk" data-id="unanimous-consent-agreement-file-report-at-desk" data-full="Unanimous Consent Agreement—File Report at Desk"><span class="t">Unanimous Consent Agreement—File Report at Desk</span><span class="pg">1197</span></a></li><li><a href="#unanimous-consent-agreements-effects-on-report" data-id="unanimous-consent-agreements-effects-on-report" data-full="Unanimous Consent Agreements—Effects on Report"><span class="t">Unanimous Consent Agreements—Effects on Report</span><span class="pg">1197</span></a></li></ol></section>
+<section class="grp"><h3>V</h3><ol class="tl"><li><a href="#vitiation-of-report" data-id="vitiation-of-report" data-full="Vitiation of Report"><span class="t">Vitiation of Report</span><span class="pg">1197</span></a></li><li><a href="#vote-of-committee-to-report" data-id="vote-of-committee-to-report" data-full="Vote of Committee To Report"><span class="t">Vote of Committee To Report</span><span class="pg">1197</span></a></li><li><a href="#vote-on-adverse-report" data-id="vote-on-adverse-report" data-full="Vote on Adverse Report"><span class="t">Vote on Adverse Report</span><span class="pg">1200</span></a></li></ol></section>
+<section class="grp"><h3>W</h3><ol class="tl"><li><a href="#when-reports-are-in-order" data-id="when-reports-are-in-order" data-full="When Reports Are in Order"><span class="t">When Reports Are in Order</span><span class="pg">1200</span></a></li><li><a href="#written-report-not-required" data-id="written-report-not-required" data-full="Written Report Not Required"><span class="t">Written Report Not Required</span><span class="pg">1201</span></a></li></ol></section>
+</div>
+ </div>
+ <div id="results" hidden></div>
+</section>
+
+<div class="layout">
+<div id="read">
+ <header class="chead"><p class="src"><a href="https://claude.ai/artifact/87hiW6ARzYdRLaLfUNR2H1">Riddick's Senate Procedure (1992)</a> · <span class="nw">pages 1176–1201</span></p><h1>Reports</h1></header>
+ <article id="text">
+<section class="sec" id="introduction" aria-label="Introduction">
+<p class="see">See also “Committees,” pp. 382-429; “Original Bills Reported by,” p. 408; “Polling of Committees To Approve Reports,” pp. 409-410; “Morning Business,” pp. 918-926. Reports of committees include reported bills and resolutions accompanied by their respective written reports and special written reports not accompanying a bill or resolution but devoted to the findings or recommendations by a committee on such things as its activities during a Congress or session thereof or on studies of specific subjects, and written reports by conferees when reporting back to their respective Houses on the action taken on a bill. Under Rule XVII, paragraph 4, all reports of committees, including written reports accompanying bills and the bills themselves, must lie over one day before a motion to proceed to their consideration is in order, should any Senator insist on compliance with that rule. This provision of the rule can be suspended by unanimous consent or on motion by a two-thirds vote. This requirement does not apply to privileged measures. In addition, Rule XVII, paragraph 5, requires that a measure or matter reported by any standing committee shall not be considered in the Senate “unless the report of that committee upon that measure or matter has been available” for at least two calendar days, excluding Sundays and legal holidays. This provision may be waived by joint agreement of the Majority and Minority Leaders, and it is not applicable to measures declaring war or measures relating to the declaration of a national emergency or “any executive decision, determination, or action which would become, or continue to be, effective unless disapproved or otherwise invalidated by one or both Houses of Congress.” All printed reports of the Senate are numbered and seriatim, starting with number one at the beginning of each new Congress.</p>
+</section>
+<section class="sec" id="rule-vii-paragraph-1">
+<h2 class="major"><button class="law" data-x="t1">Rule VII, Paragraph 1</button></h2>
+<p class="see">See also pp. 919-920 under “Morning Business,” for reproduction of all of <button class="law" data-x="t2">Rule VII</button>.</p>
+<p class="body"><span class="pb" title="Page 1176 of Riddick's begins here">1176</span>[Procedure for Morning Business, Including the Filing</p>
+<p class="body">of Reports]</p>
+<p class="form">On each legislative day after the Journal is read, the Presiding Officer on demand of any Senator shall lay before the Senate messages from the President, reports and communications from the <span class="pb" title="Page 1177 of Riddick's begins here">1177</span> heads of Departments, and other communications addressed to the Senate, and such bills, joint resolutions, and other messages from the House of Representatives as may remain upon his table from any previous day’s session undisposed of. The Presiding Officer on demand of any Senator shall then call for, in the following order:</p>
+<p class="form">The presentation of petitions and memorials.</p>
+<p class="form">Reports of committees.</p>
+<p class="form">The introduction of bills and joint resolutions.</p>
+<p class="form">The submission of other resolutions.</p>
+<p class="form">All of which shall be received and disposed of in such order, unless unanimous consent shall be otherwise given, with newly offered resolutions being called for before resolutions coming over from a previous legislative day are laid before the Senate.</p>
+</section>
+<section class="sec" id="rule-xi-paragraphs-4-through-6">
+<h2 class="major"><button class="law" data-x="t3">Rule XI</button>, Paragraphs 4 Through 6</h2>
+<p class="lab">[Printing of Reports]</p>
+<p class="form">4. Every motion or resolution to print documents, reports, and other matter transmitted by the executive departments, or to print memorials, petitions, accompanying documents, or any other paper, except bills of the Senate or House of Representatives, resolutions submitted by a Senator, communications from the legislatures or conventions, lawfully called, of the respective States, shall, unless the Senate otherwise order, be referred to the Committee on Rules and Administration. When a motion is made to commit with instructions, it shall be in order to add thereto a motion to print.</p>
+<p class="form">5. Motions or resolutions to print additional numbers shall also be referred to the Committee on Rules and Administration; and when the committee shall report favorably, the report shall be accompanied by an estimate of the probable cost thereof; and when the cost of printing such additional numbers shall exceed the sum established by law, the concurrence of the House of Representatives shall be necessary for an order to print the same.</p>
+<p class="form">6. Every bill and joint resolution introduced or reported from a committee, and all bills and joint resolutions received from the House of Representatives, and all reports of committees, shall be printed, unless, for the dispatch of the business of the Senate, such printing may be dispensed with.</p>
+</section>
+<section class="sec" id="rule-xvii-paragraphs-4-and-5">
+<h2 class="major"><button class="law" data-x="t4">Rule XVII</button>, Paragraphs 4 and 5</h2>
+<p class="lab date">[Reports of Committees-Lie Over One or Two Days]</p>
+<p class="form">4. (a) All reports of committees and motions to discharge a committee from the consideration of a subject, and all subjects from which a committee shall be discharged, shall lie over one day for consideration, unless by unanimous consent the Senate shall otherwise direct.</p>
+<p class="form">(b) Whenever any committee (except the Committee on Appropriations) has reported any measure, by action taken in conformity with the requirements of paragraph 7 of rule XXVI, no point of order shall lie with respect to that measure on the ground that hearings upon that measure by the committee were not conducted in accordance with the provisions of paragraph 4 of rule XXVI.</p>
+<p class="form"><span class="pb" title="Page 1178 of Riddick's begins here">1178</span> 5. Any measure or matter reported by any standing committee shall not be considered in the Senate unless the report of that committee upon that measure or matter has been available to Members for at least two calendar days (excluding Sundays, and legal holidays) prior to the consideration of that measure or matter. If hearings have been held on any such measure or matter so reported, the committee reporting the measure or matter shall make every reasonable effort to have such hearings printed and available for distribution to the Members of the Senate prior to the consideration of such measure or matter in the Senate. This paragraph-</p>
+<p class="form">(1) may be waived by joint agreement of the majority leader and the minority leader of the Senate; and-</p>
+<p class="form">(2) shall not apply to-</p>
+<p class="form ctr">(A) any measure for the declaration of war, or the declara-</p>
+<p class="form">tion of a national emergency, by the Congress, and</p>
+<p class="form ctr">(B) any executive decision, determination, or action which</p>
+<p class="form">would become, or continue to be, effective unless disapproved or otherwise invalidated by one or both Houses of Congress.</p>
+</section>
+<section class="sec" id="rule-xxvi-paragraphs-7-through-13">
+<h2 class="major"><button class="law" data-x="t5">Rule XXVI</button>, Paragraphs 7 Through 13</h2>
+<p class="body">[Reports-Committee Procedure and Contents of</p>
+<p class="body">Reports]</p>
+<p class="form">7. (a)(1) Except as provided in this paragraph, each committee, and each subcommittee thereof is authorized to fix the number of its members (but not less than one-third of its entire membership) who shall constitute a quorum thereof for the transaction of such business as may be considered by said committee, except that no measure or matter or recommendation shall be reported from any committee unless a majority of the committee were physically present.</p>
+<p class="form">(2) Each such committee, or subcommittee, is authorized to fix a lesser number than one-third of its entire membership who shall constitute a quorum thereof for the purpose of taking sworntestimony.</p>
+<p class="form">(3) The vote of any committee to report a measure or matter shall require the concurrence of a majority of the members of the committee who are present. No vote of any member of any committee to report a measure or matter may be cast by proxy if rules adopted by such committee forbid the casting of votes for that purpose by proxy; however, proxies may not be voted when the absent committee member has not been informed of the matter on which he is being recorded and has not affirmatively requested that he be so recorded. Action by any committee in reporting any measure or matter in accordance with the requirements of this subparagraph shall constitute the ratification by the committee of all action theretofore taken by the committee with respect to that measure or matter, including votes taken upon the measure or matter or any amendment thereto, and no point of order shall lie with respect to that measure or matter on the ground that such previous action with respect thereto by such committee was not taken in compliance with such requirements.</p>
+<p class="form"><span class="pb" title="Page 1179 of Riddick's begins here">1179</span> (b) Each committee (except the Committee on Appropriations) shall keep a complete record of all committee action. Such record shall include a record of the votes on any question on which a record vote is demanded. The results of rollcall votes taken in any meeting of any committee upon any measure, or any amendment thereto, shall be announced in the committee report on that measure unless previously announced by the committee, and such announcement shall include a tabulation of the votes cast in favor of and the votes cast in opposition to each such measure and amendment by each member of the committee who was present at that meeting.</p>
+<p class="form">(c) Whenever any committee by rollcall vote reports any measure or matter, the report of the committee upon such measure or matter shall include a tabulation of the votes cast by each member of the committee in favor of and in opposition to such measure or matter. Nothing contained in this subparagraph shall abrogate the power of any committee to adopt rules-</p>
+<p class="form">(1) providing for proxy voting on all matters other than the reporting of a measure or matter, or</p>
+<p class="form">(2) providing in accordance with subparagraph (a) for a lesser number as a quorum for any action other than the reporting of a measure or matter.</p>
+<p class="form">8. (a) In order to assist the Senate in- 0) its analysis, appraisal, and evaluation of the application, administration, and execution of the laws enacted by the Congress,and</p>
+<p class="form">(2) its formulation, consideration, and enactment of such modifications of or changes in those laws, and of such additional legislation, as may be necessary or appropriate, each standing committee (except the Committees on Appropriations and the Budget), shall review and study, on a continuing basis the application, administration, and execution of those laws, or parts of laws, the subject matter of which is within the legislative jurisdiction of that committee. Such committees may carry out the required analysis, appraisal, and evaluation themselves, or by contact, or may require a Government agency to do so and furnish a report thereon to the Senate. Such committees may rely on such techniques as pilot testing, analysis of costs in comparison with benefits, or provisions for evaluation after a defined period of time.</p>
+<p class="form"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="1" data-i="0">(b) In each odd-numbered year, each such committee shall submit, not later than March 31, to the Senate, a report on the activities of that committee under this paragraph during the Congress ending at noon on January 3 of such year. 9.<sup>1</sup></span> Except as provided in subparagraph (b), each committee shall report one authorization resolution each year authorizing the committee to make expenditures out of the contingent fund of the Senate to defray its expenses, including the compensation of members of its staff and agency contributions related to such compensation, during the period beginning on March 1 of such year and ending on the last day of February of the following year. Such annual authorization resolution shall be reported not later than January 31 of each year, except that, whenever the designation of members of standing committees <span class="pb" title="Page 1180 of Riddick's begins here">1180</span> of the Senate occurs during the first session of a Congress at a date later than January 20, such resolution may be reported at any time within thirty days after the date on which the designation of such members is completed. After the annual authorization resolution of a committee for a year has been agreed to, such committee may procure authorization to make additional expenditures out of the contingent fund of the Senate during that year only by reporting a supplemental authorization resolution. Each supplemental authorization resolution reported by a committee shall amend the annual authorization resolution of such committee for that year and shall be accompanied by a report specifying with particularity the purpose for which such authorization is sought and the reason why such authorization could not have been sought at the time of the submission by such committee of its annual authorization resolution for that year.</p>
+<p class="form">H(b) In lieu of the procedure provided in subparagraph (a), the committee on Rules and Administration may-</p>
+<p class="form">H(l) direct each committee to report an authorization resolution for a two-year budget period beginning on March 1 of the first session of a Congress; and “(2) report one authorization resolution containing more than one committee authorization resolution for a one year or two year budget period.”</p>
+<p class="form">10. (a) All committee hearings, records, data, charts, and files shall be kept separate and distinct from the congressional office records of the Member serving as chairman of the committee; and such records shall be the property of the Senate and all members of the committee and the Senate shall have access to such records. Each committee is authorized to have printed and bound such testimony and other data presented at hearings held by the committee.</p>
+<p class="form">(b) It shall be the duty of the chairman of each committee to report or cause to be reported promptly to the Senate any measure approved by his committee and to take or cause to be taken necessary steps to bring the matter to a vote. In any event, the report of any committee upon a measure which has been approved by the committee shall be filed within seven calendar days (exclusive of days on which the Senate is not in session) after the day on which there has been filed with the clerk of the committee a written and signed request of a majority of the committee for the reporting of that measure. Upon the filing of any such request, the clerk of the committee shall transmit immediately to the chairman of the committee notice of the filing of that request. This subparagraph does not apply to the Committee on Appropriations.</p>
+<p class="form">(c) If at the time of approval of a measure or matter by any committee (except for the Committee on Appropriations), any member of the committee gives notice of intention to file supplemental, minority, or additional views, that member shall be entitled to not less than three calendar days in which to me such views, in writing, with the clerk of the committee. All such views so filed by one or more members of the committee shall be included within, and shall be a part of, the report filed by the committee with respect to that measure or matter. The report of the committee upon that measure or matter shall be printed in a single volume which-</p>
+<p class="form"><span class="pb" title="Page 1181 of Riddick's begins here">1181</span> (1) shall include all supplemental, minority, or additional views which have been submitted by the time of the filing of the report,and</p>
+<p class="form">(2) shall bear upon its cover a recital that supplemental, minority, or additional views are included as part of the report.</p>
+<p class="form">This subparagraph does not preclude-</p>
+<p class="form">(A) the immediate filing and printing of a committee report unless timely request for the opportunity to file supplemental, minority, or additional views has been made as provided by this subparagraph; or</p>
+<p class="form">(B) the filing by any such committee of any supplemental report upon any measure or matter which may be required for the correction of any technical error in a previous report made by that committee upon that measure or matter.</p>
+<p class="form">11. Ca) The report accompanying each bill or joint resolution of a public character reported by any committee (except the Committee on Appropriations and the Committee on the Budget) shall contain-</p>
+<p class="form">(1) an estimate, made by such committee, of the costs which would be incurred in carrying out such bill or joint resolution in the fiscal year in which it is reported and in each of the five fiscal years following such fiscal year (or for the authorized duration of any program authorized by such bill or joint resolution, if less than five years), except that, in the case of measures affecting the revenues, such reports shall require only an estimate of the gain or loss in revenues for a one-year period; and</p>
+<p class="form">(2) a comparison of the estimate of costs described in subparagraph (1) made by such committee with any estimate of costs made by any Federal agency; or</p>
+<p class="form">(3) in lieu of such estimate or comparison, or both, a statement of the reasons why compliance by the committee with the requirements of subparagraph (1) or (2), or both, is impracticable.</p>
+<p class="form">(b) Each such report (except those by the Committee on Appropriations) shall also contain-</p>
+<p class="form">(1) an evaluation, made by such committee, of the regulatory impact which would be incurred in carrying out the bill or joint resolution. The evaluation shall include (A) an estimate of the numbers of individuals and businesses who would be regulated and a determination of the groups and classes of such individuals and businesses, (B) a determination of the economic impact of such regulation on the individuals, consumers, and businesses affected, (C) a determination of the impact on the personal privacy of the individuals affected, and (D) a determination of the amount of additional paperwork that will result from the regula~ tions to be promulgated pursuant to the bill or joint resolution, which determination may include, but need not be limited to, estimates of the amount of time and financial costs required of affected parties, showing whether the effects of the bill or joint resolution could be substantial, as well as reasonable estimates of the recordkeeping requirements that may be associated with the bill or joint resolution; or</p>
+<p class="form">(2) in lieu of such evaluation, a statement of the reasons why compliance by the committee with the requirements of clause (1) is impracticable.</p>
+<p class="form"><span class="pb" title="Page 1182 of Riddick's begins here">1182</span> (c) It shall not be in order for the Senate to consider any such bill or joint resolution if the report of the committee on such bill or joint resolution does not comply with the provisions of subparagraphs (a) and (b) on the objection of any Senator.</p>
+<p class="form">12. Whenever a committee reports a bill or a joint resolution repealing or amending any statute or part thereof it shall make a report thereon and shall include in such report or in an accompanying document (to be prepared by the staff of such committee) (a) the text of the statute or part thereof which is proposed to be repealed; and (b) a comparative print of that part of the bill or joint resolution making the amendment and of the statute or part thereof proposed to be amended, showing by stricken-through type and italics, parallel columns, or other appropriate typographical devices the omissions and insertions which would be made by the bill or joint resolution if enacted in the form recommended by the committee. This paragraph shall not apply to any such report in which it is stated that, in the opinion of the committee, it is necessary to dispense with the requirements of this subsection to expedite the business of the Senate.</p>
+<p class="form">13. (a) Each committee (except the Committee on Appropriations) which has legislative jurisdiction shall, in its consideration of all bills and joint resolutions of a public character within its jurisdiction, endeavor to insure that--</p>
+<p class="form">(1) all continuing programs of the Federal Government and of the government of the District of Columbia, within the jurisdiction of such committee or joint committee, are designed; and</p>
+<p class="form">(2) all continuing activities of Federal agencies, within the jurisdiction of such committee or joint committee, are carried on; so that, to the extent consistent with the nature, requirements, and objectives of those programs and activities, appropriations therefor will be made annually.</p>
+<p class="form">(b) Each committee (except the Committee on Appropriations) shall with respect to any continuing program within its jurisdiction for which appropriations are not made annually, review such program, from time to time, in order to ascertain whether such program could be modified so that appropriations therefor would be made annually.</p>
+</section>
+<section class="sec" id="additional-amendments-to-a-bill-reported-by-a-committee">
+<h2>Additional Amendments to a Bill Reported by a Committee</h2>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="2" data-i="1">Where a Senator, on behalf of a committee, reports certain additional amendments to a bill prior to the expiration of a time limit, the Presiding Officer has no authority to inquire into a question of fact concerning formal committee action thereon.<sup>2</sup></span></p>
+</section>
+<section class="sec" id="adjournment-filed-during">
+<h2><span class="pb" title="Page 1183 of Riddick's begins here">1183</span>Adjournment, Filed During</h2>
+<p class="see">See also “Business During Recess,” pp. 1082-1083; <a class="xref" href="#recess-reports-filed-during" data-back="1">“Recess, Reports Filed During,” p. 1193</a>.</p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="3" data-i="2">Committees, pursuant to previous orders of the Senate, may report bills during an adjournment of the Senate.<sup>3</sup></span></p>
+</section>
+<section class="sec" id="adverse-report">
+<h2>Adverse Report</h2>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="4" data-i="3">The practice of the Senate reveals that measures have been reported adversely.<sup>4</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="5" data-i="4">In several instances bills have been reported adversely with amendments from a committee.<sup>5</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="6" data-i="5">In acting on a matter reported adversely, the question is put to the Senate in the affirmative form; a negative vote will carry out the recommendations of the committee.<sup>6</sup></span></p>
+</section>
+<section class="sec" id="amendments-to-a-report-out-of-order">
+<h2>Amendments to a Report, Out of Order</h2>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="7" data-i="6">A report of a committee, under House precedents, is in the nature of an argument or explanation and is not subject to amendment.<sup>7</sup></span></p>
+</section>
+<section class="sec" id="appropriation-bills-reports-on">
+<h2>Appropriation Bills, Reports on</h2>
+<p class="see">See “Appropriations,” pp. 150-213; <a class="xref" href="#reports-on-appropriations-annual-basis" data-back="1">“Reports on Appropriations, Annual Basis,” p. 1195</a>.</p>
+</section>
+<section class="sec" id="bill-on-calendar-cannot-be-reported">
+<h2>Bill on Calendar Cannot Be Reported</h2>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="8" data-i="7">A committee cannot report a particular bill which was placed on the Calendar without it being referred; it may report the identical text of such bill as an original bill, which is given a new number and read twice before being considered.<sup>8</sup></span></p>
+<p class="intro"><span class="pb" title="Page 1184 of Riddick's begins here">1184</span> 1184 SE.~ATE PROCEDURE</p>
+</section>
+<section class="sec" id="calendar-reported-bills-placed-on">
+<h2>Calendar, Reported Bills Placed on</h2>
+<p class="see">See also “Calendar Bills and Resolutions Eligible for Consideration on Motion,” pp. 662-663; “Calendar of Business,” pp. 256-258.</p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="9" data-i="8">A committee reported bill or resolution is placed on the Calendar, and does not lie upon the table.<sup>9</sup></span></p>
+</section>
+<section class="sec" id="communications-reports-on">
+<h2>Communications, Reports on</h2>
+<p class="see">See “Communications and Messages to the Senate,” pp. 430-441.</p>
+</section>
+<section class="sec" id="congressional-record">
+<h2>Congressional Record</h2>
+<p class="see">See <a class="xref" href="#print-report-in-record" data-back="1">“Print Report in Record,” p. 1192</a>.</p>
+</section>
+<section class="sec" id="consideration-of-reported-bills-or-reports-in-order-only-after">
+<h2>Consideration of Reported Bills or Reports—In Order Only After Lying Over One Day</h2>
+<p class="see">See “Calendar Bills and Resolutions Eligible for Consideration on Motion,” pp. 662-663; <a class="xref" href="#lie-over-one-day-reports-required-to" data-back="1">“Lie Over One Day, Reports Required To,” pp. 1186-1188</a>.</p>
+</section>
+<section class="sec" id="contents-of-reports">
+<h2>Contents of Reports</h2>
+<p class="see">See also <a class="xref" href="#vote-of-committee-to-report" data-back="1">“Vote of Committee To Report,” pp. 1197-1200</a>.</p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="10" data-i="9">In addition to the usual explanation of the contents of the reported measure and the committee’s action thereon, the accompanying report for each bill or resolution, under </span><button class="law" data-x="t6">Rule XXVI, paragraph 11</button><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="10" data-i="9">, must contain costs of administering the said measure should it be enacted, for the current fiscal year, and each of the five fIScal years following unless reasons for non-compliance are set forth in the report; and if these provisions of the rule have not been complied with, should a point of order be made, the measure which the report accompanies would be ineligible for consideration by the Senate.<sup>10</sup></span> For details as to what the report must contain, and how it should be prepared in order to comply with the so-called Cordon Rule, see paragraphs 11 through 13 of <button class="law" data-x="t7">Rule XXVI</button>, at pages 1178-1182.</p>
+<p class="body">Under paragraph 7(b) of <button class="law" data-x="t8">Rule XXVI</button>, “The results of roll call votes taken in any meeting of any committee upon any measure, or any amendment thereto, shall be announced in the committee report on that measure unless <span class="pb" title="Page 1185 of Riddick's begins here">1185</span> previously announced by the committee, and such announcement shall include a tabulation of the votes cast in favor of and the votes cast in opposition to each such measure and amendment by each member of the committee who was present at that meeting.”</p>
+</section>
+<section class="sec" id="contingent-fund-expenditures-reports-on-such-resolutions">
+<h2>Contingent Fund Expenditures, Reports on Such Resolutions</h2>
+<p class="see">See “Bills and Resolutions, Reference to Committees,” pp. 1154-1158; “Multiple References,” pp. 1164-1166; “Reference to Two Committees—Substantive and Committee on Rules,” pp. 888-890.</p>
+</section>
+<section class="sec" id="credentials-on-contested-cases-reports-on">
+<h2>Credentials on Contested Cases, Reports on</h2>
+<p class="see">See “Privileged Status and Precedence of Business,” pp. 705-706.</p>
+</section>
+<section class="sec" id="debate-of-reports">
+<h2>Debate of Reports</h2>
+<p class="see">See “Reports, Debate on When Submitted,” p. 773.</p>
+</section>
+<section class="sec" id="estimated-costs-of-legislation">
+<h2>Estimated Costs of Legislation</h2>
+<p class="see">See “Contents of Reports” (They Must Contain Estimated Costs of Legislation), pp. 1184-1185.</p>
+</section>
+<section class="sec" id="extension-of-time-for-filing-a-report">
+<h2>Extension of Time for Filing a Report</h2>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="11" data-i="10">It is not in order to extend the time in which a committee has to file a report by moving to amend the original resolution so as to extend that time, as that could only be done by reconsidering the vote by which the resolution was adopted.<sup>11</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="12" data-i="11">A new resolution to that end could be introduced and passed, but upon objection it would have to lie over 1 legislative day.<sup>12</sup></span></p>
+</section>
+<section class="sec" id="filed-during-recess-or-adjournment">
+<h2>Filed During Recess or Adjournment</h2>
+<p class="see">See <a class="xref" href="#recess-reports-filed-during" data-back="1">“Recess, Reports Filed During,” p. 1193</a>.</p>
+</section>
+<section class="sec" id="filing-of-report">
+<h2>Filing of Report</h2>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="13" data-i="12">“It shall be the duty of the chairman of each committee to report or cause to be reported promptly to the Senate any measure approved by his committee and to take or <span class="pb" title="Page 1186 of Riddick's begins here">1186</span> cause to be taken necessary steps to bring the matter to a vote. In any event, the report of any committee upon a measure which has been approved by the committee shall be filed within seven calendar days (exclusive of days on which the Senate is not in session) after the day on which there has been filed with the clerk of the committee a written and signed request of a majority of the committee for the reporting of that measure. Upon the filing of any such request, the clerk of the committee shall transmit immediately to the chairman of the committee notice of the filing of that request.”<sup>13</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="14" data-i="13">A report should be filed by only one Senator; it is not in order for a Senator to make a report for himself and another Senator;<sup>14</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="15" data-i="14">this applies also to an original bill reported from a committee;<sup>15</sup></span> therefore, all reports may bear only the name of the Senator reporting it.</p>
+</section>
+<section class="sec" id="investigation-reports-on">
+<h2>Investigation, Reports on</h2>
+<p class="see">See also “Investigations and Inquiries,” pp. 881-890.</p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="16" data-i="15">In the case of a report of an investigation ordered by the Senate with an accompanying motion to agree to the report, the Presiding Officer, after it had lain over for a legislative day under the rule, held that the report must be before the Senate before the motion to agree thereto would be in order.<sup>16</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="17" data-i="16">In the course of debate, the motion was modified so as to provide that the Senate agree to the report with the exception of the last paragraph.<sup>17</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="18" data-i="17">The time for filing of the report of a committee established to investigate particular activities may be extended by unanimous consent, even though the authorizing resolution specifies that a motion to extend time for filing be in order.<sup>18</sup></span></p>
+</section>
+<section class="sec" id="lie-over-one-day-reports-required-to">
+<h2>Lie Over One Day, Reports Required To</h2>
+<p class="see">See also “Calendar Bills and Resolutions Eligible for Consideration on Motion,” pp. 662-663; “Day,” pp. 712-715.</p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="19" data-i="18"><span class="pb" title="Page 1187 of Riddick's begins here">1187</span> “All reports of committees * * * shall lie over one day for consideration, unless by unanimous consent the Senate shall otherwise direct.”<sup>19</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="20" data-i="19">A motion to proceed to the consideration of a bill is not in order on the same legislative day on which it is reported<sup>20</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="21" data-i="20">or where there is an objection thereto,<sup>21</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="22" data-i="21">since under the rule reports of committees are required to lie over 1 legislative day before a motion is in order to proceed to their consideration.<sup>22</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="23" data-i="22">A bill can be taken up on the day on which it is reported only by unanimous consent or in the absence of any objection;<sup>23</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="24" data-i="23">the same is true of nominations.<sup>24</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="25" data-i="24">A bill or joint resolution reported from a committee, upon objection being made to a request for its immediate consideration, does not lie over 1 day under the rule but is placed upon the Calendar.<sup>25</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="26" data-i="25">Reports of committees submitted during a recess, pursuant to an order, may be taken up for consideration at the next session of the Senate (in a new legislative day) if the other requirements of </span><button class="law" data-x="t9">Rules XXV</button><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="26" data-i="25"> and </span><button class="law" data-x="t10">XXVI</button><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="26" data-i="25"> have been complied with;<sup>26</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="27" data-i="26">but on one occasion, a request to report a bill during a recess was accompanied by a request to waive the rule requiring a report to lie over for 1 day.<sup>27</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="28" data-i="27">A bill which was reported under a unanimous consent agreement during an adjournment of several days has satisfied the one day rule as soon as the Senate reconvenes.<sup>28</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="29" data-i="28">In one case in 1921, during the consideration of a general appropriation bill, which had been previously taken up over objection on the same legislative day on which it had been reported, a point of order was made and sustained that it had not lain over 1 day as required by the rule.<sup>29</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="30" data-i="29"><span class="pb" title="Page 1188 of Riddick's begins here">1188</span> Where a bill is reported and considered on the same day by motion, an objection subsequently interposed to such consideration and requesting that the bill lie over a day is not in order as having been made too late;<sup>30</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="31" data-i="30">likewise, if the Senate gives unanimous consent to consider a bill, the rule requiring a reported bill to lie over a day is thereby waived.<sup>31</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="32" data-i="31">For the purposes of the two day rule (previously three days), the report on a matter is considered to be available when copies of it are available at the offices of the Republican Legislative Scheduling Office, the Democratic Policy Committee, and the Printing Clerk.<sup>32</sup></span></p>
+</section>
+<section class="sec" id="lie-over-two-days">
+<h2>Lie Over Two Days</h2>
+<p class="see">See “Reports, Debate on When Submitted,” p. 773; “Reports Lie Over Two Days Before Consideration,” pp. 677-678.</p>
+</section>
+<section class="sec" id="minority-report">
+<h2>Minority Report</h2>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="33" data-i="32">A so-called minority report of a committee is not in fact a report, but is the views of certain minority Members of the committee,<sup>33</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="34" data-i="33">and until the passage of the Legislative Reorganization Act of 1970 permission of the Senate was required in each instance for the minority of a committee to submit their views to the Senate;<sup>34</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="35" data-i="34">permission could have been granted either by unanimous consent or by majority vote.<sup>35</sup></span></p>
+<p class="body">Since the enactment of the Legislative Reorganization Act of 1970, consent of the Senate is not required. <button class="law" data-x="t11">Rule XXVI, paragraph 10</button>(c) now reads:</p>
+<p class="form">If at the time of approval of a measure or matter by any committee (except for the Committee on Appropriations), any member of the committee gives notice of intention to file supplemental, minority, or additional views, that member shall be entitled to not less than three calendar days in which to file such views, in writing, with the clerk of the committee. All such views so filed by one or more members of the committee shall be included within, and shall be a part of, the report filed by the committee with respect to that measure or matter. The report of the committee upon that measure or matter shall be printed in a single volume which-</p>
+<p class="form"><span class="pb" title="Page 1189 of Riddick's begins here">1189</span> (1) shall include all supplemental, minority, or additional views which have been submitted by the time of the filing of the report,and</p>
+<p class="form">(2) shall bear upon its cover a recital that supplemental, minority, or additional views are included as part of the report.</p>
+<p class="form">This subparagraph does not preclude-</p>
+<p class="form">(A) the immediate filing and printing of a committee report unless timely request for the opportunity to file supplemental, minority, or additional views has been made as provided by this subparagraph; or</p>
+<p class="form"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="36" data-i="35">(B) the filing by any such committee of any supplemental report upon any measure or matter which may be required for the correction of any technical error in a previous report made by that committee upon that measure or matter.<sup>36</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="37" data-i="36">Minority views presented to the Senate by a Member of a subcommittee investigating certain matters are improperly designated or described as being a report of such subcommittee.<sup>37</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="38" data-i="37">It is the custom to print such views, together with individual views of Members of the committee, as additional parts of the committee report when presented subsequent to the filing of the report of the committee.<sup>38</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="39" data-i="38">While the normal procedure is for a majority report and minority views to be contained in the same report submitted to the Senate during the Morning Hour, a unanimous consent request, in the absence of such procedure, to have the report or views printed in the Record is always in order when a Senator is recognized for that purpose.<sup>39</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="40" data-i="39">In 1951, a Senator presented minority views of a committee in one Congress which were ordered to be printed as part two of a report submitted during the previous Congress.<sup>40</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="41" data-i="40">A request for a specified number of days within which to file a minority report on a bill contemplates calendar days, exclusive of Sunday, under the usual method of compu ting time in such a case.<sup>41</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="42" data-i="41">In 1945, an objection to the presentation of a majority report on a bill until the report of the minority was ready to be submitted was held not to be in order.<sup>42</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="43" data-i="42"><span class="pb" title="Page 1190 of Riddick's begins here">1190</span> In 1947, in one instance, objection was heard to filing a minority report on a nomination.<sup>43</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="44" data-i="43">In 1956, the Chair held that there was no rule prohibiting the consideration of a bill prior to the submission of minority views thereon.<sup>44</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="45" data-i="44">Where the majority report of a committee is under consideration, it is in order to offer as a substitute an amendment embracing the views of a minority of the committee.<sup>45</sup></span></p>
+</section>
+<section class="sec" id="morning-business-reports-made-during">
+<h2>Morning Business, Reports Made During</h2>
+<p class="see">See “Morning Business,” pp. 918-926; “Morning Hour,” pp. 927-934.</p>
+</section>
+<section class="sec" id="multiple-reports-on-a-bill">
+<h2>Multiple Reports on a Bill</h2>
+<p class="see">See <a class="xref" href="#recommendations-of-reports" data-back="1">“Reports by Two or More Committees on Same Bill,” pp. 1194-1195</a>.</p>
+</section>
+<section class="sec" id="nominations-reports-on">
+<h2>Nominations, Reports on</h2>
+<p class="see">See “Reports,” p. 949.</p>
+</section>
+<section class="sec" id="order-of-the-senate">
+<h2>Order of the Senate</h2>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="46" data-i="45">It is not appropriate to adopt an order of the Senate to request a report by committee staff members.<sup>46</sup></span></p>
+</section>
+<section class="sec" id="original-bills-and-resolutions-reported-by-committees">
+<h2>Original Bills and Resolutions Reported by Committees</h2>
+<p class="see">See “First and Second Reading Before Reference,” pp. 241-243. “Original Bills Reported by,” p. 408.</p>
+</section>
+<section class="sec" id="placed-on-calendar">
+<h2>Placed on Calendar</h2>
+<p class="see">See <a class="xref" href="#calendar-reported-bills-placed-on" data-back="1">“Calendar, Reported Bills Placed on,” p. 1184</a>.</p>
+</section>
+<section class="sec" id="point-of-order-against">
+<h2>Point of Order Against</h2>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="47" data-i="46">A point of order against a report is not in order until a motion to take up the bill is made.<sup>47</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="48" data-i="47"><span class="pb" title="Page 1191 of Riddick's begins here">1191</span> In 1929 a point of order was made against a committee report on the ground it had nothing referred to it by the Senate,<sup>48</sup></span> but the point of order was never disposed of.</p>
+<p class="body">Under <button class="law" data-x="t12">Rule XVII, paragraph 4</button>(b):</p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="49" data-i="48">“Whenever any committee (except the Committee on Appropriations) has reported any measure, by action taken in conformity with the requirements of paragraph 7 of rule XXVI, no point of order shall lie with respect to that measure on the ground that hearings upon that measure by the committee were not conducted in accordance with the provisions of paragraph 4 of rule XXVI.”<sup>49</sup></span></p>
+</section>
+<section class="sec" id="poll-of-committees-to-approve-reports">
+<h2>Poll of Committees To Approve Reports</h2>
+<p class="see">See “Polling of Committees To Approve Reports,” pp. 409-410.</p>
+</section>
+<section class="sec" id="preamble-to-joint-resolution-amendments-to-reported">
+<h2>Preamble to Joint Resolution, Amendments to, Reported</h2>
+<p class="see">See “Amendable, Preamble,” pp. 1005-1006.</p>
+</section>
+<section class="sec" id="preliminary-report-on-bill-filed">
+<h2>Preliminary Report on Bill Filed</h2>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="50" data-i="49">In 1939, a preliminary report was submitted by a committee on a bill without reporting the bill itself.<sup>50</sup></span></p>
+</section>
+<section class="sec" id="printing-of">
+<h2>Printing of</h2>
+<p class="body">Under paragraph 6 of <button class="law" data-x="t13">Rule XI</button>, “Every bill and joint resolution introduced or reported from a committee, and all bills and joint resolutions received from the House of Representatives, and all reports of committees, shall be printed, unless, for the dispatch of the business of the Senate, such printing may be dispensed with.”</p>
+<p class="body"><button class="law" data-x="t14">Rule XXVI</button>, paragraph lO(c), provides that:</p>
+<p class="body">“ ... The report of the committee upon that measure or matter shall be printed in a single volume which-</p>
+<p class="body">“(1) shall include all supplemental, minority, or ad-</p>
+<p class="body">ditional views which have been submitted by the time</p>
+<p class="body">of the filing of the report, and</p>
+<p class="body">«(2) shall bear upon its cover a recital that supple-</p>
+<p class="body">mental, minority, or additional views are included as</p>
+<p class="body">part of the report.</p>
+<p class="body"><span class="pb" title="Page 1192 of Riddick's begins here">1192</span> “This subsection does not preclude-</p>
+<p class="body">“(A) the immediate filing and printing of a commit-</p>
+<p class="body">tee report unless timely request for the opportunity</p>
+<p class="body">to file supplemental, minority, or additional views</p>
+<p class="body">has been made as provided by this subparagraph; or</p>
+<p class="body">“(B) the filing by any such committee of any supple-</p>
+<p class="body">mental report upon any measure or matter which</p>
+<p class="body">may be required for the correction of any technical</p>
+<p class="body">error in a previous report made by that committee</p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="51" data-i="50">upon that measure or matter.”<sup>51</sup></span></p>
+</section>
+<section class="sec" id="print-report-in-record">
+<h2>Print Report in Record</h2>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="52" data-i="51">A motion to print committee reports in the Record is in the nature of a resolution, and upon objection being made, it must lie over 1 day; it would be in order, however, for a Senator to read such reports.<sup>52</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="53" data-i="52">Committee reports may not be printed in their entirety in the Record.<sup>53</sup></span></p>
+</section>
+<section class="sec" id="privileged-reports">
+<h2>Privileged Reports</h2>
+<p class="see">See “Campaign Expenditures,” pp. 268-269; “Consideration of Contested Election Cases,” pp. 706-707; “Privileged Business,” pp. 1034-1037.</p>
+</section>
+<section class="sec" id="proxies">
+<h2>Proxies</h2>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="54" data-i="53">The use of proxies is not in order for the purpose of constituting a quorum.<sup>54</sup></span></p>
+</section>
+<section class="sec" id="quorum-must-vote-to-approve-report">
+<h2>Quorum Must Vote To Approve Report</h2>
+<p class="see">See “Committees,” “Quorum of,” pp. 410-411; <a class="xref" href="#vote-of-committee-to-report" data-back="1">“Vote of Committee To Report,” pp. 1197-1200</a>.</p>
+</section>
+<section class="sec" id="reading-of-reports">
+<h2>Reading of Reports</h2>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="55" data-i="54">Where a request for the reading of a report accompanying a Senate resolution is objected to, the question as to its reading shall be submitted to the Senate and be determined without debate.<sup>55</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="56" data-i="55"><span class="pb" title="Page 1193 of Riddick's begins here">1193</span> The reading of the report accompanying a bill is not in order pending a motion in the Morning Hour to proceed to the consideration of such bill.<sup>56</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="57" data-i="56">Pending a motion, which was not debatable, to proceed to the consideration of a bill, the Presiding Officer of the Senate held that the reading of the report of a committee at that stage was in the nature of debate and not in order upon objection.<sup>57</sup></span></p>
+</section>
+<section class="sec" id="recess-reports-filed-during">
+<h2>Recess, Reports Filed During</h2>
+<p class="see">See also “Business During Recess,” pp. 1082-1083; <a class="xref" href="#adjournment-filed-during" data-back="1">“Adjournment Filed During,” p. 1183</a>; <a class="xref" href="#lie-over-one-day-reports-required-to" data-back="1">“Lie Over One Day, Reports Required To,” pp. 1186-1188</a>.</p>
+<p class="body">The Senate frequently, by unanimous consent, adopts orders to authorize certain committees to file reports during the recess or adjournment of the Senate, for specific reports or for reports filed over a long period of time. To illustrate, on January 23, 1979, the Senate adopted the following order:</p>
+<p class="form"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="58" data-i="57">Ordered, That for the duration of the 96th Congress, the Committee on Appropriations be, and it is hereby authorized, to file reports during adjournments or recesses of the Senate on appropriation bills, including joint resolutions, together with any accompanying notices of motions to suspend rule XVI, pursuant to rule XL [Now </span><button class="law" data-x="t15">Rule V</button><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="58" data-i="57">], for the purpose of offering certain amendments to such bills or joint resolutions, which proposed amendments shall be printed.<sup>58</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="59" data-i="58">In 1936, a committee, pursuant to an order, filed a report with the Secretary of the Senate during a recess.<sup>59</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="60" data-i="59">Under an order directing a committee to submit a report to the Senate itself, the delivery of a committee print of such report to the Secretary of the Senate during a recess does not constitute an official report.<sup>60</sup></span></p>
+</section>
+<section class="sec" id="recommendations-of-reports">
+<h2>Recommendations of Reports</h2>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="61" data-i="60">There are cases of measures having been reported without recommendations,<sup>61</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="62" data-i="61">as well as reported with amendments and without recommendation.<sup>62</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="63" data-i="62"><span class="pb" title="Page 1194 of Riddick's begins here">1194</span> A report of a committee making certain recommendations concerning a legislative program cannot be amended by action on the floor of the Senate.<sup>63</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="64" data-i="63">Committees may report a matter either favorably, unfavorably or without recommendation.<sup>64</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="65" data-i="64">It has been held that where a report contained recommendations only, without an accompanying resolution or motion, there was nothing before the Senate upon which action could be taken.<sup>65</sup></span> Recommit and Report Forthwith:</p>
+<p class="see">See “Instructions To Report Forthwith, Recommit With,” pp. 1111-1113; “Motions To Recommit and Their Consideration,” pp. 1113-1115.</p>
+<p class="body">Recommit on Point of Order:</p>
+<p class="see">See “Point of Order—Resolution Recommitted,” p. 1119.</p>
+<p class="body">Recommitted Bill Reported Back, Consideration</p>
+<p class="body">of:</p>
+<p class="see">See “Amendments to a Recommitted Bill,” p. 1109; “Recommitted Bill—Status of,” p. 1120.</p>
+<p class="body">Record:</p>
+<p class="see">See <a class="xref" href="#print-report-in-record" data-back="1">“Print Report in Record,” p. 1192</a>.</p>
+<p class="body">Reported Bill Placed on Calendar:</p>
+<p class="see">See <a class="xref" href="#calendar-reported-bills-placed-on" data-back="1">“Calendar, Reported Bills Placed on,” p. 1184</a>.</p>
+<p class="body">Reports by Two or More Committees on Same Bill:</p>
+<p class="see">See also “Bills and Resolutions, Reference to Committees,” pp. 1154-1158; “Multiple References,” pp. 1164-1166; “Reference to Two Committees—Substantive and Committee on Rules,” pp. 888-890.</p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="66" data-i="65">Under a unanimous consent agreement to refer a bill to two or more committees, that bill when reported under the practices and precedents of the Senate must simultaneously be reported by all committees unless the agreement <span class="pb" title="Page 1195 of Riddick's begins here">1195</span> includes provisions to the contrary, or modifications thereof.<sup>66</sup></span></p>
+</section>
+<section class="sec" id="reports-on-appropriations-annual-basis">
+<h2>Reports on Appropriations, Annual Basis</h2>
+<p class="body">Under <button class="law" data-x="t16">Rule XXVI, paragraph 13</button>, committees of the Senate are obligated to try to keep all legislation they propose operating on a basis of annual appropriations. It provides that:</p>
+<p class="body">“(a) Each committee (except the Committee on Appropriations) which has legislative jurisdiction shall, in its consideration of all bills and joint resolutions of a public character within its jurisdiction, endeavor to insure that-</p>
+<p class="body">“(1) all continuing programs of the Federal Govern-</p>
+<p class="body">ment and of the government of the District of Colum-</p>
+<p class="body">bia, within the jurisdiction of such committee or joint</p>
+<p class="body">committee, are designed; and</p>
+<p class="body">“(2) all continuing activities of Federal agencies,</p>
+<p class="body">within the jurisdiction of such committee or joint</p>
+<p class="body">committee, are carried on; so that, to the extent consistent with the nature, requirements, and objectives of those programs and activities, appropriations therefor will be made annually.</p>
+<p class="body">“(b) Each committee (except the Committee on Appropriations) shall with respect to any continuing program within its jurisdiction for which appropriations are not made annually, review such program, from time to time, in order to ascertain whether such program could be modified so that appropriations therefor would be made annually.”</p>
+</section>
+<section class="sec" id="reports-on-bill-on-calendar-cannot-be-reported">
+<h2>Reports on, Bill on Calendar Cannot Be Reported</h2>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="67" data-i="66">A committee cannot report a particular bill which was ordered placed on the Calendar without being referred; but it may report the identical text of such bill as an original bill, which is given a new number and read twice before being considered.<sup>67</sup></span></p>
+</section>
+<section class="sec" id="reports-written-not-required">
+<h2>Reports, Written Not Required</h2>
+<p class="see">See <a class="xref" href="#written-report-not-required" data-back="1">“Written Report Not Required,” p. 1201</a>.</p>
+</section>
+<section class="sec" id="required-contents-of-reports">
+<h2><span class="pb" title="Page 1196 of Riddick's begins here">1196</span>Required Contents of Reports</h2>
+<p class="see">See “Contents of Reports” (They Must Contain Estimated Costs of Legislation), pp. 1184-1185.</p>
+</section>
+<section class="sec" id="resolutions-reported-to-senate">
+<h2>Resolutions Reported to Senate</h2>
+<p class="body">Reported resolutions go to the Calendar and must He over 1 legislative day before it is in order to move to proceed to their consideration; they do not go Hover under the rule” 1 day when objection is made to their consideration. For details on these procedures, see: “Calendar,” “Calendar of Business, pp. 256-258; “Reported Resolutions Go to Calendar,” pp. 963-964; “Reports on Resolutions/’ pp. 1209-1210.</p>
+</section>
+<section class="sec" id="special-committees-reports-by">
+<h2>Special Committees, Reports by</h2>
+<p class="see">See “Special or Select Committees,” pp. 427-428.</p>
+</section>
+<section class="sec" id="subcommittee-has-no-authority-to-report-to-senate">
+<h2>Subcommittee Has No Authority To Report to Senate</h2>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="68" data-i="67">A subcommittee of a committee has no authority to submit a report directly to the Senate.<sup>68</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="69" data-i="68">While it is customary for the Senate to authorize an investigation to be made by a committee or a subcommittee thereof, the report of such investigation should be made to the Senate by the committee and not by the subcommittee.<sup>69</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="70" data-i="69">Minority views presented to the Senate by a member of a subcommittee investigating certain matters are improperly designated or described as being a report of such subcommittee.<sup>70</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="71" data-i="70">A subcommittee in 1929 made a report on an investigation directly to the Senate without its having been submitted to the full committee for approval, under the terms of the resolution providing for the investigation.<sup>71</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="72" data-i="71">The Senate in one instance authorized and directed a subcommittee to make an investigation and report to the full committee.<sup>72</sup></span></p>
+</section>
+<section class="sec" id="unanimous-consent-agreement-file-report-at-desk">
+<h2><span class="pb" title="Page 1197 of Riddick's begins here">1197</span>Unanimous Consent Agreement—File Report at Desk</h2>
+<p class="body">On January 15, 1979, an order was adopted by the Senate as follows:</p>
+<p class="form">STANDING ORDER To RECEIVE REPORTS AT THE DESK DURING 96TH</p>
+<p class="form ctr">CONGRESS</p>
+<p class="form">Mr. ROBERT C. BYRD. Mr. President, I ask unanimous consent that during the 96th Congress it be in order for the proper members of the staff to receive reports at the desk when presented by a Senator at any time during the day of the session of the Senate.</p>
+<p class="form">The VICE PRESIDENT. Without objection, it is so ordered.</p>
+</section>
+<section class="sec" id="unanimous-consent-agreements-effects-on-report">
+<h2>Unanimous Consent Agreements—Effects on Report</h2>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="73" data-i="72">Under a unanimous consent agreement limiting the transaction of business in the Senate for a certain period, the reference of House bills and the presentation of reports of committees were held not to be in order.<sup>73</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="74" data-i="73">During the consideration of a flood relief joint resolution, which had not been formally referred to the Committee on Appropriations, the joint resolution, by unanimous consent, was deemed to have been referred to that committee and reported therefrom with an amendment.<sup>74</sup></span></p>
+</section>
+<section class="sec" id="vitiation-of-report">
+<h2>Vitiation of Report</h2>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="75" data-i="74">The Senate has by unanimous consent vitiated the action whereby the committee reported a bill.<sup>75</sup></span></p>
+</section>
+<section class="sec" id="vote-of-committee-to-report">
+<h2>Vote of Committee To Report</h2>
+<p class="see">See also <a class="xref" href="#contents-of-reports" data-back="1">“Contents of Reports,” pp. 1184-1185</a>; “Rules by, on Proxy and Voting,” p. 413.</p>
+<p class="body"><button class="law" data-x="t17">Rule XXVI</button> provides that-</p>
+<p class="form">The vote of any committee to report a measure or matter shall require the concurrence of a majority of the members of the committee who are present. No vote of any member of any committee to report a measure or matter may be cast by proxy if rules adopted by such committee forbid the casting of votes for that purpose by proxy; however, proxies may not be voted when the absent committee member has not been informed of the matter on which he is being recorded and has not affirmatively requested that he be so recorded.</p>
+<p class="form"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="76" data-i="75"><span class="pb" title="Page 1198 of Riddick's begins here">1198</span> Action by any committee in reporting any measure or matter in accordance with the requirements of this subparagraph shall constitute the ratification by the committee of all action theretofore taken by the committee with respect to that measure or matter, including votes taken upon the measure or matter or any amendment thereto, and no point of order shall lie with respect to that measure or matter on the ground that such previous action with respect thereto by such committee was not taken in compliance with such requirements.<sup>76</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="77" data-i="76">The Chair has ruled that a report not authorized by the concurrence of more than one-half of a majority of the entire membership of the committee, exclusive of proxies, cannot be received by the Senate upon objection.<sup>77</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="78" data-i="77">The action of a committee in ordering a bill to be reported to the Senate when a majority of the members of the committee were not actually present is in contravention of an express rule of the Senate, and is therefore Without authority and void.<sup>78</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="79" data-i="78">The Presiding Officer further held that the bill had never legally left the committee and that it was still in the custody of the committee.<sup>79</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="80" data-i="79">A committee in ordering a bill reported to the Senate must have a majority of its members present at the time the action was taken.<sup>80</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="81" data-i="80">It is not in order, upon objection by a Senator, for the chairman of a committee to submit a report which was ordered on a poll of the committee.<sup>81</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="82" data-i="81">A committee report based upon a poll of its members is subject to a point of order as being in violation of the rules.<sup>82</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="83" data-i="82">When a point of order is made that a bill was ordered reported without a physical majority of the committee present, the Chair must inquire of the committee chairman whether a physical majority was present. If the Chair is advised that the measure was ordered reported without a physical majority of the committee present, the Chair must sustain the point of order and send the bill back to committee, and has done so when a measure was ordered reported by a poll of the committee.<sup>83</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="84" data-i="83"><span class="pb" title="Page 1199 of Riddick's begins here">1199</span> Although a point of order would lie against the consideration of a measure ordered reported from a committee when less than a majority of all committee members were present, it is premature to make this point of order before the measure is brought before the Senate, and such point of order would be waived by a provision waiving all points of order against a particular measure or against its consideration.<sup>84</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="85" data-i="84">On October 10, 1962, a nomination having been reported in the absence of a quorum actually present, a point of order was sustained and the nomination recommitted;<sup>85</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="86" data-i="85">under a like circumstance a bill met the same fate on July 31, 1963.<sup>86</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="87" data-i="86">A report on a bill having been challenged on the ground that it was authorized by less than a quorum of the committee, the bill, after debate, was recommitted.<sup>87</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="88" data-i="87">An original resolution submitted as a report of the Committee To Audit and Control the Contingent Expenses of the Senate (now Committee on Rules and Administration), upon which the committee as such had not acted, but which, upon a poll, was endorsed by a majority of the members thereof, was, upon objection, referred to the committee for formal action thereon.<sup>88</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="89" data-i="88">The President pro tempore in 1941 overruled a point of order that a nomination reported by polling a committee, and where the committee did not meet, was erroneously reported.<sup>89</sup></span> However, more recently decisions of the Chair have produced the opposite result as noted above in this section.</p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="90" data-i="89">When a nomination was reported out of a committee without a physical quorum actually present, the Chair held in response to a point of order that a report thereof was void, and was considered never to have left the committee.<sup>90</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="91" data-i="90">When a Senator questioned whether a nomination was reported out of a committee with a quorum of the committee actually present, the Chair stated in response to a <span class="pb" title="Page 1200 of Riddick's begins here">1200</span> parliamentary inquiry that the Chair would inquire of the chairman of the committee as to whether or not a quorum of the committee was actually present when the nomination was ordered reported from the committee.<sup>91</sup></span></p>
+</section>
+<section class="sec" id="vote-on-adverse-report">
+<h2>Vote on Adverse Report</h2>
+<p class="see">See <a class="xref" href="#adverse-report" data-back="1">“Adverse Report,” p. 1183</a>.</p>
+</section>
+<section class="sec" id="when-reports-are-in-order">
+<h2>When Reports Are in Order</h2>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="92" data-i="91">Reports of standing and select committees are in order during the morning business following the presentation of petitions and memorials,<sup>92</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="93" data-i="92">and unanimous consent is required to report a bill except during the time for “reports of standing or select committees.”<sup>93</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="94" data-i="93">Unanimous consent is required to file a report after the expiration of the Morning Hour,<sup>94</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="95" data-i="94">and a single objection prevents the filing of a report, under such circumstance,<sup>95</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="96" data-i="95">but reports are in order at any time by unanimous consent.<sup>96</sup></span> Unanimous consent is required to submit a report of a board of visitors after the expiration of the Morning Hour.</p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="97" data-i="96">The Senate can grant authority, under unanimous consent,<sup>97</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="98" data-i="97">for reports to be filed or bills to be reported during recesses or adjournments of the Senate.<sup>98</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="99" data-i="98">The Appropriations Committee has been granted such permission on various occasions for entire sessions.<sup>99</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="100" data-i="99">A Senator in possession of the floor may not be interrupted against his will for the purpose of submitting a committee report or transaction of other business,<sup>100</sup></span> but</p>
+<p class="form ctr"><span class="pb" title="Page 1201 of Riddick's begins here">1201</span> REPRESENTATIVES 1201</p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="101" data-i="100">a report of an investigation required to be submitted by a committee pursuant to an order of the Senate may be filed with the Secretary where a Senator having the floor refuses to yield for the submittal of such report.<sup>101</sup></span></p>
+</section>
+<section class="sec" id="written-report-not-required">
+<h2>Written Report Not Required</h2>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="102" data-i="101">There is no rule in the Senate that requires that each bill be accompanied by a written report.<sup>102</sup></span></p>
+</section>
+<section class="sec" id="representatives">
+<h2 class="major">Representatives</h2>
+<p class="see">See “House of Representatives, Reference in Debate to Representatives and the House Itself,” pp. 745-748.</p>
+</section>
+<section class="sec" id="reservation-of-objections">
+<h2 class="major">Reservation of Objections</h2>
+<p class="see">See “Debate of a Unanimous Consent Request,” pp. 1336-1337; “Reservation of Objections,” pp. 1060-1061.</p>
+</section>
+<section class="sec" id="reservations-to-treaties">
+<h2 class="major">Reservations to Treaties</h2>
+<p class="see">See “Reservations to,” pp. 1303-1305.</p>
+</section>
+<section class="sec" id="resignations">
+<h2 class="major">Resignations</h2>
+<p class="see">See “Resignation,” p. 398.</p>
+</section>
+ </article>
+ <nav class="endnav" aria-label="End of the chapter"><p>This is the end of the chapter <b>Reports</b>.</p><div class="ctas"><a class="btn" href="#contents">Back to the contents</a><a class="btn" href="https://claude.ai/artifact/87hiW6ARzYdRLaLfUNR2H1">All chapters</a></div></nav>
+</div>
+
+<section id="ixview" aria-label="Citation index"></section>
+
+<aside id="viewer" aria-live="polite" aria-label="Sources"><p class="empty">Click any sentence in the text to see what its footnote cites. The cited pages appear here.</p></aside>
+</div>
+<div class="scrim" id="scrim"></div>
+<button id="back" hidden></button>
+
+<footer>
+<p>Text of Riddick's Senate Procedure, S. Doc. 101-28 (1992), from the scan on <a href="https://www.govinfo.gov/app/details/GPO-RIDDICK-1992" rel="noopener">govinfo.gov</a>, with scanning errors corrected. Boxed numbers mark where each of the book's pages begins; small raised numbers are its footnote numbers.</p>
+<p>Congressional Record and Senate Journal pages are cut from the U.S. Government Publishing Office's scans on govinfo.gov (Congressional Record, permanent edition; U.S. Serial Set). The cut-out PDFs are plain copies; the signed originals are behind each “on govinfo.gov” link. The Senate Journals on govinfo.gov stop with 1946; for a later Journal citation the link shows the Record's pages for the same day, and says so.</p>
+<p>Senate rules from the 1995 Senate Manual: the closest editions on govinfo.gov to the 1992 book. Where Riddick's misprints a date, page or session, the citation's panel says so in orange and explains which pages the link opens.</p>
+<p>Spot a wrong link? Leave a comment on this page that names the footnote.</p>
+</footer>
+
+<script src="lib/pdf.min.js"></script>
+<script id="blobs" type="application/json">{}</script>
+<script>
+{
+// PDFs kept as the artifact's stored files (assets) when the chapter is too big for its own files: path -> /_blob/ url
+const BLOB = (() => { try { return JSON.parse(document.getElementById('blobs').textContent || '{}'); } catch (e) { return {}; } })();
+const $ = (s, el = document) => el.querySelector(s);
+const $$ = (s, el = document) => [...el.querySelectorAll(s)];
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const V = $('#viewer'), S = $('#scrim'), TXT = $('#text'), BACK = $('#back'), IX = $('#ixview'), BK = $('#bk'), TP = $('#tp');
+const wide = () => matchMedia('(min-width: 900px)').matches;
+const LS = "riddick-r119-last-section";
+const CH = "Reports";
+const kb = n => n < 1024 * 1024 ? Math.max(1, Math.round(n / 1024)) + ' KB' : (n / 1048576).toFixed(1) + ' MB';
+const secTitle = Object.create(null);
+for (const a of $$('#toclist a[data-id]')) secTitle[a.dataset.id] = a.dataset.full || a.querySelector('.t').textContent;
+const secEls = $$('section.sec', TXT);
+let D = null, pending = null, cur = null, zoom = false, downloads = null, view = null, backEl = null, curSec = null;
+let rtoken = 0, io = null;
+let scan = recall('riddick-scan') === '1';     /* true: show the original scans, not the retyped copies of Record pages */
+if (window.pdfjsLib) pdfjsLib.GlobalWorkerOptions.workerSrc = 'lib/pdf.worker.min.js';
+
+function store(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+function recall(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
+
+async function readAll(r, onProg) {
+  const total = +r.headers.get('Content-Length') || 0;
+  if (!r.body || !r.body.getReader) return new Uint8Array(await r.arrayBuffer());
+  const rd = r.body.getReader(), chunks = [];
+  let got = 0;
+  for (;;) {
+    const { done, value } = await rd.read();
+    if (done) break;
+    chunks.push(value); got += value.length;
+    if (onProg) onProg(got, total);
+  }
+  return new Uint8Array(await new Blob(chunks).arrayBuffer());
+}
+
+/* ---------- data ---------- */
+const LABEL = {};
+async function loadData() {
+  const st = $('#loadstate');
+  try {
+    const r = await fetch('data.json');
+    if (!r.ok) throw new Error(r.status);
+    const bytes = await readAll(r, got => { st.textContent = `Loading citations… ${kb(got)}`; });
+    const arr = JSON.parse(new TextDecoder().decode(bytes));
+    D = { fns: new Map(), ctx: new Map(), cites: new Map() };
+    for (const x of arr) {
+      if (x.type === 'fn') D.fns.set(x.n, x);
+      else if (x.type === 'ctx') D.ctx.set(x.id, x);
+      else if (x.type === 'cite') D.cites.set(x.id, x);
+    }
+    for (const x of [...D.fns.values(), ...D.ctx.values()])
+      for (const p of x.parts) if (p.c && !LABEL[p.c]) LABEL[p.c] = p.t;
+    st.hidden = true;
+    if (!D.cites.size) {   // Commissions and Committees: no footnotes and no rule or law named, so nothing to show beside the text
+      V.innerHTML = '<p class="empty">This chapter has no footnotes and names no rule or law, so there are no cited pages to show.</p>';
+      const ld = $('#home .lead'); if (ld) ld.textContent = 'Pick a topic to start reading there. This chapter cites no sources: it has no footnotes and names no rule or law.';
+    }
+    if (pending) { const f = pending; pending = null; f(); }
+    else if (wide() && !cur && view === 'read') autoSelect();
+    if (view === 'index') renderIndex();
+    if ($('#q').value.trim()) runSearch();
+  } catch (e) {
+    st.textContent = 'The citations could not be loaded. Reload the page to try again.';
+    if (pending) { pending = null; V.innerHTML = '<p class="empty">The citations could not be loaded. Reload the page to try again.</p>'; }
+  }
+}
+
+/* ---------- viewer ---------- */
+function ctxRec(c) { return !c ? null : c.type === 'fn' ? D.fns.get(c.n) : D.ctx.get(c.id); }
+function firstCite(parts) { for (const p of parts) { if (p.c) return p.c; if (p.cs && p.cs.length) return p.cs[0]; } return null; }
+function quoteOf(el) {
+  if (!el) return '';
+  let t;
+  if (el.classList.contains('cl')) {
+    // a clause split by an in-text link button (Legislative Reorganization Act, 2026-12-17): keep the button's words in the quote
+    const cls = $$(`.cl[data-i="${el.dataset.i}"]`, TXT), last = cls[cls.length - 1];
+    t = '';
+    if (cls.every(x => x.parentNode === cls[0].parentNode)) {
+      for (let n = cls[0]; n; n = n.nextSibling) { t += n.nodeType === 3 ? n.nodeValue : textOf(n); if (n === last) break; }
+    } else t = cls.map(textOf).join(' ');
+  }
+  else t = el.textContent;
+  t = t.replace(/\s+/g, ' ').trim();
+  const w = t.split(' ');
+  return w.length <= 22 ? t : w.slice(0, 9).join(' ') + ' … ' + w.slice(-9).join(' ');
+}
+function textOf(el) {
+  let s = '';
+  const tw = document.createTreeWalker(el, NodeFilter.SHOW_TEXT, { acceptNode: n => n.parentElement.closest('sup, .pb') ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT });
+  while (tw.nextNode()) s += tw.currentNode.nodeValue;
+  return s;
+}
+
+function openCtx(ctx, citeId, el) {
+  if (!D) {
+    pending = () => openCtx(ctx, citeId, el);
+    V.innerHTML = '<p class="empty">Loading citations…</p>';
+    showSheet(); return;
+  }
+  const x = ctxRec(ctx);
+  cur = { ctx, c: citeId || (x ? firstCite(x.parts) : null), el };
+  draw(true);
+  showSheet();
+}
+function partHtml(p) {
+  if (p.c) return `<button class="ref" data-c="${esc(p.c)}" aria-pressed="${p.c === cur.c}">${esc(p.t)}</button>`;
+  if (p.url) return `<a class="ref" href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.t)}</a>`;   // the chapter's other part (a chapter in two halves)
+  if (p.sec) return `<a class="ref" href="#${esc(p.sec)}" data-jump="1">${esc(p.t)}</a>`;
+  if (p.ibid) return `${esc(p.t)} <span class="ibid">(the same source as footnote ${esc(p.ibid)}: ${p.cs.map(c => `<button class="ref" data-c="${esc(c)}" aria-pressed="${c === cur.c}">${esc(LABEL[c] || c)}</button>`).join('; ')})</span>`;
+  if (p.fns) return `${esc(p.t)} <span class="ibid">(${p.fns.length > 1 ? `footnotes ${esc(p.fns[0])}–${esc(p.fns[p.fns.length - 1])} cite` : `footnote ${esc(p.fns[0])} cites`}: ${p.cs.map(c => `<button class="ref" data-c="${esc(c)}" aria-pressed="${c === cur.c}">${esc(LABEL[c] || c)}</button>`).join('; ')})</span>`;
+  return esc(p.t);
+}
+function draw(top) {
+  const x = ctxRec(cur.ctx), c = cur.c ? D.cites.get(cur.c) : null;
+  const quote = cur.el && !wide() ? quoteOf(cur.el) : '';
+  let head = '';
+  if (x && cur.ctx.type === 'fn') head = `<p class="fnlabel">Riddick's footnote ${esc(x.n)} · page ${esc(x.page)}</p><p class="fntext">${x.parts.map(partHtml).join('')}</p>`;
+  else if (x) head = `<p class="fnlabel">${esc(x.label)}</p>${x.quote ? `<p class="mq">“${esc(x.quote)}”</p>` : ''}<p class="fntext">${x.parts.map(partHtml).join('')}</p>`;
+  const only = !c && x && x.parts.some(p => p.sec) ? '<p class="infonote">This footnote points to another part of this chapter. Click the link to go there; a Back button will bring you back.</p>' : '';
+  V.innerHTML = `<div class="vtop">${quote ? `<p class="quote">“${esc(quote)}”</p>` : '<span></span>'}<button class="close" id="close">Close</button></div>${head}${c ? citeHtml(c) : only}`;
+  V.classList.toggle('zoom', zoom);
+  if (c && c.file) renderPdf(c);
+  else { ++rtoken; if (io) { io.disconnect(); io = null; } }      /* stop a PDF still loading for the last citation */
+  if (top) V.scrollTop = 0;
+}
+function citeHtml(c) {
+  const rt = hasRt(c), all = rt && c.rt.every(Boolean), many = c.cap.length > 1;
+  const rtnote = rt && !scan ? `<p class="infonote">${all ? (many ? 'These pages are' : 'This page is') : 'The pages marked “retyped” are'} retyped for easier reading: typed afresh from the scan, line for line, and checked word for word against it. The scan is the official copy: “Show original scan” switches to it${all ? '' : '. The other pages are shown as scanned'}.</p>` : '';
+  return `<h2>${esc(c.h)}</h2><p class="sub">${esc(c.sub)}</p>
+  ${c.notes.map(n => `<p class="${n.w ? 'flagnote' : 'infonote'}">${esc(n.t)}</p>`).join('')}${rtnote}
+  <div class="acts">${c.file ? '<button id="save" class="primary" hidden>Save PDF</button>' : ''}<button id="copy">Copy citation</button>
+  ${c.links.filter(l => /^https:\/\//.test(l.href)).map(l => `<a href="${esc(l.href)}" target="_blank" rel="noopener">${esc(l.t)}</a>`).join('')}
+  ${rt ? `<button id="rtmode">${scan ? (c.rt.filter(Boolean).length > 1 ? 'Show retyped pages' : 'Show retyped page') : 'Show original scan'}</button>` : ''}
+  ${c.file ? `<button id="zoom" aria-pressed="${zoom}">${zoom ? 'Fit to width' : 'Enlarge'}</button>` : ''}</div>
+  <p class="said" id="said" role="status"></p>
+  ${c.file ? '<p class="pstate" id="pstate" role="status">Loading the PDF…</p><div class="pages" id="pages"></div>' : ''}
+  <details><summary>How this link was checked</summary><ul class="checks">${c.checks.map(k => `<li class="${k.ok ? 'y' : 'n'}">${esc(k.t)}</li>`).join('')}${rt ? `<li class="y">${all && !many ? 'The retyped page' : 'Each retyped page'}: every line read three ways (by eye, and by two reading programs); wherever the eye reading and govinfo’s text did not agree exactly, and for any number all three did not agree on, the word looked at again in the enlarged scan; the new page then checked by machine for any word left out, and its text checked word for word against that reading.</li>` : ''}</ul>
+  <p class="flaghint">Spot a wrong link? Leave a comment on this page that names the footnote.</p></details>`;
+}
+
+/* ---------- PDF pages ---------- */
+/* A Record page that has been retyped has a clean new copy: "rt" lists, beside the captions, [file, page] of each
+   page's retyped copy (or null). The retyped copies are shown unless the reader chose the original scans. */
+function hasRt(c) { return !!(c.file && c.rt && c.rt.some(Boolean)); }
+function shown(c) {
+  if (c.fp) return c.fp.map(([file, p]) => ({ file, p, rt: false }));   // a citation too long for one file (pack.py)
+  const idx = c.pg || c.cap.map((_, i) => i);
+  return idx.map((p, i) => !scan && c.rt && c.rt[i] ? { file: c.rt[i][0], p: c.rt[i][1], rt: true } : { file: c.file, p, rt: false });
+}
+function capOf(c, i, s) {
+  const base = c.cap[i] || `Page ${i + 1} of ${c.cap.length}`;
+  if (scan || !hasRt(c)) return base;
+  return base + (s.rt ? ' · retyped from the scan' : ' · original scan (not retyped yet)');
+}
+const pdfCache = new Map();
+function loadPdf(file, onProg) {
+  if (pdfCache.has(file)) { const p = pdfCache.get(file); pdfCache.delete(file); pdfCache.set(file, p); return p; }
+  const p = (async () => {
+    const r = await fetch(BLOB[file] || file);
+    if (!r.ok) throw new Error('HTTP ' + r.status);
+    const bytes = await readAll(r, onProg);
+    const doc = await pdfjsLib.getDocument({ data: bytes.slice(), isEvalSupported: false }).promise;
+    return { bytes, doc };
+  })();
+  pdfCache.set(file, p);
+  p.catch(() => pdfCache.delete(file));
+  while (pdfCache.size > 6) {
+    const k = pdfCache.keys().next().value, old = pdfCache.get(k);
+    pdfCache.delete(k);
+    old.then(o => o.doc.destroy()).catch(() => {});
+  }
+  return p;
+}
+async function renderPdf(c) {
+  const tok = ++rtoken, st = $('#pstate'), box = $('#pages');
+  if (io) { io.disconnect(); io = null; }
+  if (!window.pdfjsLib) { st.textContent = 'The page viewer did not load. Reload the page to try again.'; return; }
+  const list = shown(c), files = [...new Set(list.map(s => s.file))], got = {};
+  const prog = () => {
+    if (tok !== rtoken) return;
+    let g = 0, t = 0, whole = true;
+    for (const f of files) { const q = got[f]; g += q ? q[0] : 0; if (q && q[1]) t += q[1]; else whole = false; }
+    st.textContent = `Loading the PDF… ${kb(g)}${whole ? ' of ' + kb(t) : ''}`;
+  };
+  let docs;
+  try {
+    docs = await Promise.all(files.map(f => loadPdf(f, (g, t) => { got[f] = [g, t]; prog(); })));
+  } catch (e) {
+    if (tok === rtoken) st.textContent = 'This PDF could not be loaded. Check the connection, then click the citation again.';
+    return;
+  }
+  if (tok !== rtoken) return;
+  const docOf = new Map(files.map((f, i) => [f, docs[i].doc]));
+  st.hidden = true;
+  const sb = $('#save');
+  if (downloads && sb) sb.hidden = false;
+  if (downloads && (c.pg || list.some(s => s.rt))) pdfLib().catch(() => {});
+  box.innerHTML = list.map((s, i) => `<figure><div class="sheet" data-p="${s.p}"${s.rt ? ' data-rt="1"' : ''}><canvas></canvas></div><figcaption>${esc(capOf(c, i, s))}</figcaption></figure>`).join('');
+  const sheets = $$('.sheet', box);
+  for (const [i, sh] of sheets.entries()) {
+    const pg = await docOf.get(list[i].file).getPage(list[i].p + 1);
+    if (tok !== rtoken) return;
+    const vp = pg.getViewport({ scale: 1 });
+    sh.style.aspectRatio = `${vp.width} / ${vp.height}`;
+    sh._pg = pg;
+  }
+  io = new IntersectionObserver(es => {
+    for (const e of es) if (e.isIntersecting) { io.unobserve(e.target); paint(e.target, tok); }
+  }, { root: V, rootMargin: '800px 0px' });
+  sheets.forEach(sh => io.observe(sh));
+}
+async function paint(sh, tok) {
+  if (tok !== rtoken || !sh._pg) return;
+  const w = sh.clientWidth;
+  if (!w) return;
+  const pg = sh._pg, cv = $('canvas', sh);
+  const dpr = Math.min(window.devicePixelRatio || 1, 2);
+  const vp = pg.getViewport({ scale: w * dpr / pg.getViewport({ scale: 1 }).width });
+  cv.width = Math.round(vp.width); cv.height = Math.round(vp.height);
+  try { await pg.render({ canvasContext: cv.getContext('2d'), viewport: vp }).promise; } catch (e) {}
+}
+
+/* ---------- copy and save ---------- */
+async function copyCite() {
+  const c = D.cites.get(cur.c), out = $('#said');
+  try { await navigator.clipboard.writeText(c.copy); out.textContent = 'Copied: ' + c.copy; }
+  catch (e) {
+    out.innerHTML = `Copy this text: <span class="sel">${esc(c.copy)}</span>`;
+    const r = document.createRange(); r.selectNodeContents($('.sel', out));
+    const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+  }
+}
+/* Several citations can share one PDF file; "pg" lists the pages that are this citation's. */
+let pdfLibP = null;
+function pdfLib() {
+  if (window.PDFLib) return Promise.resolve(window.PDFLib);
+  if (!pdfLibP) pdfLibP = new Promise((res, rej) => {
+    const s = document.createElement('script');
+    s.src = 'lib/pdf-lib.min.js';
+    s.onload = () => (window.PDFLib ? res(window.PDFLib) : rej(new Error('pdf-lib missing')));
+    s.onerror = () => { pdfLibP = null; s.remove(); rej(new Error('pdf-lib did not load')); };
+    document.head.appendChild(s);
+  });
+  return pdfLibP;
+}
+/* Save PDF saves the pages as shown: a citation's own whole file as it is, otherwise its pages (or their retyped
+   copies) cut out with pdf-lib, in order. */
+async function citeBytes(c) {
+  const list = shown(c);
+  if (!c.pg && !c.fp && !list.some(s => s.rt)) return (await loadPdf(c.file)).bytes;
+  const L = await pdfLib();
+  const doc = await L.PDFDocument.create(), copies = new Map();
+  for (const f of new Set(list.map(s => s.file))) {
+    const src = await L.PDFDocument.load((await loadPdf(f)).bytes);
+    copies.set(f, await doc.copyPages(src, list.filter(s => s.file === f).map(s => s.p)));
+  }
+  for (const s of list) doc.addPage(copies.get(s.file).shift());
+  return doc.save();
+}
+function saveName(c) { return shown(c).some(s => s.rt) ? c.save.replace(/\.pdf$/i, '-retyped.pdf') : c.save; }
+async function savePdf() {
+  const c = D.cites.get(cur.c), out = $('#said');
+  if (!downloads) return;
+  let bytes;
+  try { bytes = await citeBytes(c); }
+  catch (e) { out.textContent = 'This PDF could not be prepared for saving. Check the connection, then try again.'; return; }
+  try {
+    const name = saveName(c);
+    const res = await downloads.save({ filename: name, data: new Blob([bytes], { type: 'application/pdf' }) });
+    out.textContent = res && res.status === 'saved' ? 'Saved ' + name : '';
+  } catch (err) {
+    const code = err && err.code;
+    if (code === 'declined') out.textContent = 'Not saved.';
+    else if (code === 'rate_limited') out.textContent = 'A save is already waiting for an answer.';
+    else if (code === 'host_unavailable') { out.textContent = 'This app cannot save files. Open the page in a browser or on a computer to save it.'; }
+    else { out.textContent = 'Saving is not available here.'; }
+    if (['unavailable', 'not_granted', 'capability_disabled', 'capability_removed', 'host_unavailable'].includes(code)) { downloads = null; const b = $('#save'); if (b) b.hidden = true; }
+  }
+}
+(async () => {
+  try {
+    if (window.claude && typeof window.claude.use === 'function') {
+      downloads = await window.claude.use('downloads');
+      const b = $('#save');
+      if (downloads && b && $('#pstate') && $('#pstate').hidden) b.hidden = false;
+    }
+  } catch (e) { downloads = null; }
+})();
+
+/* ---------- sheet and back ---------- */
+function showSheet() { if (!wide()) { V.classList.add('open'); S.classList.add('open'); const b = $('#close'); if (b) b.focus({ preventScroll: true }); } }
+function closeSheet() { V.classList.remove('open'); S.classList.remove('open'); }
+function flash(el) { el.classList.remove('flash'); void el.offsetWidth; el.classList.add('flash'); }
+function setBack(el) {
+  if (!el) return;
+  backEl = el;
+  const fn = el.closest('.cl') ? el.closest('.cl').dataset.fn : null;
+  const sec = el.closest('section.sec');
+  BACK.textContent = '← Back to ' + (fn ? `footnote ${fn}` : sec ? `“${secTitle[sec.id] || 'the text'}”` : 'where you were');
+  BACK.hidden = false;
+}
+function press(el) {
+  for (const x of $$('[aria-pressed="true"]', TXT)) x.setAttribute('aria-pressed', 'false');
+  if (!el) return;
+  if (el.classList.contains('cl')) for (const x of $$(`.cl[data-i="${el.dataset.i}"]`, TXT)) x.setAttribute('aria-pressed', 'true');
+  else el.setAttribute('aria-pressed', 'true');
+}
+function selectClause(el, sheet = true) {
+  press(el);
+  if (sheet) openCtx({ type: 'fn', n: +el.dataset.fn }, null, el);
+  else if (D) { const x = D.fns.get(+el.dataset.fn); cur = { ctx: { type: 'fn', n: x.n }, c: firstCite(x.parts), el }; draw(true); }
+}
+function firstClauseIn(id) { const s = id && document.getElementById(id); return s ? $('.cl', s) : null; }
+function autoSelect() { const el = firstClauseIn(curSec) || $('.cl', TXT); if (el) selectClause(el, false); }
+
+TXT.addEventListener('click', e => {
+  const law = e.target.closest('.law');
+  if (law) { press(law); openCtx({ type: 'ctx', id: law.dataset.x }, null, law); return; }
+  const xr = e.target.closest('.xref');
+  if (xr) {
+    if (xr.dataset.c) { press(xr); openCtx({ type: 'ctx', id: xr.dataset.x }, xr.dataset.c, xr); }
+    else setBack(xr);
+    return;
+  }
+  const cl = e.target.closest('.cl');
+  if (cl) selectClause(cl);
+});
+TXT.addEventListener('keydown', e => {
+  const el = e.target.closest && e.target.closest('.cl');
+  if (el && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); selectClause(el); }
+});
+V.addEventListener('click', e => {
+  const r = e.target.closest('.ref');
+  if (r && r.dataset.c) { cur.c = r.dataset.c; draw(true); return; }
+  if (r && r.dataset.jump) { e.preventDefault(); setBack(cur.el && TXT.contains(cur.el) ? cur.el : null); closeSheet(); goTo(r.getAttribute('href').slice(1)); return; }
+  if (e.target.closest('#zoom')) { zoom = !zoom; draw(false); return; }
+  if (e.target.closest('#rtmode')) {
+    scan = !scan; store('riddick-scan', scan ? '1' : '0'); draw(false);
+    const b = $('#rtmode'); if (b) b.focus({ preventScroll: true });
+    return;
+  }
+  if (e.target.closest('#close')) { closeSheet(); return; }
+  if (e.target.closest('#copy')) { copyCite(); return; }
+  if (e.target.closest('#save')) { savePdf(); return; }
+});
+S.addEventListener('click', closeSheet);
+document.addEventListener('keydown', e => { if (e.key === 'Escape') closeSheet(); });
+BACK.addEventListener('click', () => {
+  const el = backEl;
+  BACK.hidden = true; backEl = null;
+  if (el) goTo(el.closest('section.sec').id, () => { el.scrollIntoView({ block: 'center' }); flash(el); });
+});
+
+/* ---------- views: contents page, reading, citation index ----------
+   #contents (or no hash) is the contents page, #index the citation index,
+   and a topic's id is the reading page, scrolled to that topic. */
+const pos = { home: 0, read: 0, index: 0 };
+let readHash = null, readPos = null, after = null;
+function show(v) {
+  const from = view;
+  if (from === v) return from;
+  if (from) pos[from] = scrollY;
+  if (from === 'read') readPos = { hash: readHash, y: scrollY };
+  view = v;
+  document.body.dataset.view = v;
+  $('#tab-home').setAttribute('aria-current', v === 'home');
+  $('#tab-read').setAttribute('aria-current', v === 'read');
+  $('#tab-index').setAttribute('aria-current', v === 'index');
+  closeSheet();
+  TP.dataset.id = '';
+  if (v === 'home') { BK.textContent = "Riddick's Senate Procedure (1992)"; TP.textContent = CH; }
+  else if (v === 'index') { BK.textContent = CH; TP.textContent = 'Citation index'; }
+  else BK.textContent = CH;
+  return from;
+}
+function toSection(t) { if (t === secEls[0]) scrollTo(0, 0); else t.scrollIntoView(); }
+function route() {
+  const h = decodeURIComponent(location.hash.slice(1));
+  const t = h && document.getElementById(h);
+  if (t && t.classList.contains('sec')) {
+    const from = show('read'), f = after;
+    after = null;
+    readHash = h;
+    if (f) f();
+    else if (from !== 'read' && readPos && readPos.hash === h) scrollTo(0, readPos.y);
+    else toSection(t);
+    trackSection();
+    if (D && wide() && !cur) autoSelect();
+    return;
+  }
+  after = null;
+  if (h === 'index') {
+    if (show('index') !== 'index') { if (D) renderIndex(); scrollTo(0, pos.index); }
+    return;
+  }
+  if (h && h !== 'contents' && view) return;
+  const from = show('home');
+  if (from !== 'home') { refreshHome(); scrollTo(0, pos.home); if (from) keepRowInView(); }
+}
+addEventListener('hashchange', route);
+/* Open the reading page at a topic; fn, if given, does the scrolling instead. */
+function goTo(id, fn) {
+  const t = document.getElementById(id);
+  if (!t) return;
+  after = fn || (() => toSection(t));
+  if (decodeURIComponent(location.hash.slice(1)) === id) route(); else location.hash = id;
+}
+/* Back to the exact spot last read, or the topic remembered from an earlier visit. */
+function resume() {
+  if (view === 'read') return;
+  if (readPos) { location.hash = readPos.hash; return; }
+  const s = recall(LS);
+  goTo(s && secTitle[s] ? s : secEls[0].id);
+}
+function refreshHome() {
+  const id = curSec || recall(LS), ok = !!(id && secTitle[id]);
+  for (const a of $$('#toclist a[aria-current]')) a.removeAttribute('aria-current');
+  if (ok) $(`#toclist a[data-id="${id}"]`).setAttribute('aria-current', 'true');
+  const more = ok && (!!readPos || id !== secEls[0].id), s = $('#start');
+  $('#cont').hidden = !more;
+  if (more) $('#contv').textContent = secTitle[id];
+  s.textContent = more ? 'Start from the beginning' : 'Start reading';
+  s.classList.toggle('primary', !more);
+}
+function keepRowInView() {
+  if ($('#q').value.trim()) return;
+  const a = $('#toclist a[aria-current="true"]');
+  if (!a) return;
+  const r = a.getBoundingClientRect();
+  if (r.top < 80 || r.bottom > innerHeight - 24) a.scrollIntoView({ block: 'center' });
+}
+$('#tab-home').addEventListener('click', () => { if (view === 'home') scrollTo(0, 0); else location.hash = 'contents'; });
+$('#tab-read').addEventListener('click', resume);
+$('#tab-index').addEventListener('click', () => { if (view === 'index') scrollTo(0, 0); else location.hash = 'index'; });
+$('#cont').addEventListener('click', resume);
+$('#start').addEventListener('click', () => goTo(secEls[0].id));
+$('#toclist').addEventListener('click', e => { const a = e.target.closest('a[data-id]'); if (!a) return; e.preventDefault(); goTo(a.dataset.id); });
+
+let ticking = false;
+function trackSection() {
+  ticking = false;
+  if (view !== 'read') return;
+  let id = secEls[0].id;
+  for (const s of secEls) { if (s.getBoundingClientRect().top <= 140) id = s.id; else break; }
+  if (TP.dataset.id !== id) { TP.dataset.id = id; TP.textContent = secTitle[id] || CH; }
+  if (id === curSec) return;
+  curSec = id;
+  store(LS, id);
+}
+addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(trackSection); } }, { passive: true });
+
+/* ---------- search ---------- */
+let paras = null;
+const norm = s => s.toLowerCase().replace(/[­]/g, '').replace(/[’‘]/g, "'").replace(/[“”]/g, '"').replace(/\s+/g, ' ');
+function fnText(f) { return f.parts.map(p => p.t + (p.ibid ? ` (footnote ${p.ibid})` : '')).join(''); }
+function snippet(raw, words) {
+  const low = norm(raw);
+  let i = low.indexOf(words[0]);
+  if (i < 0) i = 0;
+  const a = Math.max(0, i - 70), b = Math.min(raw.length, i + 130);
+  let s = esc((a > 0 ? '…' : '') + raw.slice(a, b) + (b < raw.length ? '…' : ''));
+  for (const w of words) {
+    if (w.length < 2) continue;
+    const re = new RegExp(esc(w).replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'gi');
+    s = s.replace(re, m => `<mark>${m}</mark>`);
+  }
+  return s;
+}
+function runSearch() {
+  const q = $('#q').value, words = norm(q).trim().split(' ').filter(Boolean), res = $('#results');
+  let shown = 0;
+  for (const li of $$('#toclist li')) {
+    const a = $('a', li), t = norm((a && a.dataset.full ? a.dataset.full + ' ' : '') + li.textContent);
+    li.hidden = words.length > 0 && !words.every(w => t.includes(w));
+    if (!li.hidden) shown++;
+  }
+  /* a matching subheading keeps its topic in view, and any match its group's main heading */
+  let topic = null;
+  for (const li of $$('#toclist li')) {
+    if (li.classList.contains('mj')) topic = null;
+    else if (!li.classList.contains('sh')) topic = li;
+    else if (!li.hidden && topic) topic.hidden = false;
+  }
+  for (const g of $$('#toclist .grp')) {
+    const any = $('li:not([hidden])', g), mj = $('li.mj', g);
+    g.hidden = !any;
+    if (mj && any) mj.hidden = false;
+  }
+  $('#nomatch').hidden = shown > 0;
+  if (q.trim().length < 2) { res.hidden = true; res.innerHTML = ''; return; }
+  if (!paras) paras = $$('#text p, #text h2').map(el => { const raw = textOf(el).replace(/\s+/g, ' ').trim(); return { el, raw, t: norm(raw), sec: el.closest('section.sec').id }; });
+  const hits = [];
+  for (const p of paras) if (words.every(w => p.t.includes(w))) hits.push(p);
+  const fh = [];
+  if (D) for (const f of D.fns.values()) { const raw = fnText(f), t = norm(raw); if (words.every(w => t.includes(w))) fh.push({ f, raw }); }
+  const total = hits.length + fh.length, cut = hits.length > 60 || fh.length > 40;
+  const li = [];
+  for (const p of hits.slice(0, 60)) li.push(`<li><button data-p="${paras.indexOf(p)}"><span class="w">${esc(secTitle[p.sec] || '')}</span>${snippet(p.raw, words)}</button></li>`);
+  for (const h of fh.slice(0, 40)) li.push(`<li><button data-f="${h.f.n}"><span class="w">Footnote ${h.f.n} · ${esc(secTitle[h.f.sec] || '')}</span>${snippet(h.raw, words)}</button></li>`);
+  res.innerHTML = `<h2 class="lh">In the text and footnotes</h2><p class="rc">${total ? `${hits.length} in the text, ${fh.length} in footnotes${cut ? ' (the first ones are listed)' : ''}` : 'No matches in the text or footnotes'}${!D ? ' (footnotes still loading)' : ''}</p><ol>${li.join('')}</ol>`;
+  res.hidden = false;
+}
+let st;
+$('#q').addEventListener('input', () => { clearTimeout(st); st = setTimeout(runSearch, 160); });
+$('#results').addEventListener('click', e => {
+  const b = e.target.closest('button');
+  if (!b) return;
+  if (b.dataset.p) { const p = paras[+b.dataset.p]; goTo(p.sec, () => { p.el.scrollIntoView({ block: 'center' }); flash(p.el); }); }
+  else if (b.dataset.f) goFootnote(+b.dataset.f);
+});
+function goFootnote(n) {
+  const el = $(`.cl[data-fn="${n}"]`, TXT);
+  if (!el) return;
+  goTo(el.closest('section.sec').id, () => { el.scrollIntoView({ block: 'center' }); flash(el); selectClause(el); });
+}
+
+/* ---------- citation index ---------- */
+let ixDone = false;
+const GROUPS = [["rec", "Congressional Record"], ["jrn", "Senate Journal"], ["rule", "Senate rules"]];
+function renderIndex() {
+  if (ixDone) return;
+  ixDone = true;
+  const rows = new Map();
+  for (const c of D.cites.values()) {
+    const g = c.ix.g;
+    const key = g + '|' + (c.file ? c.file + '#' + (c.pg ? c.pg.join(',') : '') : c.id);
+    if (!rows.has(key)) rows.set(key, { c, g, by: [] });
+    const r = rows.get(key);
+    for (const b of c.by) if (!r.by.includes(b)) r.by.push(b);
+  }
+  const all = [...rows.values()];
+  if (!all.length) { IX.innerHTML = '<h2>Citation index</h2><p class="lead">This chapter cites no sources: it has no footnotes and names no rule or law.</p>'; return; }   // Commissions and Committees
+  const byLink = b => typeof b === 'number' ? `<a href="#" data-fn="${b}">${b}</a>` : `<a href="#" data-x="${esc(b)}">text</a>`;
+  let html = `<h2>Citation index</h2><p class="lead">Every source this chapter cites, oldest first within each kind. Click a citation to see its pages; the numbers on the right are the footnotes that cite it, and jump to the text.</p>
+  <label class="ixfind" for="ixq"><span>Filter the index</span><input id="ixq" type="search" placeholder="A year, a page, a rule…" autocomplete="off"></label>
+  <ul class="ixnav">${GROUPS.map(([g, t]) => `<li><a href="#" data-g="${g}">${esc(t)} (${all.filter(r => r.g === g).length})</a></li>`).join('')}</ul>`;
+  for (const [g, title] of GROUPS) {
+    const rs = all.filter(r => r.g === g).sort((a, b) => a.c.ix.sort < b.c.ix.sort ? -1 : 1);
+    if (!rs.length) continue;
+    const dated = g === 'rec' || g === 'jrn';
+    html += `<h3 id="ix-${g}">${esc(title)}<span>${rs.length}</span></h3><table class="ix"><thead><tr>${dated ? '<th>Date</th>' : ''}<th>Citation</th><th>Footnotes</th></tr></thead><tbody>`;
+    for (const r of rs) html += `<tr>${dated ? `<td class="d">${esc(r.c.ix.date)}</td>` : ''}<td><button class="ixc" data-c="${esc(r.c.id)}">${esc(r.c.ix.c)}</button></td><td class="by">${r.by.map(byLink).join(' ')}</td></tr>`;
+    html += '</tbody></table>';
+  }
+  IX.innerHTML = html;
+  $('#ixq').addEventListener('input', e => {
+    const q = norm(e.target.value).trim().split(' ').filter(Boolean);
+    for (const tr of $$('tbody tr', IX)) { const t = norm(tr.textContent); tr.hidden = q.length > 0 && !q.every(w => t.includes(w)); }
+  });
+}
+IX.addEventListener('click', e => {
+  const g = e.target.closest('[data-g]');
+  if (g) { e.preventDefault(); const h = $('#ix-' + g.dataset.g); if (h) h.scrollIntoView(); return; }
+  const b = e.target.closest('.ixc');
+  if (b) {
+    for (const x of $$('.ixc[aria-pressed="true"]', IX)) x.setAttribute('aria-pressed', 'false');
+    b.setAttribute('aria-pressed', 'true');
+    const c = D.cites.get(b.dataset.c), first = c.by[0];
+    const ctx = typeof first === 'number' ? { type: 'fn', n: first } : first ? { type: 'ctx', id: first } : null;
+    openCtx(ctx, c.id, null);
+    return;
+  }
+  const a = e.target.closest('.by a');
+  if (a) {
+    e.preventDefault();
+    if (a.dataset.fn) goFootnote(+a.dataset.fn);
+    else {
+      const el = $(`[data-x="${a.dataset.x}"]`, TXT);
+      if (el) goTo(el.closest('section.sec').id, () => { el.scrollIntoView({ block: 'center' }); flash(el); press(el); openCtx({ type: 'ctx', id: a.dataset.x }, null, el); });
+    }
+  }
+});
+
+/* ---------- start ---------- */
+route();
+loadData();
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,46 @@
+{
+ "config": {
+  "running_head": [
+   "SENATE PROCEDURE",
+   "TITLES OF BILLS AND RESOLUTIONS"
+  ],
+  "part": 137,
+  "title": "Titles of Bills and Resolutions",
+  "kw_main": "title",
+  "keywords": [
+   [
+    "title",
+    "[Tt]itle|TITLE"
+   ]
+  ]
+ },
+ "tokens": {},
+ "seqs": [],
+ "cite_fixes": {},
+ "extra_notes": {
+  "1.0": "December 20, 1941, in the House: on the Senate bill to extend Public Law 47 (selective service), Mr. Michener notes that the House committee’s bill corrects the title while the Senate bill does not, and is told that the Parliamentarian of the Senate is of the opinion that this is not necessary; Mr. Michener answers that “the Senate bill is just the same without the corrected title.”",
+  "2.13": "February 1, 1980: on the resolution to direct a review of the Senate Code of Official Conduct, a Senator asks whether, if the resolution is acted upon favorably, the Senator from Connecticut should amend the preamble “and then the title of the resolution,” and the Presiding Officer answers: “The Senator is correct.” The amendments to the preamble and title follow later that day (pp. 1578–79).",
+  "3.0": "May 8, 1953: Mr. Kefauver asks whether his amendment may be considered as a substitute; Mr. McCarran questions whether it is a substitute, “It is of an entirely different nature,” and the Presiding Officer answers: “The Chair is advised that germaneness is not required.” The passage is in the middle column."
+ },
+ "daily_phrases": {
+  "2.13": {
+   "S": "then the title of the resolution"
+  }
+ },
+ "daily_pick": {
+  "2.13.S": 1571
+ },
+ "daily_span": {
+  "2.13.S": [
+   1571,
+   1573
+  ]
+ },
+ "daily_confidence": {
+  "2.13.S": "probable"
+ },
+ "page_notes": {
+  "10078": "A House page, as the footnote intends: Riddick’s text cites “a ruling in the House.”",
+  "10079": "A House page, as the footnote intends: Riddick’s text cites “a ruling in the House.”"
+ }
+}

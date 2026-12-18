@@ -1,0 +1,199 @@
+{
+ "config": {
+  "running_head": [
+   "PARLIAMENTARY INQUIRY",
+   "SENATE PROCEDURE"
+  ],
+  "part": 96,
+  "title": "Parliamentary Inquiry",
+  "kw_main": "parliamentary inquiry",
+  "keywords": [
+   [
+    "parliamentary inquiry",
+    "[Pp]arliamentary|PARLIAMENTARY|[Ii]nquir"
+   ]
+  ]
+ },
+ "tokens": {
+  "inquiry-would": "inquiry—would",
+  "amendment--was": "amendment—was",
+  "cQnsent": "consent"
+ },
+ "fn_replace": {
+  "22": [
+   [
+    "8F·1",
+    "81-1"
+   ]
+  ],
+  "21": [
+   [
+    "Recurd",
+    "Record"
+   ]
+  ]
+ },
+ "seqs": [
+  [
+   [
+    "reo",
+    "sponses"
+   ],
+   [
+    "responses"
+   ]
+  ]
+ ],
+ "footnote_pages": {
+  "978": [
+   [
+    2,
+    "See July 24, 1989, 101-1, Record, pp. S 8590-92; see also Oct. 18, 1985, 99-1, Record, p. 28047; and Feb. 2, 1965, 89-1, Record, p. 1844."
+   ],
+   [
+    3,
+    "Mar. 22, 1988, 100-2, Record, p. S 2772."
+   ],
+   [
+    4,
+    "Aug. 6, 1986, 99-2, Record, p. 19534."
+   ],
+   [
+    5,
+    "Feb. 10, 1913, 62-3, Record, p. 2922."
+   ],
+   [
+    6,
+    "June 22, 1956, 84-2, Record, p. 10850; Aug. 19, 1959, 86-1, Record, p. 16383."
+   ],
+   [
+    7,
+    "June 3, 1953, 83-1, Record, p. 5955."
+   ],
+   [
+    8,
+    "Feb. 8, 1938, 75-3, Record, p. 1627; see also Apr. 30, 1948, 80-2, Record, p. 5102."
+   ],
+   [
+    9,
+    "Apr. 27, 1953, 83-1, Record, pp. 3950, 3954."
+   ],
+   [
+    10,
+    "Mar. 12, 1956, 84-2, Record, p. 4494; Mar. 21, 1957, 85-1, Record, p. 4123."
+   ],
+   [
+    11,
+    "June 11, 1962, 87-2, Record, p. 10090; see Feb. 19, 1962, 87-2, Record, pp. 2418-19."
+   ],
+   [
+    12,
+    "See Feb. 19, 1965, 89-1, Record, p. 3280."
+   ]
+  ]
+ },
+ "daily_phrases": {
+  "2.0": {
+   "S": "address the parliamentary inquiry to the Chair"
+  },
+  "3.0": {
+   "S": "not going to rule on a theoretical"
+  }
+ },
+ "daily_span": {
+  "2.0.S": [
+   15888,
+   15890
+  ],
+  "3.0.S": [
+   4678,
+   4678
+  ]
+ },
+ "cite_fixes": {
+  "15.1": {
+   "pages": [
+    [
+     5012,
+     5013
+    ]
+   ],
+   "note": "Riddick prints p. 5012, which has Mr. La Follette’s inquiry and the point of order against him. The President pro tempore’s ruling (“The Chair sustains the point of order”) and the appeal laid on the table are on the next page, p. 5013, so it is shown too."
+  },
+  "22.0": {
+   "pages": [
+    [
+     9316,
+     9317
+    ]
+   ],
+   "note": "Riddick prints p. 9317, which has no parliamentary inquiry on it. The ruling is on the page before, p. 9316: Mr. Bayh asks to make a parliamentary inquiry while Mr. Ervin has the floor, and the Presiding Officer rules “No parliamentary inquiry may be made without the permission of the Senator from North Carolina.” Both pages are shown."
+  },
+  "23.0": {
+   "pages": [
+    [
+     26137,
+     26138
+    ]
+   ],
+   "note": "Riddick prints p. 26137, which has other inquiries but no refusal to yield. The passage is on the next page, p. 26138: Mr. Kasten asks to make a parliamentary inquiry, the Presiding Officer asks whether Mr. Hollings yields for it, and he answers “No, I do not.” Both pages are shown."
+  }
+ },
+ "extra_notes": {
+  "1.0": "During a live quorum call on the Displaced Persons bill (no quorum yet present), Mr. Lucas moves to bring in absent Senators; Mr. Donnell then rises, saying he only wanted to “inquire what the Senator from Illinois meant by ‘an honest quorum,’” and the President pro tempore cuts him off: “The motion is not debatable” and “Debate is not in order.” No formal parliamentary inquiry is put or refused on this page.",
+  "1.1": "During a quorum call (Senate on Mr. McFarland's motion), Mr. Cain asks, “May I propound a parliamentary inquiry?” The Vice President answers: “It is not in order to do so at this time; there is not a quorum present.”",
+  "2.0": "Mr. Kennedy asks the Chair whether a death-penalty amendment would be in order on the defense authorization bill, given the July 20 unanimous-consent agreement (p. 15888). After Senators argue over what the agreement meant (p. 15889), the Presiding Officer declines to answer, saying the matter is “not ripe for decision,” that it would be “unwise for the Chair to rule” before the parties work out their differing readings, and that he “would defer a decision until the matter is ripe” (p. 15890).",
+  "2.1": "Mr. DeConcini asks the Parliamentarian to advise what the previous night's unanimous-consent agreement (Record p. 13485) means. The Presiding Officer declines: “Not while the present occupant of the chair occupies the chair will a ruling be made.” Later on the page the Chair does answer a narrower inquiry from Mr. Domenici about whether his amendment would be in order.",
+  "2.2": "Mr. Miller asks whether an amendment to a committee amendment would automatically be cleared of any violation of Rule XVI if the committee amendment itself complied. The Presiding Officer does not give a yes or no answer, saying only that it “would depend upon the nature of the amendment offered” and “would depend entirely on the language of the amendment.” The exchange is in the left column, set among nomination lists.",
+  "3.0": "During a dispute over recognition after a quorum call, Mr. Metzenbaum begins to ask under what circumstances a quorum call interrupts recognition granted by a unanimous-consent agreement. The Presiding Officer (Mr. Sanford) cuts in: “The Chair is not going to rule on a theoretical matter,” and Metzenbaum remarks, “They will not answer a theoretical question.”",
+  "4.0": "After the Chair has directed that the cloture motion be reported, Mr. Harkin gets unanimous consent to make a parliamentary inquiry, asks when the cloture motion was filed, and then goes on to complain about the repeated postponements. Senators call for regular order, and the Presiding Officer says: “The Senator is not propounding a unanimous consent request. The clerk will report the cloture motion.” (column 2).",
+  "5.0": "On the prohibition (liquor shipment) bill, Mr. Stone says “if it is a proper parliamentary inquiry—and I doubt it” and asks whether a proposed amendment would in substance displace the committee amendment just adopted. The President pro tempore replies that the Senate may adopt an independent amendment “and the question of its consistency or inconsistency is not a parliamentary question.” The ruling runs from the foot of column 1 to the top of column 2.",
+  "6.0": "On a motion to table section 4 (the committee amendment), Mr. Fulbright asks: “if a Senator favors dispersal, his vote should be ‘nay.’ If he is against dispersal—”. Mr. Knowland objects: “That is not a parliamentary inquiry; that is joining debate again.” The Presiding Officer then simply explains that an affirmative vote is for the tabling motion and a negative vote is against it.",
+  "6.1": "On Mr. Dirksen's motion to reconsider the failed motion to table the Gore substitute, Mr. McCarthy asks: “Would a vote against the motion to reconsider be, in effect, a vote for the Gore amendment?” Mr. Dirksen objects that this is not a parliamentary inquiry, and the Presiding Officer agrees: “That is not a parliamentary inquiry.” (column 1, lower part; confirmed on the page image).",
+  "7.0": "On the Commerce appropriation, Mr. Douglas asks whether adopting Mr. Butler's “and conversion” amendment would mean approving the committee amendment. The Presiding Officer first rules “that is not a parliamentary inquiry.” When Douglas rephrases, the Chair says it “is a matter of construction, not a parliamentary inquiry.”",
+  "8.0": "After a quorum call, Mr. Connally makes a parliamentary inquiry: “I ask the clerk, did the roll call reveal the presence of the Senator from Pennsylvania [Mr. Guffey]?” The Presiding Officer replies: “The Chair rules that that is not a parliamentary inquiry.”",
+  "8.1": "During a quorum call, Mr. Tydings asks as a parliamentary inquiry whether Mr. Taft answered to his name on the first call of the roll. The President pro tempore says: “The Chair will have to take the position that that is not a parliamentary inquiry.”",
+  "9.0": "On p. 3950 (column 2), the Vice President asks whether Mr. Humphrey's question (“Are we to follow the will of the majority leader or the regular order?”) is a parliamentary inquiry “or merely a rhetorical question,” and then rules: “That is not a parliamentary inquiry. It is a rhetorical question.” On p. 3954, Mr. Fulbright asks whether a vote to table the Anderson substitute is “in fact, a vote against the Hill educational amendment,” and the Vice President holds “that that is not a parliamentary inquiry.”",
+  "10.0": "On the farm bill, Mr. Aiken asks whether the vote is on the Minnesota Senator's amendment giving 90-percent support up to $5,000 and support at the prevailing rate up to $50,000. The Presiding Officer replies: “The Chair will not undertake to interpret the amendment,” and Aiken says he will vote “nay” on his own reading.",
+  "10.1": "On the banking bill, Mr. Douglas asks whether the committee bill drops mandatory cumulative voting and whether his amendment would keep it. The Presiding Officer says this “is a matter of legislative interpretation, and is not a parliamentary inquiry.” The Chair does, however, answer two simpler factual questions about the same amendment from Mr. Robertson and Mr. Clark.",
+  "11.0": "On an Interior appropriation amendment for range rehabilitation, Mr. Carroll asks as a parliamentary inquiry whether the Bureau of Land Management itself would decide where the projects go if the extra $2 million were adopted (column 1). The Presiding Officer replies that he “has propounded a question which calls for a legal interpretation; he has not propounded a parliamentary inquiry.” (top of column 2; confirmed on the page image).",
+  "11.1": "On Reorganization Plan No. 1 (Department of Urban Affairs), Mr. Case of South Dakota asks whether the adequacy of the President's message under the Reorganization Act is a proper subject for a parliamentary inquiry (p. 2418, end). The Presiding Officer (Mr. Pell) rules that “it is not a parliamentary inquiry. It is a question of interpretation of law,” on which the Chair has no authority to pass. He repeats the ruling for Case's constitutional follow-up question (p. 2419).",
+  "12.0": "On the presidential-succession constitutional amendment, Mr. McClellan asks whether, if the amendment were adopted, swearing in a Senator to fill a vacancy would count as transacting other business. The Presiding Officer replies that “that is not a parliamentary inquiry. That is an inquiry of substance.” (He then answers a narrower rephrased question: swearing in a Senator is a transaction of business.)",
+  "13.0": "On the motion to take up S.J. Res. 29 (Alexander Hamilton monument, used as a vehicle for the anti-poll-tax constitutional amendment), Mr. McClellan asks whether the plan is to offer S.J. Res. 58 as a substitute, “or is that a proper parliamentary inquiry?” The Vice President replies that “that is not a parliamentary inquiry, inasmuch as the question before the Senate” is the Mansfield motion to proceed (p. 4881, columns 1–2). On p. 4882 the exchange continues about McClellan's right to the floor while yielding for questions.",
+  "14.0": "On the vote on passage of the soldiers' bonus (adjusted compensation) bill, after the roll call has begun, Mr. Watson of Georgia asks the Chair to state exactly what is before the Senate and what amendments it contains. The President pro tempore replies that “it is quite out of order for the Chair to attempt to analyze the bill or describe its provisions,” and orders the roll call to continue.",
+  "15.0": "The Journal (legislative day of March 2, 1917, sitting of Sunday, March 4) records that Mr. La Follette made an inquiry about the Vice President's list and whether it was to be observed or disregarded. Mr. Robinson raised the question of order that La Follette “had not stated a parliamentary inquiry,” and the President pro tempore sustained it. La Follette appealed, and on Mr. Robinson's motion the appeal was laid on the table, yeas 52, nays 15 (left column foot, right column top).",
+  "16.0": "On the urgent supplemental conference report, Mr. Melcher asks as a parliamentary inquiry: “Does the Chair explain the parliamentary procedures of the House of Representatives?” The Presiding Officer answers: “No.”",
+  "17.0": "On the cloture petition to change Rule XXII, the Vice President answers Mr. Javits's inquiry about whether a point of order may be made against the petition, and Javits thanks him “for making that ruling” (p. 19857). Mr. Hill then asks the Chair to state the cloture requirements of Rule XXII (p. 19859). Mr. Keating asks whether the Chair's statement is “not a ruling … upon which an appeal can be taken,” and the Vice President answers “No,” calling it a response to a parliamentary inquiry and “not an advisory opinion or an advisory ruling.” Page 19858 holds only a further brief comment from the Chair.",
+  "18.0": "During the yea-and-nay vote on the O'Mahoney amendment, the Presiding Officer answers a series of parliamentary inquiries (Capehart, Maybank, Case, Fulbright, Douglas). Mr. O'Mahoney then makes the point of order that the discussion is out of order once a yea-and-nay vote has started. The Chair says he has been “very lenient” and that “Strictly speaking, it is out of order. The proper order is to proceed with the roll call.”",
+  "18.1": "During the roll call on tabling the motion to reconsider the conference report, Mr. Cotton asks whether a parliamentary inquiry is in order. The Presiding Officer (Mr. Roth) says “A parliamentary inquiry is not in order during a rollcall” and that it will be in order “After the vote is announced.”",
+  "18.2": "During the roll call on tabling the motion to reconsider, Mr. Scott starts a parliamentary inquiry and the Presiding Officer stops him: “There is a rollcall in progress. The Senator may inquire what the vote is on.” Mr. Stennis then asks an inquiry, and the Chair answers: “The rollcall is in progress. The Chair can only state the question,” and states it.",
+  "19.0": "During the roll call on the Lausche amendment, the Chair answers inquiries from Mr. Magnuson and Mr. Williams of Delaware. After answering Williams, the Presiding Officer adds: “Parliamentary inquiries are not in order. A rollcall is in progress.” The call of the roll then resumes.",
+  "19.1": "Disorderly votes on the Morton amendments to the Talmadge amendments (civil rights bill). The key passage is on p. 10201, second column. During the roll call on tabling the motion to reconsider, the Chair answers an inquiry from Mr. Russell. When Mr. Dirksen later asks whether an inquiry is in order, the Chair rules “The rollcall has been begun, and a parliamentary inquiry is not now in order.” Pages 10200 and 10202 show demands for the regular order and the Chair suspending the call to restore order. Nothing on the matter was seen on p. 10203.",
+  "19.2": "Once the yeas and nays have been ordered on Mr. Eastland's motion to adjourn and the roll call has begun, Mr. Stennis asks a parliamentary inquiry. The Presiding Officer refuses it: “A parliamentary inquiry is not permitted while a vote is in process. The clerk will resume the call of the roll.”",
+  "19.3": "During the roll call on the motion to recess, Mr. Mansfield asks whether it is too late for a parliamentary inquiry. The Vice President offers to “indulge the Senator” (p. 26465). On p. 26466 Mansfield asks for a strict reading of the rules, and the Vice President says “It is not in order” because the first Senator called has already answered. Mr. Russell asks unanimous consent to let Mansfield make the inquiry, Mr. Morse objects, and the roll call resumes.",
+  "19.4": "After the clerk has begun calling the roll on the Iowa Senator's amendment, Mr. Anderson asks whether a parliamentary inquiry is in order. The Presiding Officer says “A parliamentary inquiry is not in order at this time, a yea and nay vote being in progress.”",
+  "19.5": "(A “see” citation.) After the roll call on the Ferguson amendment has begun and Mr. Aiken has voted, Mr. Dirksen asks whether he may make a parliamentary inquiry. The Presiding Officer says “The Senator cannot interrupt the roll call for a parliamentary inquiry,” states the question, and has the clerk continue.",
+  "19.6": "(A “see” citation.) The Vice President answers Mr. Bass's inquiries about what the vote on reconsideration means and orders the roll called. When Mr. Gruening then rises with a parliamentary inquiry, the Vice President says “The yea-and-nay vote is now in progress, and the Senator's inquiry is not in order.”",
+  "20.0": "During the roll call on tabling the motion to reconsider, the Presiding Officer tells Mr. Scott “There is a rollcall in progress. The Senator may inquire what the vote is on.” When Mr. Stennis presses an inquiry, the Chair replies “The rollcall is in progress. The Chair can only state the question” and then states it (the motion to table the motion to reconsider).",
+  "21.0": "The page is headed “February 23, 1985,” so the Senate did sit on that Saturday (Meese nomination), and the printed date is correct. While Mr. Chafee holds the floor, Mr. Ford calls out a parliamentary inquiry. The Presiding Officer says Chafee has the floor and asks “Does he yield for an inquiry?” Ford asks the question only after Chafee says “Sure.” Later the Chair rules that the regular order is that Chafee “has the floor, and he has refused to yield for any purpose.”",
+  "21.1": "Mr. Glenn insists that “a parliamentary inquiry is in order at any time,” and Mr. Tower says “I did not yield.” The Presiding Officer rules, on the Parliamentarian's advice, that “a parliamentary inquiry can only be made if the Senator who has the floor will yield for a parliamentary inquiry,” and says Glenn must ask Tower whether he yields.",
+  "22.1": "Mr. Baldwin has the floor and is yielding to Mr. McCarthy for questions. Mr. Lucas starts a parliamentary inquiry. The Vice President says Baldwin “cannot yield to another Senator except for a question” (p. 3782, first column). When Mr. McCarran rises to a point of order, the Vice President rules that Baldwin cannot yield for it, “Nor can the Senator from Connecticut yield for a parliamentary inquiry.” P. 3781 shows the yielding for questions that leads up to this.",
+  "22.2": "This is the all-night sitting begun July 24 on the Kem resolution. On p. 9994 the President pro tempore says “The Senator who has the floor controls the floor.” On pp. 9996–97 Mr. Ferguson refuses to yield to Mr. McCarran, and the Chair rules that Ferguson “does not have to yield for a parliamentary inquiry or a point of order” and that an appeal “on a parliamentary inquiry is not in order.” On p. 10000 Ferguson declines to yield for an inquiry or a point of order. On p. 10007 (2:25 a.m.) Mr. McCarran has the floor and declines to yield to Mr. Hatch. Pp. 10128–29 are from the next day's sitting (Friday, July 25, which met at noon). There Mr. Hatch refuses to yield to several Senators (Wherry's inquiry, Saltonstall's and Donnell's points of order) and objects to being “forcibly taken from the floor.”",
+  "22.3": "Mr. Neely has been recognized and declines to yield, saying he has been waiting about 45 minutes. Mr. Bridges calls out a parliamentary inquiry. The Vice President rules that Bridges “cannot make a parliamentary inquiry, unless the Senator from West Virginia yields for that purpose” (p. 4364, last column). Neely then yields. On p. 4365 Neely yields to Mr. Humphrey and then starts his displaced-persons speech, saying he will take questions only at the end.",
+  "22.4": "Mr. Johnson of Colorado declines to yield to Mr. Kefauver, who then calls out a parliamentary inquiry. The Vice President rules: “The Senator cannot take the Senator off the floor to ask a parliamentary inquiry, unless he does it by consent.”",
+  "22.5": "Mr. Hayden has the floor. The Vice President explains that a Senator with the floor can yield only for a question and “is not required to yield even for the making of a point of order or of a parliamentary inquiry” (p. 1585). Other Senators make their inquiries only by unanimous consent that Hayden asks for. On p. 1586 the Vice President adds that “So long as a Senator having the floor is debating under the rules of the Senate, he cannot be interrupted by a point of order.”",
+  "22.6": "Mr. Wherry declines to yield until he finishes his statement. Mr. Pepper makes the point of order asking whether Wherry's consent is needed to propound a parliamentary inquiry. The Presiding Officer rules: “The Senator declines to yield; and he has perfect right to decline.”",
+  "22.7": "Mr. Brookhart holds the floor. Mr. Harrison tries to make a parliamentary inquiry, and Mr. Jones of Washington makes the point of order “that the Senate can not take the Senator from Iowa off the floor by submitting a parliamentary inquiry.” The Presiding Officer sustains it: “The Senator from Iowa has the floor.” When Harrison tries to appeal, the Chair notes that Brookhart has not yielded: “He declines to yield, and he will proceed.”",
+  "22.8": "Mr. Brandegee is reading a bill and declines to yield. Mr. Walsh asks whether a Senator who speaks too quietly to be heard may hold the floor, and Mr. Stone makes the point of order that a Senator cannot be taken off the floor by a point of order or a parliamentary inquiry. The Vice President rules that “a Senator can not be taken off the floor by a parliamentary inquiry,” though he can be by a point of order that is sustained.",
+  "22.9": "(A “see also” citation.) Mr. Ellender rises to a point of order against considering an amendment while Mr. Adams says he has the floor. The President pro tempore rules that “that sort of a parliamentary question cannot be raised without the consent of the Senator having the floor, and that a Senator cannot be taken off his feet for that purpose.” The ruling is about a point of order, not a parliamentary inquiry as such.",
+  "22.10": "(A “see also” citation.) Mr. McKellar says the rules let a Senator make a parliamentary inquiry whenever he rises. The Presiding Officer replies that “the rules of the Senate require that the Senator who has the floor must first yield for that purpose,” and Mr. Barkley then yields.",
+  "22.11": "(A “see also” citation.) Mr. Langer repeatedly declines to yield to Mr. Lucas and Mr. Magnuson. The Presiding Officer says Langer “declines to yield for a parliamentary inquiry” (p. 8966). He rules that Magnuson may not make a point of order without Langer yielding, and on p. 8967 he rules that Magnuson has no right to propound a parliamentary inquiry: “The Chair has ruled that the Senator does not.”",
+  "22.12": "(A “see also” citation.) Mr. Cain has the floor and declines to yield to Mr. Kilgore for a point of order. The Presiding Officer rules that “unless the Senator from Washington yields for the purpose, no point of order may be made” (p. 14403). On p. 14404 the Chair confirms that “the Senator on the floor need not yield for a point of order.” The ruling concerns points of order, not parliamentary inquiries.",
+  "24.0": "Mr. Jones of Washington makes the point of order that Mr. Brookhart cannot be taken off the floor by a parliamentary inquiry, and the Presiding Officer sustains it. When Mr. Harrison says he will appeal and wants to be heard, Jones says he cannot unless Brookhart yields. Brookhart says he has not yielded, and the Chair rules: “The Senator from Iowa has the floor. He declines to yield, and he will proceed.” The appeal is not entertained.",
+  "25.0": "Mr. Lodge asks to make a parliamentary inquiry while Mr. Heyburn has the floor. The Vice President rules that “the Senator from Massachusetts can not make a parliamentary inquiry without his consent.” Heyburn then yields for that purpose.",
+  "26.0": "Mr. Hatch wants to make a parliamentary inquiry while Mr. McCarran has the floor, and McCarran worries that yielding will cost him the floor. The President pro tempore rules that a Senator “can yield for a parliamentary inquiry without losing his position on the floor.” He adds: “If anyone objects, the Senator can yield only for a question, but without objection the Senator can yield for a parliamentary inquiry.” Govinfo files this page under the sitting that began July 24, 1947. The sitting ran past midnight (2 a.m. on p. 10004, 2:25 a.m. on p. 10007) until a recess at 6:12 a.m. on Friday, July 25. So the printed “July 25” is the calendar date of the ruling, while footnote 22 cites the same sitting as July 24.",
+  "26.1": "(A “see also” citation.) Mr. Connally asks a parliamentary inquiry while Mr. McKellar has the floor. McKellar yields “provided I do not lose the floor,” and the Presiding Officer (Mr. Clark) agrees that Connally may make the inquiry without taking McKellar off the floor: “The Senator may do that.”",
+  "26.2": "(A “see also” citation; Senate Journal.) The page does not show a date, but it is the Long filibuster entry on the Gore amendment. The Vice President holds that Mr. Long had not lost the floor after Mr. Gore withdrew his appeal. On Mr. Barkley's appeal, he holds that “a Senator could rise at any time and make a point of order or a parliamentary inquiry, which did not take another Senator off the floor.” This supports the point about not losing the floor. It is broader than Riddick's sentence, because it does not mention consent.",
+  "27.0": "(A “see” citation.) Mr. Smathers holds the floor and yields to Mr. Mundt and later Mr. Aiken for parliamentary inquiries “with the understanding that I do not lose my right to the floor and without its being considered as another speech.” The Presiding Officer agrees (“Without objection, it is so ordered”) (pp. 7783–84). On p. 7784 the Chair explains that the yielding Senator keeps the floor and cannot be charged with a speech without his consent."
+ }
+}

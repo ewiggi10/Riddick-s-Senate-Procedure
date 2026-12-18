@@ -1,0 +1,59 @@
+{
+ "config": {
+  "running_head": [
+   "SENATE PROCEDURE"
+  ],
+  "part": 42,
+  "kw_main": "session",
+  "keywords": [
+   [
+    "session",
+    "[Ss]ession"
+   ],
+   [
+    "meridian",
+    "[Mm]eridian|12 o.clock|twelve o.clock"
+   ]
+  ],
+  "page_start": {
+   "694": 370
+  },
+  "text_links": [
+   [
+    "the Constitution",
+    [
+     "doc-const-art1-s4c2",
+     "doc-const-amdt20-s2"
+    ]
+   ]
+  ],
+  "word_fixes": {
+   "694": [
+    [
+     "day.!",
+     "day.",
+     null,
+     436.1799
+    ]
+   ]
+  },
+  "title_override": {
+   "2": "Co-Sponsors of Bill"
+  }
+ },
+ "tokens": {
+  "CO·SPONSORS": "CO-SPONSORS"
+ },
+ "seqs": [],
+ "cite_fixes": {},
+ "markers": {
+  "1": {
+   "page": 694,
+   "after": "that day."
+  }
+ },
+ "extra_notes": {
+  "1.0": "This is the Journal of the 63d Congress's 1st session (an extraordinary session called by the President, April 7 to December 1, 1913), the last day in the volume. The day's entry is headed “At 10 o'clock a. m. (calendar day, Monday, December 1, 1913)”: the Journal records the Senate's break of Saturday, November 29, as a recess until 10 o'clock Monday, not an adjournment, as Senator Bacon urged in the debate shown on the Record pages. At the foot of the right-hand column, under “Final adjournment”: “The hour of 12 o'clock having arrived, the Vice President said: ‘The hour having arrived at which, in accordance with the Constitution of the United States, the Congress of the United States is required to assemble in regular session, the Chair declares the extraordinary session adjourned sine die.’” The ruling and appeal themselves are not entered in the Journal.",
+  "1.1": "The Senate's proceedings of Monday, December 1, 1913, begin at the foot of the left-hand column of p. 6050. On p. 6051 (right-hand column), with a unanimous-consent agreement set to take up House bill 7207 (the Hetch Hetchy bill) “on Monday, December 1,” the Vice President rules “that Monday, December 1, under the unanimous-consent agreement, has not yet arrived and will not arrive until 12 o'clock,” since the agreement “means at the beginning of the regular session of the Congress”; Senator Clark of Wyoming appeals. On p. 6052 Senator Bacon argues that one House cannot begin the regular session at 10 o'clock, that the morning's sitting “is a part of the legislative day of November 30,” and Senator Gallinger, agreeing that the ruling is correct, recalls the extraordinary session of 1903, which met at 11.30 a. m. and was declared adjourned without day when the hour of 12 o'clock arrived."
+ }
+}

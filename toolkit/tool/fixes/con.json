@@ -1,0 +1,182 @@
+{
+ "config": {
+  "running_head": [
+   "CONCURRENT RESOLUTIONS"
+  ],
+  "part": 30,
+  "kw_main": "concurrent resolution",
+  "keywords": [
+   [
+    "concurrent resolution",
+    "[Cc]oncurrent\\s+[Rr]esolution"
+   ],
+   [
+    "Con. Res.",
+    "Con\\.\\s*Res"
+   ]
+  ],
+  "toc_opening": [
+   "Rule "
+  ],
+  "force": {
+   "See also \"Corrections (Changes) in Enrolled Bills,\" pp.": "see",
+   "824-826.": "see"
+  },
+  "word_fixes": {
+   "443": [
+    [
+     "order.!",
+     "order. @1"
+    ]
+   ]
+  },
+  "law_targets": {
+   "38": [
+    "cba-305"
+   ]
+  },
+  "text_links": [
+   [
+    "Public Law 521 of the 78th Congress",
+    [
+     "stat-58-838"
+    ]
+   ]
+  ]
+ },
+ "markers": {
+  "1": {
+   "page": 443,
+   "replace": "@1"
+  },
+  "18": {
+   "page": 446,
+   "replace": "Is"
+  }
+ },
+ "tokens": {
+  "Sena.Le": "Senate",
+  "biil": "bill",
+  "oflaw": "of law",
+  "pursuant·": "pursuant",
+  "of-When": "of—When",
+  "Bills-Consideration": "Bills—Consideration",
+  "830-83l": "830-831"
+ },
+ "seqs": [
+  [
+   [
+    "andjoint"
+   ],
+   [
+    "and",
+    "joint"
+   ]
+  ],
+  [
+   [
+    "pp.",
+    "905,1206-1207."
+   ],
+   [
+    "pp.",
+    "905,",
+    "1206-1207."
+   ]
+  ]
+ ],
+ "para_join": [
+  "of the two Houses;",
+  "enrollment of bills;",
+  "sions of the two",
+  "zation Plans.",
+  "recommit conference reports",
+  "See \"Recommit:",
+  "486-488.",
+  "during adjournment.",
+  "pp. 830-831.",
+  "tions (Changes) in Enrolled",
+  "Vote,\" pp.",
+  "Houses. In 1952,",
+  "postpone indefinitely a bill which",
+  "both Houses and engrossed,",
+  "that the beneficiary",
+  "died.",
+  "by one House.",
+  "commit: With or",
+  "Bills,\" \"Reconsideration",
+  "the two Houses. See",
+  "Enrolled Bills Rescinded,\"",
+  "enrolled bills.",
+  "cates of a lost",
+  "239."
+ ],
+ "fn_replace": {
+  "10": [
+   [
+    "See under\" Adjournment,\"",
+    "See under “Adjournment,”"
+   ]
+  ],
+  "11": [
+   [
+    "\"Enrolled Bills \\.\\.\\. \" pp\\.",
+    "“Enrolled Bills . . .” pp."
+   ]
+  ]
+ },
+ "cite_fixes": {
+  "20.0": {
+   "dates": [
+    [
+     1952,
+     3,
+     26
+    ]
+   ],
+   "note": "Riddick’s prints the year as “1852.” The session it gives, 82-2, sat in 1952, and p. 2888 of the Record for March 26, 1952 is the page: the Presiding Officer rules that where a bill has gone to the President and a motion to reconsider is entered, a concurrent resolution requesting the President to return the bill is in order."
+  },
+  "3.1": {
+   "sess": "54-2",
+   "note": "Riddick’s prints the session as “54-1.” January 26, 1897 was in the 54th Congress’s 2d session (December 1896 to March 1897); the 1st session had ended on June 11, 1896. The Journal page shown is p. 76 of the 2d session’s Journal, January 26, 1897."
+  },
+  "8.1": {
+   "sess": "54-2",
+   "note": "Riddick’s prints the session as “54-1.” January 26, 1897 was in the 54th Congress’s 2d session (December 1896 to March 1897); the 1st session had ended on June 11, 1896. The Journal page shown is p. 76 of the 2d session’s Journal, January 26, 1897."
+  },
+  "23.0": {
+   "pages": [
+    [
+     9098,
+     9099
+    ]
+   ],
+   "note": "Riddick’s gives the date, not a page. The House’s proceedings for September 27, 1945 take up House Concurrent Resolution 81 on pp. 9098–9099: Mr. Robinson of Utah asks unanimous consent for its immediate consideration, the Clerk reads it (the war emergency “has been relieved to an extent that will justify proceeding with the highway-construction program” of the Federal-Aid Highway Act of 1944), and “The concurrent resolution was agreed to.” These are House pages, so their running head reads “House.”"
+  },
+  "23.1": {
+   "pages": [
+    [
+     9216,
+     9217
+    ]
+   ],
+   "note": "Riddick’s gives the date, not a page. In the Senate’s proceedings for October 2, 1945, Mr. McKellar reads House Concurrent Resolution 81 and asks that it be passed (p. 9216); “There being no objection, the concurrent resolution (H. Con. Res. 81) was considered and agreed to” (p. 9217)."
+  },
+  "15.1": {
+   "note": "The cited page has no such ruling. It is from the Senate’s debate of April 25, 1979 on the first concurrent resolution on the budget for fiscal year 1980 (S. Con. Res. 22): a roll call on Mr. Chiles’ amendment, then Mr. Muskie, the manager, hoping to dispose of the last amendments “and get to third reading,” and Mr. Proxmire wishing to offer his “before third reading,” then Mr. Magnuson’s food stamp amendment. A search of the Senate’s proceedings for April 23 to 26, 1979 found no statement that concurrent resolutions need not be read three times. The page Riddick’s cites is shown as printed."
+  }
+ },
+ "day_cites": {
+  "23": [
+   "Sept. 27, 1945",
+   "Oct. 2, 1945"
+  ]
+ },
+ "page_notes": {
+  "886": "Page 886 is where the Senate’s proceedings for February 6, 1952 end and the House’s begin, so its running head reads “House”; the Senate’s passage of S. Con. Res. 60 (postponing indefinitely the bill for the relief of Kim Song Nore, who had died) is on this page.",
+  "5069": "A House page: on May 12, 1952 the House agreed to the Senate’s concurrent resolution (S. Con. Res. 75) rescinding the Speaker’s signature on S. 2307 and directing its reenrollment with a change, which the Senate had passed on May 9 (p. 4974).",
+  "9098": "A House page: the House’s proceedings for September 27, 1945, where it took up and agreed to House Concurrent Resolution 81.",
+  "9099": "A House page: the House’s proceedings for September 27, 1945, where it took up and agreed to House Concurrent Resolution 81.",
+  "3758": "A House page: on April 28, 1942 the House agreed to the Senate’s concurrent resolution (S. Con. Res. 28) rescinding the signatures of the Speaker and the Vice President on S. 2202 (to reinstate Paul A. Larned) and vacating both Houses’ passage of the bill. The Senate had passed it the day before (p. 3711)."
+ }
+}

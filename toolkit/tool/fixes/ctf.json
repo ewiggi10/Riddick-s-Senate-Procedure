@@ -1,0 +1,73 @@
+{
+ "config": {
+  "running_head": [
+   "CONTESTED ELECTION CASES",
+   "SENATE PROCEDURE"
+  ],
+  "part": 39,
+  "kw_main": "contingent",
+  "keywords": [
+   [
+    "contingent",
+    "[Cc]ontingent"
+   ],
+   [
+    "rules and administration",
+    "Rules and Administration|Audit and Control"
+   ]
+  ],
+  "page_start": {
+   "691": 440
+  },
+  "page_cut": {
+   "691": [
+    [
+     575,
+     654.5
+    ]
+   ],
+   "692": [
+    [
+     380,
+     620
+    ],
+    [
+     652,
+     700
+    ]
+   ]
+  },
+  "law_infos": {
+   "rule-XXV": "The passage Riddick’s quotes is item 8 of paragraph 1(n)(1), the jurisdiction of the Committee on Rules and Administration, on the 10th of these 16 pages: “Payment of money out of the contingent fund of the Senate or creating a charge upon the same (except that any resolution relating to substantive matter within the jurisdiction of any other standing committee of the Senate shall be first referred to such committee).” The 1995 Manual’s wording is the same as Riddick’s quotation."
+  }
+ },
+ "tokens": {},
+ "cite_fixes": {},
+ "seqs": [
+  [
+   [
+    "paymen",
+    "t"
+   ],
+   [
+    "payment"
+   ]
+  ],
+  [
+   [
+    "1150-",
+    "1169;"
+   ],
+   [
+    "1150-1169;"
+   ]
+  ]
+ ],
+ "extra_notes": {
+  "2.0": "On this page Senator McClellan reports from the Committee on Expenditures in the Executive Departments a resolution (S. Res. 51) to pay that committee’s added expenses from the contingent fund, and it is “under the rule, … referred to the Committee on Rules and Administration.” Just above, the Vice President tells another Senator who asked for immediate consideration of a resolution calling for money that “under the rule the resolution must be referred to the Committee on Rules and Administration.”",
+  "2.1": "On this page Senator Humphrey asks for immediate action on a resolution letting the Committee on Labor and Public Welfare spend $841.49 from the contingent fund of the Senate. The Vice President rules that “unless the requirement of the rule that it go to the Committee on Rules and Administration is waived, it will have to go to the committee, and cannot be acted upon at this time.”",
+  "2.2": "On this page Senator McKellar asks for immediate consideration of a resolution from the Committee on Appropriations (S. Res. 335) paying added sums from the contingent fund. The Vice President is advised that “under the rules of the Senate, all measures providing for appropriations from the contingent fund of the Senate must be referred to the Committee on Rules and Administration”; the request is withdrawn and the resolution is referred to that committee.",
+  "3.0": "On this page the Presiding Officer sustains a point of order, recalling that when the jurisdiction of the former Committee To Audit and Control the Contingent Expenses of the Senate (whose functions passed to the Committee on Rules and Administration in 1946) was questioned, “it was held by the Presiding Officer that the committee had no jurisdiction or authority to deal with substantive matters in any resolution providing for the payment of money out of the contingent fund of the Senate, but that its jurisdiction was limited to the matter of the payment of funds.”",
+  "4.0": "On these pages Senator Townsend moves to add to a resolution on committee clerks an assistant clerk for each minority Senator, paid from the contingent fund. Senator Clarke of Arkansas makes the point of order that the matter “has not been considered by the Committee to Audit and Control the Contingent Expenses of the Senate,” reading the statute that no payment shall be made from the contingent fund unless sanctioned by that committee, and the Vice President sustains the point of order (p. 276)."
+ }
+}

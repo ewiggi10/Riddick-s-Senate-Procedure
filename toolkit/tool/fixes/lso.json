@@ -1,0 +1,40 @@
+{
+ "config": {
+  "running_head": [
+   "SENATE PROCEDURE",
+   "LEGISLATION ON SENATE RESOLUTION OUT OF ORDER"
+  ],
+  "part": 77,
+  "title": "Legislation on Senate Resolution Out of Order",
+  "kw_main": "resolution",
+  "keywords": [
+   [
+    "resolution",
+    "[Rr]esolution|RESOLUTION|[Aa]mendment|[Ll]egislat|[Ii]ncome"
+   ]
+  ],
+  "page_cut": {
+   "905": [
+    [
+     300,
+     640
+    ],
+    [
+     660,
+     680
+    ]
+   ]
+  }
+ },
+ "tokens": {},
+ "seqs": [],
+ "cite_fixes": {},
+ "markers": {},
+ "extra_notes": {
+  "1.0": "Journal, May 28, 1928, left column: the Senate takes up Mr. Blease's resolution (S. Res. 226) asking the departments for reports on the employment of persons of the same family; Mr. Blease moves to strike out all after “Resolved” and insert the text of Senate Joint Resolution 146; Mr. Reed of Pennsylvania raises a question of order “that the amendment contained legislation, and was not in order on a Senate resolution,” and “The Presiding Officer sustained the point of order.” The resolution is then referred to the Committee on Civil Service.",
+  "1.1": "May 28, 1928. On p. 10224 the Presiding Officer lays S. Res. 226 before the Senate and Mr. Blease offers the text of Senate Joint Resolution 146 as a substitute. On p. 10225 (left column) Mr. Reed of Pennsylvania: “It is evident that this is legislation, which is not in order on a Senate resolution. Therefore I make the point of order that the amendment is not in order. What the Senator desires to accomplish will have to be done by a joint resolution or by an act.” A little further down: “The PRESIDING OFFICER. The point of order is sustained.”",
+  "2.0": "Journal, January 21, 1920, under the heading “Incomes of Coal Corporations” (right column): the Senate resumes Mr. Harris's resolution directing the Secretary of the Treasury to furnish certain information from the 1918 income and profits tax returns of coal-mining corporations; Mr. Thomas raises a question of order “that publicity of income-tax returns was prohibited by law, that a Senate resolution could not annul or repeal a statute, and therefore the resolution and amendment were beyond the power of the Senate,” and “The Vice President sustained the point of order.”",
+  "2.1": "January 21, 1920 (left column): Mr. Thomas makes the point of order that the resolution and the amendment “are both beyond the power of the Senate”; the Vice President: “The Chair sustains the point of order. The resolution is not in order, as it is a Senate resolution violating an act of Congress.” Lower in the same column he adds: “A joint resolution, in the opinion of the Chair, would be in order, but not a Senate resolution,” and “Certainly; a joint resolution for the purpose would be in order.”"
+ },
+ "page_notes": {}
+}

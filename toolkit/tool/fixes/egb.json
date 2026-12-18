@@ -1,0 +1,101 @@
+{
+ "config": {
+  "running_head": [
+   "SENATE PROCEDURE",
+   "ENGROSSED BILLS AND RESOLUTIONS"
+  ],
+  "part": 56,
+  "title": "Engrossed Bills and Resolutions",
+  "kw_main": "engross",
+  "keywords": [
+   [
+    "engross",
+    "[Ee]ngross|ENGROSS"
+   ]
+  ],
+  "force": {
+   "[Law on Engrossments]": "topic"
+  },
+  "toc_opening": [
+   "Law on Engrossments"
+  ],
+  "text_links": [
+   [
+    "U\\.S\\. Code, Title 1, Section 106",
+    [
+     "usc-1-106"
+    ]
+   ],
+   [
+    "Every bill or joint resolution in each House of Congress",
+    [
+     "usc-1-106"
+    ]
+   ]
+  ]
+ },
+ "tokens": {
+  "(u.s.": "(U.S."
+ },
+ "seqs": [],
+ "cite_fixes": {
+  "8.3": {
+   "note": "Riddick’s refers to “Third Reading” at “pp. 196-98,” but pages 196–198 of this edition are in the chapter “Appropriations” and say nothing about third reading. “Third Reading” is a topic of the chapter “Bills,” on pages 245–247, as footnote 1 and the “See also” line under “Amendments to” have it; the sentence this footnote supports is printed there word for word, on page 247 (“A demand for the reading of an engrossed bill prior to the usual reading of the bill by title on its third reading would defer action on its passage …”). The printed page numbers may be left over from an earlier edition. The reference is kept as printed; like other references to other chapters, it is not linked yet."
+  }
+ },
+ "markers": {
+  "1": {
+   "page": 819,
+   "replace": "1"
+  }
+ },
+ "day_cites": {
+  "2": [
+   {
+    "span": "House Report 1247 on S.1285 of 78th Cong., 2d sess.",
+    "kind": "law",
+    "id": "doc-hrpt-78-1247"
+   }
+  ]
+ },
+ "page_notes": {
+  "886": "Page 886 is where the Senate’s proceedings for February 6, 1952 end and the House’s begin, so its running head reads “House”; the Senate’s passage of S. Con. Res. 60 (postponing indefinitely the bill for the relief of Kim Song Nore, who had died) is on this page.",
+  "9689": "A House page: on July 18, 1949 the House concurred in the Senate’s amendment to the House amendment to the Senate bill (S. 937), as footnote 3 says.",
+  "2526": "A House page: on March 9, 1939 the House took up the Senate’s amendments in disagreement to H.R. 2868 (the work relief deficiency bill), as footnote 4 says.",
+  "2527": "A House page: the House’s proceedings of March 9, 1939 on the amendments in disagreement to H.R. 2868.",
+  "2528": "A House page: on March 9, 1939 the House agreed by unanimous consent to amend the engrossed bill H.R. 2868 (“On page 5 of the engrossed bill H. R. 2868, in line 2, after the figure “$850,000”, insert …”).",
+  "5404": "A House page, as Riddick’s says (“House precedent”): the House’s proceedings of May 10, 1939."
+ },
+ "extra_notes": {
+  "2.0": "October 29, 1942: Mr. Hayden submits the conference report on H.R. 5458, to amend the Organic Act of Alaska, in which the conferees recommend “That the Senate recede from its amendment to the bill. That the engrossed bill be further amended as follows: On page 2, line 8, strike out the term “1942” and in lieu thereof insert the term 1944. …”",
+  "2.1": "The conference report on S. 1285, the soldier voting bill of 1944. Its first page is shown: the conferees recommend that the House agree to the Senate’s amendment to House amendment numbered 3 with an amendment that strikes out “all after the enacting clause of the Senate bill, as amended by the amendments of the House” and inserts new text. The report has no page number in Riddick’s citation; the rest of its 24 pages is that text and the House managers’ statement.",
+  "3.0": "On July 18, 1949 the House took from the Speaker’s desk S. 937 (claims against the United States) “with a Senate amendment thereto” and concurred in it; the Senate’s amendment reads “On page 3, line 1, of the Senate engrossed bill, strike out “$23,384.03” and insert in lieu thereof “$20,359.65.”” Mr. Martin asks whether this “is merely reaffirming the position of the House,” and is told it is.",
+  "4.0": "March 9, 1939: the House, considering the Senate’s amendments in disagreement to H.R. 2868, agrees by unanimous consent to an amendment to its own engrossed bill (p. 2528). March 13: the Senate receives the message that the House “agreed to an amendment to the engrossed copy of the bill” (p. 2610) and concurs in it (p. 2628).",
+  "5.0": "December 4, 1942: after the joint resolution was ordered to be engrossed for a third reading and read the third time, Mr. Clark of Missouri suggested the absence of a quorum; to a point of order, he called attention “to the fact that the joint resolution has just been ordered to be engrossed for a third reading and has been read a third time,” and Mr. Connally withdrew the point of order.",
+  "6.0": "July 2, 1954: on motion of Mr. Millikin, by unanimous consent, it was ordered that “in the engrossment of the amendments of the Senate to the bill [H.R. 8300], the Secretary of the Senate is authorized to make all necessary technical and clerical changes.”",
+  "6.1": "February 8, 1956: an order that in the engrossment of the amendment of the Senate to a House bill the Secretary of the Senate is authorized to make all necessary technical and clerical changes.",
+  "7.0": "March 19, 1962: the Senate takes up and passes House bill 641 (free entry of a beta-ray spectrometer for Tulane University) with an amendment (p. 4477). March 20: the Legislative Clerk reads the order that “in the engrossment of the Senate amendment to the bill (H.R. 641)” the Secretary of the Senate be authorized and directed to make a technical change, and Mr. Williams of Delaware is told it is “merely a technical correction” (p. 4547).",
+  "8.0": "May 27, 1940: Mr. Ashurst explains that a Senator has the right to have the engrossed bill read, and “if a Senator insists, final vote on the bill must wait until the engrossed bill has been read”; the Presiding Officer agrees that the bill would then have had to be engrossed and the proceedings delayed “until the engrossed bill came back.”",
+  "8.1": "May 10, 1939, in the House: Mr. Schafer of Wisconsin demands the reading of the engrossed copy of the bill; the Speaker pro tempore: “It is, of course, physically impossible to read the engrossed bill at this time. The vote on the final passage of the bill will have to be later.”",
+  "8.2": "September 10, 1959: Mr. Morse requests the reading of the engrossed bill; the Presiding Officer: “The Chair is advised that the engrossed bill is not now available at the desk; and, therefore, the bill will be ordered over.”",
+  "9.0": "July 19, 1886: the House’s order “That the Clerk be directed to request the Senate to furnish the House of Representatives an engrossed copy of the bill (S. 1042) to pay B. S. James for transporting the United States mails.”",
+  "9.1": "January 10, 1887: the House asks for a duplicate engrossed copy of Senate bill 938, for the relief of Chittenden Brothers, “the original engrossed copy of said bill having been lost.”",
+  "9.2": "February 7, 1887: the House requests a duplicate engrossed copy of the bill (S. 2225) to indemnify Chinese subjects for losses at Rock Springs, Wyoming, “the original having been lost”; the request is laid before the Senate and complied with.",
+  "9.3": "January 31, 1895: the House’s request for a duplicate copy of the joint resolution (S. R. 125) on the pension status of the Missouri militia is ordered to be complied with “and a duplicate furnished.”",
+  "9.4": "May 15, 1894: the Senate resolves to request the House to furnish duplicate engrossed copies of H.R. 6720 and H.R. 6956 (p. 4747). May 16: a message announces that the House had furnished them (p. 4796).",
+  "9.5": "June 28, 1906: the House requests the Senate to furnish a duplicate engrossed copy of the bill (S. 6167) on the New Jersey coast channels, “the original having been lost.”",
+  "10.0": "February 6, 1952: the Senate agrees to S. Con. Res. 60, rescinding the two Houses’ action on the bill (S. 1236) for the relief of Kim Song Nore and postponing it indefinitely, “Kim Song Nore being now deceased” (p. 886). February 7: a message that the House has agreed to the concurrent resolution (p. 907).",
+  "11.0": "May 22, 1934: on a motion to reconsider the vote rejecting a joint resolution, the Vice President rules that an amendment is not in order: “The votes by which the joint resolution was ordered to be engrossed for a third reading and read the third time have not been reconsidered. That will have to be done before …”.",
+  "12.0": "April 14, 1938: “The question is, shall the bill be ordered to be engrossed? … the ‘noes’ have it, and the engrossment of the bill is not ordered. The bill not having been ordered to be engrossed, it cannot be passed.”",
+  "12.1": "March 20, 1890: the Senate votes by yeas and nays on the question of engrossing a Senate bill, which is rejected.",
+  "13.0": "March 4, 1927: the House’s concurrent resolution (H. Con. Res. 60) suspending the engrossment and enrolling of bills and joint resolutions by printing during the remainder of the session is agreed to.",
+  "13.1": "March 4, 1927, the same resolution in the Record: “… may be suspended, and said bills and joint resolutions may be engrossed and enrolled by the most expeditious methods consistent with accuracy.”",
+  "13.2": "February 28, 1931: the House’s concurrent resolution (H. Con. Res. 53) to the same effect is laid before the Senate, read and concurred in.",
+  "13.3": "February 25, 1929: the House’s concurrent resolution (H. Con. Res. 59) to the same effect is received and agreed to.",
+  "13.4": "February 25, 1929, the same resolution in the Record, under the heading “Engrossment and enrollment of bills”: Mr. Jones says that “usually near the close of the session we pass a concurrent resolution like the one we have just received from the House.”",
+  "14.0": "January 21, 1884: “Shall the bill be engrossed for a third reading?” Mr. Plumb asks for the yeas and nays, which are ordered; the bill is ordered to be engrossed.",
+  "14.1": "February 19, 1884: on the question “Shall the bill be engrossed for a third reading?” the noes appear to prevail, and Mr. Harrison calls for the yeas and nays.",
+  "15.1": "March 20, 1890: the Senate votes by yeas and nays on the engrossment of a Senate bill, which is rejected.",
+  "15.0": "July 17, 1888: on the question “Shall the bill be engrossed and read a third time?” the yeas and nays are ordered (“The yeas and nays being desired by one-fifth of the Senators present”); this time it is determined in the affirmative. The negative case is footnote 15’s second citation (March 20, 1890)."
+ }
+}

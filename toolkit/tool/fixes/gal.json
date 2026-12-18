@@ -1,0 +1,168 @@
+{
+ "config": {
+  "running_head": [
+   "SENATE PROCEDURE",
+   "GALLERIES",
+   "GENTLEMEN'S AGREEMENT"
+  ],
+  "part": 64,
+  "title": "Galleries",
+  "kw_main": "galleries",
+  "keywords": [
+   [
+    "galleries",
+    "[Gg]aller|GALLER"
+   ]
+  ],
+  "toc_opening": [
+   "Rule "
+  ],
+  "page_start": {
+   "850": 370
+  },
+  "page_cut": {
+   "850": [
+    [
+     645,
+     700
+    ]
+   ],
+   "853": [
+    [
+     255,
+     640
+    ],
+    [
+     658,
+     700
+    ]
+   ]
+  },
+  "word_fixes": {
+   "851": [
+    [
+     "I",
+     "1",
+     null
+    ]
+   ],
+   "852": [
+    [
+     "4o",
+     "4",
+     null
+    ],
+    [
+     "doorkeepers,Io",
+     "doorkeepers,10",
+     null
+    ],
+    [
+     "s",
+     "8",
+     null
+    ]
+   ]
+  },
+  "force": {
+   "[Committee on Rules Regulating Use of Senate Side of": "label",
+   "Capitol]": "label"
+  }
+ },
+ "tokens": {},
+ "seqs": [],
+ "cite_fixes": {
+  "3.5": {
+   "nofile": true,
+   "source": "Congressional Globe",
+   "note": "In 1872 the Senate's debates were printed in the Congressional Globe; the Congressional Record, which Riddick's names here, began in 1873. govinfo.gov has the Record but not the Globe, so page 919 cannot be shown here. The Library of Congress has the Globe online, in “A Century of Lawmaking for a New Nation.” The cited page could not be checked here.",
+   "check": "The Congressional Globe (1833–1873) is not on govinfo.gov.",
+   "copy": "Cong. Globe, 42d Cong., 2d Sess. 919 (1872)"
+  },
+  "2.1": {
+   "pages": [
+    [
+     34033,
+     34034
+    ]
+   ],
+   "note": "Riddick’s cites p. 34033, but nothing on that page concerns the galleries: it holds the last speeches before the cloture vote on the direct-election amendment (S.J. Res. 1), the cloture motion and the start of the quorum call. The cautions to the galleries are on the next page, p. 34034: when a quorum is present the Presiding Officer (Mr. Hughes) cautions the occupants of the galleries “that there will be no display of approval or disapproval at the announcement of the vote,” and, on a Senator’s request that he caution them “with respect to rule XIX,” reminds them that they are guests of the Senate and must refrain from any display. Both pages are shown."
+  }
+ },
+ "markers": {
+  "1": {
+   "page": 851,
+   "replace": "1"
+  },
+  "2": {
+   "page": 851,
+   "replace": "2"
+  }
+ },
+ "extra_notes": {
+  "1.0": "January 26, 1938, during the debate on the anti-lynching bill. The Presiding Officer admonishes the occupants of the galleries to be more quiet; Mr. Connally asks, as a parliamentary inquiry, whether anything in the rules prevents them from enjoying the proceedings, and the Presiding Officer answers: “Under the rules, the Chair is charged with maintaining order among the occupants of the galleries.” Mr. Connally’s further remarks are followed by “[Manifestations of applause in the galleries.]”",
+  "1.1": "November 26, 1913. Mr. Gallinger submits a resolution, referred to the Committee on Rules, adding to the nineteenth standing rule a paragraph 6: “Whenever confusion arises in the Chamber or the galleries, or demonstrations of approval or disapproval are indulged in by the occupants of the galleries, it shall be the duty of the Chair to enforce order on his own initiative and without any point of order being made by a Senator.”",
+  "1.2": "November 26, 1913. Mr. Gallinger recalls that on September 8 he gave notice that he would propose an amendment to the rules, and submits it: the resolution adding paragraph 6 to the nineteenth standing rule, in the words the rule still has (Rule XIX, paragraph 6, quoted at the head of this chapter). It is referred to the Committee on Rules.",
+  "1.3": "Friday, December 5, 1913. Mr. Gallinger, from the Committee on Rules, to which was referred the resolution he submitted on November 26, 1913, to amend Rule XIX “relative to the suppression of disorder in the galleries,” reports it without amendment.",
+  "1.4": "December 5, 1913. In the right-hand column, under “Amendment of the Rules,” Mr. Gallinger, from the Committee on Rules, reports Senate resolution 221, to amend Rule XIX, without amendment (with two other resolutions to amend the rules reported by Mr. Bacon). The page does not use the word “galleries”; the resolution’s text was printed on November 26.",
+  "1.5": "January 14, 1914. The Senate proceeds to consider the resolution submitted by Mr. Gallinger on November 26, 1913, to amend Rule XIX “providing that the Chair shall enforce order in the galleries,” and agrees to it.",
+  "1.6": "January 14, 1914. On the call of the calendar, “Senate resolution 221, to amend Rule XIX of the standing rules of the Senate,” is read and agreed to, and the new paragraph 6 is printed in full: the 1914 amendment Riddick’s describes.",
+  "1.7": "September 8, 1913, during the tariff debate. After repeated “[Laughter in the galleries],” Mr. Warren rises to a question of order: “The rules of the Senate do not permit manifestations in the galleries of approbation or disapprobation.” The Vice President says he has examined the rules and cannot find such a rule. This is the gap the 1913 resolution (the other citations of this footnote) was written to fill; Mr. Gallinger gave notice of it that day.",
+  "1.8": "October 13, 1972. After “[Laughter]” during an exchange between Mr. Humphrey and Mr. Miller, Mr. Robert C. Byrd asks for order in the Chamber, and the Presiding Officer adds: “And also in the galleries. We have to respect the Senate rules and we cannot tolerate any outbursts.”",
+  "2.0": "June 30, 1970, during the debate on the Cooper-Church amendment (Cambodia). The Vice President advises the occupants of the galleries “that under the rules of the Senate manifestations of approval or disapproval are strictly prohibited.”",
+  "2.2": "December 9, 1970, during the debate on the railroad strike. After “[Applause in the galleries.]” the Presiding Officer (Mr. Williams of New Jersey) asks the Senator to suspend and informs the occupants of the galleries “that there will be no more demonstrations or the galleries will be cleared.”",
+  "2.3": "December 19, 1970, at a cloture vote. The Presiding Officer states “to our guests in the galleries that the rules of the Senate do not permit any demonstrations of approval or disapproval from the galleries,” and asks visitors to remain quiet after the vote is announced, “else the galleries will be cleared.”",
+  "3.0": "October 4, 1988. During a call of the roll, “[Disturbance in the gallery.]” The Presiding Officer (Mr. Conrad) says the Sergeant at Arms will restore order in the Chamber and asks that the Sergeant at Arms “escort the people out of the gallery”; the clerk then resumes the call of the roll. Bound edition p. 27999.",
+  "3.1": "April 2, 1987. A disturbance in the gallery during a quorum call is noted at the foot of the right-hand column of p. 7803; at the top of p. 7804 the Presiding Officer says the Senate “will tolerate no outcry, applause, or talk in the gallery,” and that if the Chair identifies any further disturbance, “that individual is removed”; the call of the roll then resumes. Bound edition p. 7804.",
+  "3.2": "April 26, 1971, during the debate on the school desegregation bill. P. 11992: during a rollcall, disturbances in the visitors’ galleries; the Chair admonishes the galleries, and Mr. Tower asks that the galleries be cleared. P. 11993: the Presiding Officer (Mr. Buckley) directs the Sergeant at Arms to clear the gallery of the offending individual. P. 11995: the Chair states that under Rule XIX it is required to keep order; at Mr. Byrd of West Virginia’s request two galleries are cleared, and at Mr. Humphrey’s suggestion only those who caused the disturbance are removed. Pp. 11998–99: further disturbances; the Chair repeats that under Rule XIX it must maintain order and has those causing the disturbance removed from the gallery.",
+  "3.3": "September 11, 1967. “At this point a disturbance occurred in the visitors’ galleries”; the Presiding Officer: “The galleries will be in order. The Sergeant at Arms will please remove the demonstrators. The Senator from Ohio will suspend until the galleries are in order.”",
+  "3.4": "May 16, 1972, during the debate on an end-the-war amendment. The passage begins at the foot of p. 17581 and runs on to p. 17582, where, after “[Disturbance in the visitors’ galleries],” the Presiding Officer asks persons in the galleries to refrain from any demonstration and says “The Sergeant at Arms will please clear the galleries”; Mr. Scott then speaks of the demonstrators as guests of the Senate.",
+  "4.0": "November 20, 1989, during the debate on El Salvador. P. 30431 (S 16271): after “[Disturbance in the gallery],” the Presiding Officer reminds the people in the gallery that they must be in order at all times. P. 30442 (S 16282): after repeated disturbances in the Visitor’s Gallery, the Presiding Officer has the Sergeant at Arms restore order, then clear the galleries and finally “clear the entire Gallery”; a quorum is suggested, and during the quorum call the Chair directs the Sergeant at Arms to reopen the Galleries. Bound edition pp. 30431 and 30442.",
+  "5.0": "November 21, 1989. During a rollcall vote, disturbances in the Visitors’ Galleries; the Presiding Officer (Mr. Reid) calls for order in the gallery, and the Senate suspends “until the Sergeant at Arms can restore order in the Galleries. The Sergeant of Arms will clear the Galleries until the disturbance subsides.” Bound edition p. 31259 (S 16494); the cited p. S 16495 is the next page.",
+  "6.0": "November 21, 1989. Under “Senate Galleries,” Mr. Chafee notes that the galleries have been cleared and hopes the public will be let back in; the Presiding Officer has the Sergeant at Arms fill the galleries again. Mr. Chafee suggests that disturbers be removed rather than the galleries cleared, and the Presiding Officer answers that “it is discretionary with the Chair as to whether or not the individuals should be removed from the gallery.” Bound edition p. 31277.",
+  "7.0": "January 26, 1938: the same page as footnote 1. The Presiding Officer: “Under the rules, the Chair is charged with maintaining order among the occupants of the galleries,” followed by “[Manifestations of applause in the galleries.]”",
+  "7.1": "January 3, 1947, the opening day, during the dispute over seating Senator-elect Bilbo, with the Secretary of the Senate in the chair. After applause in the galleries, Mr. Russell makes the point of order that the Senate rules require the Chair to admonish the occupants of the galleries that the galleries will be cleared if they indulge in applause; the Secretary: “The point of order is well taken; the galleries will be in order; if there are further demonstrations, either of approval or disapproval, the Chair will be inclined to instruct the Sergeant at Arms to clear the galleries.”",
+  "8.0": "August 6, 1969. The Presiding Officer insists on order in the Chamber: “The gallery doors will be closed, so that Senators can hear each other and be heard,” and later that all proceedings will be suspended until there is order “including the upper galleries, or the doors will be closed”; on p. 22499 the occupants of the gallery are reminded “that they are the guests of the Senate, and will be courteous and quiet.” The pages show no one actually removed from the galleries.",
+  "9.0": "April 2, 1935. Under “Clearing of the Public Galleries”: confusion having arisen in the galleries and continued after the occupants were admonished, the President pro tempore orders the public galleries cleared and the doors closed, and the doorkeepers carry out the order. Later Mr. McNary moves that the order be revoked and the galleries opened to visitors.",
+  "9.1": "April 2, 1935. P. 4844: the President pro tempore, finding disorder in the galleries, orders “The public galleries will be cleared” (not the private or press galleries), and the doorkeepers clear them. P. 4852, under “Rescinding of Order to Clear the Galleries”: Mr. McNary moves that the order be revoked and the galleries thrown open to visitors.",
+  "10.0": "April 28, 1933, during the debate on the veterans’ bonus. P. 2525: after “[Applause in the galleries],” the Presiding Officer admonishes the occupants that demonstrations are against the rules and that if repeated the galleries will be cleared. P. 2527: Mr. Lewis says that the attendants at the doors took out some who had applauded, and moves that they be allowed to return; the Presiding Officer: “Inasmuch as the Chair did not order the galleries cleared and the attendants escorted the ladies and gentlemen out of their own accord, the Chair will say that it does not require a motion,” but puts the question, and the motion is agreed to.",
+  "12.1": "August 26, 1957. Under “Prohibition of Introduction of Occupants of the Galleries During Sessions of the Senate,” the Senate takes up S. Res. 183 to amend Rule XIX; the committee amendments are agreed to, Mr. Javits notes that it adopts the House rule, and the resolution, as amended, is agreed to, adding the paragraph now numbered 7 (quoted at the head of this chapter).",
+  "12.2": "September 23, 1970. A Senator introduces to his colleagues the First Lady of the Philippines, Imelda Romualdez Marcos (“[Applause, Senators rising]”); the Presiding Officer (Mr. Bible) calls it “the most pleasant interlude the Chair has had in a long time.” An instance of a guest introduced despite the 1957 rule; the page does not use the word “galleries.”",
+  "12.3": "May 16, 1968. Under “Visit to the Senate by First Lady of the Republic of the Philippines,” Mr. Mansfield notes that she is in the family gallery and says, “at this time I would like to break the rule of the Senate and to introduce to Senators, the distinguished First Lady of the Philippines, Mrs. Imelda Romualdez Marcos. [Applause, Senators rising.]”"
+ },
+ "page_notes": {},
+ "daily_phrases": {
+  "3.0": {
+   "S": "escort"
+  },
+  "3.1": {
+   "S": "talk in the gallery. If the Chair hears"
+  },
+  "4.0": {
+   "S": [
+    "remind the people in the gallery that",
+    "clear the entire Gallery"
+   ]
+  },
+  "5.0": {
+   "S": "Order in the Gallery"
+  },
+  "6.0": {
+   "S": "notice the galleries have been cleared"
+  }
+ },
+ "jrn_search": {
+  "12.0": {
+   "S": "OCCUPANTS OF THE GALLERIES",
+   "pick": 15913,
+   "span": [
+    15913,
+    15913
+   ],
+   "note": "August 26, 1957. Under “Prohibition of Introduction of Occupants of the Galleries During Sessions of the Senate,” Mr. Johnson of Texas asks unanimous consent that the Senate return to S. Res. 183, “to amend rule XIX so as to prohibit the introduction of occupants of the galleries during the sessions of the Senate”; the committee amendments, which strike out a change to rule XL, are agreed to en bloc, leaving the new paragraph 7 of Rule XIX: “No Senator shall introduce to or bring to the attention of the Senate during its sessions any occupant in the galleries of the Senate. No motion to suspend this rule shall be in order, nor may the Presiding Officer entertain any request to suspend it by unanimous consent.” Mr. Javits remarks that it adopts the language of the House rule, and the resolution, as amended, is agreed to, all on this page (it had been passed over to the foot of the calendar earlier that day, p. 15901)."
+  }
+ },
+ "law_infos": {
+  "rule-XIX": "Paragraphs 6 and 7, quoted in this chapter, stand on the second page, after paragraph 5 and before paragraph 8."
+ }
+}

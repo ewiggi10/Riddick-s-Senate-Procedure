@@ -1,0 +1,441 @@
+{
+ "23.0": {
+  "label": "Oct. 28, 1987, 100-1, Record, pp. S 15328-29",
+  "date": "1987-10-28",
+  "began": null,
+  "pieces": [
+   {
+    "pfx": "S",
+    "s_first": 15328,
+    "s_last": 15329,
+    "match_page": 29623,
+    "rpos": 0.1,
+    "first": 29622,
+    "last": 29624,
+    "phrase": "raise a point of order under rule XV",
+    "context": "uch amendment. Mr. HELMS. I did that for the point of emphasis, Mr. President. And now, I raise a point of order under rule XV. paragraph 5, that this amendment is not in Mr. order. LAUTENBERG. Would the Senator withhold that point of order for a quorum call? Is the point of",
+    "confidence": "matched",
+    "gid": "GPO-CRECB-1987-pt21-5-1",
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1987-pt21/pdf/GPO-CRECB-1987-pt21-5-1.pdf",
+    "gfirst": 29534,
+    "glast": 29673,
+    "gdate": "1987-10-28",
+    "gtitle": "Senate: October 28, 1987",
+    "volume": 133,
+    "part": "GPO-CRECB-1987-pt21"
+   }
+  ]
+ },
+ "23.1": {
+  "label": "Oct. 29, 1987, 100-1, Record, pp. S 15393-94",
+  "date": "1987-10-29",
+  "began": null,
+  "pieces": [
+   {
+    "pfx": "S",
+    "s_first": 15393,
+    "s_last": 15394,
+    "match_page": 29799,
+    "rpos": 0.05,
+    "first": 29798,
+    "last": 29800,
+    "phrase": "sustain the decision of the Chair",
+    "context": "ANFORD]. Mr. SANFORD. Mr. President, I respectfully urge my colleagues in this Chamber to sustain the decision of the Chair to rule out of order the proposed smoking ban amendment to this appropriations bill. I think the Parliamentarian was correct and the Chair was correc",
+    "confidence": "matched",
+    "gid": "GPO-CRECB-1987-pt21-6-1",
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1987-pt21/pdf/GPO-CRECB-1987-pt21-6-1.pdf",
+    "gfirst": 29785,
+    "glast": 29903,
+    "gdate": "1987-10-29",
+    "gtitle": "Senate: October 29, 1987",
+    "volume": 133,
+    "part": "GPO-CRECB-1987-pt21"
+   }
+  ]
+ },
+ "24.0": {
+  "label": "Sept. 14, 1989, 101-1, Record, pp. S 11068-69",
+  "date": "1989-09-14",
+  "began": null,
+  "pieces": [
+   {
+    "pfx": "S",
+    "s_first": 11068,
+    "s_last": 11069,
+    "match_page": 20463,
+    "rpos": 0.21,
+    "first": 20462,
+    "last": 20464,
+    "phrase": "Shall the decision of the Chair stand",
+    "context": "ce as to the action the Senate will take . agreed The PRESIDING OFFICER. The question is, Shall the decision of the Chair stand as the judgment of the smoking Senate? The yeas and nays have been ordered. Mr. HELMS.-Mr. President, I sugsors gest the absence of a quorum. The PRE",
+    "confidence": "matched",
+    "gid": "GPO-CRECB-1989-pt15-2-2",
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1989-pt15/pdf/GPO-CRECB-1989-pt15-2-2.pdf",
+    "gfirst": 20444,
+    "glast": 20579,
+    "gdate": "1989-09-14",
+    "gtitle": "Senate: September 14, 1989",
+    "volume": 135,
+    "part": "GPO-CRECB-1989-pt15"
+   }
+  ]
+ },
+ "105.0": {
+  "label": "Apr. 27, 1990, 101-2, Record, pp. S 5171-73, 5183-84",
+  "date": "1990-04-27",
+  "began": null,
+  "pieces": [
+   {
+    "pfx": "S",
+    "s_first": 5171,
+    "s_last": 5173,
+    "match_page": 8594,
+    "rpos": 0.02,
+    "first": 8593,
+    "last": 8596,
+    "phrase": "vote on germaneness",
+    "context": "ase. There is much ness busito be done on this bill. I hope that we would get on with the vote on germaneness. I have to say that I am very supportive of the substance of the committee amendment. I voted to uphold the Chair. It was a difficult vote for me, bu",
+    "confidence": "first of 2",
+    "gid": "GPO-CRECB-1990-pt6-6-1",
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1990-pt6/pdf/GPO-CRECB-1990-pt6-6-1.pdf",
+    "gfirst": 8577,
+    "glast": 8710,
+    "gdate": "1990-04-27",
+    "gtitle": "Senate: April 27, 1990",
+    "volume": 136,
+    "part": "GPO-CRECB-1990-pt6"
+   },
+   {
+    "pfx": "S",
+    "s_first": 5183,
+    "s_last": 5184,
+    "match_page": 8610,
+    "rpos": 0.02,
+    "first": 8609,
+    "last": 8611,
+    "phrase": "raise the defense of germaneness",
+    "context": "l 27, 1990 XVI as constituting legislation on appropriation. Mr. GRAMM. Mr. President , I raise the defense of germaneness. Mr. President? The PRESIDING OFFICER. The Senator from Texas. Mr. GRAMM. I raise the following defense of germaneness. There is legislation on the a",
+    "confidence": "matched",
+    "gid": "GPO-CRECB-1990-pt6-6-1",
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1990-pt6/pdf/GPO-CRECB-1990-pt6-6-1.pdf",
+    "gfirst": 8577,
+    "glast": 8710,
+    "gdate": "1990-04-27",
+    "gtitle": "Senate: April 27, 1990",
+    "volume": 136,
+    "part": "GPO-CRECB-1990-pt6"
+   }
+  ]
+ },
+ "106.0": {
+  "label": "July 7, 1988, 100-2, Record, pp. S 9054-55",
+  "date": "1988-07-07",
+  "began": null,
+  "pieces": [
+   {
+    "pfx": "S",
+    "s_first": 9054,
+    "s_last": 9055,
+    "match_page": 17246,
+    "rpos": 0.96,
+    "first": 17246,
+    "last": 17248,
+    "phrase": "issue of germaneness on the Warner",
+    "context": "he PRESIDING OFFICER. The Senator from Maryland. Mr. SARBANES. Mr. President, I raise the issue of germaneness on the Warner amendment. I simply note provision on this matter is in the House-passed bill. Mr. HARKIN. Mr. President, it is not in the bill. Mr. ADAMS addressed",
+    "confidence": "first of 2",
+    "gid": "GPO-CRECB-1988-pt12-4-2",
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1988-pt12/pdf/GPO-CRECB-1988-pt12-4-2.pdf",
+    "gfirst": 17110,
+    "glast": 17275,
+    "gdate": "1988-07-07",
+    "gtitle": "Senate: July 7, 1988",
+    "volume": 134,
+    "part": "GPO-CRECB-1988-pt12"
+   }
+  ]
+ },
+ "112.0": {
+  "label": "Oct. 28, 1987, 100-1, Record, pp. S 15328-29",
+  "date": "1987-10-28",
+  "began": null,
+  "pieces": [
+   {
+    "pfx": "S",
+    "s_first": 15328,
+    "s_last": 15329,
+    "match_page": 29623,
+    "rpos": 0.1,
+    "first": 29622,
+    "last": 29624,
+    "phrase": "raise a point of order under rule XV",
+    "context": "uch amendment. Mr. HELMS. I did that for the point of emphasis, Mr. President. And now, I raise a point of order under rule XV. paragraph 5, that this amendment is not in Mr. order. LAUTENBERG. Would the Senator withhold that point of order for a quorum call? Is the point of",
+    "confidence": "matched",
+    "gid": "GPO-CRECB-1987-pt21-5-1",
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1987-pt21/pdf/GPO-CRECB-1987-pt21-5-1.pdf",
+    "gfirst": 29534,
+    "glast": 29673,
+    "gdate": "1987-10-28",
+    "gtitle": "Senate: October 28, 1987",
+    "volume": 133,
+    "part": "GPO-CRECB-1987-pt21"
+   }
+  ]
+ },
+ "112.1": {
+  "label": "Oct. 29, 1987, 100-1, Record, pp. S 15393-94",
+  "date": "1987-10-29",
+  "began": null,
+  "pieces": [
+   {
+    "pfx": "S",
+    "s_first": 15393,
+    "s_last": 15394,
+    "match_page": 29799,
+    "rpos": 0.05,
+    "first": 29798,
+    "last": 29800,
+    "phrase": "sustain the decision of the Chair",
+    "context": "ANFORD]. Mr. SANFORD. Mr. President, I respectfully urge my colleagues in this Chamber to sustain the decision of the Chair to rule out of order the proposed smoking ban amendment to this appropriations bill. I think the Parliamentarian was correct and the Chair was correc",
+    "confidence": "matched",
+    "gid": "GPO-CRECB-1987-pt21-6-1",
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1987-pt21/pdf/GPO-CRECB-1987-pt21-6-1.pdf",
+    "gfirst": 29785,
+    "glast": 29903,
+    "gdate": "1987-10-29",
+    "gtitle": "Senate: October 29, 1987",
+    "volume": 133,
+    "part": "GPO-CRECB-1987-pt21"
+   }
+  ]
+ },
+ "113.0": {
+  "label": "Sept. 14, 1989, 101-1, Record, pp. S 11068-69",
+  "date": "1989-09-14",
+  "began": null,
+  "pieces": [
+   {
+    "pfx": "S",
+    "s_first": 11068,
+    "s_last": 11069,
+    "match_page": 20463,
+    "rpos": 0.21,
+    "first": 20462,
+    "last": 20464,
+    "phrase": "Shall the decision of the Chair stand",
+    "context": "ce as to the action the Senate will take . agreed The PRESIDING OFFICER. The question is, Shall the decision of the Chair stand as the judgment of the smoking Senate? The yeas and nays have been ordered. Mr. HELMS.-Mr. President, I sugsors gest the absence of a quorum. The PRE",
+    "confidence": "matched",
+    "gid": "GPO-CRECB-1989-pt15-2-2",
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1989-pt15/pdf/GPO-CRECB-1989-pt15-2-2.pdf",
+    "gfirst": 20444,
+    "glast": 20579,
+    "gdate": "1989-09-14",
+    "gtitle": "Senate: September 14, 1989",
+    "volume": 135,
+    "part": "GPO-CRECB-1989-pt15"
+   }
+  ]
+ },
+ "222.0": {
+  "label": "Oct. 28, 1987, 100-1, Record, pp. S 15328-29",
+  "date": "1987-10-28",
+  "began": null,
+  "pieces": [
+   {
+    "pfx": "S",
+    "s_first": 15328,
+    "s_last": 15329,
+    "match_page": 29623,
+    "rpos": 0.1,
+    "first": 29622,
+    "last": 29624,
+    "phrase": "raise a point of order under rule XV",
+    "context": "uch amendment. Mr. HELMS. I did that for the point of emphasis, Mr. President. And now, I raise a point of order under rule XV. paragraph 5, that this amendment is not in Mr. order. LAUTENBERG. Would the Senator withhold that point of order for a quorum call? Is the point of",
+    "confidence": "matched",
+    "gid": "GPO-CRECB-1987-pt21-5-1",
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1987-pt21/pdf/GPO-CRECB-1987-pt21-5-1.pdf",
+    "gfirst": 29534,
+    "glast": 29673,
+    "gdate": "1987-10-28",
+    "gtitle": "Senate: October 28, 1987",
+    "volume": 133,
+    "part": "GPO-CRECB-1987-pt21"
+   }
+  ]
+ },
+ "222.1": {
+  "label": "Oct. 29, 1987, 100-1, Record, pp. S 15393-94",
+  "date": "1987-10-29",
+  "began": null,
+  "pieces": [
+   {
+    "pfx": "S",
+    "s_first": 15393,
+    "s_last": 15394,
+    "match_page": 29799,
+    "rpos": 0.05,
+    "first": 29798,
+    "last": 29800,
+    "phrase": "sustain the decision of the Chair",
+    "context": "ANFORD]. Mr. SANFORD. Mr. President, I respectfully urge my colleagues in this Chamber to sustain the decision of the Chair to rule out of order the proposed smoking ban amendment to this appropriations bill. I think the Parliamentarian was correct and the Chair was correc",
+    "confidence": "matched",
+    "gid": "GPO-CRECB-1987-pt21-6-1",
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1987-pt21/pdf/GPO-CRECB-1987-pt21-6-1.pdf",
+    "gfirst": 29785,
+    "glast": 29903,
+    "gdate": "1987-10-29",
+    "gtitle": "Senate: October 29, 1987",
+    "volume": 133,
+    "part": "GPO-CRECB-1987-pt21"
+   }
+  ]
+ },
+ "222.2": {
+  "label": "Sept. 14, 1989, 101-1, Record, pp. S 11068-69",
+  "date": "1989-09-14",
+  "began": null,
+  "pieces": [
+   {
+    "pfx": "S",
+    "s_first": 11068,
+    "s_last": 11069,
+    "match_page": 20463,
+    "rpos": 0.21,
+    "first": 20462,
+    "last": 20464,
+    "phrase": "Shall the decision of the Chair stand",
+    "context": "ce as to the action the Senate will take . agreed The PRESIDING OFFICER. The question is, Shall the decision of the Chair stand as the judgment of the smoking Senate? The yeas and nays have been ordered. Mr. HELMS.-Mr. President, I sugsors gest the absence of a quorum. The PRE",
+    "confidence": "matched",
+    "gid": "GPO-CRECB-1989-pt15-2-2",
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1989-pt15/pdf/GPO-CRECB-1989-pt15-2-2.pdf",
+    "gfirst": 20444,
+    "glast": 20579,
+    "gdate": "1989-09-14",
+    "gtitle": "Senate: September 14, 1989",
+    "volume": 135,
+    "part": "GPO-CRECB-1989-pt15"
+   }
+  ]
+ },
+ "349.0": {
+  "label": "June 22, 1988, 100-2, Record, pp. S 8417-18",
+  "date": "1988-06-22",
+  "began": null,
+  "pieces": [
+   {
+    "pfx": "S",
+    "s_first": 8417,
+    "s_last": 8418,
+    "match_page": 15559,
+    "rpos": 0.61,
+    "first": 15559,
+    "last": 15561,
+    "phrase": "approved by joint resolution",
+    "context": "ecommendation under pay section 225<h> of such Act, unless such recomprove a mendation is approved by joint resolution as on only the issue of such increase by recordtalking ed vote. of <2> Notwithstanding the provisions of section 60l<a><2> of the Legislative Reorgan",
+    "confidence": "matched",
+    "gid": "GPO-CRECB-1988-pt11-5-1",
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1988-pt11/pdf/GPO-CRECB-1988-pt11-5-1.pdf",
+    "gfirst": 15503,
+    "glast": 15583,
+    "gdate": "1988-06-22",
+    "gtitle": "Senate: June 22, 1988",
+    "volume": 134,
+    "part": "GPO-CRECB-1988-pt11"
+   }
+  ]
+ },
+ "350.0": {
+  "label": "May 21, 1987, 100-1, Record, pp. S 6975-76",
+  "date": "1987-05-21",
+  "began": null,
+  "pieces": [
+   {
+    "pfx": "S",
+    "s_first": 6975,
+    "s_last": 6976,
+    "match_page": 13473,
+    "rpos": 0.01,
+    "first": 13472,
+    "last": 13474,
+    "phrase": "If a point of order were made",
+    "context": "May 21, 1987 CONGRESSIONAL RECORD-SENATE 13473 Mr. DANFORTH. If a point of order were made that the underlying committee amendment, that relating to AZT, were legislation on an appropriations bill, would that point of order lie? The PRESIDI",
+    "confidence": "matched",
+    "gid": "GPO-CRECB-1987-pt10-6-2",
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1987-pt10/pdf/GPO-CRECB-1987-pt10-6-2.pdf",
+    "gfirst": 13435,
+    "glast": 13648,
+    "gdate": "1987-05-21",
+    "gtitle": "Senate: May 21, 1987",
+    "volume": 133,
+    "part": "GPO-CRECB-1987-pt10"
+   }
+  ]
+ },
+ "9.6": {
+  "label": "July 29, 1958, 85-2, Journal, pp. 538, 542, 561",
+  "date": "1958-07-29",
+  "began": null,
+  "jrn": true,
+  "pieces": [
+   {
+    "pfx": "S",
+    "s_first": 538,
+    "s_last": 561,
+    "match_page": 15368,
+    "rpos": 0.12,
+    "first": 15368,
+    "last": 15368,
+    "phrase": "H. J. Res. 672",
+    "context": "the conference. The message also announced that the House had passed a joint resolution <H. J. Res. 672) amending a joint resolution making temporary app r o p riations for the fiscal year 1959, and for other purposes, in which it requ e sted the concur",
+    "confidence": "matched",
+    "gid": "GPO-CRECB-1958-pt12-3-1",
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1958-pt12/pdf/GPO-CRECB-1958-pt12-3-1.pdf",
+    "gfirst": 15352,
+    "glast": 15433,
+    "gdate": "1958-07-29",
+    "gtitle": "Senate: July 29, 1958",
+    "volume": 104,
+    "part": "GPO-CRECB-1958-pt12"
+   },
+   {
+    "pfx": "S",
+    "s_first": 538,
+    "s_last": 561,
+    "match_page": 15513,
+    "rpos": 0.2,
+    "first": 15513,
+    "last": 15513,
+    "phrase": "H. J. Res. 672",
+    "context": "izona? - There being no objection, the Senate proceeded to consider the joint resolution (H. J. Res. 672) amending a joint resolution making temporary appropriations for the fiscal year 1959, and for other purposes. Mr. HAYDEN. Mr. President, the resolut",
+    "confidence": "matched",
+    "gid": "GPO-CRECB-1958-pt12-4-1",
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1958-pt12/pdf/GPO-CRECB-1958-pt12-4-1.pdf",
+    "gfirst": 15507,
+    "glast": 15609,
+    "gdate": "1958-07-30",
+    "gtitle": "Senate: July 30, 1958",
+    "volume": 104,
+    "part": "GPO-CRECB-1958-pt12"
+   },
+   {
+    "pfx": "S",
+    "s_first": 538,
+    "s_last": 561,
+    "match_page": 15564,
+    "rpos": 0.37,
+    "first": 15564,
+    "last": 15564,
+    "phrase": "H. J. Res. 672",
+    "context": "ating to the trust funds of the Shoshone and Arapahoe Tribes, and for other purposes; and H. J. Res. 672. Joint resolution amending a joint resolution making temporary appropriations for the fiscal year 1959, and for other purposes. HOUSE BILLS REFERRED",
+    "confidence": "matched",
+    "gid": "GPO-CRECB-1958-pt12-4-1",
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1958-pt12/pdf/GPO-CRECB-1958-pt12-4-1.pdf",
+    "gfirst": 15507,
+    "glast": 15609,
+    "gdate": "1958-07-30",
+    "gtitle": "Senate: July 30, 1958",
+    "volume": 104,
+    "part": "GPO-CRECB-1958-pt12"
+   }
+  ]
+ }
+}

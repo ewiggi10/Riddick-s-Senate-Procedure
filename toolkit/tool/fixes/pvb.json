@@ -1,0 +1,110 @@
+{
+ "config": {
+  "running_head": [
+   "SENATE PROCEDURE",
+   "PRIVILEGED BUSINESS",
+   "PRO FORMA SESSIONS"
+  ],
+  "part": 110,
+  "title": "Privileged Business",
+  "kw_main": "privileged",
+  "keywords": [
+   [
+    "privileged",
+    "[Pp]rivileged?|PRIVILEGED|[Pp]rivilege"
+   ]
+  ],
+  "page_start": {
+   "1034": 370
+  },
+  "page_cut": {
+   "1034": [
+    [
+     628,
+     665
+    ]
+   ]
+  },
+  "word_fixes": {
+   "1036": [
+    [
+     "of",
+     "of.",
+     null,
+     180.36
+    ]
+   ],
+   "1037": [
+    [
+     "matter.IS",
+     "matter. @16",
+     null,
+     null
+    ]
+   ],
+   "1034": [
+    [
+     "Sessions~",
+     "Sessions.",
+     null,
+     null
+    ]
+   ]
+  },
+  "force": {
+   "See \"Brief Sessions of the Senate,\" p. 251; \"Periods of Adjourn-": "see",
+   "ment,\" pp.15-16, 20.": "see"
+  }
+ },
+ "tokens": {},
+ "seqs": [],
+ "cite_fixes": {
+  "4.15": {
+   "dates": [
+    [
+     1929,
+     2,
+     20
+    ]
+   ],
+   "note": "Riddick’s prints “Feb. 20, 1920, 70-2.” The 70th Congress, 2d session, met from December 1928 to March 1929, so the year is a misprint for 1929: footnote 2 cites the same pages as “Feb. 20, 1929, 70-2, Record, pp. 3831-32.” The pages of Feb. 20, 1929 are shown."
+  },
+  "2.1": {
+   "note": "Riddick’s prints “Dec. 1, 1930, 71-3, Journal, p. 5.” Page 5 of the Journal is in the proceedings of the next day, Tuesday, December 2, 1930 (December 1 fills pp. 3–4): there Mr. Nye’s resolution (S. Res. 335) referring the claim of James J. Davis to a seat to a special committee was met by Mr. Reed’s point of order that it should lie over one day, and the Vice President “held that under Rule VI the resolution was privileged, and overruled the point of order.” The cited page 5 is shown; the date is a slip for Dec. 2."
+  }
+ },
+ "extra_notes": {},
+ "markers": {
+  "16": {
+   "page": 1037,
+   "replace": "@16"
+  }
+ },
+ "para_join": [
+  "tials and Oath",
+  "of Office\")."
+ ],
+ "fn_replace": {
+  "4": [
+   [
+    "p, \\. 5896",
+    "p. 5896"
+   ],
+   [
+    "see also 'Reconsideration,\"",
+    "see also \"Reconsideration,\""
+   ]
+  ]
+ },
+ "jrn_search": {
+  "2.0": {
+   "S": "privileged\\s+resolution",
+   "pick": 8444,
+   "span": [
+    8444,
+    8445
+   ],
+   "note": "Pages 8444–8445: Mr. Lehman sends to the desk a resolution revoking Senator McCarthy’s appointment as chairman of the Government Operations Committee and asks that it lie on the table as a privileged resolution; the Vice President rules that “a resolution of this type is a privileged matter,” but that to have it lie on the table requires unanimous consent."
+  }
+ }
+}

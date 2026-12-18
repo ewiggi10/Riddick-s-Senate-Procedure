@@ -1,0 +1,48 @@
+{
+ "config": {
+  "running_head": [
+   "SENATE PROCEDURE",
+   "PRAYER IN SENATE"
+  ],
+  "part": 104,
+  "title": "Prayer in Senate",
+  "kw_main": "prayer",
+  "keywords": [
+   [
+    "prayer",
+    "[Pp]rayer|PRAYER|[Cc]haplain|CHAPLAIN"
+   ]
+  ]
+ },
+ "cite_fixes": {},
+ "extra_notes": {
+  "1.0": "On Journal p. 93 (February 6, 1939) the Senate considers “the resolution (S. Res. 8) providing for the opening of each calendar day’s session of the Senate with prayer” and agrees to it. The Journal gives the resolution’s subject, not its words.",
+  "2.0": "On p. 3709 Mr. Dirksen sends to the desk a resolution, read by the clerk: “Resolved, That during the sessions of the Senate when that body is in continuous session, the Presiding Officer shall temporarily suspend the business of the Senate at noon each day for the purpose of having the customary daily prayer by the Chaplain of the Senate.” Mr. Russell endorses it, and S. Res. 283 is considered and agreed to. The Record prints “at noon each day”; Riddick’s quotation reads “at 12 o’clock noon each day.”",
+  "2.1": "One page for each of the five days, March 1 to 5, 1960 (the Senate was in continuous session on the civil rights bill). On each, under the heading “Prayer by the Chaplain,” the Chair announces that under the resolution previously agreed to the Chaplain will now offer prayer, and the Chaplain, the Rev. Frederick Brown Harris, offers it.",
+  "2.2": "On pp. 4893–4894 (March 8, 1960) Mr. Johnson of Texas, “in view of the resolution, previously agreed to by the Senate, at the suggestion of the distinguished minority leader, that there be a prayer at 12 o’clock each day,” asks that the quorum call be rescinded and the Chaplain lead the Senate in prayer; Mr. Russell and Mr. Stennis speak, and the Chaplain offers the prayer.",
+  "3.0": "On p. 31438, in proceedings that took place at 12 noon on Friday, December 17, 1982, “the Senate having been in continuous session since yesterday,” the Chair announces that “pursuant to the order of the Senate of February 29, 1960, the Senate will suspend while the Chaplain offers a prayer,” and the Chaplain prays. The page is printed in the Record of December 16, the calendar day the sitting began.",
+  "3.1": "At the top of p. 14105, under “Suspension of Business,” the Presiding Officer: “The hour of 12 o’clock noon having arrived, and the Senate having been in continuous session since the previous calendar day, pursuant to rule 4 of the Senate, the Presiding Officer shall temporarily suspend the business of the Senate and a prayer will be offered by the Chaplain.”",
+  "3.2": "On p. 37616 (Saturday, October 14, 1978) the Presiding Officer asks Members to suspend momentarily: “There is a standing order of the Senate that during the session of the Senate, when the body is in continuous session, the Presiding Officer shall temporarily suspend the business of the Senate at noon each day for the purpose of having the customary daily prayer by the Chaplain of the Senate,” and suspends the business for the prayer.",
+  "4.0": "The prayer is on p. 6452: the Senate meets at 1:35 p.m. on March 24, 1960, and “Mr. BENNETT offered the following prayer.” Page 6451, the page before, is the end of the previous sitting.",
+  "4.1": "On p. 4860 the Senate meets at 4:05 a.m. on March 8, 1960, and “The PRESIDING OFFICER (Mr. BYRD of West Virginia) offered the following prayer.”",
+  "4.2": "At the top of p. 15128 (August 5, 1959): “WALLACE F. BENNETT, a Senator from the State of Utah, offered the following prayer.”",
+  "4.3": "On p. 14155, the first page of August 9, 1957: “WALLACE F. BENNETT, a United States Senator from the State of Utah, offered the following prayer.” The page number, printed at its foot, was checked by eye.",
+  "4.4": "On p. 11505 (July 23, 1954) the Presiding Officer: “The Senator from Utah [Mr. BENNETT] will offer the prayer,” and he does.",
+  "4.5": "On p. 2797, the first page of February 8, 1974, Mr. Burdick, a Senator from North Dakota, offers the prayer, and Mr. Mansfield later commends him for it under the heading “Senator Burdick’s Prayer.” The book prints this citation without “p.” before the page number.",
+  "5.0": "On p. 14574 (May 31, 1984) the Senate meets at 11 a.m., called to order by the President pro tempore (Mr. Thurmond); the acting majority leader, Mr. Garn, is recognized and moves that the Senate stand in recess until noon on Monday, June 4; the motion is agreed to and the Senate recesses at 11:00:16 a.m. No prayer is printed, which is why the word “prayer” is not on the page.",
+  "6.0": "On p. 22693 (November 22, 1963), under the heading “Prayer for the President,” Mr. Mansfield says that he and the minority leader thought it proper for the Chaplain to deliver a prayer, and that on its completion he will move to adjourn until noon on Monday; the Chaplain, the Rev. Frederick Brown Harris, offers the prayer, and the Senate adjourns until Monday, November 25.",
+  "7.0": "On p. 5739 (March 30, 1981) Mr. Baker, the majority leader, says that the Chaplain is with the Reagan family at the hospital and that he hopes Senator Danforth of Missouri, “who is also a clergyman,” will offer the prayer; he then arranges for the Senate to recess at the conclusion of that prayer."
+ },
+ "tokens": {
+  "prayer,\"": "prayer.\"",
+  "resolution'": "resolution"
+ },
+ "fn_replace": {
+  "5": [
+   [
+    "14574,$",
+    "14574."
+   ]
+  ]
+ }
+}

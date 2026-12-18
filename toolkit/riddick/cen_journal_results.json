@@ -1,0 +1,218 @@
+{
+ "1.0": {
+  "error": "no Journal volume found for 11-3"
+ },
+ "1.1": {
+  "error": "no Journal volume found for 11-3"
+ },
+ "2.0": {
+  "error": "no Journal volume found for 28-1"
+ },
+ "2.1": {
+  "file": "jrn/31-1_p290_490.pdf",
+  "size": 1172853,
+  "raw": 1172853,
+  "volume": "SERIALSET-00548_00_00-001-0000-0000",
+  "volume_label": "Senate Journal, 31st Congress, 1st session",
+  "pdf": "https://www.govinfo.gov/content/pkg/SERIALSET-00548_00_00-001-0000-0000/pdf/SERIALSET-00548_00_00-001-0000-0000.pdf",
+  "pages": [
+   {
+    "printed": 290,
+    "idx": 289,
+    "header_ok": "printed",
+    "date_ok": true
+   },
+   {
+    "printed": 490,
+    "idx": 489,
+    "header_ok": "printed",
+    "date_ok": false
+   }
+  ]
+ },
+ "3.0": {
+  "file": "jrn/57-1_p179_180_181_185.pdf",
+  "size": 4794692,
+  "raw": 4794692,
+  "volume": "SERIALSET-04218_00_00-001-0000-0000",
+  "volume_label": "Senate Journal, 57th Congress, 1st session",
+  "pdf": "https://www.govinfo.gov/content/pkg/SERIALSET-04218_00_00-001-0000-0000/pdf/SERIALSET-04218_00_00-001-0000-0000.pdf",
+  "pages": [
+   {
+    "printed": 179,
+    "idx": 178,
+    "header_ok": "printed",
+    "date_ok": true
+   },
+   {
+    "printed": 180,
+    "idx": 179,
+    "header_ok": "printed",
+    "date_ok": true
+   },
+   {
+    "printed": 181,
+    "idx": 180,
+    "header_ok": "printed",
+    "date_ok": true
+   },
+   {
+    "printed": 185,
+    "idx": 184,
+    "header_ok": "printed",
+    "date_ok": true
+   }
+  ]
+ },
+ "4.0": {
+  "file": "jrn/71-1_p149.pdf",
+  "size": 994378,
+  "raw": 994378,
+  "volume": "SERIALSET-09116_00_00-001-0000-0000",
+  "volume_label": "Senate Journal, 71st Congress, Special session, March 1929 [bound together with 1st Session Senate Journal], Senate Journal, 71st Congress, 1st session",
+  "pdf": "https://www.govinfo.gov/content/pkg/SERIALSET-09116_00_00-001-0000-0000/pdf/SERIALSET-09116_00_00-001-0000-0000.pdf",
+  "pages": [
+   {
+    "printed": 149,
+    "idx": 148,
+    "header_ok": "printed",
+    "date_ok": true
+   }
+  ]
+ },
+ "5.0": {
+  "error": "no Journal volume found for 83-2"
+ },
+ "5.2": {
+  "error": "no Journal volume found for 83-2"
+ },
+ "6.0": {
+  "error": "no Journal volume found for 90-1"
+ },
+ "7.0": {
+  "error": "no Journal volume found for 96-1"
+ },
+ "9.0": {
+  "error": "no Journal volume found for 97-2"
+ },
+ "19.0": {
+  "file": "jrn/57-1_p179_180.pdf",
+  "size": 2332675,
+  "raw": 2332675,
+  "volume": "SERIALSET-04218_00_00-001-0000-0000",
+  "volume_label": "Senate Journal, 57th Congress, 1st session",
+  "pdf": "https://www.govinfo.gov/content/pkg/SERIALSET-04218_00_00-001-0000-0000/pdf/SERIALSET-04218_00_00-001-0000-0000.pdf",
+  "pages": [
+   {
+    "printed": 179,
+    "idx": 178,
+    "header_ok": "printed",
+    "date_ok": true
+   },
+   {
+    "printed": 180,
+    "idx": 179,
+    "header_ok": "printed",
+    "date_ok": true
+   }
+  ]
+ },
+ "20.0": {
+  "file": "jrn/31-1_p290.pdf",
+  "size": 612199,
+  "raw": 612199,
+  "volume": "SERIALSET-00548_00_00-001-0000-0000",
+  "volume_label": "Senate Journal, 31st Congress, 1st session",
+  "pdf": "https://www.govinfo.gov/content/pkg/SERIALSET-00548_00_00-001-0000-0000/pdf/SERIALSET-00548_00_00-001-0000-0000.pdf",
+  "pages": [
+   {
+    "printed": 290,
+    "idx": 289,
+    "header_ok": "printed",
+    "date_ok": true
+   }
+  ]
+ },
+ "20.1": {
+  "file": "jrn/57-1_p181.pdf",
+  "size": 1266554,
+  "raw": 1266554,
+  "volume": "SERIALSET-04218_00_00-001-0000-0000",
+  "volume_label": "Senate Journal, 57th Congress, 1st session",
+  "pdf": "https://www.govinfo.gov/content/pkg/SERIALSET-04218_00_00-001-0000-0000/pdf/SERIALSET-04218_00_00-001-0000-0000.pdf",
+  "pages": [
+   {
+    "printed": 181,
+    "idx": 180,
+    "header_ok": "printed",
+    "date_ok": true
+   }
+  ]
+ },
+ "20.3": {
+  "file": "jrn/57-1_p185.pdf",
+  "size": 1196073,
+  "raw": 1196073,
+  "volume": "SERIALSET-04218_00_00-001-0000-0000",
+  "volume_label": "Senate Journal, 57th Congress, 1st session",
+  "pdf": "https://www.govinfo.gov/content/pkg/SERIALSET-04218_00_00-001-0000-0000/pdf/SERIALSET-04218_00_00-001-0000-0000.pdf",
+  "pages": [
+   {
+    "printed": 185,
+    "idx": 184,
+    "header_ok": "printed",
+    "date_ok": true
+   }
+  ]
+ },
+ "20.5": {
+  "file": "jrn/71-1_p149.pdf",
+  "size": 994378,
+  "raw": 994378,
+  "volume": "SERIALSET-09116_00_00-001-0000-0000",
+  "volume_label": "Senate Journal, 71st Congress, Special session, March 1929 [bound together with 1st Session Senate Journal], Senate Journal, 71st Congress, 1st session",
+  "pdf": "https://www.govinfo.gov/content/pkg/SERIALSET-09116_00_00-001-0000-0000/pdf/SERIALSET-09116_00_00-001-0000-0000.pdf",
+  "pages": [
+   {
+    "printed": 149,
+    "idx": 148,
+    "header_ok": "printed",
+    "date_ok": true
+   }
+  ]
+ },
+ "20.6": {
+  "error": "no Journal volume found for 83-2"
+ },
+ "24.0": {
+  "error": "no Journal volume found for 96-1"
+ },
+ "25.0": {
+  "error": "no Journal volume found for 97-1"
+ },
+ "28.0": {
+  "error": "no Journal volume found for 83-2"
+ },
+ "29.0": {
+  "file": "jrn/57-1_p179_182.pdf",
+  "size": 2475413,
+  "raw": 2475413,
+  "volume": "SERIALSET-04218_00_00-001-0000-0000",
+  "volume_label": "Senate Journal, 57th Congress, 1st session",
+  "pdf": "https://www.govinfo.gov/content/pkg/SERIALSET-04218_00_00-001-0000-0000/pdf/SERIALSET-04218_00_00-001-0000-0000.pdf",
+  "pages": [
+   {
+    "printed": 179,
+    "idx": 178,
+    "header_ok": "eye",
+    "date_ok": null
+   },
+   {
+    "printed": 182,
+    "idx": 181,
+    "header_ok": "eye",
+    "date_ok": null
+   }
+  ]
+ }
+}

@@ -1,0 +1,1967 @@
+{
+ "config": {
+  "running_head": [
+   "COMMITTEES",
+   "SENATE PROCEDURE",
+   "COMMITIEES",
+   "COMMITI'EES",
+   "COMMI'ITEES"
+  ],
+  "part": 28,
+  "kw_main": "committee",
+  "keywords": [
+   [
+    "committee",
+    "[Cc]ommittee"
+   ]
+  ],
+  "word_fixes": {
+   "394": [
+    [
+     "Ibid.",
+     "Ibid.",
+     null,
+     659.65,
+     7.0
+    ],
+    [
+     "(b),",
+     "(b),",
+     null,
+     645.64,
+     6.8
+    ],
+    [
+     "(e),",
+     "(c),",
+     null,
+     645.37
+    ]
+   ],
+   "397": [
+    [
+     "3.",
+     "34",
+     null,
+     598.6,
+     4.0
+    ]
+   ],
+   "384": [
+    [
+     "2.2",
+     "2. @2"
+    ]
+   ],
+   "396": [
+    [
+     "2).26",
+     "2). @26"
+    ]
+   ],
+   "406": [
+    [
+     "1977,68",
+     "1977, @68"
+    ]
+   ],
+   "415": [
+    [
+     "34).109",
+     "34). @109"
+    ]
+   ],
+   "386": [
+    [
+     "*",
+     "* * * * * * *",
+     null,
+     615.6
+    ],
+    [
+     "*",
+     "",
+     null,
+     615.6
+    ],
+    [
+     "*",
+     "",
+     null,
+     615.6
+    ],
+    [
+     "*",
+     "",
+     null,
+     615.6
+    ]
+   ],
+   "402": [
+    [
+     "..",
+     "* * * * * * *",
+     null,
+     295.0,
+     9.7
+    ],
+    [
+     "..",
+     "",
+     null,
+     294.7
+    ],
+    [
+     "*",
+     "",
+     null,
+     302.1
+    ],
+    [
+     "*",
+     "",
+     null,
+     302.1
+    ],
+    [
+     "*",
+     "",
+     null,
+     302.1
+    ],
+    [
+     "..",
+     "* * * * * * *",
+     null,
+     538.0,
+     9.7
+    ],
+    [
+     "..",
+     "",
+     null,
+     538.1
+    ],
+    [
+     "*",
+     "",
+     null,
+     545.5
+    ]
+   ],
+   "409": [
+    [
+     "*",
+     "* * * * * * *",
+     null,
+     430.2
+    ],
+    [
+     "*",
+     "",
+     null,
+     430.2
+    ],
+    [
+     "*",
+     "",
+     null,
+     430.2
+    ],
+    [
+     "*",
+     "",
+     null,
+     430.2
+    ],
+    [
+     "*",
+     "",
+     null,
+     430.2
+    ],
+    [
+     "*",
+     "",
+     null,
+     430.2
+    ]
+   ]
+  },
+  "toc_opening": [
+   "Rule "
+  ],
+  "force": {
+   "[Standing Committees-Memberships and Regulations": "label",
+   "Thereon and Meetings]": "label",
+   "(A) Standing Committees:": "subhead",
+   "(B) Special or Select Committees:": "subhead",
+   "Assignments to Committees and How Made:": "subhead",
+   "Chairmen-Selection of and Debatable:": "subhead",
+   "Chairmen—Selection of and Debatable:": "subhead",
+   "Division of the Question of Electing Membership:": "subhead",
+   "Members Serve Until Successors Appointed:": "subhead",
+   "Privileged Consideration and Debatable:": "subhead",
+   "[Assistance by General Accounting Office to": "label",
+   "Congressional Committees]": "label",
+   "[General Accounting Office Reports to Committees of": "label",
+   "Congress]": "label",
+   "[General Accounting Office Monthly and Annual": "label",
+   "Reports to Committees and Members on Request]": "label",
+   "[Assignment of General Accounting Office Employees": "label",
+   "With Committees]": "label"
+  },
+  "restyle": {
+   "384": {
+    "intro": "small",
+    "body": "small",
+    "head": "small"
+   }
+  },
+  "word_map": {
+   "socalled": "so-called"
+  },
+  "law_targets": {
+   "339": [
+    "cba-401"
+   ],
+   "340": [
+    "cba-401"
+   ],
+   "378": [
+    "cba-3"
+   ],
+   "380": [],
+   "451": [],
+   "458": [],
+   "490": []
+  }
+ },
+ "markers": {
+  "2": {
+   "page": 384,
+   "replace": "@2"
+  },
+  "26": {
+   "page": 396,
+   "replace": "@26"
+  },
+  "61": {
+   "page": 404,
+   "replace": "51"
+  },
+  "68": {
+   "page": 406,
+   "replace": "@68"
+  },
+  "103": {
+   "page": 411,
+   "replace": "loa"
+  },
+  "109": {
+   "page": 415,
+   "replace": "@109"
+  }
+ },
+ "tokens": {
+  "ApPROPRIATIONS": "APPROPRIATIONS",
+  "AD;MINISTRATION": "ADMINISTRATION",
+  "AND~UMAN": "AND HUMAN",
+  "JUDIcI,,\\~':": "JUDICIARY",
+  "Ethics·": "Ethics",
+  "(b)(I)": "(b)(1)",
+  "oflivestock": "of livestock",
+  "of1974": "of 1974",
+  "Shelflands": "Shelf lands",
+  "Mfairs": "Affairs",
+  "-Res.": "Res.",
+  "oflabor": "of labor",
+  "individual·": "individual;",
+  "Congress,and": "Congress, and"
+ },
+ "seqs": [
+  [
+   [
+    "(D",
+    "COMMITTEE"
+   ],
+   [
+    "(f)",
+    "COMMITTEE"
+   ]
+  ],
+  [
+   [
+    "0)",
+    "COMMITTEE"
+   ],
+   [
+    "(l)",
+    "COMMITTEE"
+   ]
+  ],
+  [
+   [
+    "(0)",
+    "COMMITTEE"
+   ],
+   [
+    "(o)",
+    "COMMITTEE"
+   ]
+  ],
+  [
+   [
+    "[Standing",
+    "Committees-Memberships"
+   ],
+   [
+    "[Standing",
+    "Committees—Memberships"
+   ]
+  ],
+  [
+   [
+    "*",
+    "*",
+    "*"
+   ],
+   [
+    "*",
+    "*",
+    "*."
+   ]
+  ],
+  [
+   [
+    "provided",
+    "by'"
+   ],
+   [
+    "provided",
+    "by"
+   ]
+  ],
+  [
+   [
+    "this",
+    "Paragraph-"
+   ],
+   [
+    "this",
+    "Paragraph—"
+   ]
+  ],
+  [
+   [
+    "(a)(2).",
+    "(e)(l)"
+   ],
+   [
+    "(a)(2).",
+    "(e)(1)"
+   ]
+  ],
+  [
+   [
+    "matter",
+    "wh.ich"
+   ],
+   [
+    "matter",
+    "which"
+   ]
+  ],
+  [
+   [
+    "the",
+    "socalled"
+   ],
+   [
+    "the",
+    "so-called"
+   ]
+  ],
+  [
+   [
+    "special",
+    "leave,!"
+   ],
+   [
+    "special",
+    "leave,"
+   ]
+  ],
+  [
+   [
+    "preceding",
+    ".sentence"
+   ],
+   [
+    "preceding",
+    "sentence"
+   ]
+  ],
+  [
+   [
+    "or",
+    "meetings-"
+   ],
+   [
+    "or",
+    "meetings—"
+   ]
+  ],
+  [
+   [
+    "an",
+    "individual·"
+   ],
+   [
+    "an",
+    "individual;"
+   ]
+  ],
+  [
+   [
+    "person",
+    "if-"
+   ],
+   [
+    "person",
+    "if—"
+   ]
+  ],
+  [
+   [
+    "provisions",
+    "oflaw"
+   ],
+   [
+    "provisions",
+    "of",
+    "law"
+   ]
+  ],
+  [
+   [
+    "0'",
+    "clock"
+   ],
+   [
+    "o'clock"
+   ]
+  ],
+  [
+   [
+    "adopt",
+    "rules-"
+   ],
+   [
+    "adopt",
+    "rules—"
+   ]
+  ],
+  [
+   [
+    "Senate",
+    "in-"
+   ],
+   [
+    "Senate",
+    "in—"
+   ]
+  ],
+  [
+   [
+    "Administration",
+    "may-"
+   ],
+   [
+    "Administration",
+    "may—"
+   ]
+  ],
+  [
+   [
+    "volume",
+    "which-"
+   ],
+   [
+    "volume",
+    "which—"
+   ]
+  ],
+  [
+   [
+    "not",
+    "preclude-"
+   ],
+   [
+    "not",
+    "preclude—"
+   ]
+  ],
+  [
+   [
+    "shall",
+    "contain-"
+   ],
+   [
+    "shall",
+    "contain—"
+   ]
+  ],
+  [
+   [
+    "also",
+    "contain-"
+   ],
+   [
+    "also",
+    "contain—"
+   ]
+  ],
+  [
+   [
+    "insure",
+    "that--"
+   ],
+   [
+    "insure",
+    "that—"
+   ]
+  ],
+  [
+   [
+    "a",
+    "I-day"
+   ],
+   [
+    "a",
+    "1-day"
+   ]
+  ],
+  [
+   [
+    "Chairmen-Selection"
+   ],
+   [
+    "Chairmen—Selection"
+   ]
+  ],
+  [
+   [
+    "2",
+    "0'",
+    "clock"
+   ],
+   [
+    "2",
+    "o'clock"
+   ]
+  ],
+  [
+   [
+    "&e",
+    "also"
+   ],
+   [
+    "See",
+    "also"
+   ]
+  ],
+  [
+   [
+    "sought",
+    "end"
+   ],
+   [
+    "sought",
+    "and"
+   ]
+  ],
+  [
+   [
+    "specifying",
+    ".the"
+   ],
+   [
+    "specifying",
+    "the"
+   ]
+  ],
+  [
+   [
+    "calendar",
+    "dayg-(ex(:!luding"
+   ],
+   [
+    "calendar",
+    "days",
+    "(excluding"
+   ]
+  ],
+  [
+   [
+    "Investigations-Reports"
+   ],
+   [
+    "Investigations—Reports"
+   ]
+  ],
+  [
+   [
+    "the",
+    "Congress,and"
+   ],
+   [
+    "the",
+    "Congress,",
+    "and"
+   ]
+  ],
+  [
+   [
+    "the",
+    "pUblic."
+   ],
+   [
+    "the",
+    "public."
+   ]
+  ],
+  [
+   [
+    "to",
+    "lObe"
+   ],
+   [
+    "to",
+    "\"be"
+   ]
+  ],
+  [
+   [
+    "of",
+    "Committees-Motions"
+   ],
+   [
+    "of",
+    "Committees—Motions"
+   ]
+  ],
+  [
+   [
+    "7.",
+    "(a)(l)"
+   ],
+   [
+    "7.",
+    "(a)(1)"
+   ]
+  ],
+  [
+   [
+    "Paragraph",
+    "7(a)(1»"
+   ],
+   [
+    "Paragraph",
+    "7(a)(1))"
+   ]
+  ],
+  [
+   [
+    "Recommit-Bills"
+   ],
+   [
+    "Recommit—Bills"
+   ]
+  ],
+  [
+   [
+    "Office",
+    "to·"
+   ],
+   [
+    "Office",
+    "to"
+   ]
+  ],
+  [
+   [
+    "the",
+    "committee--"
+   ],
+   [
+    "the",
+    "committee—"
+   ]
+  ],
+  [
+   [
+    "report",
+    "to-"
+   ],
+   [
+    "report",
+    "to—"
+   ]
+  ],
+  [
+   [
+    "shall",
+    "prepare-"
+   ],
+   [
+    "shall",
+    "prepare—"
+   ]
+  ],
+  [
+   [
+    "submitted",
+    "to-"
+   ],
+   [
+    "submitted",
+    "to—"
+   ]
+  ],
+  [
+   [
+    "provided",
+    "that-"
+   ],
+   [
+    "provided",
+    "that—"
+   ]
+  ],
+  [
+   [
+    "(a)(I)"
+   ],
+   [
+    "(a)(1)"
+   ]
+  ],
+  [
+   [
+    "Inspection",
+    "oflivestock"
+   ],
+   [
+    "Inspection",
+    "of",
+    "livestock"
+   ]
+  ],
+  [
+   [
+    "(c)(l)"
+   ],
+   [
+    "(c)(1)"
+   ]
+  ],
+  [
+   [
+    "the",
+    "Constitution-that"
+   ],
+   [
+    "the",
+    "Constitution—that"
+   ]
+  ],
+  [
+   [
+    "(e)(I)"
+   ],
+   [
+    "(e)(1)"
+   ]
+  ],
+  [
+   [
+    "the",
+    "duty-"
+   ],
+   [
+    "the",
+    "duty—"
+   ]
+  ],
+  [
+   [
+    "Act",
+    "of1974"
+   ],
+   [
+    "Act",
+    "of",
+    "1974"
+   ]
+  ],
+  [
+   [
+    "(£)(1)"
+   ],
+   [
+    "(f)(1)"
+   ]
+  ],
+  [
+   [
+    "Oceans,",
+    "weather,and"
+   ],
+   [
+    "Oceans,",
+    "weather,",
+    "and"
+   ]
+  ],
+  [
+   [
+    "(c).",
+    "."
+   ],
+   [
+    "(c)."
+   ]
+  ],
+  [
+   [
+    "State",
+    "law-to"
+   ],
+   [
+    "State",
+    "law—to"
+   ]
+  ],
+  [
+   [
+    "purposes-the"
+   ],
+   [
+    "purposes—the"
+   ]
+  ],
+  [
+   [
+    "(g)(I)"
+   ],
+   [
+    "(g)(1)"
+   ]
+  ],
+  [
+   [
+    "conservation.",
+    ","
+   ],
+   [
+    "conservation."
+   ]
+  ],
+  [
+   [
+    "reserves",
+    "irl"
+   ],
+   [
+    "reserves",
+    "in"
+   ]
+  ],
+  [
+   [
+    "basis.",
+    "matters"
+   ],
+   [
+    "basis,",
+    "matters"
+   ]
+  ],
+  [
+   [
+    "(h)(l)"
+   ],
+   [
+    "(h)(1)"
+   ]
+  ],
+  [
+   [
+    "Continental",
+    "Shelflands"
+   ],
+   [
+    "Continental",
+    "Shelf",
+    "lands"
+   ]
+  ],
+  [
+   [
+    "and",
+    "H.R.l"
+   ],
+   [
+    "and",
+    "H.R.",
+    "1"
+   ]
+  ],
+  [
+   [
+    "Governmental",
+    "Mfairs"
+   ],
+   [
+    "Governmental",
+    "Affairs"
+   ]
+  ],
+  [
+   [
+    "duty",
+    "of-"
+   ],
+   [
+    "duty",
+    "of—"
+   ]
+  ],
+  [
+   [
+    "(1)",
+    "Committee"
+   ],
+   [
+    "(l)",
+    "Committee"
+   ]
+  ],
+  [
+   [
+    "S.J.",
+    "-Res."
+   ],
+   [
+    "S.J.",
+    "Res."
+   ]
+  ],
+  [
+   [
+    "Aging.",
+    "."
+   ],
+   [
+    "Aging."
+   ]
+  ],
+  [
+   [
+    "oflabor",
+    "disputes"
+   ],
+   [
+    "of",
+    "labor",
+    "disputes"
+   ]
+  ],
+  [
+   [
+    "hours",
+    "oflabor."
+   ],
+   [
+    "hours",
+    "of",
+    "labor."
+   ]
+  ],
+  [
+   [
+    "(8.",
+    "49"
+   ],
+   [
+    "(S.",
+    "49"
+   ]
+  ],
+  [
+   [
+    "(8.",
+    "1706"
+   ],
+   [
+    "(S.",
+    "1706"
+   ]
+  ],
+  [
+   [
+    "(n)(l)"
+   ],
+   [
+    "(n)(1)"
+   ]
+  ],
+  [
+   [
+    "rule",
+    "Xl."
+   ],
+   [
+    "rule",
+    "XI."
+   ]
+  ],
+  [
+   [
+    "shall",
+    "also--"
+   ],
+   [
+    "shall",
+    "also—"
+   ]
+  ],
+  [
+   [
+    "Administration.",
+    "a"
+   ],
+   [
+    "Administration,",
+    "a"
+   ]
+  ],
+  [
+   [
+    "ex~",
+    "tended"
+   ],
+   [
+    "extended"
+   ]
+  ],
+  [
+   [
+    "the",
+    "Senate)-in"
+   ],
+   [
+    "the",
+    "Senate)—in"
+   ]
+  ],
+  [
+   [
+    "(0)(1)"
+   ],
+   [
+    "(o)(1)"
+   ]
+  ],
+  [
+   [
+    "(P)"
+   ],
+   [
+    "(p)"
+   ]
+  ],
+  [
+   [
+    "provides",
+    "that-"
+   ],
+   [
+    "provides",
+    "that—"
+   ]
+  ],
+  [
+   [
+    "stipulates",
+    "that-"
+   ],
+   [
+    "stipulates",
+    "that—"
+   ]
+  ],
+  [
+   [
+    "2",
+    "0'",
+    "clock."
+   ],
+   [
+    "2",
+    "o'clock."
+   ]
+  ],
+  [
+   [
+    "be",
+    "submitted",
+    "to-"
+   ],
+   [
+    "be",
+    "submitted",
+    "to—"
+   ]
+  ]
+ ],
+ "leaders": true,
+ "para_split": [
+  "(b) COMMITTEE ON APPROPRIATIONS",
+  "(e) COMMITTEE ON THE BUDGET",
+  "(g) COMMITTEE ON ENERGY",
+  "(l) COMMITTEE ON THE JUDICIARY",
+  "2. Except as otherwise",
+  "Agriculture, Nutrition,",
+  "Appropriations …",
+  "Armed Services …",
+  "Banking, Housing,",
+  "Commerce, Science,",
+  "Energy and Natural Resources …",
+  "Environment and Public Works …",
+  "Finance …",
+  "Foreign Relations …",
+  "Governmental Affairs …",
+  "Judiciary …",
+  "Labor and Human Resources …",
+  "3. (a)",
+  "Budget …",
+  "Rules and Administration …",
+  "Small Business …",
+  "Veterans' Affairs …",
+  "Aging …",
+  "Intelligence …",
+  "Joint Economic Committee …",
+  "Ethics …",
+  "Indian Affairs …",
+  "Joint Committee on Taxation …",
+  "4. (a) Except",
+  "(b)(1) Each Senator may serve",
+  "(c)(1) Committee on Armed"
+ ],
+ "fn_replace": {
+  "2": [
+   [
+    "S\\.Res\\.",
+    "S. Res."
+   ]
+  ],
+  "4": [
+   [
+    "S\\.Res\\.338,",
+    "S. Res. 338,"
+   ]
+  ],
+  "5": [
+   [
+    "Apr\\.H,",
+    "Apr. 11,"
+   ]
+  ],
+  "7": [
+   [
+    "oftitle",
+    "of title"
+   ]
+  ],
+  "16": [
+   [
+    "ofthe",
+    "of the"
+   ]
+  ],
+  "48": [
+   [
+    "p\\.llg,",
+    "p. 119,"
+   ]
+  ],
+  "54": [
+   [
+    "oftitle",
+    "of title"
+   ]
+  ],
+  "106": [
+   [
+    "SO\\-I",
+    "80-1"
+   ],
+   [
+    "Journa\\~p\\.",
+    "Journal, p."
+   ]
+  ],
+  "107": [
+   [
+    "7S\\-1",
+    "78-1"
+   ],
+   [
+    "796S\\-69",
+    "7968-69"
+   ]
+  ],
+  "108": [
+   [
+    "SI\\-2",
+    "81-2"
+   ]
+  ],
+  "109": [
+   [
+    "SO\\-I",
+    "80-1"
+   ]
+  ],
+  "121": [
+   [
+    "Title\\ 11",
+    "Title II"
+   ]
+  ],
+  "122": [
+   [
+    "5283'\\-94",
+    "5283-94"
+   ]
+  ],
+  "129": [
+   [
+    "RecOrd",
+    "Record"
+   ]
+  ],
+  "131": [
+   [
+    "Ibid\\.\\ \\-",
+    "Ibid."
+   ]
+  ]
+ },
+ "day_cites": {
+  "1": [
+   "Mar. 25, 1981"
+  ],
+  "2": [
+   "Jan. 5, 1981",
+   "Apr. 20, 1982",
+   "Apr. 27, 1982",
+   "Jan. 3, 1983",
+   "Jan. 27, 1983",
+   "Feb. 3, 1983",
+   "Feb. 9, 1984",
+   "Feb. 21, 1985",
+   "Jan. 6, 1987",
+   "May 12, 1987",
+   "Feb. 2, 1989"
+  ],
+  "3": [
+   "Jan. 5, 1981",
+   "Mar. 25, 1981",
+   "Jan. 3, 1983",
+   "Mar. 5, 1985",
+   "Jan. 6, 1987",
+   "May 12, 1987",
+   "Feb. 2, 1989"
+  ],
+  "4": [
+   "Jan. 5, 1981",
+   "Jan. 19, 1981",
+   "Mar. 25, 1981",
+   "Feb. 9, 1984"
+  ],
+  "5": [
+   "Dec. 11, 1980",
+   "Mar. 5, 1985",
+   "Jan. 6, 1987",
+   "Apr. 11, 1989"
+  ],
+  "6": [
+   "Mar. 11, 1980"
+  ],
+  "9": [
+   "Mar. 1, 1990"
+  ],
+  "11": [
+   "Mar. 11, 1980",
+   "Sept. 30, 1988"
+  ],
+  "12": [
+   "Mar. 11, 1980"
+  ],
+  "49": [
+   "Mar. 11, 1980"
+  ],
+  "51": [
+   "Sept. 30, 1988"
+  ],
+  "53": [
+   "Mar. 11, 1980"
+  ],
+  "145": [
+   "Mar. 25, 1981"
+  ],
+  "146": [
+   "Mar. 25, 1981"
+  ],
+  "28": [
+   {
+    "span": "68-2, Journal, pp. 302-03",
+    "kind": "journal",
+    "dates": "Mar. 9, 1925",
+    "sess": "68-2",
+    "pages": "pp. 302-03"
+   },
+   {
+    "span": "Record, pp. 41-63",
+    "kind": "record",
+    "dates": "Mar. 9, 1925",
+    "sess": "69-S",
+    "pages": "pp. 41-63"
+   }
+  ],
+  "33": [
+   {
+    "span": "Mar. 5, 1897, 55-Special Session of Senate, Record, p. 5",
+    "kind": "record",
+    "dates": "Mar. 5, 1897",
+    "sess": "55-S",
+    "pages": "p. 5"
+   }
+  ],
+  "36": [
+   {
+    "span": "Jan. 12, 1973, 93-1, Record (daily), pp. S496-97",
+    "kind": "record",
+    "dates": "Jan. 12, 1973",
+    "sess": "93-1",
+    "pages": "pp. S 496-97"
+   }
+  ],
+  "83": [
+   {
+    "span": "Jan. 15, 1962, 87-2, Record, p . 155",
+    "kind": "record",
+    "dates": "Jan. 15, 1962",
+    "sess": "87-2",
+    "pages": "p. 155"
+   }
+  ],
+  "105": [
+   {
+    "span": "Cong. Rec., 95-1, p. 3688",
+    "kind": "record",
+    "dates": "Feb. 4, 1977",
+    "sess": "95-1",
+    "pages": "p. 3688"
+   },
+   "Nov. 14, 1979"
+  ],
+  "130": [
+   {
+    "span": "Mar. 13, 1913, 62-63, Journal, p. 308",
+    "kind": "journal",
+    "dates": "Mar. 13, 1913",
+    "sess": "62-3",
+    "pages": "p. 308"
+   }
+  ],
+  "150": [
+   "Oct. 22, 1945"
+  ],
+  "18": [
+   {
+    "span": "Jan. 10-13, 1961, 87-1, Record, pp. 466, 467, 625, 671",
+    "kind": "record",
+    "dates": "Jan. 10, 1961",
+    "sess": "87-1",
+    "pages": "pp. 466, 467, 625, 671"
+   }
+  ]
+ },
+ "cite_fixes": {
+  "1.0": {
+   "pages": [
+    [
+     5130,
+     5132
+    ]
+   ],
+   "note": "Riddick’s gives only the resolution and the day, March 25, 1981, with no page. That day the Senate agreed to S. Res. 101, to change the status of the Committee on Small Business to that of a standing committee; it is read on p. 5130 and agreed to on p. 5132 of the bound Record. The pages shown are pp. 5130–5132 of March 25, 1981."
+  },
+  "2.0": {
+   "pages": [
+    [
+     8,
+     8
+    ]
+   ],
+   "note": "Riddick’s gives only the resolution and the day, January 5, 1981, with no page. That day the Senate agreed to S. Res. 13, amending paragraphs 2 and 3 of Rule XXV; it is read and agreed to without objection on p. 8 of the bound Record. The page shown is p. 8 of January 5, 1981."
+  },
+  "2.1": {
+   "pages": [
+    [
+     7086,
+     7086
+    ]
+   ],
+   "note": "Riddick’s gives only the resolution and the day, April 20, 1982, with no page. That day the Senate agreed to S. Res. 365, to amend paragraph 2 of Rule XXV and make certain majority party committee appointments, on p. 7086 of the bound Record. The page shown is p. 7086 of April 20, 1982."
+  },
+  "2.2": {
+   "pages": [
+    [
+     7888,
+     7888
+    ]
+   ],
+   "note": "Riddick’s gives only the resolution and the day, April 27, 1982, with no page. That day the Senate agreed to S. Res. 380, to amend paragraph 2 of Rule XXV and make certain majority party committee appointments, on p. 7888 of the bound Record. The page shown is p. 7888 of April 27, 1982."
+  },
+  "2.3": {
+   "pages": [
+    [
+     22,
+     22
+    ]
+   ],
+   "note": "Riddick’s gives only the resolution and the day, January 3, 1983, with no page. That day the Senate agreed to S. Res. 6, to amend paragraphs 2 and 3 of Rule XXV; p. 22 lists it among the resolutions “considered and agreed to” that day (no other page of the day names it) of the bound Record. The page shown is p. 22 of January 3, 1983."
+  },
+  "2.4": {
+   "pages": [
+    [
+     951,
+     951
+    ]
+   ],
+   "note": "Riddick’s gives only the resolution and the day, January 27, 1983, with no page. That day the Senate agreed to S. Res. 20, to amend Rule XXV (paragraph 2), read with its text on p. 951 of the bound Record. The page shown is p. 951 of January 27, 1983."
+  },
+  "2.5": {
+   "pages": [
+    [
+     1618,
+     1618
+    ]
+   ],
+   "note": "Riddick’s gives only the resolution and the day, February 3, 1983, with no page. That day the Senate agreed to S. Res. 53, to increase the size of the Committee on Labor and Human Resources, read with its text on p. 1618 of the bound Record. The page shown is p. 1618 of February 3, 1983."
+  },
+  "2.6": {
+   "pages": [
+    [
+     2479,
+     2479
+    ]
+   ],
+   "note": "Riddick’s gives only the resolution and the day, February 9, 1984, with no page. That day the Senate agreed to S. Res. 338, “to increase the size of committees”; p. 2479 lists it as “considered and agreed to” (no other page of the day names it) of the bound Record. The page shown is p. 2479 of February 9, 1984."
+  },
+  "2.7": {
+   "pages": [
+    [
+     3057,
+     3057
+    ]
+   ],
+   "note": "Riddick’s gives only the resolution and the day, February 21, 1985, with no page. That day the Senate agreed to S. Res. 74, to amend paragraph 2 of Rule XXV, on p. 3057 of the bound Record. The page shown is p. 3057 of February 21, 1985."
+  },
+  "2.8": {
+   "pages": [
+    [
+     199,
+     199
+    ]
+   ],
+   "note": "Riddick’s gives only the resolution and the day, January 6, 1987, with no page. That day the Senate agreed to S. Res. 14, to amend paragraphs 2 and 3 of Rule XXV, on p. 199 of the bound Record. The page shown is p. 199 of January 6, 1987."
+  },
+  "2.9": {
+   "pages": [
+    [
+     11979,
+     11979
+    ]
+   ],
+   "note": "Riddick’s gives only the resolution and the day, May 12, 1987, with no page. That day the Senate agreed to S. Res. 211, amending paragraphs 2 and 3(a) of Rule XXV, on p. 11979 of the bound Record. The page shown is p. 11979 of May 12, 1987."
+  },
+  "2.10": {
+   "pages": [
+    [
+     1617,
+     1617
+    ]
+   ],
+   "note": "Riddick’s gives only the resolution and the day, February 2, 1989, with no page. That day the Senate agreed to S. Res. 43, to amend paragraphs 2 and 3(a) of Rule XXV, on p. 1617 of the bound Record. The page shown is p. 1617 of February 2, 1989."
+  },
+  "3.0": {
+   "pages": [
+    [
+     8,
+     8
+    ]
+   ],
+   "note": "Riddick’s gives only the resolution and the day, January 5, 1981, with no page. That day the Senate agreed to S. Res. 13, amending paragraphs 2 and 3 of Rule XXV; it is read and agreed to without objection on p. 8 of the bound Record. The page shown is p. 8 of January 5, 1981."
+  },
+  "3.1": {
+   "pages": [
+    [
+     5130,
+     5132
+    ]
+   ],
+   "note": "Riddick’s gives only the resolution and the day, March 25, 1981, with no page. That day the Senate agreed to S. Res. 101, to change the status of the Committee on Small Business to that of a standing committee; it is read on p. 5130 and agreed to on p. 5132 of the bound Record. The pages shown are pp. 5130–5132 of March 25, 1981."
+  },
+  "3.2": {
+   "pages": [
+    [
+     22,
+     22
+    ]
+   ],
+   "note": "Riddick’s gives only the resolution and the day, January 3, 1983, with no page. That day the Senate agreed to S. Res. 6, to amend paragraphs 2 and 3 of Rule XXV; p. 22 lists it among the resolutions “considered and agreed to” that day (no other page of the day names it) of the bound Record. The page shown is p. 22 of January 3, 1983."
+  },
+  "3.3": {
+   "pages": [
+    [
+     4433,
+     4433
+    ]
+   ],
+   "note": "Riddick’s gives only the resolution and the day, March 5, 1985, with no page. That day the Senate agreed to S. Res. 88, amending paragraph 3(a) and (c) of Rule XXV, considered and agreed to on p. 4433 of the bound Record. The page shown is p. 4433 of March 5, 1985."
+  },
+  "3.4": {
+   "pages": [
+    [
+     199,
+     199
+    ]
+   ],
+   "note": "Riddick’s gives only the resolution and the day, January 6, 1987, with no page. That day the Senate agreed to S. Res. 14, to amend paragraphs 2 and 3 of Rule XXV, on p. 199 of the bound Record. The page shown is p. 199 of January 6, 1987."
+  },
+  "3.5": {
+   "pages": [
+    [
+     11979,
+     11979
+    ]
+   ],
+   "note": "Riddick’s gives only the resolution and the day, May 12, 1987, with no page. That day the Senate agreed to S. Res. 211, amending paragraphs 2 and 3(a) of Rule XXV, on p. 11979 of the bound Record. The page shown is p. 11979 of May 12, 1987."
+  },
+  "3.6": {
+   "pages": [
+    [
+     1617,
+     1617
+    ]
+   ],
+   "note": "Riddick’s gives only the resolution and the day, February 2, 1989, with no page. That day the Senate agreed to S. Res. 43, to amend paragraphs 2 and 3(a) of Rule XXV, on p. 1617 of the bound Record. The page shown is p. 1617 of February 2, 1989."
+  },
+  "4.0": {
+   "pages": [
+    [
+     8,
+     8
+    ]
+   ],
+   "note": "Riddick’s gives only the resolution and the day, January 5, 1981, with no page. That day the Senate agreed to S. Res. 13, amending paragraphs 2 and 3 of Rule XXV; it is read and agreed to without objection on p. 8 of the bound Record. The page shown is p. 8 of January 5, 1981."
+  },
+  "4.1": {
+   "pages": [
+    [
+     414,
+     414
+    ]
+   ],
+   "note": "Riddick’s gives only the resolution and the day, January 19, 1981, with no page. That day the Senate agreed to S. Res. 24, to amend paragraph 3 of Rule XXV, on p. 414 of the bound Record. The page shown is p. 414 of January 19, 1981."
+  },
+  "4.2": {
+   "pages": [
+    [
+     5130,
+     5132
+    ]
+   ],
+   "note": "Riddick’s gives only the resolution and the day, March 25, 1981, with no page. That day the Senate agreed to S. Res. 101, to change the status of the Committee on Small Business to that of a standing committee; it is read on p. 5130 and agreed to on p. 5132 of the bound Record. The pages shown are pp. 5130–5132 of March 25, 1981."
+  },
+  "4.3": {
+   "pages": [
+    [
+     2479,
+     2479
+    ]
+   ],
+   "note": "Riddick’s gives only the resolution and the day, February 9, 1984, with no page. That day the Senate agreed to S. Res. 338, “to increase the size of committees”; p. 2479 lists it as “considered and agreed to” (no other page of the day names it) of the bound Record. The page shown is p. 2479 of February 9, 1984."
+  },
+  "5.0": {
+   "pages": [
+    [
+     33608,
+     33608
+    ]
+   ],
+   "note": "Riddick’s gives only the resolution and the day, December 11, 1980, with no page. That day the Senate agreed to S. Res. 448, to make the Select Committee on Indian Affairs a permanent committee, on p. 33608 of the bound Record. The page shown is p. 33608 of December 11, 1980."
+  },
+  "5.1": {
+   "pages": [
+    [
+     4433,
+     4433
+    ]
+   ],
+   "note": "Riddick’s gives only the resolution and the day, March 5, 1985, with no page. That day the Senate agreed to S. Res. 88, amending paragraph 3(a) and (c) of Rule XXV, considered and agreed to on p. 4433 of the bound Record. The page shown is p. 4433 of March 5, 1985."
+  },
+  "5.2": {
+   "pages": [
+    [
+     199,
+     199
+    ]
+   ],
+   "note": "Riddick’s gives only the resolution and the day, January 6, 1987, with no page. That day the Senate agreed to S. Res. 14, to amend paragraphs 2 and 3 of Rule XXV, on p. 199 of the bound Record. The page shown is p. 199 of January 6, 1987."
+  },
+  "5.3": {
+   "pages": [
+    [
+     6061,
+     6061
+    ]
+   ],
+   "note": "Riddick’s gives only the resolution and the day, April 11, 1989, with no page. That day the Senate agreed to S. Res. 100, to amend paragraph 3(c) of Rule XXV (Indian Affairs, 10 members), on p. 6061 of the bound Record. The page shown is p. 6061 of April 11, 1989."
+  },
+  "6.0": {
+   "pages": [
+    [
+     5174,
+     5175
+    ]
+   ],
+   "note": "Riddick’s gives only the resolution and the day, March 11, 1980, with no page. That day the Senate agreed to S. Res. 281, relating to expenditures and staffs of committees; it is taken up on p. 5174 and, as amended, agreed to on p. 5175 of the bound Record. The pages shown are pp. 5174–5175 of March 11, 1980."
+  },
+  "9.0": {
+   "pages": [
+    [
+     3231,
+     3231
+    ]
+   ],
+   "note": "Riddick’s gives only the resolution and the day, March 1, 1990, with no page. That day the Senate agreed to S. Res. 250, to require each committee to submit its rules for printing, on p. 3231 of the bound Record. The page shown is p. 3231 of March 1, 1990."
+  },
+  "11.0": {
+   "pages": [
+    [
+     5174,
+     5175
+    ]
+   ],
+   "note": "Riddick’s gives only the resolution and the day, March 11, 1980, with no page. That day the Senate agreed to S. Res. 281, relating to expenditures and staffs of committees; it is taken up on p. 5174 and, as amended, agreed to on p. 5175 of the bound Record. The pages shown are pp. 5174–5175 of March 11, 1980."
+  },
+  "11.1": {
+   "pages": [
+    [
+     26875,
+     26875
+    ]
+   ],
+   "note": "Riddick’s gives only the resolution and the day, September 30, 1988, with no page. That day the Senate agreed to S. Res. 479, amending paragraph 9 of Rule XXVI; “The resolution (S. Res. 479) was agreed to” on p. 26875 of the bound Record. The page shown is p. 26875 of September 30, 1988."
+  },
+  "12.0": {
+   "pages": [
+    [
+     5174,
+     5175
+    ]
+   ],
+   "note": "Riddick’s gives only the resolution and the day, March 11, 1980, with no page. That day the Senate agreed to S. Res. 281, relating to expenditures and staffs of committees; it is taken up on p. 5174 and, as amended, agreed to on p. 5175 of the bound Record. The pages shown are pp. 5174–5175 of March 11, 1980."
+  },
+  "49.0": {
+   "pages": [
+    [
+     5174,
+     5175
+    ]
+   ],
+   "note": "Riddick’s gives only the resolution and the day, March 11, 1980, with no page. That day the Senate agreed to S. Res. 281, relating to expenditures and staffs of committees; it is taken up on p. 5174 and, as amended, agreed to on p. 5175 of the bound Record. The pages shown are pp. 5174–5175 of March 11, 1980."
+  },
+  "51.0": {
+   "pages": [
+    [
+     26875,
+     26875
+    ]
+   ],
+   "note": "Riddick’s gives only the resolution and the day, September 30, 1988, with no page. That day the Senate agreed to S. Res. 479, amending paragraph 9 of Rule XXVI; “The resolution (S. Res. 479) was agreed to” on p. 26875 of the bound Record. The page shown is p. 26875 of September 30, 1988."
+  },
+  "53.0": {
+   "pages": [
+    [
+     5174,
+     5175
+    ]
+   ],
+   "note": "Riddick’s gives only the resolution and the day, March 11, 1980, with no page. That day the Senate agreed to S. Res. 281, relating to expenditures and staffs of committees; it is taken up on p. 5174 and, as amended, agreed to on p. 5175 of the bound Record. The pages shown are pp. 5174–5175 of March 11, 1980."
+  },
+  "145.0": {
+   "pages": [
+    [
+     5130,
+     5132
+    ]
+   ],
+   "note": "Riddick’s gives only the resolution and the day, March 25, 1981, with no page. That day the Senate agreed to S. Res. 101, to change the status of the Committee on Small Business to that of a standing committee; it is read on p. 5130 and agreed to on p. 5132 of the bound Record. The pages shown are pp. 5130–5132 of March 25, 1981."
+  },
+  "146.0": {
+   "pages": [
+    [
+     5130,
+     5132
+    ]
+   ],
+   "note": "Riddick’s gives only the resolution and the day, March 25, 1981, with no page. That day the Senate agreed to S. Res. 101, to change the status of the Committee on Small Business to that of a standing committee; it is read on p. 5130 and agreed to on p. 5132 of the bound Record. The pages shown are pp. 5130–5132 of March 25, 1981."
+  },
+  "105.1": {
+   "pages": [
+    [
+     32260,
+     32260
+    ]
+   ],
+   "note": "Riddick’s gives only the day, November 14, 1979, with no page. That day the Senate agreed, 95 to 0, to S. Res. 274, the recodification of the Standing Rules, and printed the rules as recodified; Rule XXV, with the committees’ jurisdictions, is among them. The page shown is p. 32260 of November 14, 1979, where “the resolution (S. Res. 274), was agreed to.”"
+  },
+  "150.1": {
+   "pages": [
+    [
+     9889,
+     9892
+    ]
+   ],
+   "note": "Riddick’s gives only the day, October 22, 1945, with no page. That day the Senate debated and agreed to the resolution creating a special committee on atomic energy, and Senators argued over whether its chairman should be appointed by seniority (“Follow the rule of seniority and no one can complain”). The pages shown are pp. 9889–9892 of October 22, 1945, where the debate on seniority is."
+  },
+  "18.1": {
+   "pages": [
+    [
+     41,
+     63
+    ]
+   ],
+   "sess": "69-S",
+   "note": "Riddick’s prints this Record cite after the Journal cite, as “Record, 69-1, pp. 41-63.” These are pp. 41–63 of March 9, 1925, in the special session of the Senate at the start of the 69th Congress (March 4–18, 1925), which the Record prints in its volume 67 with the 69th Congress’s 1st session; footnote 20 cites the same pages. They are shown here."
+  },
+  "20.3": {
+   "sess": "68-2",
+   "pages": [
+    [
+     302,
+     303
+    ]
+   ],
+   "note": "Riddick’s prints this as “Journal, 68-2, pp. 302-03,” after the Record cite. The Senate Journal of the 68th Congress, 2d session, is bound with the special session of March 4–18, 1925, and its pp. 302–303 hold March 9, 1925: the same pages footnote 18 cites. Those pages are shown."
+  },
+  "27.1": {
+   "dates": [
+    [
+     1923,
+     12,
+     10
+    ],
+    [
+     1924,
+     1,
+     9
+    ]
+   ],
+   "pages": [
+    [
+     156,
+     158
+    ],
+    [
+     747,
+     747
+    ]
+   ],
+   "note": "Riddick’s prints “Dec. 10, 1923 and Jan. 9, 1924, … Record, pp. 156-58, 747”: pp. 156–158 are in the Senate’s proceedings of December 10, 1923, and p. 747 in those of January 9, 1924. Both are shown."
+  },
+  "119.0": {
+   "dates": [
+    [
+     1947,
+     7,
+     3
+    ],
+    [
+     1947,
+     7,
+     7
+    ],
+    [
+     1947,
+     7,
+     8
+    ]
+   ],
+   "note": "Riddick’s prints “July 3 and 8, 80-1” with no year; the 80th Congress, 1st session, sat in 1947, and the pages cited are in the Record of July 1947."
+  },
+  "83.4": {
+   "nofile": true,
+   "check": "govinfo.gov has the Senate Journal only up to 1946, so the Journal page cannot be shown. The Record of January 23, 1979 (pp. 714–908) was searched for the order letting the Committee on Appropriations sit during sessions of the Senate, and it was not found there.",
+   "note": "The Senate Journal for 1979 is not on govinfo.gov, and the matching order could not be found in that day’s Record, so no page is shown for this citation."
+  },
+  "18.2": {
+   "dates": [
+    [
+     1961,
+     1,
+     10
+    ],
+    [
+     1961,
+     1,
+     11
+    ],
+    [
+     1961,
+     1,
+     12
+    ],
+    [
+     1961,
+     1,
+     13
+    ]
+   ]
+  },
+  "130.1": {
+   "note": "Riddick’s prints the session as “62-63.” March 13, 1913 was in the special session of the Senate at the start of the 63d Congress (March 4–17, 1913), whose proceedings are bound in the Senate Journal of the 62d Congress, 3d session; p. 308 of that volume is shown."
+  },
+  "100.3": {
+   "pages": [
+    [
+     8814,
+     8836
+    ]
+   ],
+   "note": "Riddick’s cites pp. 8814–37 of November 13, 1942. govinfo.gov’s scan of this part of the 1942 Record (vol. 88, part 7) lacks pp. 8837–8868, so p. 8837, the last page cited, cannot be shown; pp. 8814–8836 are."
+  },
+  "110.2": {
+   "pages": [
+    [
+     835,
+     835
+    ],
+    [
+     838,
+     838
+    ],
+    [
+     844,
+     847
+    ],
+    [
+     961,
+     979
+    ]
+   ],
+   "note": "Riddick’s prints “Record, pp. 835, 838, 844-47, 988-1005.” Pages 988–1005 are in the House’s proceedings of February 8, 1949 and have nothing on the point. The Senate’s debate that day on where to refer the resolution creating a Special Committee on Small Business (S. Res. 55, with S. Res. 58) is on pp. 961–979, and footnote 110 also cites p. 968, in that debate. The pages shown are pp. 835, 838 and 844–847 of February 7, as printed, and pp. 961–979 of February 8 in place of pp. 988–1005."
+  },
+  "153.0": {
+   "dates": [
+    [
+     1937,
+     2,
+     8
+    ]
+   ],
+   "pages": [
+    [
+     949,
+     949
+    ]
+   ],
+   "note": "Riddick’s prints “Feb. 8, 1937, … Record, p. 1154.” Page 1154 is a House page of February 11, 1937, with nothing on the point. On February 8, 1937, p. 949, Senator Norris declines his appointments to the Select and Joint Committees on Government Organization, and the Vice President says “The Chair assumes that the original resolutions authorize him to fill the vacancies” and appoints Senator La Follette. That page is shown."
+  },
+  "27.0": {
+   "dates": [
+    [
+     1923,
+     12,
+     10
+    ],
+    [
+     1924,
+     1,
+     9
+    ]
+   ],
+   "note": "Riddick’s prints “Dec. 10, 1923 and Jan. 9, 1924, 68-1, Journal, pp. 40, 41, 89”: pp. 40–41 are in the Journal of December 10, 1923, and p. 89 in that of January 9, 1924. All three are shown."
+  }
+ },
+ "jrn_search": {
+  "83.2": {
+   "S": "Committee on Appropriations be authorized to sit",
+   "pick": 851,
+   "span": [
+    851,
+    851
+   ],
+   "note": "govinfo.gov has the Senate Journal only up to 1946. The Record of January 17, 1961 has the same order: on p. 851 Mr. Hayden asks unanimous consent “that the Committee on Appropriations be authorized to sit during the sessions of the Senate for the remainder of the present session of Congress,” and it is so ordered."
+  },
+  "88.0": {
+   "S": "acting jointly",
+   "pick": 7378,
+   "span": [
+    7377,
+    7378
+   ],
+   "note": "govinfo.gov has the Senate Journal only up to 1946. The Record of June 1, 1954 has the same action: on pp. 7377–7378 S. Res. 254, to authorize the Committees on Armed Services and Banking and Currency, “acting jointly,” to investigate tin smelting in the United States, is considered and agreed to."
+  },
+  "152.3": {
+   "S": "President pro tempore be, and he is hereby",
+   "pick": 10409,
+   "span": [
+    10409,
+    10409
+   ],
+   "note": "govinfo.gov has the Senate Journal only up to 1946. The Record of July 26, 1947 has the same order on p. 10409: notwithstanding the adjournment of the session, “the President pro tempore be, and he is hereby, authorized to make appointments to commissions or committees authorized by law, by concurrent action of the two Houses, or by order of the Senate.”"
+  }
+ },
+ "daily_phrases": {
+  "36.0": {
+   "S": "SENATE RESOLUTION 16"
+  },
+  "70.0": {
+   "S": "not authorized to meet"
+  },
+  "71.0": {
+   "S": "not authorized to meet"
+  },
+  "97.0": {
+   "S": "majority of the members of that committee"
+  }
+ },
+ "daily_pick": {
+  "36.0.S": 926,
+  "70.0.S": 21957,
+  "71.0.S": 29631,
+  "97.0.S": 12576
+ },
+ "page_notes": {
+  "rec/1947-07-03_p8206_8253-8256_8423-8430.pdf#8256": "This is the last page of the Senate’s proceedings of July 3, 1947; the House’s proceedings for that day begin lower on the page, so it carries the House’s running head."
+ }
+}

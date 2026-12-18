@@ -1,0 +1,44 @@
+{
+ "config": {
+  "running_head": [
+   "SENATE AMENDMENTS TO HOUSE BILL"
+  ],
+  "part": 126,
+  "title": "Senate Chamber—Display of Charts",
+  "kw_main": "chart",
+  "keywords": [
+   [
+    "chart",
+    "[Cc]hart"
+   ],
+   [
+    "exhibit",
+    "[Ee]xhibit"
+   ]
+  ],
+  "page_start": {
+   "1235": 360
+  },
+  "page_cut": {
+   "1235": [
+    [
+     630,
+     645
+    ]
+   ]
+  },
+  "law_targets": {
+   "1": [
+    "sman-98"
+   ]
+  }
+ },
+ "tokens": {
+  "ofthe": "of the",
+  "CHAMBER-DISPLAY": "CHAMBER—DISPLAY"
+ },
+ "cite_fixes": {},
+ "extra_notes": {
+  "2.0": "On p. 33527 Mr. Cotton asks under what rule or whose jurisdiction exhibits displayed on the floor are determined (a caricature had been shown in the well). The Presiding Officer: “There is no rule with respect to this matter. A Senator who wishes to display exhibits during the course of debate on a bill generally takes up this matter with the Sergeant at Arms, to determine whether the space is available.”"
+ }
+}

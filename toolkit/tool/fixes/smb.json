@@ -1,0 +1,101 @@
+{
+ "config": {
+  "running_head": [
+   "COMMITTEE ON SMALL BUSINESS",
+   "SENATE PROCEDURE"
+  ],
+  "part": 27,
+  "kw_main": "small business",
+  "keywords": [
+   [
+    "small business",
+    "[Ss]mall[- ]?[Bb]usiness"
+   ]
+  ],
+  "force": {
+   "Senate Resolution 58, 81st Congress, as": "major",
+   "Amended": "major",
+   "Senate Resolution 272, 82d Congress": "major",
+   "Jurisdiction:": "topic",
+   "Work of the Committee:": "topic",
+   "[Select Committee on Small Business-Additional": "label",
+   "Powers]": "label"
+  },
+  "text_links": [
+   [
+    "Senate Resolution 58, 81st Congress, as Amended",
+    [
+     "doc-rec-1950-02-20-p1943",
+     "doc-rec-1976-04-29-p11823",
+     "doc-rec-1977-02-04-p3694"
+    ]
+   ],
+   [
+    "Senate Resolution 272, 82d Congress",
+    [
+     "doc-rec-1950-05-26-p7770"
+    ]
+   ],
+   [
+    "Senate Resolution 58 of the 81st Congress",
+    [
+     "doc-rec-1950-02-20-p1943"
+    ]
+   ],
+   [
+    "Senate Resolution 58, agreed to February 20, 1950",
+    [
+     "doc-rec-1950-02-20-p1943"
+    ]
+   ],
+   [
+    "Senate Resolution 58 \\(February 20, 1950\\)",
+    [
+     "doc-rec-1950-02-20-p1943"
+    ]
+   ],
+   [
+    "S\\. Res\\. 104, agreed to April 29, 1976",
+    [
+     "doc-rec-1976-04-29-p11823"
+    ]
+   ],
+   [
+    "Senate Resolution 104",
+    [
+     "doc-rec-1976-04-29-p11823"
+    ]
+   ],
+   [
+    "15 U\\.S\\.C\\. 631 ff\\.",
+    [
+     "usc-15-631"
+    ]
+   ],
+   [
+    "15 U\\.S\\.C\\. 661 ff\\.",
+    [
+     "usc-15-661"
+    ]
+   ]
+  ]
+ },
+ "tokens": {
+  "8lst": "81st",
+  "AmerLan": "American",
+  "and-recommended": "and recommended",
+  "Business-Additional": "Business—Additional"
+ },
+ "seqs": [
+  [
+   [
+    "ofleg-",
+    "islation"
+   ],
+   [
+    "of",
+    "legislation"
+   ]
+  ]
+ ]
+}

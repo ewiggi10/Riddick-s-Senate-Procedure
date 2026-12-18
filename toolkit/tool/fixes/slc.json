@@ -1,0 +1,1005 @@
+{
+ "config": {
+  "running_head": [
+   "SENATE PROCEDURE",
+   "SENATE LEGAL COUNSEL"
+  ],
+  "part": 127,
+  "title": "Senate Legal Counsel",
+  "kw_main": "Legal Counsel",
+  "keywords": [
+   [
+    "counsel",
+    "[Cc]ounsel|COUNSEL"
+   ]
+  ],
+  "word_fixes": {
+   "1236": [
+    [
+     "1978,1",
+     "1978, @1",
+     null
+    ]
+   ],
+   "1238": [
+    [
+     "lOa",
+     "@10 a",
+     null
+    ]
+   ]
+  },
+  "text_links": [
+   [
+    "Title VII of the Ethics in Government Act of 1978 \\(2 U\\.S\\.C\\. §§ 288, et seq\\.\\)",
+    [
+     "doc-ethics78-title7",
+     "usc-2-288_seq"
+    ]
+   ],
+   [
+    "Title VII of the Ethics in Government Act of 1978(?! \\()",
+    [
+     "doc-ethics78-title7"
+    ]
+   ],
+   [
+    "Article I, section 6, clause 1 of the Constitution",
+    [
+     "doc-const-art1-s6c1"
+    ]
+   ],
+   [
+    "Article I, section 7,(?=\\s)",
+    [
+     "doc-const-art1-s7c1-named"
+    ]
+   ],
+   [
+    "first amendment",
+    [
+     "doc-const-amdt1"
+    ]
+   ],
+   [
+    "section 2 of article III of the Constitution",
+    [
+     "doc-const-art3-s2"
+    ]
+   ],
+   [
+    "2 U\\.S\\.C\\. §§ 192, 194",
+    [
+     "usc-2-192_194"
+    ]
+   ],
+   [
+    "Section 708\\(c\\) of the Ethics Act",
+    [
+     "stat-92-1880.708"
+    ]
+   ],
+   [
+    "Section 708\\(c\\)(?! of)",
+    [
+     "stat-92-1880.708"
+    ]
+   ]
+  ]
+ },
+ "tokens": {
+  "H[t]he": "\"[t]he",
+  "ofinvestigations.": "of investigations."
+ },
+ "seqs": [
+  [
+   [
+    "(2",
+    "U.S.c.",
+    "§",
+    "§",
+    "288,"
+   ],
+   [
+    "(2",
+    "U.S.C.",
+    "§§",
+    "288,"
+   ]
+  ],
+  [
+   [
+    "individuals-Members,"
+   ],
+   [
+    "individuals—Members,"
+   ]
+  ],
+  [
+   [
+    "employees-may"
+   ],
+   [
+    "employees—may"
+   ]
+  ],
+  [
+   [
+    "two-",
+    "thirds"
+   ],
+   [
+    "two-thirds"
+   ]
+  ]
+ ],
+ "cite_fixes": {},
+ "footnote_pages": {
+  "1236": [
+   [
+    1,
+    "2 U.S.C. § 288, et seq."
+   ],
+   [
+    2,
+    "The key document in the legislative history of the office is the report of the Committee on Governmental Affairs on the Public Officials Integrity Act of 1977, S. Rep. No. 170, 95th Cong., 1st Sess. (1977), reprinted in 1978 U.S. Code Cong. & Admin. News 4216."
+   ],
+   [
+    3,
+    "H.R. Rep. No. 1756, 95th Cong., 2d Sess. 80 (1978), reprinted in 1978 U.S. Code Cong. & Admin. News 4381, 4396. The interests of the House in litigation are represented by the General Counsel to the Clerk. Senate Counsel and House Counsel cooperate in litigation pursuant to the direction of the conference report on the Ethics Act that \"the Senate Legal Counsel should, whenever appropriate, cooperate and consult with the House in litigation matters of interest to both Houses.\" Id."
+   ]
+  ],
+  "1237": [
+   [
+    4,
+    "Ethics Act, § 701(a) and (b); 2 U.S.C. § 288 (a) and (b)."
+   ],
+   [
+    5,
+    "Ethics Act, § 702; 2 U.S.C. § 288a."
+   ],
+   [
+    6,
+    "S. Rep. No. 95-170, at 84; 1978 U.S. Code Cong. & Admin. News 4300."
+   ],
+   [
+    7,
+    "Ethics Act, § 704(a)(1); 2 U.S.C. § 288c(a)(1). \"The Counsel may not be directed to represent a defendant in a criminal action or an action involving the unofficial activity of the defendant . . . . [N]o representation may be provided in contested election cases.\" S. Rep. No. 95-170, at 87; 1978 U.S. Code Cong. & Admin. News 4303."
+   ],
+   [
+    8,
+    "S. Rep. No. 95-170, at 87; 1978 U.S. Code Cong. & Admin. News 4303."
+   ],
+   [
+    9,
+    "Hutchinson v. Proxmire, 443 U.S. 111 (1979)."
+   ]
+  ],
+  "1238": [
+   [
+    10,
+    "Brownsville Golden Age Nursing Home, Inc. v. Wells, 839 F.2d 155 (3d Cir. 1988)."
+   ],
+   [
+    11,
+    "McSurely v. McClellan, 753 F.2d 88 (D.C. Cir.), cert. denied, 474 U.S. 1005 (1985)."
+   ],
+   [
+    12,
+    "Hanson v. Hoffmann, 628 F.2d 42 (D.C. Cir. 1980). The provision of counsel by the Senate does not commit the Senate to pay for damages that may be awarded. Thus, in reporting S. Res. 463 of the 94th Congress, a resolution (prior to the creation of the Office of Senate Legal Counsel) to authorize the payment of fees for defense counsel in Hutchinson v. Proxmire, the Committee on Rules and Administration expressly stated that those payments \"would not include any amount that might possibly be obtained in the nature of a money judgment.\" S. Rep. No. 1041, 94th Cong., 2d Sess. 2 (1976). Payments of damages would require separate action by the Senate. Thus, disavowing the intent to create a precedent on indemnification by the Senate for the constitutional torts of its employees, the Senate, in agreeing to S. Res. 337 of the 99th Congress, determined that \"the unique circumstances\" of a judgment in McSurely v. McClellan against the widow of a former Senate employee, as representative of his estate, warranted the acceptance by the Senate of the responsibility of paying judgments resulting from the former employee's actions. 132 Cong. Rec. 1924 (1986) (remarks of Sen. Roth). See also 126 Cong. Rec. 22771 (1980) (text of S. Res. 497, 96th Cong., authorizing back pay for Capitol telephone operator reinstated as a result of a settlement in Hanson v. Hoffmann)."
+   ],
+   [
+    13,
+    "Hastings v. United States Senate, 716 F. Supp. 38 (D.D.C.), aff'd on other grounds, 887 F.2d 332 (D.C. Cir. 1989). The Senate's procedures in disciplining its Members have also been challenged. See Williams v. Bush, No. 81-2839 (D.D.C. Feb. 3, 1982) (claim by Senator that he was entitled to examine witnesses on the floor of the Senate during consideration of an expulsion resolution; the Senator had been accorded the right to subpoena and examine witnesses before the Select Committee on Ethics). A description of the proceedings and the court's opinion are found in Report of the Comm. on the Judiciary Identifying Court Proceedings and Actions of Vital Interest to the Congress, 97th Cong., 2d Sess., H.R. Prt. No. 22, at 105, 667 (Comm. Print 1982)."
+   ],
+   [
+    14,
+    "Humphrey v. Baker, 848 F.2d 211 (D.C. Cir.), cert. denied, 109 S.Ct. 491 (1988)."
+   ]
+  ],
+  "1239": [
+   [
+    15,
+    "Moore v. The United States House of Representatives, 733 F.2d 946 (D.C. Cir. 1984) (the Senate was also a defendant), cert. denied, 469 U.S. 1106 (1985)."
+   ],
+   [
+    16,
+    "Gregg v. Barrett, 771 F.2d 539 (D.C. Cir. 1985)."
+   ],
+   [
+    17,
+    "Murray v. Buchanan, 720 F.2d 689 (D.C. Cir. 1983) (en banc). Both Houses' chaplains, who invite a limited number of guest chaplains, have also been sued for not inviting as a guest a non theist to deliver secular remarks to open sessions of the Senate and the House. Kurtz v. Baker, 829 F.2d 1133 (D.C. Cir. 1987), cert. denied, 486 U.S. 1059 (1988)."
+   ],
+   [
+    18,
+    "Ethics Act, § 704(a)(2); 2 U.S.C. § 288c(a)(2). See, e.g., In the Matter of the Applications of the City of El Paso, Texas, 887 F.2d 1103 (D.C. Cir. 1989); United Transportation Union v. Springfield Terminal Railway Co., 132 F.R.D. 4 (D. Me. 1990)."
+   ],
+   [
+    19,
+    "S. Rep. No. 95-170, at 88; 1978 U.S. Code Cong. & Admin. News 4304 (\"[T]he Counsel may be directed to defend [Senate parties] if the case is civil or criminal in nature but only if the subpoena arises from the performance of official duties. Grand jury subpoenas for Congressional documents and testimony are a matter of routine. Most such subpoenas arise when Congress investigates conduct which results in a criminal indictment.\")."
+   ],
+   [
+    20,
+    "Resolutions that authorize testimony by Senators have recited that \"by Rule VI of the Standing Rules of the Senate, no Senator shall absent himself from the service of the Senate without leave,\" and that testimony is authorized \"except when [the Senator's] attendance at the Senate is necessary for the performance of [the Senator's] legislative duties,\" and, when appropriate, \"except concerning matters about which a privilege against disclosure should be asserted.\" E.g., 132 Cong. Rec. 19604-05 (1986) (text of S. Res. 460, 99th Cong.)."
+   ]
+  ],
+  "1240": [
+   [
+    21,
+    "Apart from language that is particularly applicable to testimony by Senators, see note 20 supra, resolutions that authorize Senate testimony or the production of Senate records recite (with variations appropriate to the case) that \"by the privileges of the United States Senate and Rule XI of the Standing Rules of the Senate, no evidence under the control or in the possession of the Senate can, by the judicial process, be taken from such control or possession but by permission of the Senate . . . . [W]hen it appears that testimony of Members or employees of the Senate is or may be needful for use in any court for the promotion of justice, the Senate will take such action as will promote the ends of justice consistent with the privileges and rights of the Senate.\" E.g., 132 Cong. Rec. 19604-05 (1986) (text of S. Res. 460, 99th Cong.). Where an issue of Senate privilege might arise, these resolutions often also will provide for representation of the subpoenaed Senate party by the Senate Legal Counsel. E.g., id."
+   ],
+   [
+    22,
+    "A resolution to direct the Senate Legal Counsel to defend the Senate, a committee or subcommittee, or a Member, officer, or employee of the Senate, is subject to special rules on limited debate. Ethics Act, § 711(a)(2); 2 U.S.C. § 288j(a)(2). Under some circumstances, representation of a Member, officer, or employee by the Office of Senate Legal Counsel may be barred, as a matter of professional responsibility, because of a conflict between that representation and other responsibilities of the Counsel. The Ethics Act establishes a procedure to be followed when such a conflict is presented. Under the Act, if a \"conflict or inconsistency\" exists between representation of an individual and other responsibilities of the Counsel, the Counsel is required to \"notify the Joint Leadership Group, and any party represented or person affected.\" Ethics Act, § 710(a); 2 U.S.C. § 288i(a). Upon such notification, the Joint Leadership Group must recommend action to resolve or avoid the identified conflict. Ethics Act, § 710(b); 2 U.S.C. § 288i(b). If that recommendation is approved by a two-thirds vote of the Joint Leadership Group, the Counsel must follow the recommendation. If the recommendation is not so approved, the Joint Leadership Group is required to publish notification of the conflict and the proposed recommendation in the Congressional Record. Id. If after fifteen days the Senate has not directed that the conflict be resolved in another manner, the Counsel is required to follow the recommendation published in the Record. Id. Where an individual is not represented by the Counsel because of the existence of a conflict, the Senate may authorize reimbursement for that individual's fees and costs incurred in obtaining other representation. Ethics Act, § 710(d); 2 U.S.C. § 288i(d)."
+   ],
+   [
+    23,
+    "S. Rep. No. 95-170, at 85; 1978 U.S. Code Cong. & Admin. News 4301."
+   ],
+   [
+    24,
+    "Ethics Act, § 703(a); 2 U.S.C. § 288b(a)."
+   ],
+   [
+    25,
+    "128 Cong. Rec. 26769 (1982) (text of S. Res. 490, 97th Cong.)."
+   ]
+  ],
+  "1241": [
+   [
+    26,
+    "Ethics Act, § 704(b); 2 U.S.C. § 288c(b). \"It is a basic principle of the American Bar Association's Canons of Ethics that a client be given the freedom to choose the attorney who will represent him. Accordingly, while this bill provides that, with respect to committees ... the representation by the [Senate] Legal Counsel will be mandatory, with respect to the representation of an individual, the Counsel can provide representation only if the individual to be represented consents.\" S. Rep. No. 95-170, at 88; 1978 U.S. Code Cong. & Admin. News 4304."
+   ],
+   [
+    27,
+    "Ethics Act, §§ 703(d)(2), 707; 2 U.S.C. §§ 288b(d)(2), 288f."
+   ],
+   [
+    28,
+    "In the Matter of the Application of the United States Senate Permanent Subcommittee on Investigations, 655 F.2d 1232 (D.C. Cir.), cert. denied, 454 U.S. 1084 (1981)."
+   ]
+  ],
+  "1242": [
+   [
+    29,
+    "Ethics Act, § 705(f)(1); 28 U.S.C. § 1365."
+   ],
+   [
+    30,
+    "See S. Rep. No. 98, 101st Cong., 1st Sess. (1989)."
+   ],
+   [
+    31,
+    "Ethics Act, § 703(b); 2 U.S.C. § 288b(b)."
+   ],
+   [
+    32,
+    "Ethics Act, § 705(c); 2 U.S.C. § 288d(c)."
+   ]
+  ],
+  "1243": [
+   [
+    33,
+    "28 U.S.C. § 1365(a)."
+   ],
+   [
+    34,
+    "Ethics Act, §§ 706, 713(a); 2 U.S.C. §§ 288e, 288l(a). \"The Counsel may not be directed to intervene or appear in the name of an individual Member or any group of Members. Primarily the Counsel should represent the institutional interest of Congress. Individual Members have often brought successful legal actions in their own names which have benefited Congress as an institution, but for the Counsel to represent such individual Members is likely to involve partisan considerations.\" S. Rep. No. 95-170, at 98; 1978 U.S. Code Cong. & Admin. News 4314."
+   ],
+   [
+    35,
+    "Ethics Act, § 706(a); 2 U.S.C. § 288e(a)."
+   ],
+   [
+    36,
+    "To enable the Houses of Congress to determine whether they should appear in litigation to defend Acts of Congress, the Attorney General is required to report to each House whenever he or she \"determines that the Department of Justice will contest, or will refrain from defending, any provision of law enacted by the Congress in any proceeding before any court of the United States, or in any administrative or other proceeding, because of the position of the Department of Justice that such provision of law is not constitutional.\" Department of Justice Appropriation Authorization Act, Fiscal Year 1980, Pub. L. No. 96-132, § 21(a)(2), 93 Stat. 1040, 1049-50, extended by Departments of Commerce, Justice, and State, the Judiciary, and Related Agencies Appropriations Act, 1991, Pub. L. No. 101-515, § 202(a), 104 Stat. 2101, 2116-17. The Attorney General is also required to provide timely notice to the Senate Legal Counsel of any determination by the Department of Justice not to appeal, in a case in which the United States is a party, any decision affecting the constitutionality of an Act of Congress. Ethics Act, § 712(b); 2 U.S.C. § 288k(b)."
+   ],
+   [
+    37,
+    "Morrison v. Olson, 487 U.S. 654 (1988). Other cases in which the Senate Legal Counsel has appeared to defend Acts of Congress that were being challenged by the executive branch include Metro Broadcasting, Inc. v. Federal Communications Commission, 110 S.Ct. 2997 (1990) (constitutionality of Congressionally mandated affirmative action requirement); Immigration and Naturalization Service v. Chadha, 462 U.S. 919 (1983) (constitutionality of legislative veto); Ameron v. U.S. Army Corps of Engineers, 809 F.2d 979 (3rd Cir. 1986), cert. dismissed, 109 S.Ct. 297 (1988) (constitutionality of Comptroller General's role under Competition in Contracting Act); Lear Siegler, Inc., Energy Products Division v. Lehman, 842 F.2d 1102 (9th Cir. 1988)(same); In re Benny, 812 F.2d 1133 (9th Cir. 1987) (constitutionality of provisions of Bankruptcy Amendments and Federal Judgeship Act of 1984); In re Koerner, 800 F.2d 1358 (5th Cir. 1986)(same). The Senate Legal Counsel has also appeared in litigation to suggest prudential grounds for the Court not to decide the merits of an executive branch challenge to the constitutionality of an Act of Congress. American Foreign Service Ass'n v. Garfinkel, 109 S.Ct. 1693 (1989). In some cases the Senate Legal Counsel has joined the executive branch in defending certain features of a statute, while defending against the executive branch's challenge to other aspects of the law in question. Thus, in Bowsher v. Synar, 478 U.S. 714 (1986), the Senate joined the executive branch in defending the Balanced Budget and Emergency Deficit Control Act of 1985 (\"Gramm-Rudman-Hollings\") against a challenge that it constituted an unconstitutional delegation of Congressional power, while opposing the plaintiffs' and the executive branch's claim that the Comptroller General's role under the Act violated the separation of powers. In Mistretta v. United States, 109 S.Ct. 647(1989), the Senate Legal Counsel appeared in the name of the Senate in the Supreme Court to support the United States Sentencing Commission's defense of the Sentencing Reform Act of 1984 after the executive branch, which generally supported the Act, questioned the constitutionality of the provision of the law that placed the commission in the judicial branch. See 134 Cong. Rec. 12100 (1988) (statement of Sen. Byrd on S. Res. 434, 100th Cong.). The Senate has also directed the Senate Legal Counsel to defend the constitutionality of a Federal statute where the executive branch, without challenging the statute, has failed to defend it, e.g., United States ex rel. Stillwell v. Hughes Helicopters, Inc., 714 F. Supp. 1084 (C.D. Cal. 1989) (constitutionality of qui tam provisions of the False Claims Act), and also to defend the constitutionality of a statute where there was concern that the executive branch's defense, in light of legislative positions it had taken before the Congress, might be ambivalent. See United States v. Eichman, 110 S.Ct. 2404 (1990); 135 Cong. Rec. S16191-92 (daily ed. Nov. 19, 1989) (statement of Sen. Mitchell on S. Res. 213, 101st Cong., authorizing appearance of Senate as amicus curiae to defend the constitutionality in that case of the Flag Protection Act of 1989)."
+   ]
+  ],
+  "1244": [
+   [
+    38,
+    "Barnes v. Kline, 759 F.2d 21 (D.C. Cir. 1985), vacated as moot sub nom. Burke v. Barnes, 479 U.S. 361 (1987)."
+   ],
+   [
+    39,
+    "In re Grand Jury Impanelled October 2, 1978 (79-2), 510 F. Supp. 112 (D.D.C. 1981) (appearance on behalf of Committee on the Judiciary to obtain Department of Justice documents relating to Robert Vesco); United States v. Dorfman, No. 81 CR 269 (N.D. Ill. 1981) (appearance on behalf of Select Committee on Ethics to obtain wiretap evidence relating to alleged conspiracy to bribe member of the Senate) (a description of the proceedings and the transcript of the court proceedings in this case are found in Report of the Committee on the Judiciary Identifying Court Proceedings and Actions of Vital Interest to the Congress, 97th Cong., 2d Sess., H.R. Prt. No. 14, at 294, 407 (Comm. Print 1981))."
+   ]
+  ],
+  "1245": [
+   [
+    40,
+    "Common Cause v. Bolger, 574 F. Supp. 672 (D.D.C. 1982), aff'd, 461 U.S. 911 (1983)."
+   ],
+   [
+    41,
+    "Peter Kiewit Sons' Co. v. U.S. Army Corps of Engineers, 714 F.2d 163 (D.C. Cir. 1983)."
+   ],
+   [
+    42,
+    "Paisley v. CIA, 724 F.2d 201 (D.C. Cir. 1984)."
+   ],
+   [
+    43,
+    "Ethics Act, § 708(a) (5) and (6); 2 U.S.C. § 288g(a) (5) and (6)."
+   ],
+   [
+    44,
+    "2 U.S.C. § 288g(c)."
+   ]
+  ],
+  "1246": [
+   [
+    45,
+    "See 126 Cong. Rec. 6892-93 (1980) (text of S. Res. 396, 96th Cong.). The Senate Legal Counsel has also defended the Public Printer in actions brought to restrain the printing of Senate documents. See 135 Cong. Rec. S6397 (daily ed. June 8, 1989) (text of S. Res. 143, 101st Cong.)."
+   ],
+   [
+    46,
+    "See S. Rep. No. 1015, 96th Cong., 2d Sess. (1980)."
+   ],
+   [
+    47,
+    "See S. Rep. No. 682, 97th Cong., 2d Sess. (1982)."
+   ],
+   [
+    48,
+    "See S. Hrg. No. 812, 99th Cong., 2d Sess. (1986)."
+   ],
+   [
+    49,
+    "See S. Rep. No. 164, 101st Cong., 1st Sess. (1989)."
+   ],
+   [
+    50,
+    "See S. Rep. No. 156, 101st Cong., 1st Sess. (1989)."
+   ],
+   [
+    51,
+    "128 Cong. Rec. 29927 (1982) (text of S. Res. 492, 97th Cong.); S. Rep. No. 649, 97th Cong., 2d Sess. (1982)."
+   ]
+  ]
+ },
+ "markers": {
+  "1": {
+   "page": 1236,
+   "replace": "@1"
+  },
+  "10": {
+   "page": 1238,
+   "replace": "@10"
+  },
+  "40": {
+   "page": 1245,
+   "replace": "4o"
+  }
+ },
+ "day_cites": {
+  "1": [
+   {
+    "span": "2 U.S.C. § 288, et seq.",
+    "kind": "law",
+    "id": "usc-2-288_seq",
+    "over": true
+   }
+  ],
+  "2": [
+   {
+    "span": "S. Rep. No. 170, 95th Cong., 1st Sess. (1977), reprinted in 1978 U.S. Code Cong. & Admin. News 4216",
+    "kind": "law",
+    "id": "doc-srpt-95-170"
+   }
+  ],
+  "3": [
+   {
+    "span": "H.R. Rep. No. 1756, 95th Cong., 2d Sess. 80 (1978), reprinted in 1978 U.S. Code Cong. & Admin. News 4381, 4396",
+    "kind": "law",
+    "id": "doc-hrpt-95-1756"
+   }
+  ],
+  "4": [
+   {
+    "span": "Ethics Act, § 701(a) and (b)",
+    "kind": "law",
+    "id": "stat-92-1875.701"
+   }
+  ],
+  "5": [
+   {
+    "span": "Ethics Act, § 702",
+    "kind": "law",
+    "id": "stat-92-1877.702"
+   }
+  ],
+  "6": [
+   {
+    "span": "S. Rep. No. 95-170, at 84; 1978 U.S. Code Cong. & Admin. News 4300",
+    "kind": "law",
+    "id": "doc-srpt-95-170"
+   }
+  ],
+  "7": [
+   {
+    "span": "Ethics Act, § 704(a)(1)",
+    "kind": "law",
+    "id": "stat-92-1877.704"
+   },
+   {
+    "span": "S. Rep. No. 95-170, at 87; 1978 U.S. Code Cong. & Admin. News 4303",
+    "kind": "law",
+    "id": "doc-srpt-95-170"
+   }
+  ],
+  "8": [
+   {
+    "span": "S. Rep. No. 95-170, at 87; 1978 U.S. Code Cong. & Admin. News 4303",
+    "kind": "law",
+    "id": "doc-srpt-95-170"
+   }
+  ],
+  "9": [
+   {
+    "span": "Hutchinson v. Proxmire, 443 U.S. 111 (1979)",
+    "kind": "law",
+    "id": "doc-usrep-443-111"
+   }
+  ],
+  "10": [
+   {
+    "span": "Brownsville Golden Age Nursing Home, Inc. v. Wells, 839 F.2d 155 (3d Cir. 1988)",
+    "kind": "law",
+    "id": "doc-brownsville-839-f2d-155"
+   }
+  ],
+  "11": [
+   {
+    "span": "McSurely v. McClellan, 753 F.2d 88 (D.C. Cir.)",
+    "kind": "law",
+    "id": "doc-mcsurely-753-f2d-88"
+   },
+   {
+    "span": "cert. denied, 474 U.S. 1005 (1985)",
+    "kind": "law",
+    "id": "doc-usrep-474-1005"
+   }
+  ],
+  "12": [
+   {
+    "span": "Hanson v. Hoffmann, 628 F.2d 42 (D.C. Cir. 1980)",
+    "kind": "law",
+    "id": "doc-hanson-628-f2d-42"
+   },
+   {
+    "span": "S. Rep. No. 1041, 94th Cong., 2d Sess. 2 (1976)",
+    "kind": "law",
+    "id": "doc-srpt-94-1041"
+   },
+   {
+    "span": "132 Cong. Rec. 1924 (1986)",
+    "kind": "record",
+    "dates": "Feb. 6, 1986",
+    "sess": "99-2",
+    "pages": "p. 1924"
+   },
+   {
+    "span": "126 Cong. Rec. 22771 (1980)",
+    "kind": "record",
+    "dates": "Aug. 25, 1980",
+    "sess": "96-2",
+    "pages": "p. 22771"
+   }
+  ],
+  "13": [
+   {
+    "span": "Hastings v. United States Senate, 716 F. Supp. 38 (D.D.C.), aff'd on other grounds, 887 F.2d 332 (D.C. Cir. 1989)",
+    "kind": "law",
+    "id": "doc-hastings-716-fsupp-38"
+   },
+   {
+    "span": "Williams v. Bush, No. 81-2839 (D.D.C. Feb. 3, 1982)",
+    "kind": "law",
+    "id": "doc-williams-81-2839"
+   },
+   {
+    "span": "Report of the Comm. on the Judiciary Identifying Court Proceedings and Actions of Vital Interest to the Congress, 97th Cong., 2d Sess., H.R. Prt. No. 22, at 105, 667 (Comm. Print 1982)",
+    "kind": "law",
+    "id": "doc-hprt-97-22"
+   }
+  ],
+  "14": [
+   {
+    "span": "Humphrey v. Baker, 848 F.2d 211 (D.C. Cir.)",
+    "kind": "law",
+    "id": "doc-humphrey-848-f2d-211"
+   },
+   {
+    "span": "cert. denied, 109 S.Ct. 491 (1988)",
+    "kind": "law",
+    "id": "doc-usrep-488-966"
+   }
+  ],
+  "15": [
+   {
+    "span": "Moore v. The United States House of Representatives, 733 F.2d 946 (D.C. Cir. 1984)",
+    "kind": "law",
+    "id": "doc-moore-733-f2d-946"
+   },
+   {
+    "span": "cert. denied, 469 U.S. 1106 (1985)",
+    "kind": "law",
+    "id": "doc-usrep-469-1106"
+   }
+  ],
+  "16": [
+   {
+    "span": "Gregg v. Barrett, 771 F.2d 539 (D.C. Cir. 1985)",
+    "kind": "law",
+    "id": "doc-gregg-771-f2d-539"
+   }
+  ],
+  "17": [
+   {
+    "span": "Murray v. Buchanan, 720 F.2d 689 (D.C. Cir. 1983) (en banc)",
+    "kind": "law",
+    "id": "doc-murray-720-f2d-689"
+   },
+   {
+    "span": "Kurtz v. Baker, 829 F.2d 1133 (D.C. Cir. 1987)",
+    "kind": "law",
+    "id": "doc-kurtz-829-f2d-1133"
+   },
+   {
+    "span": "cert. denied, 486 U.S. 1059 (1988)",
+    "kind": "law",
+    "id": "doc-usrep-486-1059"
+   }
+  ],
+  "18": [
+   {
+    "span": "Ethics Act, § 704(a)(2)",
+    "kind": "law",
+    "id": "stat-92-1877.704"
+   },
+   {
+    "span": "In the Matter of the Applications of the City of El Paso, Texas, 887 F.2d 1103 (D.C. Cir. 1989)",
+    "kind": "law",
+    "id": "doc-elpaso-887-f2d-1103"
+   },
+   {
+    "span": "United Transportation Union v. Springfield Terminal Railway Co., 132 F.R.D. 4 (D. Me. 1990)",
+    "kind": "law",
+    "id": "doc-utu-132-frd-4"
+   }
+  ],
+  "19": [
+   {
+    "span": "S. Rep. No. 95-170, at 88; 1978 U.S. Code Cong. & Admin. News 4304",
+    "kind": "law",
+    "id": "doc-srpt-95-170"
+   }
+  ],
+  "20": [
+   {
+    "span": "132 Cong. Rec. 19604-05 (1986)",
+    "kind": "record",
+    "dates": "Aug. 6, 1986",
+    "sess": "99-2",
+    "pages": "pp. 19604-05"
+   }
+  ],
+  "21": [
+   {
+    "span": "132 Cong. Rec. 19604-05 (1986)",
+    "kind": "record",
+    "dates": "Aug. 6, 1986",
+    "sess": "99-2",
+    "pages": "pp. 19604-05"
+   }
+  ],
+  "22": [
+   {
+    "span": "Ethics Act, § 711(a)(2)",
+    "kind": "law",
+    "id": "stat-92-1882.711"
+   },
+   {
+    "span": "Ethics Act, § 710(a)",
+    "kind": "law",
+    "id": "stat-92-1882.710"
+   },
+   {
+    "span": "Ethics Act, § 710(b)",
+    "kind": "law",
+    "id": "stat-92-1882.710"
+   },
+   {
+    "span": "Ethics Act, § 710(d)",
+    "kind": "law",
+    "id": "stat-92-1882.710"
+   }
+  ],
+  "23": [
+   {
+    "span": "S. Rep. No. 95-170, at 85; 1978 U.S. Code Cong. & Admin. News 4301",
+    "kind": "law",
+    "id": "doc-srpt-95-170"
+   }
+  ],
+  "24": [
+   {
+    "span": "Ethics Act, § 703(a)",
+    "kind": "law",
+    "id": "stat-92-1877.703"
+   }
+  ],
+  "25": [
+   {
+    "span": "128 Cong. Rec. 26769 (1982)",
+    "kind": "record",
+    "dates": "Oct. 1, 1982",
+    "sess": "97-2",
+    "pages": "p. 26769"
+   }
+  ],
+  "26": [
+   {
+    "span": "Ethics Act, § 704(b)",
+    "kind": "law",
+    "id": "stat-92-1877.704"
+   },
+   {
+    "span": "S. Rep. No. 95-170, at 88; 1978 U.S. Code Cong. & Admin. News 4304",
+    "kind": "law",
+    "id": "doc-srpt-95-170"
+   }
+  ],
+  "27": [
+   {
+    "span": "Ethics Act, §§ 703(d)(2)",
+    "kind": "law",
+    "id": "stat-92-1877.703"
+   },
+   {
+    "span": "707",
+    "kind": "law",
+    "id": "stat-92-1880.707"
+   },
+   {
+    "span": "2 U.S.C. §§ 288b(d)(2)",
+    "kind": "law",
+    "id": "usc-2-288b"
+   },
+   {
+    "span": "288f",
+    "kind": "law",
+    "id": "usc-2-288f"
+   }
+  ],
+  "28": [
+   {
+    "span": "In the Matter of the Application of the United States Senate Permanent Subcommittee on Investigations, 655 F.2d 1232 (D.C. Cir.)",
+    "kind": "law",
+    "id": "doc-psi-655-f2d-1232"
+   },
+   {
+    "span": "cert. denied, 454 U.S. 1084 (1981)",
+    "kind": "law",
+    "id": "doc-usrep-454-1084"
+   }
+  ],
+  "29": [
+   {
+    "span": "Ethics Act, § 705(f)(1)",
+    "kind": "law",
+    "id": "stat-92-1878.705"
+   }
+  ],
+  "30": [
+   {
+    "span": "S. Rep. No. 98, 101st Cong., 1st Sess. (1989)",
+    "kind": "law",
+    "id": "doc-srpt-101-98"
+   }
+  ],
+  "31": [
+   {
+    "span": "Ethics Act, § 703(b)",
+    "kind": "law",
+    "id": "stat-92-1877.703"
+   }
+  ],
+  "32": [
+   {
+    "span": "Ethics Act, § 705(c)",
+    "kind": "law",
+    "id": "stat-92-1878.705"
+   }
+  ],
+  "34": [
+   {
+    "span": "Ethics Act, §§ 706",
+    "kind": "law",
+    "id": "stat-92-1880.706"
+   },
+   {
+    "span": "713(a)",
+    "kind": "law",
+    "id": "stat-92-1883.713"
+   },
+   {
+    "span": "2 U.S.C. §§ 288e",
+    "kind": "law",
+    "id": "usc-2-288e"
+   },
+   {
+    "span": "288l(a)",
+    "kind": "law",
+    "id": "usc-2-288l"
+   },
+   {
+    "span": "S. Rep. No. 95-170, at 98; 1978 U.S. Code Cong. & Admin. News 4314",
+    "kind": "law",
+    "id": "doc-srpt-95-170"
+   }
+  ],
+  "35": [
+   {
+    "span": "Ethics Act, § 706(a)",
+    "kind": "law",
+    "id": "stat-92-1880.706"
+   }
+  ],
+  "36": [
+   {
+    "span": "Ethics Act, § 712(b)",
+    "kind": "law",
+    "id": "stat-92-1883.712"
+   }
+  ],
+  "37": [
+   {
+    "span": "Morrison v. Olson, 487 U.S. 654 (1988)",
+    "kind": "law",
+    "id": "doc-usrep-487-654"
+   },
+   {
+    "span": "Metro Broadcasting, Inc. v. Federal Communications Commission, 110 S.Ct. 2997 (1990)",
+    "kind": "law",
+    "id": "doc-usrep-497-547"
+   },
+   {
+    "span": "Immigration and Naturalization Service v. Chadha, 462 U.S. 919 (1983)",
+    "kind": "law",
+    "id": "doc-usrep-462-919"
+   },
+   {
+    "span": "Ameron v. U.S. Army Corps of Engineers, 809 F.2d 979 (3rd Cir. 1986)",
+    "kind": "law",
+    "id": "doc-ameron-809-f2d-979"
+   },
+   {
+    "span": "cert. dismissed, 109 S.Ct. 297 (1988)",
+    "kind": "law",
+    "id": "doc-usrep-488-918"
+   },
+   {
+    "span": "Lear Siegler, Inc., Energy Products Division v. Lehman, 842 F.2d 1102 (9th Cir. 1988)",
+    "kind": "law",
+    "id": "doc-learsiegler-842-f2d-1102"
+   },
+   {
+    "span": "In re Benny, 812 F.2d 1133 (9th Cir. 1987)",
+    "kind": "law",
+    "id": "doc-benny-812-f2d-1133"
+   },
+   {
+    "span": "In re Koerner, 800 F.2d 1358 (5th Cir. 1986)",
+    "kind": "law",
+    "id": "doc-koerner-800-f2d-1358"
+   },
+   {
+    "span": "American Foreign Service Ass'n v. Garfinkel, 109 S.Ct. 1693 (1989)",
+    "kind": "law",
+    "id": "doc-usrep-490-153"
+   },
+   {
+    "span": "Bowsher v. Synar, 478 U.S. 714 (1986)",
+    "kind": "law",
+    "id": "doc-usrep-478-714"
+   },
+   {
+    "span": "Mistretta v. United States, 109 S.Ct. 647(1989)",
+    "kind": "law",
+    "id": "doc-usrep-488-361"
+   },
+   {
+    "span": "134 Cong. Rec. 12100 (1988)",
+    "kind": "record",
+    "dates": "May 24, 1988",
+    "sess": "100-2",
+    "pages": "p. 12100"
+   },
+   {
+    "span": "United States ex rel. Stillwell v. Hughes Helicopters, Inc., 714 F. Supp. 1084 (C.D. Cal. 1989)",
+    "kind": "law",
+    "id": "doc-stillwell-714-fsupp-1084"
+   },
+   {
+    "span": "United States v. Eichman, 110 S.Ct. 2404 (1990)",
+    "kind": "law",
+    "id": "doc-usrep-496-310"
+   },
+   {
+    "span": "135 Cong. Rec. S16191-92 (daily ed. Nov. 19, 1989)",
+    "kind": "record",
+    "dates": "Nov. 19, 1989",
+    "sess": "101-1",
+    "pages": "p. S 16191-92"
+   }
+  ],
+  "38": [
+   {
+    "span": "Barnes v. Kline, 759 F.2d 21 (D.C. Cir. 1985)",
+    "kind": "law",
+    "id": "doc-barnes-759-f2d-21"
+   },
+   {
+    "span": "Burke v. Barnes, 479 U.S. 361 (1987)",
+    "kind": "law",
+    "id": "doc-usrep-479-361"
+   }
+  ],
+  "39": [
+   {
+    "span": "In re Grand Jury Impanelled October 2, 1978 (79-2), 510 F. Supp. 112 (D.D.C. 1981)",
+    "kind": "law",
+    "id": "doc-grandjury-510-fsupp-112"
+   },
+   {
+    "span": "United States v. Dorfman, No. 81 CR 269 (N.D. Ill. 1981)",
+    "kind": "law",
+    "id": "doc-dorfman-81cr269"
+   },
+   {
+    "span": "Report of the Committee on the Judiciary Identifying Court Proceedings and Actions of Vital Interest to the Congress, 97th Cong., 2d Sess., H.R. Prt. No. 14, at 294, 407 (Comm. Print 1981)",
+    "kind": "law",
+    "id": "doc-hprt-97-14"
+   }
+  ],
+  "40": [
+   {
+    "span": "Common Cause v. Bolger, 574 F. Supp. 672 (D.D.C. 1982)",
+    "kind": "law",
+    "id": "doc-commoncause-574-fsupp-672"
+   },
+   {
+    "span": "aff'd, 461 U.S. 911 (1983)",
+    "kind": "law",
+    "id": "doc-usrep-461-911"
+   }
+  ],
+  "41": [
+   {
+    "span": "Peter Kiewit Sons' Co. v. U.S. Army Corps of Engineers, 714 F.2d 163 (D.C. Cir. 1983)",
+    "kind": "law",
+    "id": "doc-kiewit-714-f2d-163"
+   }
+  ],
+  "42": [
+   {
+    "span": "Paisley v. CIA, 724 F.2d 201 (D.C. Cir. 1984)",
+    "kind": "law",
+    "id": "doc-paisley-724-f2d-201"
+   }
+  ],
+  "43": [
+   {
+    "span": "Ethics Act, § 708(a) (5) and (6)",
+    "kind": "law",
+    "id": "stat-92-1880.708"
+   }
+  ],
+  "45": [
+   {
+    "span": "126 Cong. Rec. 6892-93 (1980)",
+    "kind": "record",
+    "dates": "Mar. 27, 1980",
+    "sess": "96-2",
+    "pages": "pp. 6892-93"
+   },
+   {
+    "span": "135 Cong. Rec. S6397 (daily ed. June 8, 1989)",
+    "kind": "record",
+    "dates": "June 8, 1989",
+    "sess": "101-1",
+    "pages": "p. S 6397"
+   }
+  ],
+  "46": [
+   {
+    "span": "S. Rep. No. 1015, 96th Cong., 2d Sess. (1980)",
+    "kind": "law",
+    "id": "doc-srpt-96-1015"
+   }
+  ],
+  "47": [
+   {
+    "span": "S. Rep. No. 682, 97th Cong., 2d Sess. (1982)",
+    "kind": "law",
+    "id": "doc-srpt-97-682"
+   }
+  ],
+  "48": [
+   {
+    "span": "S. Hrg. No. 812, 99th Cong., 2d Sess. (1986)",
+    "kind": "law",
+    "id": "doc-shrg-99-812"
+   }
+  ],
+  "49": [
+   {
+    "span": "S. Rep. No. 164, 101st Cong., 1st Sess. (1989)",
+    "kind": "law",
+    "id": "doc-srpt-101-164"
+   }
+  ],
+  "50": [
+   {
+    "span": "S. Rep. No. 156, 101st Cong., 1st Sess. (1989)",
+    "kind": "law",
+    "id": "doc-srpt-101-156"
+   }
+  ],
+  "51": [
+   {
+    "span": "128 Cong. Rec. 29927 (1982)",
+    "kind": "record",
+    "dates": "Dec. 10, 1982",
+    "sess": "97-2",
+    "pages": "p. 29927"
+   },
+   {
+    "span": "S. Rep. No. 649, 97th Cong., 2d Sess. (1982)",
+    "kind": "law",
+    "id": "doc-srpt-97-649"
+   }
+  ]
+ },
+ "fn_replace": {
+  "34": [
+   [
+    "2881\\(a\\)",
+    "288l(a)"
+   ]
+  ],
+  "39": [
+   [
+    "N\\.D\\. 111\\.",
+    "N.D. Ill."
+   ]
+  ]
+ },
+ "daily_phrases": {
+  "37.14": {
+   "S": "S\\. ?Res\\. ?213"
+  },
+  "45.1": {
+   "S": "S\\. ?Res\\. ?143"
+  }
+ },
+ "extra_notes": {
+  "12.2": "On p. 1924 (February 6, 1986), Mr. Roth speaks on the resolution for the Senate to pay the judgments against Mary Brick, the widow of the former subcommittee investigator, in McSurely versus McClellan: the “circumstances of this case do warrant the Senate's voluntarily accepting the” responsibility.",
+  "12.3": "On p. 22771 (August 25, 1980), the Senate considers S. Res. 497, “to authorize” payment to former employee Candace M. Hanson; its preamble recites the settlement of her suit, and it provides for her back pay.",
+  "20.1": "S. Res. 460 begins at the foot of p. 19604 (August 6, 1986), where it is read and agreed to; its text on p. 19605 recites that “by Rule VI of the Standing Rules of the Senate, no Senator shall absent himself from the service of the Senate without leave.”",
+  "21.1": "S. Res. 460 begins at the foot of p. 19604 (August 6, 1986); its text on p. 19605 recites “the privileges of the United States Senate and Rule XI of the Standing Rules of the Senate.”",
+  "25.0": "On p. 26769 (October 1, 1982), S. Res. 490 is considered and agreed to, and its text is printed.",
+  "37.11": "On p. 12100 (May 24, 1988), Mr. Byrd offers S. Res. 434, to direct the Senate Legal Counsel to appear as amicus curiae in the Sentencing Commission cases, and explains it; the resolution is agreed to.",
+  "37.14": "The daily edition is not on govinfo.gov for 1989, so the same proceedings are shown from the permanent edition. At the foot of p. 30149 (November 19, 1989) the heading on the appearance of the Senate as amicus curiae and the reading of S. Res. 213, “to direct the Senate Legal Counsel to appear as amicus curiae” in United States v. Eichman; Mr. Mitchell's statement on the Flag Protection Act of 1989 follows on p. 30150.",
+  "45.0": "On pp. 6892–6893 (March 27, 1980), S. Res. 396 is read, considered and agreed to, and its text is printed.",
+  "45.1": "The daily edition is not on govinfo.gov for 1989, so the same proceedings are shown from the permanent edition. On p. 11343 (June 8, 1989), Mr. Mitchell sends S. Res. 143 to the desk, “directing the Senate Legal Counsel to represent the acting Public Printer” in Hastings v. The United States Senate; it is agreed to and its text, with its preamble, is printed on the same page.",
+  "51.0": "On p. 29927 (December 10, 1982), S. Res. 492, authorizing the settlement of certain claims involving Members, officers, and employees of the Senate, is considered and agreed to, and its text is printed.",
+  "39.2": "Riddick's gives this print both “97th Cong., 2d Sess.” (1982) and “Comm. Print 1981”; the second session of the 97th Congress began in January 1982, so one of the two is probably a slip. The print is not on govinfo.gov, so which cannot be checked here; the citation is kept as printed."
+ }
+}

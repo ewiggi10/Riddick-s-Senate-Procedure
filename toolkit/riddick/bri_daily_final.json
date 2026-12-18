@@ -1,0 +1,29 @@
+{
+ "3.0": {
+  "label": "Feb. 27, 1989, 101-1, Record, p. S 1755",
+  "date": "1989-02-27",
+  "began": null,
+  "pieces": [
+   {
+    "pfx": "S",
+    "s_first": 1755,
+    "s_last": 1755,
+    "match_page": 2791,
+    "rpos": 0.82,
+    "first": 2791,
+    "last": 2791,
+    "phrase": "12:00:17:6",
+    "context": "RESS, FIRST SESSION 1989 RECESS UNTIL 2:15 P.M. TUESDAY , FEBRUARY 28, 1989 Thereupon, at 12:00:17:6 o ' clock the Senate recessed until TuesFebruary 28, 1989, at 2:15 p.m. member of the Senate on the floor . 2791",
+    "confidence": "matched",
+    "gid": "GPO-CRECB-1989-pt3-1-1",
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1989-pt3/pdf/GPO-CRECB-1989-pt3-1-1.pdf",
+    "gfirst": 2791,
+    "glast": 2791,
+    "gdate": "1989-02-27",
+    "gtitle": "Senate: February 27, 1989",
+    "volume": 135,
+    "part": "GPO-CRECB-1989-pt3"
+   }
+  ]
+ }
+}

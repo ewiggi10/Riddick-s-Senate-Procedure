@@ -1,0 +1,1009 @@
+{
+ "config": {
+  "running_head": [
+   "COMMITTEE ON ETHICS",
+   "SENATE PROCEDURE",
+   "SEN ATE PROCEDURE"
+  ],
+  "part": 24,
+  "kw_main": "ethics",
+  "keywords": [
+   [
+    "ethics",
+    "[Ee]thics|[Ss]tandards and [Cc]onduct"
+   ],
+   [
+    "resolution",
+    "[Rr]esolution"
+   ]
+  ],
+  "toc": "heads",
+  "force": {
+   "Senate Resolution 338, 88th Congress, as": "major",
+   "Senate Resolution 400, 94th Congress, as": "major",
+   "Amended": "major",
+   "Standing Rules-On Code of Ethics": "major",
+   "Rule XXXIV 1": "topic",
+   "Rule XXXV 3": "topic",
+   "Rule XXXVI 8": "topic",
+   "Rule XXXVII 9": "topic",
+   "Rule XXXVIII 11": "topic",
+   "Rule XXXIX": "topic",
+   "Rule XL": "topic",
+   "Rule XLI 12": "topic",
+   "Rule XLII 13": "topic",
+   "Franking Mail and Gifts": "major",
+   "Chairman of the Committee on Ethics:": "major",
+   "Jurisdiction of the Committee:": "major",
+   "Work of the Committee:": "major"
+  },
+  "word_fixes": {
+   "346": [
+    [
+     "2.2",
+     "2. @2",
+     null,
+     168.7
+    ],
+    [
+     "2.6",
+     "2. @6",
+     null,
+     461.3
+    ]
+   ],
+   "347": [
+    [
+     "7",
+     "@7",
+     null,
+     598.2
+    ]
+   ],
+   "351": [
+    [
+     "10.1",
+     "10. @10",
+     null,
+     625.9
+    ],
+    [
+     "0",
+     "",
+     null,
+     626.4
+    ]
+   ],
+   "358": [
+    [
+     "J",
+     "Jurisdiction",
+     null,
+     205.4
+    ],
+    [
+     "ul\"isdiction",
+     "",
+     null,
+     205.4
+    ],
+    [
+     "as",
+     "ed, as",
+     155.7,
+     245.7
+    ]
+   ]
+  },
+  "text_links": [
+   [
+    "Senate Resolution 338, 88th Congress, as Amended",
+    [
+     "sman-79"
+    ]
+   ],
+   [
+    "Senate Resolution 400, 94th Congress, as Amended",
+    [
+     "sman-79.13"
+    ]
+   ],
+   [
+    "Pub\\. L\\. 102-90, 105 Stat\\. at 450-51",
+    [
+     "stat-105-450"
+    ]
+   ]
+  ],
+  "law_targets": {
+   "157": [
+    "usc-22-1754"
+   ]
+  },
+  "law_notes": {
+   "usc-22-1754": "In paragraph 1(a) of Rule XXXIX Riddick’s prints “22 U.S.C. 175(b)”; paragraph 2 of the same rule prints “22 U.S.C. 1754(b),” and the 1995 Senate Manual reads “22 U.S.C. 1754(b)” in both places. Section 175 of title 22 has nothing to do with foreign travel (the 1994 Code lists it as “Omitted”), so “175(b)” is a misprint for 1754(b), and the link goes to section 1754. (Riddick’s also prints “section 592(b)” of the Mutual Security Act in paragraph 2, where paragraph 1 and the Manual read “section 502(b).”) The text stays as printed."
+  }
+ },
+ "tokens": {},
+ "seqs": [
+  [
+   [
+    "1979.)",
+    "(e)(l)",
+    "A",
+    "member"
+   ],
+   [
+    "1979.)",
+    "(e)(1)",
+    "A",
+    "member"
+   ]
+  ],
+  [
+   [
+    "the",
+    "Select",
+    "Committee",
+    "to-"
+   ],
+   [
+    "the",
+    "Select",
+    "Committee",
+    "to—"
+   ]
+  ],
+  [
+   [
+    "or",
+    "positions",
+    "ofresponsibility;",
+    "and"
+   ],
+   [
+    "or",
+    "positions",
+    "of",
+    "responsibility;",
+    "and"
+   ]
+  ],
+  [
+   [
+    "Committee",
+    "voting.",
+    "(d)(l)",
+    "When",
+    "the"
+   ],
+   [
+    "Committee",
+    "voting.",
+    "(d)(1)",
+    "When",
+    "the"
+   ]
+  ],
+  [
+   [
+    "or",
+    "any",
+    "rule",
+    "or",
+    "regUlation",
+    "of",
+    "the"
+   ],
+   [
+    "or",
+    "any",
+    "rule",
+    "or",
+    "regulation",
+    "of",
+    "the"
+   ]
+  ],
+  [
+   [
+    "of",
+    "the",
+    "Senate\"",
+    "means-"
+   ],
+   [
+    "of",
+    "the",
+    "Senate\"",
+    "means—"
+   ]
+  ],
+  [
+   [
+    "(c)(l)",
+    "No",
+    "information",
+    "in"
+   ],
+   [
+    "(c)(1)",
+    "No",
+    "information",
+    "in"
+   ]
+  ],
+  [
+   [
+    "employing",
+    "office",
+    "shall",
+    "be-"
+   ],
+   [
+    "employing",
+    "office",
+    "shall",
+    "be—"
+   ]
+  ],
+  [
+   [
+    "do",
+    "not",
+    "apply",
+    "to",
+    "gifts-"
+   ],
+   [
+    "do",
+    "not",
+    "apply",
+    "to",
+    "gifts—"
+   ]
+  ],
+  [
+   [
+    "For",
+    "purposes",
+    "of",
+    "this",
+    "rule-"
+   ],
+   [
+    "For",
+    "purposes",
+    "of",
+    "this",
+    "rule—"
+   ]
+  ],
+  [
+   [
+    "necessary",
+    "expenses",
+    "do",
+    "not",
+    "include-"
+   ],
+   [
+    "necessary",
+    "expenses",
+    "do",
+    "not",
+    "include—"
+   ]
+  ],
+  [
+   [
+    "3",
+    "days",
+    "exclusive",
+    "oftravel",
+    "time"
+   ],
+   [
+    "3",
+    "days",
+    "exclusive",
+    "of",
+    "travel",
+    "time"
+   ]
+  ],
+  [
+   [
+    "Outside",
+    "Earned",
+    "Income",
+    "Limitation.--(l)"
+   ],
+   [
+    "Outside",
+    "Earned",
+    "Income",
+    "Limitation.—(1)"
+   ]
+  ],
+  [
+   [
+    "Honoraria",
+    "Prohibition.-An",
+    "individual"
+   ],
+   [
+    "Honoraria",
+    "Prohibition.—An",
+    "individual"
+   ]
+  ],
+  [
+   [
+    "Charitable",
+    "Contributions.-Any",
+    "honorarium"
+   ],
+   [
+    "Charitable",
+    "Contributions.—Any",
+    "honorarium"
+   ]
+  ],
+  [
+   [
+    "105",
+    "Stat.",
+    "at",
+    "450-",
+    "51,",
+    "Aug."
+   ],
+   [
+    "105",
+    "Stat.",
+    "at",
+    "450-51,",
+    "Aug."
+   ]
+  ],
+  [
+   [
+    "by",
+    "virtue",
+    "ofinfluence",
+    "improperly"
+   ],
+   [
+    "by",
+    "virtue",
+    "of",
+    "influence",
+    "improperly"
+   ]
+  ],
+  [
+   [
+    "General",
+    "Schedule",
+    "shall",
+    "not-"
+   ],
+   [
+    "General",
+    "Schedule",
+    "shall",
+    "not—"
+   ]
+  ],
+  [
+   [
+    "officer,",
+    "or",
+    "employee",
+    "as-"
+   ],
+   [
+    "officer,",
+    "or",
+    "employee",
+    "as—"
+   ]
+  ],
+  [
+   [
+    "11.",
+    "For",
+    "purposes",
+    "of",
+    "this",
+    "rule-"
+   ],
+   [
+    "11.",
+    "For",
+    "purposes",
+    "of",
+    "this",
+    "rule—"
+   ]
+  ],
+  [
+   [
+    "investigation;",
+    "but",
+    "does",
+    "not",
+    "include-"
+   ],
+   [
+    "investigation;",
+    "but",
+    "does",
+    "not",
+    "include—"
+   ]
+  ],
+  [
+   [
+    "12.",
+    "For",
+    "purposes",
+    "of",
+    "this",
+    "rule-"
+   ],
+   [
+    "12.",
+    "For",
+    "purposes",
+    "of",
+    "this",
+    "rule—"
+   ]
+  ],
+  [
+   [
+    "Minority",
+    "Leaders",
+    "__",
+    "and",
+    "the"
+   ],
+   [
+    "Minority",
+    "Leaders",
+    "and",
+    "the"
+   ]
+  ],
+  [
+   [
+    "shall",
+    "be",
+    "defrayed",
+    "only",
+    "from-"
+   ],
+   [
+    "shall",
+    "be",
+    "defrayed",
+    "only",
+    "from—"
+   ]
+  ],
+  [
+   [
+    "Act",
+    "of",
+    "1971",
+    "(2",
+    "U.S.CA3l»;",
+    "and"
+   ],
+   [
+    "Act",
+    "of",
+    "1971",
+    "(2",
+    "U.S.C.",
+    "431));",
+    "and"
+   ]
+  ],
+  [
+   [
+    "by",
+    "subsections",
+    "Cd)",
+    "and",
+    "(i)"
+   ],
+   [
+    "by",
+    "subsections",
+    "(d)",
+    "and",
+    "(i)"
+   ]
+  ],
+  [
+   [
+    "(2",
+    "U.s.C.",
+    "431»",
+    "shall",
+    "be",
+    "converted"
+   ],
+   [
+    "(2",
+    "U.S.C.",
+    "431))",
+    "shall",
+    "be",
+    "converted"
+   ]
+  ],
+  [
+   [
+    "(22",
+    "U.S.C.",
+    "175(b»)",
+    "shall",
+    "be",
+    "received"
+   ],
+   [
+    "(22",
+    "U.S.C.",
+    "175(b)))",
+    "shall",
+    "be",
+    "received"
+   ]
+  ],
+  [
+   [
+    "end",
+    "of",
+    "a",
+    "Congress",
+    "after-"
+   ],
+   [
+    "end",
+    "of",
+    "a",
+    "Congress",
+    "after—"
+   ]
+  ],
+  [
+   [
+    "shall",
+    "apply",
+    "to",
+    "travel",
+    "by-"
+   ],
+   [
+    "shall",
+    "apply",
+    "to",
+    "travel",
+    "by—"
+   ]
+  ],
+  [
+   [
+    "from",
+    "any",
+    "other",
+    "spurce;",
+    "nor"
+   ],
+   [
+    "from",
+    "any",
+    "other",
+    "source;",
+    "nor"
+   ]
+  ],
+  [
+   [
+    "special,",
+    "or",
+    "runofD",
+    "in",
+    "which"
+   ],
+   [
+    "special,",
+    "or",
+    "runoff)",
+    "in",
+    "which"
+   ]
+  ],
+  [
+   [
+    "Internal",
+    "Revenue",
+    "Code",
+    "o£1954."
+   ],
+   [
+    "Internal",
+    "Revenue",
+    "Code",
+    "of",
+    "1954."
+   ]
+  ],
+  [
+   [
+    "Senate",
+    "Code",
+    "of",
+    "Official",
+    "Conduct-"
+   ],
+   [
+    "Senate",
+    "Code",
+    "of",
+    "Official",
+    "Conduct—"
+   ]
+  ],
+  [
+   [
+    "unless",
+    "such",
+    "individual-"
+   ],
+   [
+    "unless",
+    "such",
+    "individual—"
+   ]
+  ],
+  [
+   [
+    "with",
+    "respect",
+    "to",
+    "an",
+    "individual-"
+   ],
+   [
+    "with",
+    "respect",
+    "to",
+    "an",
+    "individual—"
+   ]
+  ],
+  [
+   [
+    "or",
+    "any",
+    "office",
+    "thereof-"
+   ],
+   [
+    "or",
+    "any",
+    "office",
+    "thereof—"
+   ]
+  ],
+  [
+   [
+    "the",
+    "Select",
+    "Committee",
+    "to-"
+   ],
+   [
+    "the",
+    "Select",
+    "Committee",
+    "to—"
+   ]
+  ],
+  [
+   [
+    "ofresponsibility;"
+   ],
+   [
+    "of",
+    "responsibility;"
+   ]
+  ],
+  [
+   [
+    "Committee",
+    "to-"
+   ],
+   [
+    "Committee",
+    "to—"
+   ]
+  ],
+  [
+   [
+    "in-",
+    "clude-"
+   ],
+   [
+    "in-",
+    "clude—"
+   ]
+  ],
+  [
+   [
+    "individ-",
+    "ual-"
+   ],
+   [
+    "individ-",
+    "ual—"
+   ]
+  ]
+ ],
+ "markers": {
+  "1": {
+   "page": 345,
+   "head": "Rule XXXIV",
+   "replace": "1"
+  },
+  "2": {
+   "page": 346,
+   "replace": "@2"
+  },
+  "3": {
+   "page": 346,
+   "head": "Rule XXXV",
+   "replace": "3"
+  },
+  "6": {
+   "page": 346,
+   "replace": "@6"
+  },
+  "7": {
+   "page": 347,
+   "replace": "@7"
+  },
+  "8": {
+   "page": 348,
+   "head": "Rule XXXVI",
+   "replace": "8"
+  },
+  "9": {
+   "page": 349,
+   "head": "Rule XXXVII",
+   "replace": "9"
+  },
+  "10": {
+   "page": 351,
+   "replace": "@10"
+  },
+  "11": {
+   "page": 353,
+   "head": "Rule XXXVIII",
+   "replace": "11"
+  },
+  "12": {
+   "page": 355,
+   "head": "Rule XLI",
+   "replace": "12"
+  },
+  "13": {
+   "page": 357,
+   "head": "Rule XLII",
+   "replace": "13"
+  }
+ },
+ "footnote_pages": {
+  "358": [
+   [
+    14,
+    "Jan. 6, 1981, 97-1, Record, p. 160."
+   ]
+  ]
+ },
+ "para_split": [
+  "(e)(1) A member of the Select",
+  "2. For purposes of this rule—",
+  "(d)(1) When the Select",
+  "10. (a) Except as provided"
+ ],
+ "para_join": [
+  "to the Senate its recommendation as"
+ ],
+ "day_cites": {
+  "2": [
+   "Jan. 30, 1990"
+  ],
+  "4": [
+   "Jan. 30, 1990"
+  ],
+  "5": [
+   "Jan. 30, 1990"
+  ],
+  "6": [
+   "Jan. 30, 1990"
+  ],
+  "7": [
+   "Oct. 3, 1986"
+  ],
+  "8": [
+   "Dec. 14, 1982"
+  ],
+  "10": [
+   {
+    "span": "S. Res. 236, 101-2",
+    "kind": "record",
+    "dates": "Jan. 30, 1990",
+    "sess": "101-2",
+    "pages": "pp. 843-844"
+   }
+  ],
+  "12": [
+   "Oct. 1, 1987",
+   "Jan. 30, 1990",
+   "Oct. 31, 1991"
+  ]
+ },
+ "daily_phrases": {
+  "1.0": {
+   "S": "S\\. ?RES\\. 236"
+  },
+  "3.0": {
+   "S": "S\\. ?RES\\. 236"
+  },
+  "3.1": {
+   "S": "S\\. ?Res\\. 192"
+  },
+  "4.0": {
+   "S": "S\\. ?Res\\. 192"
+  },
+  "5.0": {
+   "S": "S\\. ?Res\\. 192"
+  },
+  "8.0": {
+   "S": "S\\. ?Res\\. 192"
+  },
+  "9.0": {
+   "S": "S\\. ?Res\\. 192"
+  },
+  "11.0": {
+   "S": "S\\. ?Res\\. 192"
+  },
+  "13.0": {
+   "S": "S\\. ?Res\\. 192"
+  }
+ },
+ "daily_pick": {
+  "1.0.S": 843,
+  "3.0.S": 843,
+  "3.1.S": 29567,
+  "4.0.S": 29567,
+  "5.0.S": 29567,
+  "8.0.S": 29567,
+  "9.0.S": 29567,
+  "11.0.S": 29567,
+  "13.0.S": 29567
+ },
+ "cite_fixes": {
+  "2.0": {
+   "pages": [
+    [
+     843,
+     844
+    ]
+   ],
+   "note": "Riddick’s gives only the day, January 30, 1990, with no page. That day the Senate considered and agreed to S. Res. 236, “to make amendments to the Senate rules with respect to gifts and travel, financial disclosure, and conflict of interest,” and printed its text: pp. 843–844 of the bound Record, the pages Riddick’s cites elsewhere in this chapter as daily-edition pp. S 586–87 (footnotes 1 and 3). The pages shown are pp. 843–844 of January 30, 1990."
+  },
+  "4.1": {
+   "pages": [
+    [
+     843,
+     844
+    ]
+   ],
+   "note": "Riddick’s gives only the day, January 30, 1990, with no page. That day the Senate considered and agreed to S. Res. 236, “to make amendments to the Senate rules with respect to gifts and travel, financial disclosure, and conflict of interest,” and printed its text: pp. 843–844 of the bound Record, the pages Riddick’s cites elsewhere in this chapter as daily-edition pp. S 586–87 (footnotes 1 and 3). The pages shown are pp. 843–844 of January 30, 1990."
+  },
+  "5.1": {
+   "pages": [
+    [
+     843,
+     844
+    ]
+   ],
+   "note": "Riddick’s gives only the day, January 30, 1990, with no page. That day the Senate considered and agreed to S. Res. 236, “to make amendments to the Senate rules with respect to gifts and travel, financial disclosure, and conflict of interest,” and printed its text: pp. 843–844 of the bound Record, the pages Riddick’s cites elsewhere in this chapter as daily-edition pp. S 586–87 (footnotes 1 and 3). The pages shown are pp. 843–844 of January 30, 1990."
+  },
+  "6.0": {
+   "pages": [
+    [
+     843,
+     844
+    ]
+   ],
+   "note": "Riddick’s gives only the day, January 30, 1990, with no page. That day the Senate considered and agreed to S. Res. 236, “to make amendments to the Senate rules with respect to gifts and travel, financial disclosure, and conflict of interest,” and printed its text: pp. 843–844 of the bound Record, the pages Riddick’s cites elsewhere in this chapter as daily-edition pp. S 586–87 (footnotes 1 and 3). The pages shown are pp. 843–844 of January 30, 1990."
+  },
+  "12.1": {
+   "pages": [
+    [
+     843,
+     844
+    ]
+   ],
+   "note": "Riddick’s gives only the day, January 30, 1990, with no page. That day the Senate considered and agreed to S. Res. 236, “to make amendments to the Senate rules with respect to gifts and travel, financial disclosure, and conflict of interest,” and printed its text: pp. 843–844 of the bound Record, the pages Riddick’s cites elsewhere in this chapter as daily-edition pp. S 586–87 (footnotes 1 and 3). The pages shown are pp. 843–844 of January 30, 1990."
+  },
+  "3.1": {
+   "note": "Riddick’s prints the resolution’s number as “S. Res. 198.” No S. Res. 198 appears in the Senate’s proceedings for October 31, 1991. The resolution the Senate took up and agreed to that day that makes these changes to the rules on gifts, outside earned income, conflict of interest, unofficial office accounts and employment practices is S. Res. 192 (“to amend the Standing Rules of the Senate, and for other purposes,” p. 29567, running on to p. 29569). Riddick’s chapter “Campaign Expenditures” has the same misprint. The 1995 Senate Manual’s own footnote to Rule XXXVI says its new language was “established by S. Res. 192, 102–1, Oct. 31, 1991.” So “198” is a misprint for 192. The daily edition’s pp. S 15719–20 are pp. 29567–29569 of the bound Record shown here."
+  },
+  "4.0": {
+   "note": "Riddick’s prints the resolution’s number as “S. Res. 198.” No S. Res. 198 appears in the Senate’s proceedings for October 31, 1991. The resolution the Senate took up and agreed to that day that makes these changes to the rules on gifts, outside earned income, conflict of interest, unofficial office accounts and employment practices is S. Res. 192 (“to amend the Standing Rules of the Senate, and for other purposes,” p. 29567, running on to p. 29569). Riddick’s chapter “Campaign Expenditures” has the same misprint. The 1995 Senate Manual’s own footnote to Rule XXXVI says its new language was “established by S. Res. 192, 102–1, Oct. 31, 1991.” So “198” is a misprint for 192. The daily edition’s pp. S 15719–20 are pp. 29567–29569 of the bound Record shown here."
+  },
+  "5.0": {
+   "note": "Riddick’s prints the resolution’s number as “S. Res. 198.” No S. Res. 198 appears in the Senate’s proceedings for October 31, 1991. The resolution the Senate took up and agreed to that day that makes these changes to the rules on gifts, outside earned income, conflict of interest, unofficial office accounts and employment practices is S. Res. 192 (“to amend the Standing Rules of the Senate, and for other purposes,” p. 29567, running on to p. 29569). Riddick’s chapter “Campaign Expenditures” has the same misprint. The 1995 Senate Manual’s own footnote to Rule XXXVI says its new language was “established by S. Res. 192, 102–1, Oct. 31, 1991.” So “198” is a misprint for 192. The daily edition’s pp. S 15719–20 are pp. 29567–29569 of the bound Record shown here."
+  },
+  "8.0": {
+   "note": "Riddick’s prints the resolution’s number as “S. Res. 198.” No S. Res. 198 appears in the Senate’s proceedings for October 31, 1991. The resolution the Senate took up and agreed to that day that makes these changes to the rules on gifts, outside earned income, conflict of interest, unofficial office accounts and employment practices is S. Res. 192 (“to amend the Standing Rules of the Senate, and for other purposes,” p. 29567, running on to p. 29569). Riddick’s chapter “Campaign Expenditures” has the same misprint. The 1995 Senate Manual’s own footnote to Rule XXXVI says its new language was “established by S. Res. 192, 102–1, Oct. 31, 1991.” So “198” is a misprint for 192. The daily edition’s pp. S 15719–20 are pp. 29567–29569 of the bound Record shown here."
+  },
+  "9.0": {
+   "note": "Riddick’s prints the resolution’s number as “S. Res. 198.” No S. Res. 198 appears in the Senate’s proceedings for October 31, 1991. The resolution the Senate took up and agreed to that day that makes these changes to the rules on gifts, outside earned income, conflict of interest, unofficial office accounts and employment practices is S. Res. 192 (“to amend the Standing Rules of the Senate, and for other purposes,” p. 29567, running on to p. 29569). Riddick’s chapter “Campaign Expenditures” has the same misprint. The 1995 Senate Manual’s own footnote to Rule XXXVI says its new language was “established by S. Res. 192, 102–1, Oct. 31, 1991.” So “198” is a misprint for 192. The daily edition’s pp. S 15719–20 are pp. 29567–29569 of the bound Record shown here."
+  },
+  "11.0": {
+   "note": "Riddick’s prints the resolution’s number as “S. Res. 198.” No S. Res. 198 appears in the Senate’s proceedings for October 31, 1991. The resolution the Senate took up and agreed to that day that makes these changes to the rules on gifts, outside earned income, conflict of interest, unofficial office accounts and employment practices is S. Res. 192 (“to amend the Standing Rules of the Senate, and for other purposes,” p. 29567, running on to p. 29569). Riddick’s chapter “Campaign Expenditures” has the same misprint. The 1995 Senate Manual’s own footnote to Rule XXXVI says its new language was “established by S. Res. 192, 102–1, Oct. 31, 1991.” So “198” is a misprint for 192. The daily edition’s pp. S 15719–20 are pp. 29567–29569 of the bound Record shown here."
+  },
+  "13.0": {
+   "note": "Riddick’s prints the resolution’s number as “S. Res. 198.” No S. Res. 198 appears in the Senate’s proceedings for October 31, 1991. The resolution the Senate took up and agreed to that day that makes these changes to the rules on gifts, outside earned income, conflict of interest, unofficial office accounts and employment practices is S. Res. 192 (“to amend the Standing Rules of the Senate, and for other purposes,” p. 29567, running on to p. 29569). Riddick’s chapter “Campaign Expenditures” has the same misprint. The 1995 Senate Manual’s own footnote to Rule XXXVI says its new language was “established by S. Res. 192, 102–1, Oct. 31, 1991.” So “198” is a misprint for 192. The daily edition’s pp. S 15719–20 are pp. 29567–29569 of the bound Record shown here."
+  },
+  "12.2": {
+   "pages": [
+    [
+     29567,
+     29569
+    ]
+   ],
+   "note": "Riddick’s gives only the day, October 31, 1991, with no page. Riddick’s prints the resolution’s number as “S. Res. 198.” No S. Res. 198 appears in the Senate’s proceedings for October 31, 1991. The resolution the Senate took up and agreed to that day that makes these changes to the rules on gifts, outside earned income, conflict of interest, unofficial office accounts and employment practices is S. Res. 192 (“to amend the Standing Rules of the Senate, and for other purposes,” p. 29567, running on to p. 29569). Riddick’s chapter “Campaign Expenditures” has the same misprint. The 1995 Senate Manual’s own footnote to Rule XXXVI says its new language was “established by S. Res. 192, 102–1, Oct. 31, 1991.” So “198” is a misprint for 192. The pages shown are pp. 29567–29569 of October 31, 1991."
+  },
+  "7.0": {
+   "pages": [
+    [
+     28561,
+     28561
+    ]
+   ],
+   "note": "Riddick’s gives only the day, October 3, 1986, with no page. On p. 28561 the Senate considered and agreed to S. Res. 498, “to amend rule XXXV of the Standing Rules of the Senate,” and its text follows: it rewrites the last sentence of paragraph 4(b) of Rule XXXV, the paragraph this footnote marks. The page shown is p. 28561 of October 3, 1986."
+  },
+  "8.2": {
+   "pages": [
+    [
+     30643,
+     30643
+    ]
+   ],
+   "note": "Riddick’s gives only the day, December 14, 1982, with no page. On p. 30643, after the roll call, “the resolution (S. Res. 512) was agreed to,” and its text follows: “Resolved, That rule XXXVI of the Standing Rules of the Senate is repealed effective January 1, 1983.” The page shown is p. 30643 of December 14, 1982."
+  },
+  "12.0": {
+   "pages": [
+    [
+     26138,
+     26138
+    ]
+   ],
+   "note": "Riddick’s gives only the day, October 1, 1987, with no page. On p. 26138 the Senate took up S. Res. 258 (“to require documentation for payments and reimbursements from the contingent fund of the Senate”) and adopted an amendment adding a section 2 that amends paragraph 1 of Rule XLI, striking “two assistants” and inserting “three assistants.” The page shown is p. 26138 of October 1, 1987."
+  },
+  "10.0": {
+   "note": "Riddick’s gives the resolution and session, S. Res. 236, 101-2, but no date or page. S. Res. 236 is the resolution the Senate agreed to on January 30, 1990 (footnotes 1–6), and its section 3 renumbers paragraphs 10 and 11 of Rule XXXVII and adds a new paragraph 10. The pages shown are pp. 843–844 of January 30, 1990, where it was considered, agreed to and printed."
+  }
+ }
+}

@@ -1,0 +1,227 @@
+0 title/major: <p.253> CALENDAR
+1 p/intro: The "Calendar of Business" is printed each day the Senate is in session, making available to Senators the following current legislative information: "Pending Business or Unfinished Business"; any "Unanimous Consent Agreements"; "Senate Membership"; the Senate "Memberships of its Standing, Select and Special Committees," and "Joint Committees of Congress"; "Cross Index of General Orders, Measures With Corresponding Order Numbers"; "General Orders" (consisting of bills and resolutions reported by committees or bills and resolutions otherwise ordered placed on the Calendar); "Resolutions and Motions Over, Under the Rule" (consisting primarily of the resolutions against which objection was lodged when submitted and request was made for their immediate consideration—see pp. 965-966 under "Resolutions Required To Go Over Under the Rule"); "Bills and Joint Resolutions Read the First Time"; "Subjects on the Table" (consisting of any bills or resolutions placed there by the Senate by Unanimous Consent); "Motions for Reconsideration" (consisting of motions entered by any Senator, but not yet acted on, to reconsider any vote or action taken by the Senate thereon); "Bills in Conference"; and the current "Status of Appropriation Bills."
+2 p/intro: The most significant part of the "Calendar of Business" is the "General Orders." The "General Orders" give the Senators a list of the titles of the bills and resolutions reported by committee, or otherwise ordered placed on the Calendar, by their respective number and title, and by whom reported, as well as the name of the committee reporting the same. The bills and resolutions are printed there in the chronological order in which they were reported or placed on the Calendar with a Calendar number assigned to each. It is specified in each instance whether or not the committee reported the measure with proposed amendments.
+3 p/intro: The Calendar ("General Orders") under Rules VII and VIII is to be called each day after the close of morning business before the end of the Morning Hour and continues until the close of the Morning Hour, unless finished earlier. In practice in recent years, the Calendar is usually called under a unanimous consent order, designating where the call is to begin and end, instead of being initiated by Rules VII and VIII procedure.
+4 p/intro: During the "Call of the Calendar," debate of each pending question is limited to 5 minutes, unless waived by order of the Senate.
+5 p/intro: Amendments to each bill or resolution are in order when the bill or resolution is before the Senate, but any action on them is subject to a majority vote, including a rollcall vote if such request is properly seconded. Most measures acted on on the "Call of the Calendar" are approved without objection. Further consideration of any measure under the "Call of the Calendar" at any time until agreed to or passed may be terminated by a single objection. During the "Call of the Calendar," when the Clerk <p.254> reports a bill or resolution by title, its consideration may be objected to simply by a Senator stating "Over."
+6 p/intro: If a unanimous consent request is granted to consider a series of measures at a particular time that becomes an order of the Senate and not a "Call of the Calendar" under Rules VII and VIII.
+7 head/major: Rule VII, Paragraph 2
+8 label: [Motions To Consider and Call of Calendar]
+9 p/form: Until the morning business shall have been concluded, and so announced from the Chair, or until one hour after the Senate convenes at the beginning of a new legislative day, no motion to proceed to the consideration of any bill, resolution, report of a committee, or other subject upon the Calendar shall be entertained by the Presiding Officer, unless by unanimous consent: Provided, however, That on Mondays which are the beginning of a legislative day the Calendar shall be called under rule VIII, and until two hours after the Senate convenes no motion shall be entertained to proceed to the consideration of any bill, resolution, or other subject upon the Calendar except the motion to continue the consideration of a bill, resolution, or other subject against objection as provided in rule VIII, or until the call of the Calendar has been completed.
+10 head/major: Rule VIII
+11 label: [Call of Calendar and Motions in Order]
+12 p/form: 1. At the conclusion of the morning business at the beginning of a new legislative day, unless upon motion the Senate shall at any time otherwise order, the Senate shall proceed to the consideration of the Calendar of Bills and Resolutions, and shall continue such consideration until 2 hours after the Senate convenes on such day (the end of the morning hour); and bills and resolutions that are not objected to shall be taken up in their order, and each Senator shall be entitled to speak once and for five minutes only upon any question; and an objection may be interposed at any stage of the proceedings, but upon motion the Senate may continue such consideration; and this order shall commence immediately after the call for "other resolutions", or after disposition of resolutions coming "over under the rule", and shall take precedence of the unfinished business and other special orders. But if the Senate shall proceed on motion with the consideration of any matter notwithstanding an objection, the foregoing provisions touching debate shall not apply.
+13 p/form: 2. All motions made during the first two hours of a new legislative day to proceed to the consideration of any matter shall be determined without debate, except motions to proceed to the consideration of any motion, resolution, or proposal to change any of the Standing Rules of the Senate shall be debatable. Motions made after the first two hours of a new legislative day to proceed to the consideration of bills and resolutions are debatable.
+14 head/major: <p.255> Rule XIV, Paragraphs 4, 5, and 6
+15 label: [Bill Placed on Calendar Without Reference and Resolutions Lie Over]
+16 p/form: 4. Every bill and joint resolution reported from a committee, not having previously been read, shall be read once, and twice, if not objected to, on the same day, and placed on the Calendar in the order in which the same may be reported; and every bill and joint resolution introduced on leave, and every bill and joint resolution of the House of Representatives which shall have received a first and second reading without being referred to a committee, shall, if objection be made to further proceeding thereon, be placed on the Calendar.
+17 p/form: 5. All bills, amendments, and joint resolutions shall be examined under the supervision of the Secretary of the Senate before they go out of the possession of the Senate, and all bills and joint resolutions which shall have passed both Houses shall be examined under the supervision of the Secretary of the Senate, to see that the same are correctly enrolled, and, when signed by the Speaker of the House and the President of the Senate, the Secretary of the Senate shall forthwith present the same, when they shall have originated in the Senate, to the President of the United States and report the fact and date of such presentation to the Senate.
+18 p/form: 6. All other resolutions shall lie over one day for consideration, if not referred, unless by unanimous consent the Senate shall otherwise direct. When objection is heard to the immediate consideration of a resolution or motion when it is submitted, it shall be placed on the Calendar under the heading of "Resolutions and Motions over, under the Rule," to be laid before the Senate on the next legislative day when there is no further morning business but before the close of morning business and before the termination of the morning hour.
+19 head/major: Rule XVII, Paragraphs 4(a) and 5
+20 label: [Reports Lie Over]
+21 p/form: 4. (a) All reports of committees and motions to discharge a committee from the consideration of a subject, and all subjects from which a committee shall be discharged, shall lie over one day for consideration, unless by unanimous consent the Senate shall otherwise direct.
+22 label: [Reports Required To Lie Over Two Days]
+23 p/form: 5. Any measure or matter reported by any standing committee shall not be considered in the Senate unless the report of that committee upon that measure or matter has been available to Members for at least two calendar days (excluding Saturdays, Sundays, and legal holidays) prior to the consideration of that measure or matter. If hearings have been held on any such measure or matter so reported, the committee reporting the measure or matter shall make every reasonable effort to have such hearings printed and available for distribution to the Members of the Senate prior to the consideration of such measure or matter in the Senate. This paragraph—
+24 p/form: <p.256> (1) may be waived by joint agreement of the majority leader and the minority leader of the Senate; and
+25 p/form: (2) shall not apply to—
+26 p/form: (A) any measure for the declaration of war, or the declaration of a national emergency, by the Congress, and
+27 p/form: (B) any executive decision, determination, or action which would become, or continue to be, effective unless disapproved or otherwise invalidated by one or both Houses of Congress.
+28 head/topic: Amendments to Bill on Call of Calendar:
+29 see: See also "Vote on Amendments by Yeas and Nays," p. 267.
+30 p/body: Bills and resolutions when considered on a call of the Calendar are open to amendment, but an amendment to a bill or resolution is not in order during the call, when a reservation of objection is made to its consideration; the bill must be before the Senate before an amendment is in order. [1]
+31 p/body: Bills placed on Calendar cannot be reported: See "Reports," "Bill on Calendar Cannot Be Reported," p. 1183.
+32 p/body: Bills placed on Calendar, objection to consideration having been heard after second reading: See "Placed on Calendar—Objection Heard to Consideration After Second Reading," pp. 243-244; see also pp. 1154-1158.
+33 head/topic: Calendar of Business
+34 head/subhead: Bills and Resolutions on Calendar:
+35 p/body: The Calendar of Business of the Senate is composed of all bills and resolutions, including original bills and resolutions, reported by committees, [2] even if previously recommitted, [3] as well as House bills passed and messaged to the Senate which are identical or substantially so to Senate bills already reported and on the Calendar. [4]
+36 p/body: Bills and resolutions are also placed on the Calendar under the following circumstances:
+37 p/body: (1) A resolution coming over under the rule from a previous day, which has been laid before the Senate, but has <p.257> not been disposed of before the expiration of the Morning Hour; [5]
+38 p/body: (2) A motion, in the form of a resolution, proposing to discharge a committee, which is under consideration but not disposed of before the expiration of the Morning Hour; [6]
+39 p/body: (3) A bill or measure which has been discharged from a committee, [7] which can be taken up for consideration only by unanimous consent at that time or on that same day; [8]
+40 p/body: (4) A resolution laid before the Senate as coming over from a previous day and displaced on motion prior to the expiration of the Morning Hour; [9]
+41 p/body: (5) "Every bill and joint resolution introduced on leave, and every bill and joint resolution of the House of Representatives which shall have received a first and second reading without being referred to a committee * * * if objection be made to further proceeding thereon," [10] and
+42 p/body: (6) A resolution or an original resolution [11] when reported from a committee, [12] or if objection is made to its consideration when reported, does not go over a day under the rule, nor does it lie upon the table, but is placed upon the Calendar. [13]
+43 p/body: Where a resolution, submitted on a previous day, was laid before the Senate, and the doors were immediately closed under Rule XXI, and stayed closed beyond the expiration of the Morning Hour, during which time the resolution was being discussed, the Presiding Officer, when the doors were opened, held the resolution had properly been placed on the Calendar and that it could only be taken up for consideration on motion or by unanimous consent. [14]
+44 head/subhead: <p.258> Consideration of Bills on Calendar:
+45 p/body: Bills and resolutions reported and placed on the Calendar must lie over 1 legislative day in order to be eligible for consideration, except by unanimous consent, as well as reports which must lie over 2 days with certain exceptions as provided for by Rule XVII. [15] For details see "Consideration, Question of," pp. 655-682; "Reports Lie Over Two Days Before Consideration," pp. 677-678; "Reports," pp. 1176-1201, "Resolutions," pp. 1202-1213.
+46 head/subhead: Printed Daily:
+47 p/body: The Calendar is printed daily, when the Senate is in session, for the use of the Senate. [16]
+48 head/topic: Call of the Calendar Under the Rule
+49 head/subhead: Call of, Precedence of and When in Order:
+50 p/body: After the announcement of the conclusion of the morning business [17] when the Senate convenes following an adjournment, but not following a recess since the legislative day remains the same, [18] the call of the Calendar under Rule VIII for the passage of bills without objection is the regular order of business which might be continued until 2 hours after the Senate convenes. The Calendar may not be called, however, until after one hour if the routine morning business has not been concluded, [19] unless by previous order of the Senate. Otherwise, if called, before expiration of one hour, all routine morning business must first be completed, [20] including the disposition of resolutions coming over under the rule, or over from a previous legislative day, which is a part of the routine morning business. [21] Likewise, a call of the Calendar is not required under the rules, during the Morning Hour, other than on a Monday, since a motion to take up any bill on the Calendar would be in order. [22]
+51 p/body: Upon the expiration of 1 hour on any new legislative day, except Mondays, [23] whether the morning business <p.259> has or has not been concluded, or after the morning business has been concluded before the expiration of 1 hour, a motion is in order under the rule "to proceed to the consideration of any bill, resolution, report of a committee, or other subject upon the Calendar," [24] even out of its regular order, [25] or if objected to when called on the Calendar. [26] Such a motion (after the morning business and before the end of the Morning Hour) has precedence over a call of the Calendar under Rule VIII, [27] as well as over a motion to recommit a pending bill. [28]
+52 p/body: A motion to consider having been agreed to, the measure becomes the pending business before the Senate until 2 hours after the Senate convenes unless displaced by motion to consider another matter or the bill is passed, [29] which might shut out the call of the Calendar under Rule VIII.
+53 p/body: It was held on one occasion that during a call of the Calendar under Rule VIII, a motion to proceed with the consideration of a bill notwithstanding an objection, was not in order prior to the hour after the Senate convened. [30]
+54 p/body: A motion after the expiration of the Morning Hour to proceed to the consideration of bills on the Calendar "unobjected to," or to proceed with the consideration of the Calendar [31] or to take up House bills on the Calendar, [32] is not in order; [33] it can be done by unanimous consent. [34] A motion to proceed to the consideration of a particular bill is in order. [35]
+55 p/body: If a call of the Calendar for the consideration of unobjected-to bills is interrupted by the presentation of a conference report, the conference report, if not disposed of on <p.260> that day, becomes the unfinished business for the succeeding day. [36]
+56 head/subhead: Call on Mondays:
+57 p/body: Under Rule VII, "On Mondays which are the beginning of a legislative day the Calendar shall be called under Rule VIII, and until two hours after the Senate convenes no motion shall be entertained to proceed to the consideration of any bill, resolution, or other subject upon the Calendar except the motion to continue the consideration of a bill, resolution, or other subject" when reached on the call of the Calendar as provided in Rule VIII. [37] A motion to proceed to the consideration of an appropriation bill would not be in order. [38]
+58 p/body: When the Senate adjourns from Saturday to Monday, this rule also defines the procedure and the Calendar will be so called unless the call is dispensed with by unanimous consent. [39]
+59 p/body: On Mondays following an adjournment, after the conclusion of morning business, the call of the Calendar under Rule VIII, as, amended on July 2, 1918, [40] is mandatory; [41] after the morning business on Mondays, a motion to proceed to the consideration of a specific bill is not in order, [42] until the Calendar call has been completed, unless by unanimous consent. [43] On Mondays the Calendar shall be called under Rule VIII, and a motion to take up a bill out of its regular order on the Calendar is not in order. [44] Such a bill could be taken up after the expiration of two hours on motion. [45]
+60 p/body: A motion is in order on Calendar Monday, following the completion of the call of the Calendar under Rule VIII, to proceed to the consideration of a bill objected to during the call. [46]
+61 p/body: <p.261> The bills must be called in their regular order as placed on the Calendar, [47] but when a bill is called up and objection is heard to further proceedings thereon a motion is then in order to proceed to its consideration notwithstanding the objection. [48]
+62 p/body: A motion is in order to take up a conference report on Calendar Monday during the Morning Hour, and has precedence over a call of the Calendar under Rule VIII. [49]
+63 p/body: When the Senate adjourns over Monday, a call of the Calendar prescribed by the rule for that day is not mandatory. [50]
+64 head/subhead: Measures Passed Over—Return to:
+65 p/body: Unanimous consent is required during the call of the Calendar to return to a bill which was objected to when previously called; [51] likewise, unanimous consent is required when a bill is called, to have it placed at the foot of the Calendar, in order that it might be called again when the end of the Calendar is reached. [52]
+66 head/subhead: Motions To Consider Specific Bills:
+67 p/body: When a call of the Calendar begins, or during a call thereof, or at any time after the expiration of 1 hour, it is in order to move to take up any bill on the Calendar, out of its regular order; [53] except on Mondays when such motion is limited to the particular bill when reported by the Clerk and to which objection is heard to its consideration; [54] such motion has precedence over a call of the Calendar. [55]
+68 p/body: A motion to proceed to the consideration of a bill on the Calendar during the Morning Hour, which is not debatable, is not in order until the transaction of routine morning business has been concluded or until the expiration of one hour, and on Mondays the Calendar must be called in the order of listing of bills. [56]
+69 p/body: <p.262> During the call of the Calendar, under Rule VIII, it is in order at all times, Mondays included, to move to proceed to the consideration of any measure when it is called and objection is heard to its consideration. [57]
+70 p/body: When the Calendar is being called, during an evening session, under Rule VIII, a motion to proceed to the consideration of a bill notwithstanding an objection is in order. [58]
+71 p/body: The consideration of any bill taken up on motion over an objection, during a call of the Calendar under Rule VIII, is terminated at the end of the Morning Hour, although there is no unfinished business of the Senate; but a further motion is in order at that time to proceed to the consideration of the said bill and, thereby continue with the same measure. [59]
+72 p/body: A matter taken up on motion in the Morning Hour, as distinguished from one taken up on motion over an objection during the call of the Calendar, is continued beyond the expiration of 2 hours, when there is no unfinished business. [60]
+73 head/subhead: Recess and Calendar Call:
+74 p/body: On one occasion a motion to recess at a specific time to an hour certain for the purpose of considering unobjected-to bills on the Calendar under Rule VIII was held to be in order, but subject to a division of the motion. [61]
+75 head/subhead: Resolutions Not on Calendar—Objection Puts Over Under the Rule:
+76 p/body: A resolution submitted by unanimous consent during a call of the Calendar will, upon a demand for the regular order, go over under the rule. [62]
+77 head/subhead: Termination of Call:
+78 p/body: The call of the Calendar for the passage of bills under Rule VIII ends with the expiration of the Morning <p.263> Hour, [63] and can be proceeded with only by unanimous consent. [64] The right of a Senator to the floor was held in one instance to cease at that point, [65] and any bill under the call before the Senate at that time does not automatically become the unfinished business. [66]
+79 head/subhead: Where Call Begins:
+80 p/body: When taken up under an order of the Senate, the Calendar is to be resumed on a subsequent day at the point reached on the prior call. [67]
+81 head/topic: Call of Calendar Under Unanimous Consent:
+82 p/body: The Calendar is often called pursuant to a unanimous consent order, which, in effect, suspends temporarily what otherwise would be the order of business under the rules. [68]
+83 p/body: A call of the Calendar under a unanimous consent order for the consideration of unobjected-to bills only temporarily suspends the consideration of the unfinished business; [69] bars a motion to take up a bill out of order, [70] or to consider a bill or joint resolution on motion against which an objection is registered, [71] and blocks debate on an appeal taken from a decision of the Chair on a question that is not debatable [72] —which is the regular procedure.
+84 p/body: During a call of the Calendar under an agreement for the consideration of unobjected-to bills, unanimous consent is required for action on a House message asking a conference with the Senate on a bill; [73] under a unani- <p.264> mous consent order to consider unobjected-to bills only and transact no other business, the introduction of a joint resolution is not in order upon objection. [74]
+85 p/body: Under a unanimous consent agreement for the consideration of unobjected-to bills, a motion to proceed to the consideration of a resolution lying on the table is not in order. [75]
+86 p/body: A unanimous consent agreement providing for a call of the Calendar upon the convening of the Senate following an adjournment has the effect of suspending proceedings during the Morning Hour. [76]
+87 p/body: A bill or resolution objected to when called will be passed over and an objection can be made at any stage during the consideration of a measure. [77]
+88 p/body: When the Calendar is called under Rule VIII for the passage of unobjected-to bills pursuant to a unanimous consent request, the 5-minute rule as to debate is applicable, [78] but the call is not terminated at the end of 2 hours [79] as under Rule VIII, unless the agreement so provides.
+89 p/body: Where the Senate, while unfinished business is pending, proceeds by unanimous consent to call the Calendar under Rule VIII, a motion to take up a bill over an objection prior to its being reached is not in order. [80]
+90 p/body: A conference report, which is privileged, may be brought up for consideration at any time during the call. [81]
+91 head/topic: Consideration of Bills and Resolutions on Calendar Other Than During Call of Calendar:
+92 see: See "Consideration, Question of," pp. 655-682.
+93 head/topic: Consideration of Measures Objected to—Brought Up on Motion:
+94 p/body: Following the call of the Calendar, a motion is in order as an independent action to proceed to the consideration <p.265> of a bill or joint resolution which was objected to when reached on the call. [82]
+95 head/topic: Debate Under Calendar Procedure:
+96 see: See "Calendar, Debate Under Call of," pp. 728-730.
+97 head/topic: Discharge Committee From Bill:
+98 p/body: Motion to discharge a committee from the further consideration of a bill or resolution is not in order during a call of the Calendar under Rule VIII. See "Discharge of Committees," pp. 802-806.
+99 head/topic: File of Bills and Reports Put on Each Senator's Desk:
+100 p/body: A file of Calendar bills and committee reports relating thereto, by an order of the Senate on February 26, 1884, are required to be placed daily on the desk of each Senator. [83]
+101 head/topic: Germaneness of Debate:
+102 see: See "Germaneness of Debate," pp. 742-745.
+103 head/topic: House-Passed Bills Placed on Calendar if Companion to Senate Bills Already Thereon:
+104 see: See "Bills and Resolutions on Calendar," pp. 256-257.
+105 head/topic: Notices Printed on Calendar:
+106 p/body: A notice of a motion to take up a given bill on a particular day should be placed on the face of the Calendar, as well as the unfinished business or unanimous consent agreements, but a notice by a Senator that upon the conclusion of the unfinished business he would move to take up a certain bill should not be placed on the Calendar. [84]
+107 head/topic: Objection Blocks Consideration:
+108 see: See also "Measures Passed Over—Return to," p. 261.
+109 p/body: <p.266> Under Rule VIII, a single objection will block the consideration of any bill or resolution, unless the measure is subsequently brought up on motion; and the objection may be entered at any stage of the proceedings prior to the passage of the bill. [85]
+110 head/topic: Objectors Should Rise To Object:
+111 p/body: The Presiding Officer on different occasions, in order to avoid confusion and to ascertain objectors to bills, asked that Senators who desired to object to the consideration of a bill rise in their seat to make the objection. [86]
+112 head/topic: Printed Daily:
+113 see: See "Printed Daily," p. 258.
+114 head/topic: Recommit:
+115 see: See "Motions To Recommit—Not in Order and When Not in Order," pp. 1115-1118.
+116 head/topic: Reconsider:
+117 see: See "Calendar Call, Motions To Reconsider During," p. 1128.
+118 head/topic: Reports and Reported Bills Placed on the Calendar:
+119 see: See "Bills and Resolutions on Calendar," pp. 256-258; "Reports," pp. 1176-1201.
+120 head/topic: Reservations of Objections:
+121 see: See "Amendments to Bill on Call of Calendar," p. 256.
+122 head/topic: Special Order:
+123 p/body: Bills, when reached on call of the Calendar, might be made a special order; see "Special Orders," pp. 1258-1264.
+124 head/topic: <p.267> Special Orders, Calendar of:
+125 see: See "Special Orders," pp. 1258-1264.
+126 head/topic: Vote on Amendments by Yeas and Nays:
+127 p/body: It is in order to request a yea and nay vote on an amendment to a bill during a call of the Calendar [87] whether under Rule VIII, during the Morning Hour or pursuant to a unanimous consent order.
+128 head/topic: Where the Call Begins:
+129 p/body: The call of the Calendar under Rule VIII will commence at the beginning unless the Senate otherwise directs. [88] When the Calendar is called under unanimous consent agreement for the consideration of unobjected-to bills, where no starting point is indicated, the call will commence with the first order of business on the Calendar. [89] In one instance when the call began with a certain Calendar number, which was not the first bill, a motion to proceed to the consideration of a bill prior to such Calendar number was held to be in order, on a day other than Monday. [90]
+130 p/body: When a bill on a call of the Calendar is passed over without prejudice, it is called in its order when the Calendar is again considered, without regard to a bill that was pending at the expiration of the Morning Hour. [91]
+131 head/major: CALENDAR DAY
+132 see: See "Day," pp. 712-715.
+133 head/major: CALL TO ORDER
+134 see: See "Disorderly Language, Use of, in Debate, and Restrictions on," pp. 738-742.
+
+fn 1 (p.256): See May 17, 1951, 82-1, Record, pp. 5425-26.
+fn 2 (p.256): May 23, 1929, 71-1, Journal, p. 74, Record, p. 1792; May 16, 1918, 65-2, Record, pp. 6579-80; July 27, 1916, 64-1, Journal, p. 532, Record, p. 11687; Jan. 22, 1901, 56-2, Record, p. 1287; July 30, 1886, 49-1, Record, p. 7718; Feb. 20, 1885, 48-2, Record, p. 1932; see also Mar. 1, 1917, 64-2, Record, p. 4565.
+fn 3 (p.256): Oct. 4, 1949, 81-1, Record, pp. 13791-92.
+fn 4 (p.256): Rule XIV, clause 4; Dec. 10, 1941, 77-1, Journal, p. 476, Record, p. 9607; Sept. 23, 1970, 91-2, Record, p. 33405; see also Jan. 26, 1931, 71-3, Record, p. 3169; June 19, 1957, 85-1, Record, pp. 9625-26.
+fn 5 (p.257): Jan. 14, 1942, 77-2, Record, pp. 329-30; Feb. 15, 1943, 78-1, Record, p. 916.
+fn 6 (p.257): Dec. 19, 1945, 79-1, Record, p. 12311.
+fn 7 (p.257): Apr. 24, 1924, 68-1, Record, p. 7003.
+fn 8 (p.257): Jan. 24, 1924, 68-1, Record, pp. 1391-92; see also June 6, 1924, 68-1, Record, p. 10993.
+fn 9 (p.257): Apr. 26 and 27, 1894, 53-2, Record, pp. 4106, 4152; see also Feb. 7, 1895, 53-3, Record, p. 1885.
+fn 10 (p.257): Rule XIV, clause 4; Mar. 2, 1931, 71-3, Journal, p. 309; May 29, 1928, 70-1, Journal, p. 576, Record, p. 10616; May 3, 1948, 80-2, Record, pp. 5168-69; May 3, 1948, 80-2, Record, pp. 5170-72, 5176; Jan. 16, 1932, 72-1, Journal, p. 154; see "Placed on Calendar ... ," p. 196.
+fn 11 (p.257): May 23, 1929, 71-1, Journal, p. 74, Record, p. 1792.
+fn 12 (p.257): May 16, 1918, 65-2, Record, pp. 6579-80.
+fn 13 (p.257): Jan. 22, 1901, 56-2, Record, p. 1287; Feb. 20, 1885, 48-2, Record, p. 1932; Mar. 1, 1917, 64-2, Record, p. 4565; July 27, 1916, 64-1, Journal, p. 532, Record, p. 11687; July 30, 1886, 49-1, Record, p. 7718.
+fn 14 (p.257): Jan. 9 and 11, 1906, 59-1, Journal, p. 91, Record, pp. 851, 946-48.
+fn 15 (p.258): Rule XVII, par. 5.
+fn 16 (p.258): Dec. 19, 1883, 48-2, Journal, p. 108.
+fn 17 (p.258): June 21, 1940, 76-3, Record, p. 8765.
+fn 18 (p.258): See Feb. 7, 1921, 66-3, Record, p. 2695.
+fn 19 (p.258): Mar. 21, 1914, 63-2, Record, p. 5214; Rule VII, par. 3.
+fn 20 (p.258): Nov. 16, 1921, 67-1, Journal, p. 337, Record, pp. 7746, 7779.
+fn 21 (p.258): May 28, 1940, 76-3, Record, pp. 6963-64.
+fn 22 (p.258): See July 6, 1937, 75-1, Journal, p. 398, Record, p. 6787.
+fn 23 (p.258): Rule VII, par. 2.
+fn 24 (p.259): Rule VII; Feb. 28, 1913, 62-3, Record, p. 4258; Apr. 24, 1918, 65-2, Record, pp. 5546-47; Apr. 28, 1928, 70-1, Record, pp. 7371, 7373; July 8, 1921, 67-1, Record, p. 3451; Apr. 24, 1918, 65-2, Record, pp. 5546-47; Jan. 3, 1917, 64-2, Record, p. 791; Aug. 18, 1911, 62-1, Journal, p. 185, Record, p. 4118; Feb. 25, 1897, 54-2, Record, p. 2226; see also Mar. 21, 1914, 63-2, Record, pp. 5216-17.
+fn 25 (p.259): See June 14, 1933, 73-1, Record, p. 5970.
+fn 26 (p.259): Mar. 21, 1914, 63-2, Record, pp. 5216-17; Jan. 25, 1921, 66-3, Record, p. 2003; Dec. 20, 1945, 79-1, Record, p. 12431.
+fn 27 (p.259): Feb. 28, 1907, 59-2, Record, p. 4223; July 17, 1916, 64-1, Record, pp. 11151-52; Feb. 20, 1885, 48-2, Record, p. 1932.
+fn 28 (p.259): See Apr. 8, 1935, 74-1, Record, p. 5234.
+fn 29 (p.259): Mar. 19, 1928, 70-1, Journal, p. 278, Record, p. 4970.
+fn 30 (p.259): Mar. 21, 1914, 63-2, Record, p. 5214.
+fn 31 (p.259): Apr. 17, 1922, 67-2, Record, p. 5617; Feb. 28, 1914, 63-2, Record, p. 4092.
+fn 32 (p.259): June 18, 1892, 52-1, Record, pp. 6334-36; Apr. 27, 1904, 58-2, Record, pp. 5694-95.
+fn 33 (p.259): June 18, 1953, 83-1, Record, p. 6766; Apr. 17, 1922, 67-2, Record, p. 5617.
+fn 34 (p.259): June 18, 1953, 83-1, Record, p. 6766.
+fn 35 (p.259): Apr. 27, 1904, 58-2, Record, pp. 5694-95; July 18, 1892, 52-1, Record, p. 6333; Apr. 17, 1922, 67-2, Record, p. 5617; Jan. 30, 1935, 74-1, Record, p. 1222.
+fn 36 (p.260): See Oct. 1, 1951, 82-1, Record, pp. 12425-26.
+fn 37 (p.260): Rule VII.
+fn 38 (p.260): Apr. 8, 1940, 76-3, Record, p. 4107.
+fn 39 (p.260): Feb. 2, 1953, 83-1, Record, p. 731; Nov. 16, 1942, 77-2, Record, pp. 8856-61; July 29, 1940, 76-3, Record, p. 9640; see also Oct. 15, 1949, 81-1, Record, p. 14703.
+fn 40 (p.260): July 2, 1918, 65-2, Journal, p. 290, Record, p. 8616.
+fn 41 (p.260): Feb. 1, 1926, 69-1, Record, p. 3081.
+fn 42 (p.260): Feb. 1, 1926, 69-1, Record, p. 3081; June 15, 1936, 74-2, Journal, p. 392, Record, p. 9330; Aug. 5, 1940, 76-3, Record, p. 9828; May 5, 1941, 77-1, Record, p. 3552; July 29, 1940, 76-3, Record, p. 9640; Feb. 20, 1939, 76-1, Record, p. 1579 .
+fn 43 (p.260): Apr. 15, 1935, 74-1, Record, p. 5628.
+fn 44 (p.260): See Jan. 24, 1924, 68-1, Record, pp. 1391-92.
+fn 45 (p.260): Ibid.
+fn 46 (p.260): Mar. 9, 1953, 83-1, Record, pp. 1740-43.
+fn 47 (p.261): June 14, 1933, 73-1, Record, p. 5970.
+fn 48 (p.261): Rule VII, par. 2; Mar. 21, 1914, 63-2, Record, pp. 5216-17; Jan. 25, 1921, 66-3, Record, p. 2003.
+fn 49 (p.261): Rules VII and VIII; Nov. 11, 1918, 65-2, Record, pp. 11580-81; Feb. 24, 1919, 65-3, Record, p. 4114; Feb. 22, 1919, 65-3, Record, pp. 4038-39.
+fn 50 (p.261): May 31, 1921, 67-1, Record, p. 1901.
+fn 51 (p.261): June 5, 1924, 68-1, Record, p. 10667.
+fn 52 (p.261): See Oct. 1 and 2, 1951, 82-1, Record, pp. 12425-26, 12484-86; Sept. 27, 1949, 81-1, Record, p. 13300.
+fn 53 (p.261): June 14, 1933, 73-1, Record, p. 5970.
+fn 54 (p.261): Rule VII.
+fn 55 (p.261): Nov. 18, 1943, 78-1, Journal, p. 491; see also July 6, 1937, 75-1, Record, p. 6787.
+fn 56 (p.261): Apr. 9, 1979, 96-1, Record, pp. 7630-38.
+fn 57 (p.262): Mar. 21, 1914, 63-2, Record, pp. 5216-17; May 10, 1926, 69-1, Journal, p. 387, Record, pp. 9022-23.
+fn 58 (p.262): May 10, 1928, 70-1, Record, p. 8312.
+fn 59 (p.262): Mar. 19, 1928, 70-1, Journal, p. 278, Record, p. 4970.
+fn 60 (p.262): June 25, 1914, 63-2, Record, p. 11099; May 9, 1944, 78-1, Record, p. 4179; see also Mar. 27, 1939, 76-1, Record, pp. 3335-36; Apr. 17, 1951, 82-1, Record, p. 3960; Jan. 17, 1918, 65-2, Record, pp. 912, 919.
+fn 61 (p.262): Jan. 14, 1915, 63-3, Journal, p. 58, Record, p. 1564.
+fn 62 (p.262): Feb. 15, 1943, 78-1, Record, p. 928.
+fn 63 (p.263): June 8, 1953, 83-1, Record, p. 6194; May 6, 1953, 83-1, Record, pp. 4590-91; Jan. 30, 1953, 83-1, Record, pp. 692-93; July 29, 1946, 79-2, Journal, p. 511; Nov. 16, 1942, 77-2, Record, p. 8861; Mar. 8, 1939, 79-1, Record, p. 2451; June 15, 1936, 74-2, Journal, p. 392, Record, p. 9342; June 15, 1936, 74-2, Journal, p. 392, Record, p. 9342.
+fn 64 (p.263): Jan. 30, 1935, 74-1, Record, p. 1222.
+fn 65 (p.263): June 15, 1936, 74-2, Journal, p. 392, Record, p. 9342.
+fn 66 (p.263): Mar. 10, 1928, 70-1, Journal, p. 278; Jan. 20, 1932, 72-1, Journal, p. 165.
+fn 67 (p.263): June 10, 1870, 41-2, Journal, p. 785.
+fn 68 (p.263): July 17, 1947, 80-1, Record, p. 9131; Apr. 23 and 24, 1936, 74-2, Journal, p. 241; May 28, 1935, 74-1, Record, p. 8304; Dec. 16, 1920, 66-3, Record, p. 404; Jan. 17, 1927, 69-2, Journal, p. 91; see also Feb. 19, 1940, 76-3, Record, p. 1584; June 14, 1937, 75-1, Record, p. 5650; June 17, 1948, 80-2, Record, p. 8536.
+fn 69 (p.263): May 28, 1935, 74-1, Record, p. 8304.
+fn 70 (p.263): July 17, 1947, 80-1, Record, p. 9131; Apr. 23 and 24, 1936, 74-2, Journal, p. 241; Dec. 16, 1920, 66-3, Record, p. 404; see also June 14, 1937, 75-1, Record, p. 5650; Feb. 19, 1940, 76-3, Record, p. 1584; June 17, 1948, 80-2, Record, p. 8536.
+fn 71 (p.263): Jan. 17, 1927, 69-2, Journal, p. 91; Mar. 16, 1912, 62-2, Record, p. 3489; July 8, 1918, 65-2, Record, pp. 8850-51; Feb. 12, 1923, 67-4, Journal, p. 155, Record, p. 3488; see Mar. 27, 1924, 68-1, Record, p. 5061.
+fn 72 (p.263): July 9 and 10, 1886, 49-1, Record, pp. 6678, 6723.
+fn 73 (p.263): Feb. 27, 1925, 68-2, Record, p. 4832.
+fn 74 (p.264): Aug. 15, 1914, 63-2, Record, pp. 13783-84.
+fn 75 (p.264): Apr. 24, 1936, 74-2, Journal, p. 241, Record, p. 6026.
+fn 76 (p.264): June 20, 1952, 82-2, Record, p. 7700.
+fn 77 (p.264): July 9, 1886, 49-1, Record, p. 6678.
+fn 78 (p.264): June 3, 1916, 64-1, Record, p. 9244; see also Mar. 27, 1924, 68-1, Record, p. 5061.
+fn 79 (p.264): See Feb. 19, 1940, 76-3, Journal, p. 126, Record, p. 1584.
+fn 80 (p.264): June 6, 1930, 71-2, Record, p. 10172.
+fn 81 (p.264): June 18, 1953, 83-1, Record, p. 6781.
+fn 82 (p.265): See Oct. 17, 1949, 81-1, Record, p. 14746.
+fn 83 (p.265): Feb. 26, 1884, 48-1, Record, p. 1379.
+fn 84 (p.265): Dec. 6, 1916, 64-2, Record, pp. 40-41.
+fn 85 (p.266): See Sept. 27, 1949, 81-1, Record, pp. 13314, 13331, 13356. In 1903, an order was adopted by unanimous consent to authorize a Senator during that session, under certain circumstances, to notify the Secretary of the Senate of his opposition to any bill on the Calendar, to the end that the Presiding Officer, when a bill was caIled up during a call of the Calendar, might inform the Senate that objection had heen entered against its consideration. (Feb. 28, 1903, 57-2, Record, p. 2778.)
+fn 86 (p.266): Apr. 11, 1949, 81-1, Record, p. 4236; see May 6, 1949, 81-1, Record, p. 5810.
+fn 87 (p.267): See Sept. 27, 1949, 81-1, Record, p. 13331.
+fn 88 (p.267): Apr. 17, 1922, 67-2, Record, p. 5617.
+fn 89 (p.267): Feb. 19, 1923, 67-4, Record, pp. 3935-36.
+fn 90 (p.267): Mar. 11, 1924, 68-1, Record, p. 3942.
+fn 91 (p.267): Jan. 20, 1886, 49-1, Record, p. 770.

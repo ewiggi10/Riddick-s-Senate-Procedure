@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Riddick citation test</title>
+<meta name="claude:search" content="A reading page for one section of Riddick's Senate Procedure, Debate of a Unanimous Consent Request, where every phrase of the text can be clicked to show the Congressional Record pages its footnote cites. The passage is set like a printed book on the left, with a panel of Record page scans, the footnote's citations and a PDF of the cited pages on the right. An annotated legal text, linked citations or digital edition.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#111317);--ink:light-dark(#15171a,#e8e8e4);--mute:light-dark(#5b5f66,#a3a7ad);--line:light-dark(#d9dade,#2c3036);--panel:light-dark(#f2f2ef,#1a1d22);--acc:light-dark(#1d3fbb,#93a9ff);--hov:light-dark(#eef1fb,#1b2238);--sel:light-dark(#dfe6fb,#263160);--warn:light-dark(#9a3412,#fdba74);--warnbg:light-dark(#fdf0e6,#2d1f14);--ok:light-dark(#166534,#86efac)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(18px,3vw,36px);padding-left:max(4vw,16px);padding-right:max(4vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+header{border-bottom:3px double var(--ink);padding-bottom:18px}
+.kicker{font:500 15px/1.35 Inter,sans-serif;color:var(--mute);margin:0}
+.hint{margin:10px 0 0;font-size:16px;color:var(--mute)}
+.hint b{color:var(--ink);font-weight:600}
+.grid{display:grid;grid-template-columns:minmax(0,1fr);gap:28px}
+@media(min-width:900px){.grid{grid-template-columns:minmax(0,1fr) minmax(0,1.08fr)}.viewer{position:sticky;top:12px;max-height:calc(100vh - 24px);overflow:auto}}
+article h1{font:600 clamp(30px,3.6vw,42px)/1.08 "Source Serif 4",Georgia,serif;margin:0 0 18px}
+article p{font:clamp(18px,1.5vw,20px)/1.75 "Source Serif 4",Georgia,serif;margin:0 0 1em;text-indent:1.6em;max-width:64ch}
+.cl{cursor:pointer;border-radius:3px;padding:1px 0;box-decoration-break:clone;-webkit-box-decoration-break:clone;transition:background-color .12s}
+.cl:hover{background:var(--hov)}
+.cl[aria-pressed=true]{background:var(--sel);box-shadow:0 2px 0 var(--acc)}
+.cl:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.cl sup{font:500 11px Inter,sans-serif;color:var(--mute);padding-left:2px;vertical-align:super;line-height:0}
+.pb{display:inline-block;font:500 11px/1 Inter,sans-serif;color:var(--mute);border:1px solid var(--line);border-radius:3px;padding:2px 4px;margin:0 3px;vertical-align:2px;text-indent:0}
+.note{font-size:14px;color:var(--mute);margin:18px 0 0;max-width:64ch}
+.viewer{background:var(--panel);border-radius:10px;padding:16px 18px 20px}
+.vtop{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+.quote{font:italic 16px/1.45 "Source Serif 4",Georgia,serif;margin:0 0 10px;color:var(--mute)}
+.close{flex:none;min-height:44px;padding:0 14px;border-radius:8px;border:1px solid var(--ink);background:var(--bg);color:var(--ink);font:500 15px Inter,sans-serif;cursor:pointer}
+.fnlabel{font:600 14px Inter,sans-serif;color:var(--mute);margin:0 0 4px}
+.fntext{font:17px/1.9 "Source Serif 4",Georgia,serif;margin:0 0 16px;padding-bottom:14px;border-bottom:1px solid var(--line)}
+.ref{font:inherit;color:var(--acc);background:none;border:0;padding:3px 2px;margin:0;cursor:pointer;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px;text-align:left}
+.ref[aria-pressed=true]{color:var(--ink);background:var(--sel);border-radius:3px;text-decoration:none;box-shadow:0 2px 0 var(--acc)}
+.ref:focus-visible,.acts a:focus-visible,.acts button:focus-visible,.close:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.viewer h2{font:600 26px/1.15 "Source Serif 4",Georgia,serif;margin:0 0 4px}
+.sub{color:var(--mute);margin:0 0 12px;font-size:15px}
+.flagnote{font-size:15px;color:var(--warn);background:var(--warnbg);border-radius:6px;padding:8px 12px;margin:0 0 12px}
+.acts{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.acts a,.acts button{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:8px;font:500 15px Inter,sans-serif;text-decoration:none;border:1px solid var(--ink);color:var(--ink);background:transparent;cursor:pointer}
+.acts a.primary{background:var(--acc);border-color:var(--acc);color:light-dark(#fff,#0b0f1e)}
+.pages{display:grid;gap:14px}
+.pages figure{margin:0;overflow:auto;background:#fff;border:1px solid var(--line);border-radius:6px}
+.pages img{display:block;width:100%;height:auto}
+.zoom .pages img{width:220%;max-width:none}
+.pages figcaption{font-size:13px;color:#5b5f66;padding:6px 10px;background:#fff;border-top:1px solid #e3e3e3}
+details{margin-top:14px;font-size:15px}
+summary{cursor:pointer;min-height:44px;display:flex;align-items:center;color:var(--mute);font-weight:500}
+ul.checks{list-style:none;padding:0;margin:4px 0 0}
+.checks li{padding:2px 0 2px 26px;position:relative}
+.checks li::before{position:absolute;left:0;font-weight:700}
+.checks .y::before{content:"✓";color:var(--ok)}
+.checks .n::before{content:"!";color:var(--warn);left:6px}
+.empty{color:var(--mute);margin:0}
+.scrim{display:none}
+@media(max-width:899px){
+ .viewer{position:fixed;left:0;right:0;bottom:0;height:88vh;height:88dvh;overflow:auto;z-index:10;border-radius:14px 14px 0 0;box-shadow:0 -10px 30px rgba(0,0,0,.28);transform:translateY(105%);transition:transform .25s ease;visibility:hidden}
+ .viewer.open{transform:none;visibility:visible}
+ .scrim.open{display:block;position:fixed;inset:0;background:rgba(0,0,0,.35);z-index:9}
+}
+@media(min-width:900px){.close,.quote{display:none}}
+@media(prefers-reduced-motion:reduce){.viewer,.cl{transition:none}}
+footer{color:var(--mute);font-size:14px;border-top:1px solid var(--line)}
+footer p{margin:0 0 8px;max-width:90ch}
+footer a{color:inherit}
+</style>
+</head>
+<body>
+<header class="band"><div class="wrap">
+<p class="kicker">Riddick's Senate Procedure (1992) · Unanimous Consent Agreements · pp. 1336–1337</p>
+<p class="hint"><b>Click any part of the text</b> to see the Congressional Record pages it cites.</p>
+</div></header>
+
+<main class="band"><div class="wrap grid">
+<article id="passage">
+<h1>Debate of a Unanimous Consent Request</h1>
+<!--PASSAGE-->
+<p class="note">Text from the govinfo.gov copy of Riddick's, with scanning errors corrected. Small numbers are Riddick's footnote numbers; the boxed 1337 marks where page 1337 begins.</p>
+</article>
+<aside class="viewer" id="viewer" aria-live="polite" aria-label="Record pages"><p class="empty">Click any part of the passage to see the Record pages it cites.</p></aside>
+</div></main>
+<div class="scrim" id="scrim"></div>
+
+<footer class="band"><div class="wrap">
+<p>Record pages are cut from the official day files of the Congressional Record (Bound Edition) on <a href="https://www.govinfo.gov/" rel="noopener">govinfo.gov</a>, U.S. Government Publishing Office. The cut-out PDFs are plain copies; the digitally signed originals are behind “Whole day on govinfo.gov.”</p>
+<p>Riddick's prints two session numbers wrong in this section: October 5, 1949 as 81-2 in footnotes 160 and 164 (footnote 161 has 81-1), and December 11, 1980 as 96-1 in footnote 163. The links go to the right pages because they are matched on date and page number.</p>
+</div></footer>
+
+<script>
+{
+const DATA = /*DATA*/null;
+const C = DATA.cites, F = DATA.fns, Q = DATA.clauses;
+const V = document.getElementById('viewer'), S = document.getElementById('scrim'), P = document.getElementById('passage');
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const wide = () => window.matchMedia('(min-width: 900px)').matches;
+const pagesLabel = c => c.first === c.last ? `p. ${c.first}` : `pp. ${c.first}–${c.last}`;
+let cur = null, zoom = false;
+
+function draw(top) {
+  const f = F[cur.fn], c = C[cur.key];
+  const part = f.parts.find(p => p.c === cur.key && p.flag);
+  const checks = c.checks.map(x => `<li class="${x.ok ? 'y' : 'n'}">${esc(x.text)}</li>`).join('');
+  V.innerHTML = `<div class="vtop"><p class="quote">“${esc(Q[cur.i].short)}”</p><button class="close" id="close">Close</button></div>
+    <p class="fnlabel">Riddick's footnote ${esc(cur.fn)}${f.n > 1 ? ` · ${f.n} citations` : ''}</p>
+    <p class="fntext">${f.parts.map(p => p.c ? `<button class="ref" data-k="${esc(p.c)}" aria-pressed="${p.c === cur.key}">${esc(p.t)}</button>` : esc(p.t)).join('')}</p>
+    <h2>Senate, ${esc(c.dateLong)}</h2>
+    <p class="sub">Congressional Record, vol. ${esc(c.volume)}, ${esc(pagesLabel(c))} · ${esc(c.congressText)}</p>
+    ${part ? `<p class="flagnote">${esc(part.flag)}</p>` : ''}
+    <div class="acts"><a class="primary" href="${esc(c.pdf)}" target="_blank" rel="noopener">Open PDF of ${c.first === c.last ? 'this page' : 'these pages'}</a>
+    <a href="${esc(c.dayUrl)}" target="_blank" rel="noopener">Whole day on govinfo.gov</a>
+    <button id="zoom" aria-pressed="${zoom}">${zoom ? 'Fit to width' : 'Enlarge'}</button></div>
+    <div class="pages">${c.imgs.map((src, i) => `<figure><img src="${esc(src)}" alt="Congressional Record page ${esc(c.first + i)}, ${esc(c.dateLong)}" loading="lazy"><figcaption>Record page ${esc(c.first + i)}</figcaption></figure>`).join('')}</div>
+    <details><summary>How this link was checked</summary><ul class="checks">${checks}</ul></details>`;
+  V.classList.toggle('zoom', zoom);
+  if (top) V.scrollTop = 0;
+}
+
+function select(el) {
+  for (const x of P.querySelectorAll('.cl[aria-pressed="true"]')) x.setAttribute('aria-pressed', 'false');
+  el.setAttribute('aria-pressed', 'true');
+  const fn = el.dataset.fn;
+  cur = { fn, i: +el.dataset.i, key: F[fn].parts.find(p => p.c).c };
+  draw(true);
+  if (!wide()) { V.classList.add('open'); S.classList.add('open'); document.getElementById('close').focus({ preventScroll: true }); }
+}
+function closeSheet() { V.classList.remove('open'); S.classList.remove('open'); }
+
+P.addEventListener('click', e => { const el = e.target.closest('.cl'); if (el) select(el); });
+P.addEventListener('keydown', e => {
+  const el = e.target.closest && e.target.closest('.cl');
+  if (el && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); select(el); }
+});
+V.addEventListener('click', e => {
+  const r = e.target.closest('.ref');
+  if (r) { cur.key = r.dataset.k; draw(true); return; }
+  if (e.target.closest('#zoom')) { zoom = !zoom; draw(false); return; }
+  if (e.target.closest('#close')) closeSheet();
+});
+S.addEventListener('click', closeSheet);
+document.addEventListener('keydown', e => { if (e.key === 'Escape') closeSheet(); });
+if (wide()) select(P.querySelector('.cl'));
+}
+</script>
+</body>
+</html>

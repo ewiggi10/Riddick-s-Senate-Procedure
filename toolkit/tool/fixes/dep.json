@@ -1,0 +1,40 @@
+{
+ "config": {
+  "running_head": [
+   "DEPARTMENTAL INQUIRIES"
+  ],
+  "part": 48,
+  "kw_main": "direct",
+  "keywords": [
+   [
+    "direct",
+    "[Dd]irect|[Rr]equest"
+   ]
+  ],
+  "page_start": {
+   "799": 355
+  },
+  "page_cut": {
+   "799": [
+    [
+     595,
+     638
+    ]
+   ]
+  }
+ },
+ "tokens": {
+  "\"requesting'l": "\"requesting\""
+ },
+ "seqs": [],
+ "cite_fixes": {},
+ "markers": {},
+ "extra_notes": {
+  "1.0": "On this page, on a resolution asking the Secretary of State for figures on grain and cotton, Senator Hoar asks: “Ought it not to read ‘directed’ instead of ‘requested,’ under the custom of the Senate?” The President pro tempore: “The word ‘directed’ will be substituted for ‘requested.’”",
+  "1.1": "On this page Senator Dawes suggests saying “directed” instead of “requested” in Senator Voorhees’s resolution, Voorhees accepts, and the President pro tempore states that the Senator from Indiana “changes the word ‘requested’ to the word ‘directed’”; the resolution as modified is agreed to.",
+  "1.2": "On this page Senator Stewart moves that the phraseology of his resolution to the Secretary of Agriculture “be changed to ‘directed’ instead of ‘requested’”; asked by the Vice President, he says he desires “to put the resolution in the usual form.”",
+  "1.3": "At the top of this page Senator Gallinger suggests “that the word ‘directed’ should be substituted for the word ‘requested.’ It is the usual form.” The President pro tempore: “That modification, without objection, will be made.”",
+  "1.4": "On this page, on Senator Mason’s resolution on the Bureau of Engraving and Printing, Senator Platt of Connecticut says: “We do not use the word ‘requested’ when we call upon the heads of Departments, but the word ‘directed.’” The resolution is so amended and agreed to.",
+  "2.0": "On this page Senator Anthony suggests that the resolution asking the Attorney General for information on prisoners “be ‘directed’ instead of ‘requested,’” and the President pro tempore says: “The resolution will be modified to read ‘directed,’ according to the customary course of the Senate”, the words Riddick’s quotes."
+ }
+}

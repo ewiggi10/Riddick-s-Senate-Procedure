@@ -1,0 +1,38 @@
+{
+ "config": {
+  "running_head": [
+   "SENATE PROCEDURE",
+   "SPECIAL APPROPRIATION BILLS"
+  ],
+  "part": 130,
+  "title": "Smoking in Chamber",
+  "kw_main": "smok",
+  "keywords": [
+   [
+    "smok",
+    "[Ss]mok|[Cc]igar|[Tt]obacco"
+   ]
+  ],
+  "page_start": {
+   "1256": 500
+  }
+ },
+ "cite_fixes": {
+  "1.1": {
+   "note": "The book cites the Journal of March 2 and 9, 1914, “pp. 149, 193.” Page 149 is right: at its foot Mr. Overman, from the Committee on Rules, reports Mr. Tillman’s resolution to amend Rule XXXIV “to prohibit smoking in the Senate Chamber” without amendment (March 2). Page 193 is in the proceedings of late March and has nothing on smoking. The Senate’s action of March 9 is on p. 163, under the heading “Prohibition of Smoking in the Senate Chamber”: on motion by Mr. Tillman the Senate considers the resolution and agrees to it. So “193” is a misprint for 163; pp. 149 and 163 are shown."
+  }
+ },
+ "extra_notes": {
+  "1.0": "On Journal p. 22, under the heading “Prohibition of Smoking in the Senate Chamber,” Mr. Tillman submits a resolution to amend Rule XXXIV by adding: “no smoking shall be permitted at any time on the floor of the Senate, or lighted cigars be brought into the Chamber”; it is referred to the Committee on Rules.",
+  "1.2": "On p. 4134 (March 2) Mr. Overman reports Senate resolution 42, Mr. Tillman’s amendment to Rule XXXIV, from the Committee on Rules without recommendation, and it goes to the calendar. On pp. 4531–4532 (March 9) the Senate takes it up at Mr. Tillman’s request; after his speech “the resolution was agreed to unanimously” (p. 4532).",
+  "2.0": "On p. 20522 Mr. Byrd says that “no smoking is allowed in the Senate Chamber today, whether or not the Senate is in session. The rules say there will be no smoking in the Chamber,” and asks the Chair whether he is correct; the Presiding Officer: “The Senator is correct.”"
+ },
+ "fn_replace": {
+  "1": [
+   [
+    "Apr\\. \\) '5,",
+    "Apr. 15,"
+   ]
+  ]
+ }
+}

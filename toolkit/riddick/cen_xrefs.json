@@ -1,0 +1,227 @@
+{
+"xrefs": [
+{
+"kind": "riddick",
+"title": "Credentials and Oath of Office",
+"pages": [
+{
+"pfx": null,
+"first": 695,
+"last": 710
+}
+],
+"block": 19,
+"text": "See \"Credentials and Oath of Office,\" pp. 695-710.",
+"span": [
+4,
+49
+],
+"pages_list": [
+695,
+696,
+697,
+698,
+699,
+700,
+701,
+702,
+703,
+704,
+705,
+706,
+707,
+708,
+709,
+710
+],
+"internal": false
+},
+{
+"kind": "riddick",
+"title": "President Pro Tempore",
+"pages": [
+{
+"pfx": null,
+"first": 1019,
+"last": 1024
+}
+],
+"block": 21,
+"text": "See \"President Pro Tempore,\" pp. 1019-1024; \"Presiding Officer,\" pp. 1025-1033; \"Vice President,\" pp. 1390-1396.",
+"span": [
+4,
+42
+],
+"pages_list": [
+1019,
+1020,
+1021,
+1022,
+1023,
+1024
+],
+"internal": false
+},
+{
+"kind": "riddick",
+"title": "Presiding Officer",
+"pages": [
+{
+"pfx": null,
+"first": 1025,
+"last": 1033
+}
+],
+"block": 21,
+"text": "See \"President Pro Tempore,\" pp. 1019-1024; \"Presiding Officer,\" pp. 1025-1033; \"Vice President,\" pp. 1390-1396.",
+"span": [
+44,
+78
+],
+"pages_list": [
+1025,
+1026,
+1027,
+1028,
+1029,
+1030,
+1031,
+1032,
+1033
+],
+"internal": false
+},
+{
+"kind": "riddick",
+"title": "Vice President",
+"pages": [
+{
+"pfx": null,
+"first": 1390,
+"last": 1396
+}
+],
+"block": 21,
+"text": "See \"President Pro Tempore,\" pp. 1019-1024; \"Presiding Officer,\" pp. 1025-1033; \"Vice President,\" pp. 1390-1396.",
+"span": [
+80,
+111
+],
+"pages_list": [
+1390,
+1391,
+1392,
+1393,
+1394,
+1395,
+1396
+],
+"internal": false
+},
+{
+"kind": "riddick",
+"title": "Chair Takes Initiative",
+"pages": [
+{
+"pfx": null,
+"first": 49,
+"last": 50
+},
+{
+"pfx": null,
+"first": 286,
+"last": 287
+}
+],
+"block": 23,
+"text": "See \"Chair Takes Initiative,\" pp. 49-50, 286-287; \"Amendments Agreed to Not Amendable,\" p. 31; \"Cloture, Dilatory Procedure,\" pp. 310-319.",
+"span": [
+4,
+48
+],
+"pages_list": [
+49,
+50,
+286,
+287
+],
+"internal": false
+},
+{
+"kind": "riddick",
+"title": "Amendments Agreed to Not Amendable",
+"pages": [
+{
+"pfx": null,
+"first": 31,
+"last": 31
+}
+],
+"block": 23,
+"text": "See \"Chair Takes Initiative,\" pp. 49-50, 286-287; \"Amendments Agreed to Not Amendable,\" p. 31; \"Cloture, Dilatory Procedure,\" pp. 310-319.",
+"span": [
+50,
+93
+],
+"pages_list": [
+31
+],
+"internal": false
+},
+{
+"kind": "riddick",
+"title": "Cloture, Dilatory Procedure",
+"pages": [
+{
+"pfx": null,
+"first": 310,
+"last": 319
+}
+],
+"block": 23,
+"text": "See \"Chair Takes Initiative,\" pp. 49-50, 286-287; \"Amendments Agreed to Not Amendable,\" p. 31; \"Cloture, Dilatory Procedure,\" pp. 310-319.",
+"span": [
+95,
+137
+],
+"pages_list": [
+310,
+311,
+312,
+313,
+314,
+315,
+316,
+317,
+318,
+319
+],
+"internal": false
+},
+{
+"kind": "riddick",
+"title": "Committee Memberships and Their Selections",
+"pages": [
+{
+"pfx": null,
+"first": 395,
+"last": 398
+}
+],
+"block": 25,
+"text": "See \"Committee Memberships and Their Selections,\" pp. 395-398.",
+"span": [
+4,
+61
+],
+"pages_list": [
+395,
+396,
+397,
+398
+],
+"internal": false
+}
+],
+"files": {}
+}

@@ -1,0 +1,513 @@
+{
+ "config": {
+  "running_head": [
+   "CENSURE",
+   "CERTIFICATE OF ELECTIONS"
+  ],
+  "kw_main": "censure",
+  "keywords": [
+   [
+    "censure",
+    "[Cc]ensur"
+   ],
+   [
+    "condemn",
+    "[Cc]ondemn"
+   ]
+  ],
+  "page_cut": {
+   "273": [
+    [
+     500,
+     636
+    ],
+    [
+     650,
+     740
+    ]
+   ]
+  },
+  "toc": "heads"
+ },
+ "seqs": [
+  [
+   [
+    "RESOL",
+    "VED,"
+   ],
+   [
+    "RESOLVED,"
+   ]
+  ],
+  [
+   [
+    "Tillman-",
+    "McLaurin"
+   ],
+   [
+    "Tillman-McLaurin"
+   ]
+  ],
+  [
+   [
+    "395-",
+    "398."
+   ],
+   [
+    "395-398."
+   ]
+  ]
+ ],
+ "fn_replace": {
+  "2": [
+   [
+    "RESOL VED",
+    "RESOLVED"
+   ],
+   [
+    "rules ofthe Senate",
+    "rules of the Senate"
+   ]
+  ]
+ },
+ "day_cites": {
+  "2": [
+   {
+    "span": "pages 290 and 490 of the Journal",
+    "kind": "journal",
+    "dates": "Apr. 17, 1850",
+    "sess": "31-1",
+    "pages": "pp. 290, 490"
+   }
+  ],
+  "17": [
+   "Oct. 11, 1979"
+  ]
+ },
+ "cite_fixes": {
+  "5.3": {
+   "dates": [
+    [
+     1954,
+     11,
+     8
+    ],
+    [
+     1954,
+     11,
+     9
+    ],
+    [
+     1954,
+     11,
+     10
+    ],
+    [
+     1954,
+     11,
+     11
+    ],
+    [
+     1954,
+     11,
+     12
+    ],
+    [
+     1954,
+     11,
+     13
+    ],
+    [
+     1954,
+     11,
+     14
+    ],
+    [
+     1954,
+     11,
+     15
+    ],
+    [
+     1954,
+     11,
+     16
+    ],
+    [
+     1954,
+     11,
+     17
+    ],
+    [
+     1954,
+     11,
+     18
+    ],
+    [
+     1954,
+     11,
+     19
+    ],
+    [
+     1954,
+     11,
+     20
+    ],
+    [
+     1954,
+     11,
+     21
+    ],
+    [
+     1954,
+     11,
+     22
+    ],
+    [
+     1954,
+     11,
+     23
+    ],
+    [
+     1954,
+     11,
+     24
+    ],
+    [
+     1954,
+     11,
+     25
+    ],
+    [
+     1954,
+     11,
+     26
+    ],
+    [
+     1954,
+     11,
+     27
+    ],
+    [
+     1954,
+     11,
+     28
+    ],
+    [
+     1954,
+     11,
+     29
+    ],
+    [
+     1954,
+     11,
+     30
+    ],
+    [
+     1954,
+     12,
+     1
+    ],
+    [
+     1954,
+     12,
+     2
+    ]
+   ],
+   "note": "Riddick’s gives the days as a range, “Nov. 8–Dec. 2, 1954”: the Senate’s special session on the censure resolution. Pages 15845–16392 run across those days; all of them are shown."
+  },
+  "16.1": {
+   "dates": [
+    [
+     1954,
+     11,
+     8
+    ],
+    [
+     1954,
+     11,
+     9
+    ],
+    [
+     1954,
+     11,
+     10
+    ],
+    [
+     1954,
+     11,
+     11
+    ],
+    [
+     1954,
+     11,
+     12
+    ],
+    [
+     1954,
+     11,
+     13
+    ],
+    [
+     1954,
+     11,
+     14
+    ],
+    [
+     1954,
+     11,
+     15
+    ],
+    [
+     1954,
+     11,
+     16
+    ],
+    [
+     1954,
+     11,
+     17
+    ],
+    [
+     1954,
+     11,
+     18
+    ],
+    [
+     1954,
+     11,
+     19
+    ],
+    [
+     1954,
+     11,
+     20
+    ],
+    [
+     1954,
+     11,
+     21
+    ],
+    [
+     1954,
+     11,
+     22
+    ],
+    [
+     1954,
+     11,
+     23
+    ],
+    [
+     1954,
+     11,
+     24
+    ],
+    [
+     1954,
+     11,
+     25
+    ],
+    [
+     1954,
+     11,
+     26
+    ],
+    [
+     1954,
+     11,
+     27
+    ],
+    [
+     1954,
+     11,
+     28
+    ],
+    [
+     1954,
+     11,
+     29
+    ],
+    [
+     1954,
+     11,
+     30
+    ],
+    [
+     1954,
+     12,
+     1
+    ],
+    [
+     1954,
+     12,
+     2
+    ]
+   ],
+   "note": "Riddick’s gives the days as a range, “Nov. 8–Dec. 2, 1954”: the Senate’s special session on the censure resolution. Pages 15845–16392 run across those days; all of them are shown."
+  },
+  "18.0": {
+   "daily": true
+  },
+  "7.0": {
+   "note": "Riddick’s prints “Oct. 3 and 14, 1979”. October 14, 1979 was a Sunday, and the Senate did not sit that day. The Senate agreed to the resolution on Thursday, October 11, 1979, the date footnote 24 gives for the same Journal page (p. 615); “14” is a misprint for 11. The Record pages shown are those of October 3 and October 11. (This footnote prints the October 3 Journal page as 599, footnote 24 as 598; the 1979 Journal is not on govinfo.gov, so which is right cannot be checked here.)"
+  },
+  "17.0": {
+   "pages": [
+    [
+     27789,
+     27790
+    ]
+   ],
+   "note": "Riddick’s gives only the day, October 11, 1979, with no page. The pages shown are those where the resolution (S. Res. 249) is agreed to, and Senator Talmadge is then recognized and addresses the Senate (pp. 27789–27790)."
+  },
+  "2.0": {
+   "why": "govinfo.gov’s U.S. Serial Set has no Senate Journal for the 28th Congress, 1st session (1843–44)"
+  },
+  "29.0": {
+   "note": "Riddick’s gives Journal p. 179 for February 24, 1902. Page 179 belongs to the Journal of February 22, 1902: it records the vote on the order adjudging the two Senators from South Carolina in contempt (neither is listed as voting) and the ruling that they could not address the Senate without leave. The question raised on February 24 — that the names of the Senators from South Carolina had not been called — is on p. 182 of the Journal for that day: “Mr. Turner raised a question of order, viz, That the names of the Senators from South Carolina not having been called …”. Both pages are shown."
+  }
+ },
+ "jrn_search": {
+  "5.2": {
+   "S": "yeas 75, nays 12",
+   "pick": 12989,
+   "span": [
+    12989,
+    12990
+   ],
+   "note": "The Journal page records the Senate’s vote on Senator Knowland’s motion, as amended, to refer the censure resolution (S. Res. 301) to a select committee. In the Record of August 2, 1954 the vote (75 yeas, 12 nays) is on p. 12989, with the result on the next page."
+  },
+  "20.6": {
+   "S": "yeas 75, nays 12",
+   "pick": 12989,
+   "span": [
+    12989,
+    12990
+   ],
+   "note": "The Journal page records the Senate’s vote on Senator Knowland’s motion, as amended, to refer the censure resolution (S. Res. 301) to a select committee. In the Record of August 2, 1954 the vote (75 yeas, 12 nays) is on p. 12989, with the result on the next page."
+  },
+  "6.0": {
+   "S": "S\\.?\\s*Res\\.?\\s*112\\W+as amended",
+   "pick": 17020,
+   "span": [
+    17019,
+    17020
+   ],
+   "note": "The Journal page records the vote on S. Res. 112, the resolution of censure of Senator Thomas J. Dodd, which was agreed to as amended on June 23, 1967. In the Record of that day the roll call and the result (“So the resolution (S. Res. 112), as amended, was agreed to”) are on pp. 17019–17020."
+  },
+  "7.0": {
+   "pieces": [
+    {
+     "day": "1979-10-03",
+     "S": "S\\.?\\s*Res\\.?\\s*249",
+     "pick": 27191,
+     "span": [
+      27191,
+      27191
+     ]
+    },
+    {
+     "day": "1979-10-11",
+     "S": "S\\.?\\s*Res\\.?\\s*249",
+     "pick": 27789,
+     "span": [
+      27789,
+      27789
+     ]
+    }
+   ],
+   "note": "On October 3, 1979 Senator Stevenson reported S. Res. 249, an original resolution from the Select Committee on Ethics concerning Senator Herman E. Talmadge (Record, p. 27191). On October 11, 1979 the Senate agreed to it (p. 27789: “So the resolution (S. Res. 249) was agreed to”)."
+  },
+  "24.0": {
+   "pieces": [
+    {
+     "day": "1979-10-03",
+     "S": "S\\.?\\s*Res\\.?\\s*249",
+     "pick": 27191,
+     "span": [
+      27191,
+      27191
+     ]
+    },
+    {
+     "day": "1979-10-11",
+     "S": "S\\.?\\s*Res\\.?\\s*249",
+     "pick": 27789,
+     "span": [
+      27789,
+      27789
+     ]
+    }
+   ],
+   "note": "On October 3, 1979 Senator Stevenson reported S. Res. 249, an original resolution from the Select Committee on Ethics concerning Senator Herman E. Talmadge (Record, p. 27191). On October 11, 1979 the Senate agreed to it (p. 27789: “So the resolution (S. Res. 249) was agreed to”)."
+  },
+  "9.0": {
+   "S": "letter of resignation",
+   "pick": 4004,
+   "span": [
+    4003,
+    4004
+   ],
+   "note": "On March 11, 1982 Senator Harrison A. Williams, Jr. announced his resignation (Record, p. 4003); the Chair then had his letter of resignation read and entered in the Journal (p. 4004)."
+  },
+  "25.0": {
+   "pieces": [
+    {
+     "day": "1981-09-09",
+     "S": "S\\.?\\s*Res\\.?\\s*204",
+     "pick": 19770,
+     "span": [
+      19770,
+      19770
+     ]
+    },
+    {
+     "day": "1981-09-09",
+     "S": "S\\.?\\s*Res\\.?\\s*204",
+     "pick": 19774,
+     "span": [
+      19774,
+      19774
+     ]
+    }
+   ],
+   "note": "The Senate did not sit on September 3, 1981: it was in its August recess until September 9. S. Res. 204, the original resolution from the Select Committee on Ethics for the expulsion of Senator Harrison A. Williams, Jr., was filed with the Senate on September 3, during that recess, and the Record prints it with the first day back, September 9, 1981: listed among the reports of committees submitted during the recess, “September 3, 1981: By Mr. WALLOP, from the Select Committee on Ethics, without amendment: S. Res. 204” (p. 19770), and printed in full (p. 19774)."
+  },
+  "28.0": {
+   "S": "Select Committee To Study Censure",
+   "pick": 15911,
+   "span": [
+    15911,
+    15912
+   ],
+   "note": "On November 9, 1954 Senator Watkins presented the committee amendments of the Select Committee To Study Censure Charges to the censure resolution, S. Res. 301 (Record, p. 15911); they are printed there and on p. 15912."
+  }
+ },
+ "daily_phrases": {
+  "8.0": {
+   "S": "S\\.?\\s*Res\\.?\\s*311"
+  },
+  "18.0": {
+   "S": [
+    "not going to contest",
+    "my heart is"
+   ]
+  },
+  "26.0": {
+   "S": "S\\.?\\s*RES\\.?\\s*311\\s+Resolve"
+  }
+ },
+ "daily_pick": {
+  "8.0.S": 19337,
+  "26.0.S": 18462
+ },
+ "daily_confidence": {
+  "26.0.S": "probable"
+ },
+ "extra_notes": {
+  "2.1": "Page 290 is in the Journal of April 17, 1850: the disorder in the Senate that day and the resolution appointing a committee of seven to investigate it. Page 490 is in the Journal of July 30, 1850: “Mr. Pearce, from the select committee, appointed the 17th of April, on the subject of a disorder in the Senate, submitted a report.”",
+  "4.0": "Page 149 (September 30, 1929) does not name Senator Bingham. It records the Senate taking up Senator Caraway’s resolution (S. Res. 20) to investigate the activities of lobbying associations and lobbyists in and around Washington, which was referred to the Committee to Audit and Control the Contingent Expenses. The resolution condemning Senator Bingham, S. Res. 146 (Record, November 1, 1929, p. 5063), rests on the report of the subcommittee of the Judiciary Committee investigating lobbying.",
+  "20.5": "Page 149 (September 30, 1929) does not name Senator Bingham. It records the Senate taking up Senator Caraway’s resolution (S. Res. 20) to investigate the activities of lobbying associations and lobbyists in and around Washington, which was referred to the Committee to Audit and Control the Contingent Expenses. The resolution condemning Senator Bingham, S. Res. 146 (Record, November 1, 1929, p. 5063), rests on the report of the subcommittee of the Judiciary Committee investigating lobbying.",
+  "26.0": "The daily edition’s page numbers cannot be matched to the permanent edition’s exactly. On July 20, 1990 S. Res. 311 appears twice in the Senate’s proceedings: listed among the reports of committees (p. 18455) and printed in full as reported by Senator Heflin (p. 18462). The page shown is p. 18462, with the page before it; by the count of pages that day it is the likelier match for daily page S 10252."
+ }
+}

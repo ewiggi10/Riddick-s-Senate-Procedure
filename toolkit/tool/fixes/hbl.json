@@ -1,0 +1,22 @@
+{
+ "config": {
+  "running_head": [
+   "SENATE PROCEDURE"
+  ],
+  "part": 68,
+  "title": "House Bills",
+  "kw_main": "house",
+  "keywords": [
+   [
+    "house",
+    "[Hh]ouse|HOUSE"
+   ]
+  ]
+ },
+ "joins": [
+  [
+   "672-",
+   "673"
+  ]
+ ]
+}

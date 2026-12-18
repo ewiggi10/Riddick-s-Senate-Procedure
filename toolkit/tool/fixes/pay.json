@@ -1,0 +1,153 @@
+{
+ "config": {
+  "running_head": [
+   "SENATE PROCEDURE",
+   "PENDING BUSINESS",
+   "PAY INCREASES"
+  ],
+  "part": 97,
+  "title": "Pay Increases",
+  "kw_main": "pay",
+  "keywords": [
+   [
+    "pay",
+    "[Pp]ay\\b|PAY|[Ss]alar|[Cc]ompensation"
+   ]
+  ],
+  "page_cut": {
+   "983": [
+    [
+     515,
+     632
+    ],
+    [
+     658,
+     700
+    ]
+   ]
+  },
+  "word_fixes": {
+   "983": [
+    [
+     "2",
+     "FNMARK2",
+     null,
+     485.2
+    ],
+    [
+     "l",
+     "FNMARK1",
+     null,
+     394.4
+    ]
+   ]
+  },
+  "force": {
+   "Citizens' Commission on Public Service and": "major",
+   "Compensation": "major",
+   "Procedure for Pay Increases": "topic"
+  },
+  "text_links": [
+   [
+    "2 U\\.S\\.C\\. 358 and 359",
+    [
+     "usc-2-358",
+     "usc-2-359"
+    ]
+   ],
+   [
+    "Pub\\. L\\. 90-206, Title II, Sec\\. 225\\(h\\), Dec\\. 16, 1967, 81 Stat\\. 644",
+    [
+     "stat-81-644"
+    ]
+   ],
+   [
+    "Sec\\. 701\\(f\\) of the Ethics Reform Act of 1989, Pub\\. L\\. 101-194",
+    [
+     "stat-103-1765"
+    ]
+   ],
+   [
+    "Pub\\. L\\. 90-206, Title II, Sec\\. 225\\(i\\), Dec\\. 16, 1967, 81 Stat\\. 644",
+    [
+     "stat-81-644"
+    ]
+   ],
+   [
+    "Sec\\. 701\\(g\\) of the Ethics Reform Act of 1989",
+    [
+     "stat-103-1765"
+    ]
+   ],
+   [
+    "Public Law 91-656 \\(84 Stat\\. 1946; 5 U\\.S\\.C\\. 5305\\)",
+    [
+     "stat-84-1946",
+     "usc-5-5305"
+    ]
+   ],
+   [
+    "5 U\\.S\\.C\\. 5305 \\(84 Stat\\. 1946\\)",
+    [
+     "usc-5-5305",
+     "stat-84-1946"
+    ]
+   ]
+  ]
+ },
+ "tokens": {
+  "(D,": "(f),",
+  "701(D": "701(f)",
+  "Congress-": "Congress—",
+  "L.101-194.)": "L. 101-194.)",
+  "1967,81": "1967, 81"
+ },
+ "seqs": [
+  [
+   [
+    "...",
+    "\""
+   ],
+   [
+    "...”"
+   ]
+  ]
+ ],
+ "markers": {
+  "1": {
+   "page": 983,
+   "replace": "FNMARK1"
+  },
+  "2": {
+   "page": 983,
+   "replace": "FNMARK2"
+  }
+ },
+ "para_split": [
+  "(2)(A) The recommendations",
+  "(ii) During the",
+  "(4)(A) Notwithstanding the"
+ ],
+ "para_join": [
+  "(h) shall be considered"
+ ],
+ "cite_fixes": {
+  "2.0": {
+   "pages": [
+    [
+     35470,
+     35471
+    ],
+    [
+     35505,
+     35505
+    ]
+   ],
+   "note": "Riddick’s prints p. 35470, which has no agreement on the pay resolution: its columns hold the day’s orders of business and an article on the Soviet Navy printed at a Senator’s request. The unanimous consent agreement is on the next page, p. 35471, under the heading “Disapproval of President’s Pay Adjustment Plan—Unanimous-Consent Agreement”: Mr. Mansfield asks “that when Senate Resolution 169 is laid before the Senate at the conclusion of morning business, the time be equally divided between the distinguished Senator from Utah (Mr. Moss) and the distinguished Senator from Hawaii (Mr. Fong), the time to be 1 hour on each side, under the law,” and it is so ordered. When the resolution is taken up, on p. 35505, the Chair restates it: “Under the law, debate on Senate Resolution 169 is limited to 2 hours. By unanimous consent, the time is equally divided, 1 hour to the side, the time to be controlled by the Senator from Utah (Mr. Moss) and the Senator from Hawaii (Mr. Fong).” So pp. 35471 and 35505 are shown after the page as printed."
+  }
+ },
+ "extra_notes": {
+  "1.0": "September 18, 1975: the Senate debates S. Res. 239, a resolution disapproving the President’s alternative plan for Federal pay (a 5 percent raise instead of 8.66 percent). At the foot of p. 29267 Mr. Taft makes “a parliamentary inquiry of the Chair as to whether an amendment to this resolution would be in order to excise Senators’ salaries and Representatives’ salaries from this measure,” and at the top of p. 29268 the Presiding Officer answers: “The Senator from Ohio is advised amendments are not in order.”",
+  "2.1": "September 19, 1974: the Senate continues with S. Res. 394, “disapproving the alternative plan for pay adjustments for Federal employees,” and “Under the previous unanimous-consent agreement, the hour of 12:45 having arrived,” it votes: yeas 64, nays 35. The page shows the resolution brought to a vote under the earlier agreement; the debate under it, with the time divided, begins on p. 31875 of the same day, where the Presiding Officer again opens the resolution “Under the previous unanimous-consent agreement.”"
+ }
+}

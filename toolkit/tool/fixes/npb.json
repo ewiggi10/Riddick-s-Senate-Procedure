@@ -1,0 +1,80 @@
+{
+ "config": {
+  "running_head": [
+   "NONPRIVILEGED BUSINESS",
+   "SENATE PROCEDURE"
+  ],
+  "part": 89,
+  "title": "Nonprivileged Business",
+  "kw_main": "privileged",
+  "keywords": [
+   [
+    "privileged",
+    "[Pp]rivileg|PRIVILEG"
+   ]
+  ],
+  "page_start": {
+   "953": 525
+  },
+  "page_cut": {
+   "953": [
+    [
+     600,
+     700
+    ]
+   ]
+  },
+  "word_fixes": {
+   "954": [
+    [
+     "er,l",
+     "er, @1",
+     null,
+     null
+    ]
+   ]
+  }
+ },
+ "markers": {
+  "1": {
+   "page": 954,
+   "replace": "@1"
+  }
+ },
+ "tokens": {
+  "ofIntention": "of Intention"
+ },
+ "seqs": [
+  [
+   [
+    "Con",
+    "sid-"
+   ],
+   [
+    "Consid-"
+   ]
+  ]
+ ],
+ "cite_fixes": {
+  "4.1": {
+   "pages": [
+    [
+     7,
+     9
+    ]
+   ],
+   "note": "Riddick cites pp. 7–8; p. 9 is added. Page 7 opens the session of December 6, 1926, and on p. 8, as the Senators-elect come forward to take the oath, Mr. Walsh of Montana offers a resolution, read at the desk, that “the qualifying oath be administered” to Arthur R. Gould of Maine and that the Committee on Privileges and Elections “inquire into the truth” of the bribery charges against him. The resolution’s end and what became of it run onto the top of p. 9: Mr. Moses asks “that the resolution may go over under the rule,” Mr. Curtis makes the point of order “that the resolution is not in order at this time,” and the Vice President rules: “The resolution will go over under the rule.” The oath is then administered to Mr. Gould with the others."
+  }
+ },
+ "extra_notes": {
+  "1.0": "On this page Mr. Quay moves to proceed to the consideration of Mr. McPherson’s motion to reconsider the vote passing S. R. 133 (the Delaware River bridge). The Vice-President states that “the pending question is on the motion of the Senator from Pennsylvania to proceed to the consideration of the motion for the reconsideration of the vote by which the joint resolution was passed, and that motion is not debatable,” and the Senate divides on it.",
+  "1.3": "On this page Mr. Frye’s resolution striking “without debate” from Rule XIII’s clause on motions to reconsider is taken up by unanimous consent. Mr. Beck asks, “Do you make it privileged?” and Mr. Frye answers: “Not privileged, but debatable.”",
+  "2.0": "On this page Mr. Bingham asks the Senate to reconsider its vote agreeing to the conference report on the Red Cross cotton bill, calling it a privileged matter. Asked whether the privilege of a conference report extends to that motion, the Vice President answers: “The Chair does not believe it is a privileged matter, but that it should be brought up on motion, or by unanimous consent.”",
+  "3.0": "On this page Mr. Blease calls up Senate Resolution 302, “relative to the campaign contributions and expenditures of Hon. George Wharton Pepper,” as “a matter of high privilege.” The Vice President “does not understand that the resolution involves the right of a Senator to his seat, and therefore holds that it is not privileged.”",
+  "5.0": "On this page Mr. Hill offers as “a privileged resolution” one asking the Senate conferees on the revenue bill to report on their progress; Mr. Harris, one of the conferees, tells the Senate that “no agreement having been reached” they are still at variance.",
+  "6.0": "On this page Mr. Norris asks of the motion to discharge, “Is it not a privileged matter under the rules?” and the Vice President answers: “It does not” come up automatically; the Senate must first take up a motion to proceed to consider the motion to discharge.",
+  "7.3": "On these pages of May 29, 1894, the special committee’s report on the witnesses who refused to answer (Edwards among them) is presented as a matter of privilege, and asks that the President of the Senate certify each witness’s refusal “to the United States district attorney for the District of Columbia”; the Senate debates at length whether the report and the resolutions offered on it are privileged.",
+  "7.1": "Pages 4848–4851 of May 17, 1894, show the start of the matter: the debate on Mr. Lodge’s resolution for a committee to investigate the newspaper charges that Senators had been offered bribes over the sugar schedule of the tariff bill (p. 4849 names the correspondent, E. Jay Edwards), and its adoption as amended. The witnesses’ refusals, the resolutions and the rulings on them are in the pages of May 29 (the footnote’s next citations).",
+  "1.1": "This page does not use the word “privileged.” Under the heading “Motions to Reconsider,” Mr. Edmunds’s resolution to amend Rule XIII is read; he explains that “by some apparent inadvertence the rules now stand in such a way that a motion to reconsider anything is not open to debate,” and the resolution is referred to the Committee on Rules. It was reported and adopted a week later (the footnote’s next citations, June 21, 1886)."
+ }
+}

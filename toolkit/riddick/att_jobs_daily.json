@@ -1,0 +1,52 @@
+[
+{
+"key": "[[\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1988-pt2/pdf/GPO-CRECB-1988-pt2-5-2.pdf\", 2039], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1988-pt2/pdf/GPO-CRECB-1988-pt2-5-2.pdf\", 2040], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1988-pt2/pdf/GPO-CRECB-1988-pt2-5-2.pdf\", 2041], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1988-pt2/pdf/GPO-CRECB-1988-pt2-5-2.pdf\", 2042]]",
+"file": "rec/1988-02-23_p2039-2042.pdf",
+"pages": [
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1988-pt2/pdf/GPO-CRECB-1988-pt2-5-2.pdf",
+"gfirst": 1976,
+"glast": 2414,
+"printed": 2039,
+"title": "Senate: February 23, 1988",
+"date": "1988-02-23",
+"volume": 134,
+"part": "GPO-CRECB-1988-pt2",
+"gid": "GPO-CRECB-1988-pt2-5-2"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1988-pt2/pdf/GPO-CRECB-1988-pt2-5-2.pdf",
+"gfirst": 1976,
+"glast": 2414,
+"printed": 2040,
+"title": "Senate: February 23, 1988",
+"date": "1988-02-23",
+"volume": 134,
+"part": "GPO-CRECB-1988-pt2",
+"gid": "GPO-CRECB-1988-pt2-5-2"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1988-pt2/pdf/GPO-CRECB-1988-pt2-5-2.pdf",
+"gfirst": 1976,
+"glast": 2414,
+"printed": 2041,
+"title": "Senate: February 23, 1988",
+"date": "1988-02-23",
+"volume": 134,
+"part": "GPO-CRECB-1988-pt2",
+"gid": "GPO-CRECB-1988-pt2-5-2"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1988-pt2/pdf/GPO-CRECB-1988-pt2-5-2.pdf",
+"gfirst": 1976,
+"glast": 2414,
+"printed": 2042,
+"title": "Senate: February 23, 1988",
+"date": "1988-02-23",
+"volume": 134,
+"part": "GPO-CRECB-1988-pt2",
+"gid": "GPO-CRECB-1988-pt2-5-2"
+}
+]
+}
+]

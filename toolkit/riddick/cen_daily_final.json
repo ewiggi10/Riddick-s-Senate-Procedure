@@ -1,0 +1,387 @@
+{
+ "8.0": {
+  "label": "July 25, 1990, 101-2, Record, pp. S 10557-74",
+  "date": "1990-07-25",
+  "began": null,
+  "pieces": [
+   {
+    "pfx": "S",
+    "s_first": 10557,
+    "s_last": 10574,
+    "match_page": 19337,
+    "rpos": 0.68,
+    "first": 19337,
+    "last": 19355,
+    "phrase": "S. Res. 311",
+    "context": "and in its entirety. tention The legislative clerk read as follows: important resolution <S. Res. 311> concerning the Committee on Ethics investigation of David F. Durenberger. S. REs. 311 That the conduct of Senator in connection with his arwith Pira",
+    "confidence": "matched",
+    "gid": "GPO-CRECB-1990-pt13-5-2",
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1990-pt13/pdf/GPO-CRECB-1990-pt13-5-2.pdf",
+    "gfirst": 19275,
+    "glast": 19469,
+    "gdate": "1990-07-25",
+    "gtitle": "Senate: July 25, 1990",
+    "volume": 136,
+    "part": "GPO-CRECB-1990-pt13"
+   }
+  ]
+ },
+ "18.0": {
+  "label": "July 25, 1990, 101-2, Record, pp. S 10557, 10574-75",
+  "date": "1990-07-25",
+  "began": null,
+  "pieces": [
+   {
+    "pfx": "S",
+    "s_first": 10557,
+    "s_last": 10557,
+    "match_page": 19338,
+    "rpos": 0.19,
+    "first": 19337,
+    "last": 19338,
+    "phrase": "not going to contest",
+    "context": "] is recognized. Mr. DURENBERGER. Mr. President, I want to inform my colleagues that I am not going to contest Senate Resolution 311, and that after the vote on the resolution, I will have some remarks. The PRESIDENT pro tempore. The Chair recognizes the chair",
+    "confidence": "matched",
+    "gid": "GPO-CRECB-1990-pt13-5-2",
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1990-pt13/pdf/GPO-CRECB-1990-pt13-5-2.pdf",
+    "gfirst": 19275,
+    "glast": 19469,
+    "gdate": "1990-07-25",
+    "gtitle": "Senate: July 25, 1990",
+    "volume": 136,
+    "part": "GPO-CRECB-1990-pt13"
+   },
+   {
+    "pfx": "S",
+    "s_first": 10574,
+    "s_last": 10575,
+    "match_page": 19355,
+    "rpos": 0.67,
+    "first": 19355,
+    "last": 19357,
+    "phrase": "my heart is",
+    "context": "r. DURENEthics Mr. is recognized. ment DURENBERGER. Mr. Presidifficult as you can imagine my heart is of my full at this moment, and I will be me. I Actions brief. here speak louder than words. bers I am acutely aware that nothing I staffs, today will",
+    "confidence": "matched",
+    "gid": "GPO-CRECB-1990-pt13-5-2",
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1990-pt13/pdf/GPO-CRECB-1990-pt13-5-2.pdf",
+    "gfirst": 19275,
+    "glast": 19469,
+    "gdate": "1990-07-25",
+    "gtitle": "Senate: July 25, 1990",
+    "volume": 136,
+    "part": "GPO-CRECB-1990-pt13"
+   }
+  ]
+ },
+ "26.0": {
+  "label": "July 20, 1990, 101-2, Record, p. S 10252",
+  "date": "1990-07-20",
+  "began": null,
+  "pieces": [
+   {
+    "pfx": "S",
+    "s_first": 10252,
+    "s_last": 10252,
+    "match_page": 18462,
+    "rpos": 0.38,
+    "first": 18461,
+    "last": 18462,
+    "phrase": "S. RES. 311 Resolve",
+    "context": "on Ethics, reported the following original resolution; which was placed on the calendar: S. RES. 311 Resolved, That the conduct of Senator Durenberger in connection with his arrangement with Piranha Press, his failure to report receipt of travel expenses in",
+    "confidence": "probable",
+    "gid": "GPO-CRECB-1990-pt13-2-1",
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1990-pt13/pdf/GPO-CRECB-1990-pt13-2-1.pdf",
+    "gfirst": 18401,
+    "glast": 18470,
+    "gdate": "1990-07-20",
+    "gtitle": "Senate: July 20, 1990",
+    "volume": 136,
+    "part": "GPO-CRECB-1990-pt13"
+   }
+  ]
+ },
+ "5.2": {
+  "label": "Aug. 2, 1954, 83-2, Journal, p. 593",
+  "date": "1954-08-02",
+  "began": null,
+  "jrn": true,
+  "pieces": [
+   {
+    "pfx": "S",
+    "s_first": 593,
+    "s_last": 593,
+    "match_page": 12989,
+    "rpos": 0.22,
+    "first": 12989,
+    "last": 12990,
+    "phrase": "yeas 75, nays 12",
+    "context": "tor from Alabama [Mr. SPARKMAN] are absent on official business. The result was announced-yeas 75, nays 12, voting \"present\" 1, not voting 8. YEAS-75 Aiken Gillette May bank Anderson Goldwater McCarran Barrett Gore McClellan Beall Green Millikin Bennett Ha",
+    "confidence": "matched",
+    "gid": "GPO-CRECB-1954-pt10-3-1",
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1954-pt10/pdf/GPO-CRECB-1954-pt10-3-1.pdf",
+    "gfirst": 12930,
+    "glast": 13005,
+    "gdate": "1954-08-02",
+    "gtitle": "Senate: August 2, 1954",
+    "volume": 100,
+    "part": "GPO-CRECB-1954-pt10"
+   }
+  ]
+ },
+ "6.0": {
+  "label": "June 23, 1967, 90-1, Journal, p. 464",
+  "date": "1967-06-23",
+  "began": null,
+  "jrn": true,
+  "pieces": [
+   {
+    "pfx": "S",
+    "s_first": 464,
+    "s_last": 464,
+    "match_page": 17020,
+    "rpos": 0.28,
+    "first": 17019,
+    "last": 17020,
+    "phrase": "S. Res. 112), as amended",
+    "context": "coff Tower Long, La. Thurmond NOT VOTING-3 Inouye Jordan, N.C. Russell So the resolution (S. Res. 112), as amended, was agreed Mr. to. LONG of Louisiana. Mr. President, yesterday as shown on page 16988 'Of the RECORD, I obtained unanimous consent to have inserted",
+    "confidence": "matched",
+    "gid": "GPO-CRECB-1967-pt13-3-1",
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1967-pt13/pdf/GPO-CRECB-1967-pt13-3-1.pdf",
+    "gfirst": 17004,
+    "glast": 17167,
+    "gdate": "1967-06-23",
+    "gtitle": "Senate: June 23, 1967",
+    "volume": 113,
+    "part": "GPO-CRECB-1967-pt13"
+   }
+  ]
+ },
+ "7.0": {
+  "label": "Oct. 3 and 14, 1979, 96-1, Journal, p. 599, 615",
+  "date": "1979-10-03",
+  "began": null,
+  "jrn": true,
+  "pieces": [
+   {
+    "pfx": "S",
+    "s_first": 599,
+    "s_last": 615,
+    "match_page": 27191,
+    "rpos": 0.54,
+    "first": 27191,
+    "last": 27191,
+    "phrase": "S. Res. 249",
+    "context": "subm'itted: By Mr. STEVENSON, from the Select Com7, mittee on Ethics, without amendment: S. Res. 249. An original resolution concernsubing the Select Committee on Ethics' investigation of Senator HERMAN E. TALMADGE gether with additional views) (Rept",
+    "confidence": "matched",
+    "gid": "GPO-CRECB-1979-pt21-4-1",
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1979-pt21/pdf/GPO-CRECB-1979-pt21-4-1.pdf",
+    "gfirst": 27110,
+    "glast": 27211,
+    "gdate": "1979-10-03",
+    "gtitle": "Senate: October 3, 1979",
+    "volume": 125,
+    "part": "GPO-CRECB-1979-pt21"
+   },
+   {
+    "pfx": "S",
+    "s_first": 599,
+    "s_last": 615,
+    "match_page": 27789,
+    "rpos": 0.07,
+    "first": 27789,
+    "last": 27789,
+    "phrase": "S. Res. 249",
+    "context": "Sa~r Young ANSWERED \"PRESENT .. -4 'I'almadge Huddleston Nunn McGovern So the resolution <S. Res. 249) agreed to. The preamble was agreed to. The resolution, with its preamble, reads as follows: Whereas from January 1, 1973, through June 30, 1978, fif",
+    "confidence": "matched",
+    "gid": "GPO-CRECB-1979-pt21-9-1",
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1979-pt21/pdf/GPO-CRECB-1979-pt21-9-1.pdf",
+    "gfirst": 27760,
+    "glast": 27875,
+    "gdate": "1979-10-11",
+    "gtitle": "Senate: October 11, 1979",
+    "volume": 125,
+    "part": "GPO-CRECB-1979-pt21"
+   }
+  ]
+ },
+ "9.0": {
+  "label": "Mar. 11, 1982, 97-2, Journal, p. 109",
+  "date": "1982-03-11",
+  "began": null,
+  "jrn": true,
+  "pieces": [
+   {
+    "pfx": "S",
+    "s_first": 109,
+    "s_last": 109,
+    "match_page": 4004,
+    "rpos": 0.13,
+    "first": 4003,
+    "last": 4004,
+    "phrase": "letter of resignation",
+    "context": "ENT. The has examined the communication from the Senator from New Jersey. appears to be a letter of resignation. The clerk will read the letter and it entered into the Journal. The legislative clerk read as U.S. SENATE, Washington, D.C., March 11, 1982. Hon. GE",
+    "confidence": "matched",
+    "gid": "GPO-CRECB-1982-pt3-7-2",
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1982-pt3/pdf/GPO-CRECB-1982-pt3-7-2.pdf",
+    "gfirst": 3958,
+    "glast": 4066,
+    "gdate": "1982-03-11",
+    "gtitle": "Senate: March 11, 1982",
+    "volume": 128,
+    "part": "GPO-CRECB-1982-pt3"
+   }
+  ]
+ },
+ "20.6": {
+  "label": "Aug. 2, 1954, 83-2, Journal, p. 593",
+  "date": "1954-08-02",
+  "began": null,
+  "jrn": true,
+  "pieces": [
+   {
+    "pfx": "S",
+    "s_first": 593,
+    "s_last": 593,
+    "match_page": 12989,
+    "rpos": 0.22,
+    "first": 12989,
+    "last": 12990,
+    "phrase": "yeas 75, nays 12",
+    "context": "tor from Alabama [Mr. SPARKMAN] are absent on official business. The result was announced-yeas 75, nays 12, voting \"present\" 1, not voting 8. YEAS-75 Aiken Gillette May bank Anderson Goldwater McCarran Barrett Gore McClellan Beall Green Millikin Bennett Ha",
+    "confidence": "matched",
+    "gid": "GPO-CRECB-1954-pt10-3-1",
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1954-pt10/pdf/GPO-CRECB-1954-pt10-3-1.pdf",
+    "gfirst": 12930,
+    "glast": 13005,
+    "gdate": "1954-08-02",
+    "gtitle": "Senate: August 2, 1954",
+    "volume": 100,
+    "part": "GPO-CRECB-1954-pt10"
+   }
+  ]
+ },
+ "24.0": {
+  "label": "Oct. 3 and 11, 1979, 96-1, Journal, pp. 598 and 615",
+  "date": "1979-10-03",
+  "began": null,
+  "jrn": true,
+  "pieces": [
+   {
+    "pfx": "S",
+    "s_first": 598,
+    "s_last": 615,
+    "match_page": 27191,
+    "rpos": 0.54,
+    "first": 27191,
+    "last": 27191,
+    "phrase": "S. Res. 249",
+    "context": "subm'itted: By Mr. STEVENSON, from the Select Com7, mittee on Ethics, without amendment: S. Res. 249. An original resolution concernsubing the Select Committee on Ethics' investigation of Senator HERMAN E. TALMADGE gether with additional views) (Rept",
+    "confidence": "matched",
+    "gid": "GPO-CRECB-1979-pt21-4-1",
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1979-pt21/pdf/GPO-CRECB-1979-pt21-4-1.pdf",
+    "gfirst": 27110,
+    "glast": 27211,
+    "gdate": "1979-10-03",
+    "gtitle": "Senate: October 3, 1979",
+    "volume": 125,
+    "part": "GPO-CRECB-1979-pt21"
+   },
+   {
+    "pfx": "S",
+    "s_first": 598,
+    "s_last": 615,
+    "match_page": 27789,
+    "rpos": 0.07,
+    "first": 27789,
+    "last": 27789,
+    "phrase": "S. Res. 249",
+    "context": "Sa~r Young ANSWERED \"PRESENT .. -4 'I'almadge Huddleston Nunn McGovern So the resolution <S. Res. 249) agreed to. The preamble was agreed to. The resolution, with its preamble, reads as follows: Whereas from January 1, 1973, through June 30, 1978, fif",
+    "confidence": "matched",
+    "gid": "GPO-CRECB-1979-pt21-9-1",
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1979-pt21/pdf/GPO-CRECB-1979-pt21-9-1.pdf",
+    "gfirst": 27760,
+    "glast": 27875,
+    "gdate": "1979-10-11",
+    "gtitle": "Senate: October 11, 1979",
+    "volume": 125,
+    "part": "GPO-CRECB-1979-pt21"
+   }
+  ]
+ },
+ "25.0": {
+  "label": "Sept. 3, 1981, 97-1, Journal, p. 435",
+  "date": "1981-09-03",
+  "began": null,
+  "jrn": true,
+  "pieces": [
+   {
+    "pfx": "S",
+    "s_first": 435,
+    "s_last": 435,
+    "match_page": 19770,
+    "rpos": 0.41,
+    "first": 19770,
+    "last": 19770,
+    "phrase": "s. Res. 204",
+    "context": "981: By Mr. WALLOP, from the Select Commitby the tee on Ethics, without amendment: Legion s. Res. 204. An original resolution ing Senator HARRISON A. WILLIAMS, veterNew Jersey, from the Senate (Rept. No. Affairs. 187). JOINT REFERRAL OF S. 1256 Mr. BA",
+    "confidence": "matched",
+    "gid": "GPO-CRECB-1981-pt15-5-1",
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1981-pt15/pdf/GPO-CRECB-1981-pt15-5-1.pdf",
+    "gfirst": 19726,
+    "glast": 19799,
+    "gdate": "1981-09-09",
+    "gtitle": "Senate: September 9, 1981",
+    "volume": 127,
+    "part": "GPO-CRECB-1981-pt15"
+   },
+   {
+    "pfx": "S",
+    "s_first": 435,
+    "s_last": 435,
+    "match_page": 19774,
+    "rpos": 0.25,
+    "first": 19774,
+    "last": 19774,
+    "phrase": "S.RES. 204",
+    "context": "the on following original resolution September 3, 1981; which was placed on the calendar: S.RES. 204 Resolved, That the conduct of Senator rison A . Will1ams , Junior , of New Jersey connection with his agreement to official position to further a bus",
+    "confidence": "matched",
+    "gid": "GPO-CRECB-1981-pt15-5-1",
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1981-pt15/pdf/GPO-CRECB-1981-pt15-5-1.pdf",
+    "gfirst": 19726,
+    "glast": 19799,
+    "gdate": "1981-09-09",
+    "gtitle": "Senate: September 9, 1981",
+    "volume": 127,
+    "part": "GPO-CRECB-1981-pt15"
+   }
+  ]
+ },
+ "28.0": {
+  "label": "Nov. 9, 1954, 83-2, Journal, pp. 792-93",
+  "date": "1954-11-09",
+  "began": null,
+  "jrn": true,
+  "pieces": [
+   {
+    "pfx": "S",
+    "s_first": 792,
+    "s_last": 793,
+    "match_page": 15911,
+    "rpos": 0.37,
+    "first": 15911,
+    "last": 15912,
+    "phrase": "Select Committee To Study Censure",
+    "context": "in the RECORD at this point. of The amendments to Senate Resolution 301, proposed by the Select Committee To Study Censure Charges, are as follows: On page 1, line 1, after the word \"That\", to strike out \"the conduct of the Senator from Wisconsin, Mr. McCARTHY, is unbecom",
+    "confidence": "matched",
+    "gid": "GPO-CRECB-1954-pt12-4-1",
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1954-pt12/pdf/GPO-CRECB-1954-pt12-4-1.pdf",
+    "gfirst": 15881,
+    "glast": 15912,
+    "gdate": "1954-11-09",
+    "gtitle": "Senate: November 9, 1954",
+    "volume": 100,
+    "part": "GPO-CRECB-1954-pt12"
+   }
+  ]
+ }
+}

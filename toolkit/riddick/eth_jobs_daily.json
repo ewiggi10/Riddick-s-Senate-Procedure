@@ -1,0 +1,41 @@
+[
+{
+"key": "[[\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1990-pt1/pdf/GPO-CRECB-1990-pt1-5-2.pdf\", 843], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1990-pt1/pdf/GPO-CRECB-1990-pt1-5-2.pdf\", 844], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1990-pt1/pdf/GPO-CRECB-1990-pt1-5-2.pdf\", 845]]",
+"file": "rec/1990-01-30_p843-845.pdf",
+"pages": [
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1990-pt1/pdf/GPO-CRECB-1990-pt1-5-2.pdf",
+"gfirst": 753,
+"glast": 846,
+"printed": 843,
+"title": "Senate: January 30, 1990",
+"date": "1990-01-30",
+"volume": 136,
+"part": "GPO-CRECB-1990-pt1",
+"gid": "GPO-CRECB-1990-pt1-5-2"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1990-pt1/pdf/GPO-CRECB-1990-pt1-5-2.pdf",
+"gfirst": 753,
+"glast": 846,
+"printed": 844,
+"title": "Senate: January 30, 1990",
+"date": "1990-01-30",
+"volume": 136,
+"part": "GPO-CRECB-1990-pt1",
+"gid": "GPO-CRECB-1990-pt1-5-2"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1990-pt1/pdf/GPO-CRECB-1990-pt1-5-2.pdf",
+"gfirst": 753,
+"glast": 846,
+"printed": 845,
+"title": "Senate: January 30, 1990",
+"date": "1990-01-30",
+"volume": 136,
+"part": "GPO-CRECB-1990-pt1",
+"gid": "GPO-CRECB-1990-pt1-5-2"
+}
+]
+}
+]

@@ -1,0 +1,173 @@
+{
+ "config": {
+  "running_head": [
+   "ATTENDANCE OF SENATORS",
+   "ATIENDANCE OF SENATORS",
+   "AITENDANCE OF SENATORS"
+  ],
+  "kw_main": "quorum",
+  "keywords": [
+   [
+    "quorum",
+    "[Qq]uorum"
+   ],
+   [
+    "absent",
+    "[Aa]bsent"
+   ],
+   [
+    "sergeant",
+    "Sergeant"
+   ]
+  ],
+  "toc_opening": [
+   "Article I",
+   "Rule "
+  ],
+  "subhead_h": [
+   9.5,
+   9.9
+  ],
+  "subhead_kinds": [
+   "small",
+   "body"
+  ],
+  "force": {
+   "[Absentees, Quorum Call; Request and Compel": "label",
+   "Attendance]": "label",
+   "See \"Yeas and Nays on,\" p. 1436.": "see"
+  },
+  "word_fixes": {
+   "215": [
+    [
+     "present,l",
+     "present,"
+    ]
+   ],
+   "222": [
+    [
+     "53_it",
+     "—it"
+    ]
+   ],
+   "223": [
+    [
+     "absen",
+     "absent"
+    ],
+    [
+     "t",
+     ""
+    ]
+   ]
+  }
+ },
+ "markers": {
+  "1": {
+   "page": 215,
+   "after": "quorum present,"
+  },
+  "2": {
+   "page": 215,
+   "replace": "2"
+  },
+  "53": {
+   "page": 222,
+   "after": "request their attendance"
+  }
+ },
+ "tokens": {
+  "requeflt": "request",
+  "cannIJt": "cannot",
+  "Table-Motion": "Table—Motion",
+  "Attendance-Not": "Attendance—Not",
+  "Order-Not": "Order—Not",
+  "Present-Adjourn": "Present—Adjourn",
+  "motion-such": "motion—such",
+  "fl3-3,": "63-3,",
+  "D.": "p.",
+  "Kov.": "Nov."
+ },
+ "fn_replace": {
+  "2": [
+   [
+    "fl3-3",
+    "63-3"
+   ],
+   [
+    "pp\\. 95-95",
+    "pp. 95-96"
+   ]
+  ],
+  "33": [
+   [
+    "Record\\. D\\. 4879",
+    "Record, p. 4879"
+   ]
+  ],
+  "55": [
+   [
+    "Recordp\\. 1; ; 687",
+    "Record p. 15687"
+   ]
+  ],
+  "58": [
+   [
+    "Kov\\.",
+    "Nov."
+   ]
+  ]
+ },
+ "cite_fixes": {
+  "11.8": {
+   "law": "rule-VI",
+   "note": "Footnotes 11 and 24 print “Rule V,” the number the quorum rule had in the years they cite: the Record pages shown with them quote these provisions as Rule V (on Sept. 8, 1914, p. 14801, “paragraph 3 of Rule V”; on Mar. 20, 1926, p. 5976, and June 9, 1950, p. 8407, “Rule V”). The Senate later renumbered its rules: in the 1995 Senate Manual these provisions are Rule VI (“Quorum—Absent Senators may be sent for”), shown here, as the chapter prints it at the top. Rule V there is a different rule, on suspending and amending the rules."
+  },
+  "24.8": {
+   "law": "rule-VI",
+   "note": "Footnotes 11 and 24 print “Rule V,” the number the quorum rule had in the years they cite: the Record pages shown with them quote these provisions as Rule V (on Sept. 8, 1914, p. 14801, “paragraph 3 of Rule V”; on Mar. 20, 1926, p. 5976, and June 9, 1950, p. 8407, “Rule V”). The Senate later renumbered its rules: in the 1995 Senate Manual these provisions are Rule VI (“Quorum—Absent Senators may be sent for”), shown here, as the chapter prints it at the top. Rule V there is a different rule, on suspending and amending the rules."
+  },
+  "2.5": {
+   "pages": [
+    [
+     1975,
+     1976
+    ]
+   ],
+   "note": "Riddick's prints “Record, p. 2535” for February 2, 1883, but p. 2535 is in the House's proceedings of February 12, 1883. The Senate's proceedings of February 2, 1883, which the Journal page cited with it (p. 279) records, are on pp. 1943–1987: on pp. 1975–1976 the absence of a quorum is announced, Senator Edmunds moves that the Sergeant-at-Arms be directed to request the attendance of absent Senators, and the motion is agreed to. Those are the pages shown."
+  },
+  "5.2": {
+   "pages": [
+    [
+     85,
+     85
+    ],
+    [
+     96,
+     96
+    ]
+   ],
+   "note": "Riddick's prints “Record, p. 121” for January 6, 1938, but p. 121 is in the House's proceedings that day (a debate on Rumania and on wage-and-hour legislation); the Senate's proceedings of January 6, 1938 are on pp. 75–98. The passages that fit the footnote are on p. 85 (“A quorum is not present. The clerk will call the names of the absent Senators,” and the Chair, asked whether a second call is needed under the rules, answers “It is the custom”) and p. 96 (the names of the absent Senators are called, and Senator Barkley then moves that the Sergeant at Arms be directed to procure the attendance of absent Senators). Those two pages are shown."
+  },
+  "58.0": {
+   "nofile": true,
+   "note": "govinfo.gov's scan of this volume of the Record (vol. 88, part 7) is missing pages 8837–8868: where they belong, the scan instead has some House pages and a second copy of pages 8813–8836. So page 8838 cannot be shown here. (govinfo.gov's listing puts p. 8838 in the Senate's proceedings dated November 13, 1942, pp. 8813–8855; Riddick's dates the citation November 14.)",
+   "check": "Page 8838 is not in govinfo.gov's scan of the volume."
+  }
+ },
+ "daily_phrases": {
+  "3.0": {
+   "S": "to arrest the absent Senators"
+  },
+  "23.0": {
+   "S": "to arrest the absent Senators"
+  }
+ },
+ "daily_pick": {
+  "3.0.S": 2040,
+  "23.0.S": 2040
+ },
+ "extra_notes": {
+  "11.5": "Of the pages shown, p. 14773 is the end of the Senate's proceedings of September 5, 1914 (the House's begin lower on the page), pp. 14784–14802 are September 8, and p. 14835 is the start of the Senate's proceedings of September 9, 1914, where the Sergeant at Arms reports on carrying out the order of September 8 to compel the attendance of absent Senators."
+ }
+}

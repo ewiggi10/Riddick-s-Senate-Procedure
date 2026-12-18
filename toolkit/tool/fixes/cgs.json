@@ -1,0 +1,77 @@
+{
+ "config": {
+  "running_head": [
+   "CONGRESS"
+  ],
+  "kw_main": "session",
+  "keywords": [
+   [
+    "session",
+    "[Ss]ession"
+   ],
+   [
+    "congress",
+    "\\b[Cc]ongress\\b"
+   ]
+  ],
+  "part": 32,
+  "text_links": [
+   [
+    "Under the Constitution",
+    [
+     "doc-const-amdt20-s2"
+    ]
+   ]
+  ]
+ },
+ "tokens": {
+  "speciallegislation": "special legislation",
+  "oflaw": "of law",
+  "day-the": "day—the",
+  "ciallegislation": "cial legislation"
+ },
+ "seqs": [
+  [
+   [
+    "1233-1234",
+    "."
+   ],
+   [
+    "1233-1234."
+   ]
+  ]
+ ],
+ "markers": {
+  "8": {
+   "page": 495,
+   "replace": "s"
+  }
+ },
+ "fn_replace": {
+  "4": [
+   [
+    " ?, ?494$",
+    ""
+   ]
+  ]
+ },
+ "cite_fixes": {
+  "3.1": {
+   "dates": [
+    [
+     1941,
+     1,
+     3
+    ]
+   ],
+   "note": "Riddick’s prints this citation without a date (“77-1, Record, p. 3”): it follows “Jan. 3, 1941, 76-3,” and means the same day, January 3, 1941, when the 77th Congress began at noon. The page shown is p. 3 of the 77th Congress, 1st session, January 3, 1941."
+  },
+  "1.0": {
+   "note": "Riddick’s labels this day “42-3,” but the 42d Congress ended on March 3, 1873. March 13, 1873 fell in the special session of the Senate of the 43d Congress, called by the President, whose Journal govinfo has bound in the same volume as the 42d Congress’s 3d session, numbered on from it. Page 612 is that day: the Senate votes, 20 to 31, not to receive Mr. Howe’s petitions, Mr. Sherman having objected that in a session specially called by the President the Senate could not take up legislative business needing the House. The citation is shown as printed."
+  }
+ },
+ "page_notes": {
+  "rec/1901-12-02_p42.pdf#42": "Page 42 holds the end of the Senate’s proceedings for Monday, December 2, 1901, and the start of the House’s, so its running head reads “Congressional Record — House.” The Senate part is the left-hand column and the top of the right-hand one: the Senate takes recesses while it waits to hear that the House has organized and that the President has been told Congress is in session, then adjourns at 2 o’clock and 4 minutes p. m.",
+  "rec/1914-12-07_p2-9.pdf#9": "Page 9 holds the end of the Senate’s proceedings for Monday, December 7, 1914, and the start of the House’s, so its running head reads “Congressional Record — House.” The Senate part is at the top of the right-hand column: the Senate adjourns “at 3 o’clock and 55 minutes p. m.” until December 8."
+ }
+}

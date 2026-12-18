@@ -1,0 +1,252 @@
+{
+ "config": {
+  "running_head": [
+   "SENATORS",
+   "SENATE PROCEDURE",
+   "SEN ATE PROCEDURE"
+  ],
+  "part": 128,
+  "title": "Senators",
+  "kw_main": "senator",
+  "keywords": [
+   [
+    "senator",
+    "[Ss]enator|SENATOR"
+   ]
+  ],
+  "force": {
+   "Classification of Senators From Alaska": "label",
+   "Classification of Senators From Hawaii": "label"
+  },
+  "text_links": [
+   [
+    "Section 36 of Title 2, U.S. Code",
+    [
+     "usc-2-36"
+    ]
+   ],
+   [
+    "title 2, United States Code, section 36",
+    [
+     "usc-2-36"
+    ]
+   ]
+  ]
+ },
+ "tokens": {},
+ "seqs": [
+  [
+   [
+    "V",
+    "oting"
+   ],
+   [
+    "Voting"
+   ]
+  ],
+  [
+   [
+    "do",
+    "SO."
+   ],
+   [
+    "do",
+    "so."
+   ]
+  ],
+  [
+   [
+    "ch.",
+    "lll,"
+   ],
+   [
+    "ch.",
+    "111,"
+   ]
+  ],
+  [
+   [
+    "§",
+    "1,49",
+    "Stat."
+   ],
+   [
+    "§",
+    "1,",
+    "49",
+    "Stat."
+   ]
+  ],
+  [
+   [
+    "pp,",
+    "695-710."
+   ],
+   [
+    "pp.",
+    "695-710."
+   ]
+  ]
+ ],
+ "cite_fixes": {
+  "7.4": {
+   "nofile": true,
+   "source": "Senate Executive Journal",
+   "note": "Riddick’s cites the Senate’s Executive Journal (the journal of its executive business: nominations and treaties) for March 4, 1791, the special session of the Senate at the start of the 2d Congress, p. 84. The Executive Journal is not on govinfo.gov, and govinfo has no Congressional Record for 1791 either (the Record began in 1873). So this page cannot be shown here, and the cited page could not be checked. The Library of Congress has the Senate Executive Journal online, in “A Century of Lawmaking for a New Nation.”",
+   "check": "The Senate Executive Journal is not on govinfo.gov, and there is no Congressional Record for 1791.",
+   "copy": "S. Exec. Journal, 2d Cong., Spec. Sess. 84 (1791)"
+  },
+  "8.1": {
+   "nofile": true,
+   "source": "Congressional Globe",
+   "note": "In 1861 the Senate’s debates were printed in the Congressional Globe; the Congressional Record, which Riddick’s names here, began in 1873. govinfo.gov has the Record but not the Globe, so page 1439 cannot be shown here. (March 6, 1861 fell in the Senate’s special session that opened the 37th Congress; the Globe prints that session’s proceedings at the end of its volume for the 36th Congress, 2d session, which is presumably why Riddick’s writes “36-2.”) The Library of Congress has the Globe online, in “A Century of Lawmaking for a New Nation.” The cited page could not be checked here. The Senate Journal records such a case on March 7, 1861 (p. 411, cited in footnote 7): Salmon P. Chase’s letter resigning his seat, asking that the governor of Ohio be notified, and the order directing the Secretary to notify him.",
+   "check": "The Congressional Globe (1833–1873) is not on govinfo.gov.",
+   "copy": "Cong. Globe, 36th Cong., 2d Sess. 1439 (1861)"
+  },
+  "10.0": {
+   "dates": [
+    [
+     1957,
+     1,
+     3
+    ]
+   ],
+   "pages": [
+    [
+     3,
+     5
+    ]
+   ],
+   "note": "Riddick’s prints “Jan. 9, 1957.” Pages 3–4 are in the proceedings of January 3, 1957, the first day of the 85th Congress: the papers on Senator Wofford’s resignation and Senator Thurmond’s appointment and election, and the reading of the resolution (S. Res. 1) that Riddick’s quotes. The Senate agreed to it at the top of page 5, which is shown too."
+  },
+  "2.0": {
+   "pages": [
+    [
+     92,
+     93
+    ]
+   ],
+   "note": "Riddick’s cites page 92 only. Page 92 holds the start of the matter: the credentials of the new Senators from North Dakota, read with the State legislature’s resolutions designating which of them should serve the long term, and the resolution to ascertain the classes of the Senators from North Dakota, South Dakota and Washington by lot. The debate on whether a legislature may designate the class, the agreement to the resolution and the drawing of lots run on to page 93, which is shown too."
+  }
+ },
+ "extra_notes": {
+  "1.0": "May 21, 1928 (p. 495): Mr. Robinson of Indiana submits S. Res. 243, authorizing Senator Thomas D. Schall to appoint a messenger to act as personal attendant in lieu of the page appointed earlier, and it is referred to the Committee to Audit and Control the Contingent Expenses; May 25 (p. 542): the resolution is reported and agreed to.",
+  "1.1": "May 21, 1928, p. 9322: “Messenger to Senator Schall,” S. Res. 243 submitted and referred; May 25, p. 9860: Mr. Deneen reports it from the Committee to Audit and Control the Contingent Expenses, and it is agreed to.",
+  "3.2": "Riddick’s gives the Journal page but no date; the text above the footnote dates the resolution April 2, 1912. Page 244 holds that day’s “Classification of Senators”: Mr. Dillingham’s resolution, as Riddick’s quotes it, and the drawing (Mr. Ashurst and Mr. Catron draw the papers numbered one; Mr. Fall draws the paper numbered two).",
+  "3.0": "August 24, 1959: S. Res. 172, on the terms of the Senators from Hawaii, is agreed to and Mr. Long and Mr. Fong draw their papers from the ballot boxes (Mr. Fong’s term to expire January 2, 1965; Mr. Long’s January 2, 1963).",
+  "3.1": "January 7, 1959: Mr. Johnson of Texas submits S. Res. 1, on the classes of the Senators from Alaska (p. 7); it is agreed to, and Mr. Gruening draws the paper numbered 3 and Mr. Bartlett the paper numbered 2 (p. 8).",
+  "5.0": "August 24, 1970: Mr. Stennis, chairman of the Select Committee on Standards and Conduct, reports the committee’s advisory recommendation that existing private leases of automobiles to Senators at favorable rates be terminated at or before the end of the current model year and not renewed, and that Senators not accept favorable terms available to them only as Senators.",
+  "6.0": "October 4, 1965, during the debate on repeal of section 14(b): Mr. Dirksen asks whether any rule would prevent him from bringing sacks of mail into the Chamber and dumping them on his desk; the Presiding Officer answers: “There is nothing in the rules to prevent a Senator from bringing mail sacks into the Chamber. However, pursuant to custom, Senators generally clear this sort of thing with the Sergeant at Arms.”",
+  "7.3": "March 7, 1861, in the Senate’s special session (its Journal is bound with that of the 36th Congress, 2d session, and paged on from it): the Vice President lays before the Senate Salmon P. Chase’s letter resigning his seat as a Senator from Ohio, and the Senate orders the Secretary to inform the governor of Ohio.",
+  "9.0": "January 28, 1935: on the joint resolution (H. J. Res. 88) making additional appropriations, an amendment “to do with the clarification of the present law in reference to the payments of salaries of Senators for short terms and following appointments” is offered; its text is the wording of 2 U.S.C. 36 that Riddick’s quotes.",
+  "11.0": "Riddick’s labels this Journal “62-3,” though March 13, 1913 fell in the Senate’s special session of the 63d Congress, which began March 4. The special session’s Journal is bound in the same volume as the 62d Congress, 3d session, and its pages are numbered on from it, so “p. 308” is right: page 308 holds March 13, “Question of privilege—Subpœna duces tecum,” the subpoena served on a Senator and referred to the Committee on the Judiciary.",
+  "13.2": "Riddick’s gives the day but no pages. Shown here are the pages about Senator Eastland and the Peck subpoena on March 22, 1957, pp. 4202–4212: the debate on S. Res. 116, ending with the motion that it be indefinitely postponed, agreed to. The other pages of that day are on other business.",
+  "14.0": "October 10, 1973: Mr. Ervin submits a resolution authorizing a Senator (the chairman of the Select Committee on Presidential Campaign Activities) to appear and testify in the criminal case of United States v. John N. Mitchell and Maurice Stans.",
+  "14.1": "April 10, 1974: a resolution permitting a Senator, served with a subpoena to appear as a witness in United States v. Leo Winters, et al., in the District Court for the Western District of Oklahoma, to testify (pp. 10509 and 10565).",
+  "14.2": "July 11, 1974: a resolution permitting Senator John V. Tunney, subpoenaed to appear as a witness in United States v. Howard Edwin Reinecke in the District Court for the District of Columbia, to testify.",
+  "15.0": "July 18, 1892: on the clause paying the widow of Senator Preston B. Plumb, Mr. Allison says: “The uniform rule of the Committee on Appropriations and the uniform rule of the Senate respecting deceased Senators has been to pay one year’s salary in such cases.”"
+ },
+ "footnote_pages": {
+  "1250": [
+   [
+    6,
+    "Oct. 4, 1965, 89-1, Record, p. 25911."
+   ]
+  ]
+ },
+ "markers": {
+  "10": {
+   "page": 1253,
+   "replace": "Io"
+  }
+ },
+ "fn_text": {
+  "8": "See Jan. 3, 1969, 91-1, Journal, p. 1, for following example: RESIGNATION OF SENATOR FROM KENTUCKY The VICE PRESIDENT laid before the Senate the following communications, which were read and ordered to be placed on file: U.S. SENATE, Washington, D. C., December 3, 1968. Hon. HUBERT H. HUMPHREY, President of the U.S. Senate. U.S. Capitol, Washington, D.C. MY DEAR MR. PRESIDENT: I herewith tender my resignation as a Member of the United States Senate from Kentucky to become effective at the close of business on Monday, December, 16. Respectfully yours, THRUSTON B. MORTON. U.S. SENATE, Washington, D.C., December 3, 1968. Hon. LOUIE B. NUNN, Governor of the Commonwealth of Kentucky, Frankfort, Ky. MY DEAR GOVERNOR: I herewith tender my resignation as a Member of the United States Senate from Kentucky to become effective at the close of business on Monday, December 16. Respectfully yours, THRUSTON B. MORTON. For an example of a resignation submitted to the President of the Senate and the Governor of the State being notified, see Mar. 6, 1861, 36-2, Record, p. 1439."
+ },
+ "day_cites": {
+  "3": [
+   {
+    "span": "p. 244 of Journal for 2d sess. of the 62d Cong.",
+    "kind": "journal",
+    "dates": "Apr. 2, 1912",
+    "sess": "62-2",
+    "pages": "p. 244"
+   }
+  ],
+  "7": [
+   {
+    "span": "Mar. 4, 1791, 2-Special Session, Ex. Journal, p. 84",
+    "kind": "record",
+    "dates": "Mar. 4, 1791",
+    "sess": "2-S",
+    "pages": "p. 84"
+   },
+   {
+    "span": "Apr. 16, 1798; 5-2, Journal, p. 472",
+    "kind": "journal",
+    "dates": "Apr. 16, 1798",
+    "sess": "5-2",
+    "pages": "p. 472"
+   }
+  ],
+  "11": [
+   {
+    "span": "Record, 63-Special Session, p. 7",
+    "kind": "record",
+    "dates": "Mar. 13, 1913",
+    "sess": "63-S",
+    "pages": "p. 7"
+   }
+  ],
+  "12": [
+   {
+    "span": "Cannon's Precedents of the House of Representatives, VI, 588",
+    "kind": "law",
+    "id": "doc-cannon-6-588"
+   }
+  ],
+  "13": [
+   {
+    "span": "the proceedings of the Senate for Mar. 22, 1957, 85-1",
+    "kind": "record",
+    "dates": "Mar. 22, 1957",
+    "sess": "85-1",
+    "pages": "pp. 4202-4212"
+   }
+  ]
+ },
+ "jrn_search": {
+  "4.0": {
+   "pieces": [
+    {
+     "day": "1959-01-07",
+     "S": "GRUENING drew",
+     "pick": 8,
+     "span": [
+      7,
+      8
+     ]
+    },
+    {
+     "day": "1959-08-24",
+     "S": "of Hawaii drew a paper",
+     "pick": 16740,
+     "span": [
+      16740,
+      16740
+     ]
+    }
+   ],
+   "note": "The Journal pages cited follow the classification of the first Senators from Alaska and Hawaii. In the Record: on January 7, 1959 (pp. 7–8) Mr. Johnson of Texas submits S. Res. 1, which is agreed to, and Mr. Gruening and Mr. Bartlett draw their papers from the ballot box; on August 24, 1959 (p. 16740) S. Res. 172 is agreed to and Mr. Long and Mr. Fong of Hawaii draw theirs (Mr. Fong draws the paper numbered 1, a term to expire January 2, 1965; Mr. Long the paper numbered 3, January 2, 1963)."
+  },
+  "8.0": {
+   "S": "Copies of the resignations of Senators",
+   "pick": 3,
+   "span": [
+    3,
+    3
+   ],
+   "note": "January 3, 1969, the first day of the 91st Congress: the Vice President lays before the Senate copies of the resignations of Senators Morton of Kentucky and Long of Missouri, and the clerk reads Senator Morton’s two letters of December 3, 1968, one to the President of the Senate and one to the Governor of Kentucky, which Riddick’s footnote reprints, followed by the Governor’s certificate appointing Marlow W. Cook to fill the vacancy."
+  }
+ }
+}

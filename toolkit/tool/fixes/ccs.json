@@ -1,0 +1,32 @@
+{
+ "config": {
+  "running_head": [
+   "SENATE PROCEDURE"
+  ],
+  "part": 40,
+  "kw_main": "continuous session",
+  "keywords": [
+   [
+    "continuous session",
+    "[Cc]ontinuous(ly)?\\s+[Ss]ession|in session continuously|remain in session"
+   ]
+  ],
+  "page_start": {
+   "692": 380
+  },
+  "page_cut": {
+   "692": [
+    [
+     470,
+     653
+    ]
+   ]
+  }
+ },
+ "tokens": {},
+ "cite_fixes": {},
+ "seqs": [],
+ "extra_notes": {
+  "1.0": "On this page, with a resolution submitted by Senator Taft before the Senate, Senator Lehman says: “Therefore, Mr. President, I move that the Senate remain in continuous session until 9 o’clock tonight.” The Presiding Officer answers: “The motion is not in order.”"
+ }
+}

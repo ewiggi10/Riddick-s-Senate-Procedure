@@ -1,0 +1,202 @@
+{
+ "2.0": {
+  "label": "Jan. 30, 1990",
+  "dates": [
+   [
+    1990,
+    1,
+    30
+   ]
+  ],
+  "sess": null,
+  "pages": [],
+  "pieces": [],
+  "problems": []
+ },
+ "4.1": {
+  "label": "Jan. 30, 1990",
+  "dates": [
+   [
+    1990,
+    1,
+    30
+   ]
+  ],
+  "sess": null,
+  "pages": [],
+  "pieces": [],
+  "problems": []
+ },
+ "5.1": {
+  "label": "Jan. 30, 1990",
+  "dates": [
+   [
+    1990,
+    1,
+    30
+   ]
+  ],
+  "sess": null,
+  "pages": [],
+  "pieces": [],
+  "problems": []
+ },
+ "6.0": {
+  "label": "Jan. 30, 1990",
+  "dates": [
+   [
+    1990,
+    1,
+    30
+   ]
+  ],
+  "sess": null,
+  "pages": [],
+  "pieces": [],
+  "problems": []
+ },
+ "7.0": {
+  "label": "Oct. 3, 1986",
+  "dates": [
+   [
+    1986,
+    10,
+    3
+   ]
+  ],
+  "sess": null,
+  "pages": [],
+  "pieces": [],
+  "problems": []
+ },
+ "8.2": {
+  "label": "Dec. 14, 1982",
+  "dates": [
+   [
+    1982,
+    12,
+    14
+   ]
+  ],
+  "sess": null,
+  "pages": [],
+  "pieces": [],
+  "problems": []
+ },
+ "10.0": {
+  "label": "S. Res. 236, 101-2",
+  "dates": [
+   [
+    1990,
+    1,
+    30
+   ]
+  ],
+  "sess": "101-2",
+  "pages": [
+   {
+    "pfx": null,
+    "first": 843,
+    "last": 844
+   }
+  ],
+  "pieces": [
+   {
+    "volume": 136,
+    "part": "GPO-CRECB-1990-pt1",
+    "part_title": "Volume 136, Part 1 (January 23, 1990 to February 6, 1990)",
+    "id": "GPO-CRECB-1990-pt1-5-2",
+    "title": "Senate: January 30, 1990",
+    "date": "1990-01-30",
+    "gfirst": 753,
+    "glast": 846,
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1990-pt1/pdf/GPO-CRECB-1990-pt1-5-2.pdf",
+    "senate": true,
+    "house": false,
+    "gap": 0,
+    "first": 843,
+    "last": 844
+   }
+  ],
+  "problems": []
+ },
+ "12.0": {
+  "label": "Oct. 1, 1987",
+  "dates": [
+   [
+    1987,
+    10,
+    1
+   ]
+  ],
+  "sess": null,
+  "pages": [],
+  "pieces": [],
+  "problems": []
+ },
+ "12.1": {
+  "label": "Jan. 30, 1990",
+  "dates": [
+   [
+    1990,
+    1,
+    30
+   ]
+  ],
+  "sess": null,
+  "pages": [],
+  "pieces": [],
+  "problems": []
+ },
+ "12.2": {
+  "label": "Oct. 31, 1991",
+  "dates": [
+   [
+    1991,
+    10,
+    31
+   ]
+  ],
+  "sess": null,
+  "pages": [],
+  "pieces": [],
+  "problems": []
+ },
+ "14.0": {
+  "label": "Jan. 6, 1981, 97-1, Record, p. 160",
+  "dates": [
+   [
+    1981,
+    1,
+    6
+   ]
+  ],
+  "sess": "97-1",
+  "pages": [
+   {
+    "pfx": null,
+    "first": 160,
+    "last": 160
+   }
+  ],
+  "pieces": [
+   {
+    "volume": 127,
+    "part": "GPO-CRECB-1981-pt1",
+    "part_title": "Volume 127, Part 1 (January 5, 1981 to February 2, 1981)",
+    "id": "GPO-CRECB-1981-pt1-2-1",
+    "title": "Senate: January 6, 1981",
+    "date": "1981-01-06",
+    "gfirst": 160,
+    "glast": 191,
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1981-pt1/pdf/GPO-CRECB-1981-pt1-2-1.pdf",
+    "senate": true,
+    "house": false,
+    "gap": 0,
+    "first": 160,
+    "last": 160
+   }
+  ],
+  "problems": []
+ }
+}

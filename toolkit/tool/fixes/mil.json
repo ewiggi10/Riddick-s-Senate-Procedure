@@ -1,0 +1,80 @@
+{
+ "config": {
+  "running_head": [
+   "SENATE PROCEDURE",
+   "MILITARY RECORDS, CORRECTION OF"
+  ],
+  "part": 84,
+  "title": "Mileage Pay for Travel of Senators",
+  "kw_main": "mileage",
+  "keywords": [
+   [
+    "mileage",
+    "[Mm]ileage|MILEAGE"
+   ]
+  ],
+  "page_start": {
+   "916": 355
+  },
+  "page_cut": {
+   "916": [
+    [
+     595,
+     613
+    ]
+   ]
+  }
+ },
+ "tokens": {},
+ "seqs": [
+  [
+   [
+    "1354-",
+    "1355."
+   ],
+   [
+    "1354-1355."
+   ]
+  ]
+ ],
+ "cite_fixes": {
+  "3.0": {
+   "pages": [
+    [
+     3965,
+     3966
+    ],
+    [
+     4016,
+     4016
+    ]
+   ],
+   "note": "Riddick’s cites pp. 3965 and 4016. On p. 3965 the Senate debates the first conference report on the general deficiency bill (H.R. 19150): the conferees had agreed on everything but the House’s item giving mileage for the “constructive” session, which the Senate had struck out, and Senators urge the Senate to hold to its amendment. The Senate’s votes come at the top of p. 3966: “The conference report was agreed to,” and on Mr. Hale’s motion the Senate insisted upon its amendment and asked for a further conference. So p. 3966 is shown too. Page 4016 is right as printed (see the blue note)."
+  }
+ },
+ "markers": {},
+ "extra_notes": {
+  "2.0": "December 19, 1947, the last day of the session the President had called back on November 17. On this page the third reading of H.R. 4748, the Third Supplemental Appropriation Act, 1948 (“making supplemental appropriations for the fiscal year ending June 30, 1948”), ends: “The bill (H. R. 4748) was passed.” Mr. Bridges then moves that the Senate insist upon its amendments and ask for a conference, and conferees are appointed. The page does not mention mileage: it shows the bill’s passage, which is what the footnote cites. The Record’s History of Bills and Resolutions for 1947 gives the bill’s course: passed Senate, p. 11704; conference report agreed to, p. 11719; approved, Public Law 393 of the 80th Congress.",
+  "3.0": "March 3, 1905, the last full day of the 58th Congress. On p. 3964 Mr. Hale (Maine) reports from the conferees on the general deficiency bill: they agree on every amendment “except the provision of the House relating to mileage … for what is known as the time where the two sessions of Congress merged into each other” (the special session of 1903 ran straight into the regular session in December). The debate on p. 3965 is about holding to the Senate’s amendment striking it out. Page 4016 is in the House’s proceedings, which Riddick’s cites on purpose: after a long debate on Mr. Hemenway’s motion that the House “recede from its disagreement to amendment No. 77, … the amendment concerning mileage” (p. 4012), the House votes on this page, “ayes 173, noes 72. So the motion was agreed to.”"
+ },
+ "page_notes": {
+  "4016": "A House page: Riddick’s cites the House’s vote agreeing to the Senate amendment that struck out the mileage item."
+ },
+ "fn_replace": {
+  "2": [
+   [
+    "^See R\\.R\\. 4748",
+    "See H.R. 4748"
+   ]
+  ]
+ },
+ "day_cites": {
+  "1": [
+   {
+    "span": "Sec. 48 of 2 U.S.C.",
+    "kind": "law",
+    "id": "usc-2-48"
+   }
+  ]
+ }
+}

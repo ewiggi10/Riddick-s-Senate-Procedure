@@ -1,0 +1,2437 @@
+{
+ "1.0": {
+  "label": "Dec. 6 and 7, 1876, 44-2, Record, pp. 64, 75, 91",
+  "dates": [
+   [
+    1876,
+    12,
+    6
+   ],
+   [
+    1876,
+    12,
+    7
+   ]
+  ],
+  "sess": "44-2",
+  "pages": [
+   {
+    "pfx": null,
+    "first": 64,
+    "last": 64
+   },
+   {
+    "pfx": null,
+    "first": 75,
+    "last": 75
+   },
+   {
+    "pfx": null,
+    "first": 91,
+    "last": 91
+   }
+  ],
+  "pieces": [
+   {
+    "volume": 5,
+    "part": "GPO-CRECB-1877-pt1-v5",
+    "part_title": "Volume 5, Part 1 (December 4, 1876 to January 23, 1877)",
+    "id": "GPO-CRECB-1877-pt1-v5-3-1",
+    "title": "Senate: December 6, 1876",
+    "date": "1876-12-06",
+    "gfirst": 46,
+    "glast": 64,
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1877-pt1-v5/pdf/GPO-CRECB-1877-pt1-v5-3-1.pdf",
+    "senate": true,
+    "house": false,
+    "gap": 0,
+    "first": 64,
+    "last": 64
+   },
+   {
+    "volume": 5,
+    "part": "GPO-CRECB-1877-pt1-v5",
+    "part_title": "Volume 5, Part 1 (December 4, 1876 to January 23, 1877)",
+    "id": "GPO-CRECB-1877-pt1-v5-4-1",
+    "title": "Senate: December 7, 1876",
+    "date": "1876-12-07",
+    "gfirst": 72,
+    "glast": 91,
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1877-pt1-v5/pdf/GPO-CRECB-1877-pt1-v5-4-1.pdf",
+    "senate": true,
+    "house": false,
+    "gap": 0,
+    "first": 75,
+    "last": 75
+   },
+   {
+    "volume": 5,
+    "part": "GPO-CRECB-1877-pt1-v5",
+    "part_title": "Volume 5, Part 1 (December 4, 1876 to January 23, 1877)",
+    "id": "GPO-CRECB-1877-pt1-v5-4-1",
+    "title": "Senate: December 7, 1876",
+    "date": "1876-12-07",
+    "gfirst": 72,
+    "glast": 91,
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1877-pt1-v5/pdf/GPO-CRECB-1877-pt1-v5-4-1.pdf",
+    "senate": true,
+    "house": false,
+    "gap": 0,
+    "first": 91,
+    "last": 91
+   }
+  ],
+  "problems": []
+ },
+ "1.1": {
+  "label": "May 13, 1964, 88-2, Record, pp. 10783-94",
+  "dates": [
+   [
+    1964,
+    5,
+    13
+   ]
+  ],
+  "sess": "88-2",
+  "pages": [
+   {
+    "pfx": null,
+    "first": 10783,
+    "last": 10794
+   }
+  ],
+  "pieces": [
+   {
+    "volume": 110,
+    "part": "GPO-CRECB-1964-pt8",
+    "part_title": "Volume 110, Part 8 (May 4, 1964 to May 18, 1964)",
+    "id": "GPO-CRECB-1964-pt8-8-2",
+    "title": "Senate: May 13, 1964",
+    "date": "1964-05-13",
+    "gfirst": 10757,
+    "glast": 10847,
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1964-pt8/pdf/GPO-CRECB-1964-pt8-8-2.pdf",
+    "senate": true,
+    "house": false,
+    "gap": 0,
+    "first": 10783,
+    "last": 10794
+   }
+  ],
+  "problems": []
+ },
+ "1.2": {
+  "label": "May 14, 1964, 88-2, Record, pp. 10926-31, 10936-37",
+  "dates": [
+   [
+    1964,
+    5,
+    14
+   ]
+  ],
+  "sess": "88-2",
+  "pages": [
+   {
+    "pfx": null,
+    "first": 10926,
+    "last": 10931
+   },
+   {
+    "pfx": null,
+    "first": 10936,
+    "last": 10937
+   }
+  ],
+  "pieces": [
+   {
+    "volume": 110,
+    "part": "GPO-CRECB-1964-pt8",
+    "part_title": "Volume 110, Part 8 (May 4, 1964 to May 18, 1964)",
+    "id": "GPO-CRECB-1964-pt8-9-1",
+    "title": "Senate: May 14, 1964",
+    "date": "1964-05-14",
+    "gfirst": 10871,
+    "glast": 10959,
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1964-pt8/pdf/GPO-CRECB-1964-pt8-9-1.pdf",
+    "senate": true,
+    "house": false,
+    "gap": 0,
+    "first": 10926,
+    "last": 10931
+   },
+   {
+    "volume": 110,
+    "part": "GPO-CRECB-1964-pt8",
+    "part_title": "Volume 110, Part 8 (May 4, 1964 to May 18, 1964)",
+    "id": "GPO-CRECB-1964-pt8-9-1",
+    "title": "Senate: May 14, 1964",
+    "date": "1964-05-14",
+    "gfirst": 10871,
+    "glast": 10959,
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1964-pt8/pdf/GPO-CRECB-1964-pt8-9-1.pdf",
+    "senate": true,
+    "house": false,
+    "gap": 0,
+    "first": 10936,
+    "last": 10937
+   }
+  ],
+  "problems": []
+ },
+ "2.2": {
+  "label": "Record, p. 3028",
+  "dates": [
+   [
+    1939,
+    3,
+    6
+   ]
+  ],
+  "sess": "74-1",
+  "pages": [
+   {
+    "pfx": null,
+    "first": 3028,
+    "last": 3028
+   }
+  ],
+  "pieces": [],
+  "problems": [
+   "page 3028 not found near 1939-03-06"
+  ]
+ },
+ "2.4": {
+  "label": "Record, pp. 10742-67",
+  "dates": [
+   [
+    1949,
+    8,
+    4
+   ]
+  ],
+  "sess": "81-1",
+  "pages": [
+   {
+    "pfx": null,
+    "first": 10742,
+    "last": 10767
+   }
+  ],
+  "pieces": [
+   {
+    "volume": 95,
+    "part": "GPO-CRECB-1949-pt8",
+    "part_title": "Volume 95, Part 8 (July 21, 1949 to August 11, 1949)",
+    "id": "GPO-CRECB-1949-pt8-11-1",
+    "title": "Senate: August 4, 1949",
+    "date": "1949-08-04",
+    "gfirst": 10732,
+    "glast": 10771,
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt8/pdf/GPO-CRECB-1949-pt8-11-1.pdf",
+    "senate": true,
+    "house": false,
+    "gap": 0,
+    "first": 10742,
+    "last": 10767
+   }
+  ],
+  "problems": []
+ },
+ "2.6": {
+  "label": "Record, pp. 10262-78",
+  "dates": [
+   [
+    1949,
+    7,
+    27
+   ]
+  ],
+  "sess": "81-1",
+  "pages": [
+   {
+    "pfx": null,
+    "first": 10262,
+    "last": 10278
+   }
+  ],
+  "pieces": [
+   {
+    "volume": 95,
+    "part": "GPO-CRECB-1949-pt8",
+    "part_title": "Volume 95, Part 8 (July 21, 1949 to August 11, 1949)",
+    "id": "GPO-CRECB-1949-pt8-5-1",
+    "title": "Senate: July 27, 1949",
+    "date": "1949-07-27",
+    "gfirst": 10255,
+    "glast": 10288,
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt8/pdf/GPO-CRECB-1949-pt8-5-1.pdf",
+    "senate": true,
+    "house": false,
+    "gap": 0,
+    "first": 10262,
+    "last": 10278
+   }
+  ],
+  "problems": []
+ },
+ "2.8": {
+  "label": "Record, pp. 2125-31, 2214-75",
+  "dates": [
+   [
+    1949,
+    3,
+    10
+   ]
+  ],
+  "sess": "81-1",
+  "pages": [
+   {
+    "pfx": null,
+    "first": 2125,
+    "last": 2131
+   },
+   {
+    "pfx": null,
+    "first": 2214,
+    "last": 2275
+   }
+  ],
+  "pieces": [
+   {
+    "volume": 95,
+    "part": "GPO-CRECB-1949-pt2",
+    "part_title": "Volume 95, Part 2 (February 21, 1949 to March 18, 1949)",
+    "id": "GPO-CRECB-1949-pt2-14-1",
+    "title": "Senate: March 10, 1949",
+    "date": "1949-03-10",
+    "gfirst": 2124,
+    "glast": 2177,
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-14-1.pdf",
+    "senate": true,
+    "house": false,
+    "gap": 0,
+    "first": 2125,
+    "last": 2131
+   },
+   {
+    "volume": 95,
+    "part": "GPO-CRECB-1949-pt2",
+    "part_title": "Volume 95, Part 2 (February 21, 1949 to March 18, 1949)",
+    "id": "GPO-CRECB-1949-pt2-14",
+    "title": "March 10, 1949",
+    "date": "1949-03-10",
+    "gfirst": 2124,
+    "glast": 2214,
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-14.pdf",
+    "senate": false,
+    "house": false,
+    "gap": 0,
+    "first": 2214,
+    "last": 2214
+   },
+   {
+    "volume": 95,
+    "part": "GPO-CRECB-1949-pt2",
+    "part_title": "Volume 95, Part 2 (February 21, 1949 to March 18, 1949)",
+    "id": "GPO-CRECB-1949-pt2-15-1",
+    "title": "Senate: March 11, 1949",
+    "date": "1949-03-11",
+    "gfirst": 2214,
+    "glast": 2276,
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-15-1.pdf",
+    "senate": true,
+    "house": false,
+    "gap": 1,
+    "first": 2215,
+    "last": 2275
+   }
+  ],
+  "problems": []
+ },
+ "2.10": {
+  "label": "Record, pp. 6552-61",
+  "dates": [
+   [
+    1948,
+    5,
+    27
+   ]
+  ],
+  "sess": "80-2",
+  "pages": [
+   {
+    "pfx": null,
+    "first": 6552,
+    "last": 6561
+   }
+  ],
+  "pieces": [
+   {
+    "volume": 94,
+    "part": "GPO-CRECB-1948-pt5",
+    "part_title": "Volume 94, Part 5 (May 12, 1948 to June 2, 1948)",
+    "id": "GPO-CRECB-1948-pt5-12-1",
+    "title": "Senate: May 27, 1948",
+    "date": "1948-05-27",
+    "gfirst": 6549,
+    "glast": 6589,
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1948-pt5/pdf/GPO-CRECB-1948-pt5-12-1.pdf",
+    "senate": true,
+    "house": false,
+    "gap": 0,
+    "first": 6552,
+    "last": 6561
+   }
+  ],
+  "problems": []
+ },
+ "2.12": {
+  "label": "Record, pp. 5219-39, 5293-94",
+  "dates": [
+   [
+    1948,
+    5,
+    4
+   ],
+   [
+    1948,
+    5,
+    5
+   ]
+  ],
+  "sess": "80-2",
+  "pages": [
+   {
+    "pfx": null,
+    "first": 5219,
+    "last": 5239
+   },
+   {
+    "pfx": null,
+    "first": 5293,
+    "last": 5294
+   }
+  ],
+  "pieces": [
+   {
+    "volume": 94,
+    "part": "GPO-CRECB-1948-pt4",
+    "part_title": "Volume 94, Part 4 (April 12, 1948 to May 11, 1948)",
+    "id": "GPO-CRECB-1948-pt4-15-1",
+    "title": "Senate: May 4, 1948",
+    "date": "1948-05-04",
+    "gfirst": 5214,
+    "glast": 5253,
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1948-pt4/pdf/GPO-CRECB-1948-pt4-15-1.pdf",
+    "senate": true,
+    "house": false,
+    "gap": 0,
+    "first": 5219,
+    "last": 5239
+   },
+   {
+    "volume": 94,
+    "part": "GPO-CRECB-1948-pt4",
+    "part_title": "Volume 94, Part 4 (April 12, 1948 to May 11, 1948)",
+    "id": "GPO-CRECB-1948-pt4-16-1",
+    "title": "Senate: May 5, 1948",
+    "date": "1948-05-05",
+    "gfirst": 5282,
+    "glast": 5319,
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1948-pt4/pdf/GPO-CRECB-1948-pt4-16-1.pdf",
+    "senate": true,
+    "house": false,
+    "gap": 0,
+    "first": 5293,
+    "last": 5294
+   }
+  ],
+  "problems": []
+ },
+ "2.14": {
+  "label": "Record, pp. 8423-30",
+  "dates": [
+   [
+    1947,
+    7,
+    3
+   ]
+  ],
+  "sess": "80-1",
+  "pages": [
+   {
+    "pfx": null,
+    "first": 8423,
+    "last": 8430
+   }
+  ],
+  "pieces": [
+   {
+    "volume": 93,
+    "part": "GPO-CRECB-1947-pt7",
+    "part_title": "Volume 93, Part 7 (July 3, 1947 to July 19, 1947)",
+    "id": "GPO-CRECB-1947-pt7-3-1",
+    "title": "Senate: July 8, 1947",
+    "date": "1947-07-08",
+    "gfirst": 8394,
+    "glast": 8434,
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1947-pt7/pdf/GPO-CRECB-1947-pt7-3-1.pdf",
+    "senate": true,
+    "house": false,
+    "gap": 5,
+    "first": 8423,
+    "last": 8430
+   }
+  ],
+  "problems": []
+ },
+ "2.15": {
+  "label": "Mar. 24, 1944, 78-2, Record, pp. 3037-49",
+  "dates": [
+   [
+    1944,
+    3,
+    24
+   ]
+  ],
+  "sess": "78-2",
+  "pages": [
+   {
+    "pfx": null,
+    "first": 3037,
+    "last": 3049
+   }
+  ],
+  "pieces": [
+   {
+    "volume": 90,
+    "part": "GPO-CRECB-1944-pt3",
+    "part_title": "Volume 90, Part 3 (March 22, 1944 to May 11, 1944)",
+    "id": "GPO-CRECB-1944-pt3-3-1",
+    "title": "Senate: March 24, 1944",
+    "date": "1944-03-24",
+    "gfirst": 3029,
+    "glast": 3091,
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1944-pt3/pdf/GPO-CRECB-1944-pt3-3-1.pdf",
+    "senate": true,
+    "house": false,
+    "gap": 0,
+    "first": 3037,
+    "last": 3049
+   }
+  ],
+  "problems": []
+ },
+ "2.16": {
+  "label": "Dec. 4, 1942, 77-2, Record, p. 9335",
+  "dates": [
+   [
+    1942,
+    12,
+    4
+   ]
+  ],
+  "sess": "77-2",
+  "pages": [
+   {
+    "pfx": null,
+    "first": 9335,
+    "last": 9335
+   }
+  ],
+  "pieces": [
+   {
+    "volume": 88,
+    "part": "GPO-CRECB-1942-pt7",
+    "part_title": "Volume 88, Part 7 (October 20, 1942 to December 16, 1942)",
+    "id": "GPO-CRECB-1942-pt7-30-1",
+    "title": "Senate: December 4, 1942",
+    "date": "1942-12-04",
+    "gfirst": 9317,
+    "glast": 9345,
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1942-pt7/pdf/GPO-CRECB-1942-pt7-30-1.pdf",
+    "senate": true,
+    "house": false,
+    "gap": 0,
+    "first": 9335,
+    "last": 9335
+   }
+  ],
+  "problems": []
+ },
+ "2.17": {
+  "label": "May 13, 1964, 88-2, Record, pp. 10783-94",
+  "dates": [
+   [
+    1964,
+    5,
+    13
+   ]
+  ],
+  "sess": "88-2",
+  "pages": [
+   {
+    "pfx": null,
+    "first": 10783,
+    "last": 10794
+   }
+  ],
+  "pieces": [
+   {
+    "volume": 110,
+    "part": "GPO-CRECB-1964-pt8",
+    "part_title": "Volume 110, Part 8 (May 4, 1964 to May 18, 1964)",
+    "id": "GPO-CRECB-1964-pt8-8-2",
+    "title": "Senate: May 13, 1964",
+    "date": "1964-05-13",
+    "gfirst": 10757,
+    "glast": 10847,
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1964-pt8/pdf/GPO-CRECB-1964-pt8-8-2.pdf",
+    "senate": true,
+    "house": false,
+    "gap": 0,
+    "first": 10783,
+    "last": 10794
+   }
+  ],
+  "problems": []
+ },
+ "2.18": {
+  "label": "May 14, 1964, 88-2, Record, pp. 10926-31, 10936-37",
+  "dates": [
+   [
+    1964,
+    5,
+    14
+   ]
+  ],
+  "sess": "88-2",
+  "pages": [
+   {
+    "pfx": null,
+    "first": 10926,
+    "last": 10931
+   },
+   {
+    "pfx": null,
+    "first": 10936,
+    "last": 10937
+   }
+  ],
+  "pieces": [
+   {
+    "volume": 110,
+    "part": "GPO-CRECB-1964-pt8",
+    "part_title": "Volume 110, Part 8 (May 4, 1964 to May 18, 1964)",
+    "id": "GPO-CRECB-1964-pt8-9-1",
+    "title": "Senate: May 14, 1964",
+    "date": "1964-05-14",
+    "gfirst": 10871,
+    "glast": 10959,
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1964-pt8/pdf/GPO-CRECB-1964-pt8-9-1.pdf",
+    "senate": true,
+    "house": false,
+    "gap": 0,
+    "first": 10926,
+    "last": 10931
+   },
+   {
+    "volume": 110,
+    "part": "GPO-CRECB-1964-pt8",
+    "part_title": "Volume 110, Part 8 (May 4, 1964 to May 18, 1964)",
+    "id": "GPO-CRECB-1964-pt8-9-1",
+    "title": "Senate: May 14, 1964",
+    "date": "1964-05-14",
+    "gfirst": 10871,
+    "glast": 10959,
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1964-pt8/pdf/GPO-CRECB-1964-pt8-9-1.pdf",
+    "senate": true,
+    "house": false,
+    "gap": 0,
+    "first": 10936,
+    "last": 10937
+   }
+  ],
+  "problems": []
+ },
+ "2.19": {
+  "label": "Mar. 9, 1971, 92-1, Record, pp. 5485-87",
+  "dates": [
+   [
+    1971,
+    3,
+    9
+   ]
+  ],
+  "sess": "92-1",
+  "pages": [
+   {
+    "pfx": null,
+    "first": 5485,
+    "last": 5487
+   }
+  ],
+  "pieces": [
+   {
+    "volume": 117,
+    "part": "GPO-CRECB-1971-pt5",
+    "part_title": "Volume 117, Part 5 (March 9, 1971 to March 16, 1971)",
+    "id": "GPO-CRECB-1971-pt5-1-1",
+    "title": "Senate: March 9, 1971",
+    "date": "1971-03-09",
+    "gfirst": 5461,
+    "glast": 5586,
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1971-pt5/pdf/GPO-CRECB-1971-pt5-1-1.pdf",
+    "senate": true,
+    "house": false,
+    "gap": 0,
+    "first": 5485,
+    "last": 5487
+   }
+  ],
+  "problems": []
+ },
+ "2.20": {
+  "label": "Sept. 16, 1961, 87-1, Record, pp. 19857-59",
+  "dates": [
+   [
+    1961,
+    9,
+    16
+   ]
+  ],
+  "sess": "87-1",
+  "pages": [
+   {
+    "pfx": null,
+    "first": 19857,
+    "last": 19859
+   }
+  ],
+  "pieces": [
+   {
+    "volume": 107,
+    "part": "GPO-CRECB-1961-pt15",
+    "part_title": "Volume 107, Part 15 (September 14, 1961 to September 21, 1961)",
+    "id": "GPO-CRECB-1961-pt15-3-2",
+    "title": "Senate: September 16, 1961",
+    "date": "1961-09-16",
+    "gfirst": 19827,
+    "glast": 19899,
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt15/pdf/GPO-CRECB-1961-pt15-3-2.pdf",
+    "senate": true,
+    "house": false,
+    "gap": 0,
+    "first": 19857,
+    "last": 19859
+   }
+  ],
+  "problems": []
+ },
+ "2.21": {
+  "label": "Sept. 18, 1961, 87-1, Record, pp. 20018-20",
+  "dates": [
+   [
+    1961,
+    9,
+    18
+   ]
+  ],
+  "sess": "87-1",
+  "pages": [
+   {
+    "pfx": null,
+    "first": 20018,
+    "last": 20020
+   }
+  ],
+  "pieces": [
+   {
+    "volume": 107,
+    "part": "GPO-CRECB-1961-pt15",
+    "part_title": "Volume 107, Part 15 (September 14, 1961 to September 21, 1961)",
+    "id": "GPO-CRECB-1961-pt15-4-1",
+    "title": "Senate: September 18, 1961",
+    "date": "1961-09-18",
+    "gfirst": 19911,
+    "glast": 20026,
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt15/pdf/GPO-CRECB-1961-pt15-4-1.pdf",
+    "senate": true,
+    "house": false,
+    "gap": 0,
+    "first": 20018,
+    "last": 20020
+   }
+  ],
+  "problems": []
+ },
+ "2.22": {
+  "label": "Jan. 28, 1964, 88-2, Record, pp. 1267-68",
+  "dates": [
+   [
+    1964,
+    1,
+    28
+   ]
+  ],
+  "sess": "88-2",
+  "pages": [
+   {
+    "pfx": null,
+    "first": 1267,
+    "last": 1268
+   }
+  ],
+  "pieces": [
+   {
+    "volume": 110,
+    "part": "GPO-CRECB-1964-pt1",
+    "part_title": "Volume 110, Part 1 (January 7, 1964 to January 29, 1964)",
+    "id": "GPO-CRECB-1964-pt1-14-2",
+    "title": "Senate: January 28, 1964",
+    "date": "1964-01-28",
+    "gfirst": 1266,
+    "glast": 1316,
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1964-pt1/pdf/GPO-CRECB-1964-pt1-14-2.pdf",
+    "senate": true,
+    "house": false,
+    "gap": 0,
+    "first": 1267,
+    "last": 1268
+   }
+  ],
+  "problems": []
+ },
+ "3.0": {
+  "label": "Feb. 9, 1982, 97-2, Record, pp. 1176-77",
+  "dates": [
+   [
+    1982,
+    2,
+    9
+   ]
+  ],
+  "sess": "97-2",
+  "pages": [
+   {
+    "pfx": null,
+    "first": 1176,
+    "last": 1177
+   }
+  ],
+  "pieces": [
+   {
+    "volume": 128,
+    "part": "GPO-CRECB-1982-pt1",
+    "part_title": "Volume 128, Part 1 (January 25, 1982 to February 9, 1982)",
+    "id": "GPO-CRECB-1982-pt1-10-1",
+    "title": "Senate: February 9, 1982",
+    "date": "1982-02-09",
+    "gfirst": 1160,
+    "glast": 1255,
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1982-pt1/pdf/GPO-CRECB-1982-pt1-10-1.pdf",
+    "senate": true,
+    "house": false,
+    "gap": 0,
+    "first": 1176,
+    "last": 1177
+   }
+  ],
+  "problems": []
+ },
+ "5.0": {
+  "label": "July 28, 1916, 64-1, Record, pp. 11748-50",
+  "dates": [
+   [
+    1916,
+    7,
+    28
+   ]
+  ],
+  "sess": "64-1",
+  "pages": [
+   {
+    "pfx": null,
+    "first": 11748,
+    "last": 11750
+   }
+  ],
+  "pieces": [
+   {
+    "volume": 53,
+    "part": "GPO-CRECB-1916-pt12-v53",
+    "part_title": "Volume 53, Part 12 (July 25, 1916 to August 14, 1916)",
+    "id": "GPO-CRECB-1916-pt12-v53-4-1",
+    "title": "Senate: July 28, 1916",
+    "date": "1916-07-28",
+    "gfirst": 11719,
+    "glast": 11769,
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1916-pt12-v53/pdf/GPO-CRECB-1916-pt12-v53-4-1.pdf",
+    "senate": true,
+    "house": false,
+    "gap": 0,
+    "first": 11748,
+    "last": 11750
+   }
+  ],
+  "problems": []
+ },
+ "5.1": {
+  "label": "Sept. 25, 1917, 65-1, Record, p. 7409",
+  "dates": [
+   [
+    1917,
+    9,
+    25
+   ]
+  ],
+  "sess": "65-1",
+  "pages": [
+   {
+    "pfx": null,
+    "first": 7409,
+    "last": 7409
+   }
+  ],
+  "pieces": [
+   {
+    "volume": 55,
+    "part": "GPO-CRECB-1917-pt7-v55",
+    "part_title": "Volume 55, Part 7 (August 30, 1917 to October 1, 1917)",
+    "id": "GPO-CRECB-1917-pt7-v55-23-1",
+    "title": "Senate: September 25, 1917",
+    "date": "1917-09-25",
+    "gfirst": 7387,
+    "glast": 7417,
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1917-pt7-v55/pdf/GPO-CRECB-1917-pt7-v55-23-1.pdf",
+    "senate": true,
+    "house": false,
+    "gap": 0,
+    "first": 7409,
+    "last": 7409
+   }
+  ],
+  "problems": []
+ },
+ "5.2": {
+  "label": "May 4 and 5, 1948, 80-2, Record, pp. 5219-25, 5233, 5283-94",
+  "dates": [
+   [
+    1948,
+    5,
+    4
+   ],
+   [
+    1948,
+    5,
+    5
+   ]
+  ],
+  "sess": "80-2",
+  "pages": [
+   {
+    "pfx": null,
+    "first": 5219,
+    "last": 5225
+   },
+   {
+    "pfx": null,
+    "first": 5233,
+    "last": 5233
+   },
+   {
+    "pfx": null,
+    "first": 5283,
+    "last": 5294
+   }
+  ],
+  "pieces": [
+   {
+    "volume": 94,
+    "part": "GPO-CRECB-1948-pt4",
+    "part_title": "Volume 94, Part 4 (April 12, 1948 to May 11, 1948)",
+    "id": "GPO-CRECB-1948-pt4-15-1",
+    "title": "Senate: May 4, 1948",
+    "date": "1948-05-04",
+    "gfirst": 5214,
+    "glast": 5253,
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1948-pt4/pdf/GPO-CRECB-1948-pt4-15-1.pdf",
+    "senate": true,
+    "house": false,
+    "gap": 0,
+    "first": 5219,
+    "last": 5225
+   },
+   {
+    "volume": 94,
+    "part": "GPO-CRECB-1948-pt4",
+    "part_title": "Volume 94, Part 4 (April 12, 1948 to May 11, 1948)",
+    "id": "GPO-CRECB-1948-pt4-15-1",
+    "title": "Senate: May 4, 1948",
+    "date": "1948-05-04",
+    "gfirst": 5214,
+    "glast": 5253,
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1948-pt4/pdf/GPO-CRECB-1948-pt4-15-1.pdf",
+    "senate": true,
+    "house": false,
+    "gap": 0,
+    "first": 5233,
+    "last": 5233
+   },
+   {
+    "volume": 94,
+    "part": "GPO-CRECB-1948-pt4",
+    "part_title": "Volume 94, Part 4 (April 12, 1948 to May 11, 1948)",
+    "id": "GPO-CRECB-1948-pt4-16-1",
+    "title": "Senate: May 5, 1948",
+    "date": "1948-05-05",
+    "gfirst": 5282,
+    "glast": 5319,
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1948-pt4/pdf/GPO-CRECB-1948-pt4-16-1.pdf",
+    "senate": true,
+    "house": false,
+    "gap": 0,
+    "first": 5283,
+    "last": 5294
+   }
+  ],
+  "problems": []
+ },
+ "5.3": {
+  "label": "July 3, 1947, 80-1, Record, p. 8255",
+  "dates": [
+   [
+    1947,
+    7,
+    3
+   ]
+  ],
+  "sess": "80-1",
+  "pages": [
+   {
+    "pfx": null,
+    "first": 8255,
+    "last": 8255
+   }
+  ],
+  "pieces": [
+   {
+    "volume": 93,
+    "part": "GPO-CRECB-1947-pt7",
+    "part_title": "Volume 93, Part 7 (July 3, 1947 to July 19, 1947)",
+    "id": "GPO-CRECB-1947-pt7-1-1",
+    "title": "Senate: July 3, 1947",
+    "date": "1947-07-03",
+    "gfirst": 8179,
+    "glast": 8256,
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1947-pt7/pdf/GPO-CRECB-1947-pt7-1-1.pdf",
+    "senate": true,
+    "house": false,
+    "gap": 0,
+    "first": 8255,
+    "last": 8255
+   }
+  ],
+  "problems": []
+ },
+ "5.4": {
+  "label": "June 1, 1914, 63-2, Record, pp. 9532-33",
+  "dates": [
+   [
+    1914,
+    6,
+    1
+   ]
+  ],
+  "sess": "63-2",
+  "pages": [
+   {
+    "pfx": null,
+    "first": 9532,
+    "last": 9533
+   }
+  ],
+  "pieces": [
+   {
+    "volume": 51,
+    "part": "GPO-CRECB-1914-pt10-v51",
+    "part_title": "Volume 51, Part 10 (May 28, 1914 to June 12, 1914)",
+    "id": "GPO-CRECB-1914-pt10-v51-3-1",
+    "title": "Senate: June 1, 1914",
+    "date": "1914-06-01",
+    "gfirst": 9500,
+    "glast": 9537,
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1914-pt10-v51/pdf/GPO-CRECB-1914-pt10-v51-3-1.pdf",
+    "senate": true,
+    "house": false,
+    "gap": 0,
+    "first": 9532,
+    "last": 9533
+   }
+  ],
+  "problems": []
+ },
+ "5.5": {
+  "label": "Sept. 18, 1961, 87-1, Record, pp. 20018-20",
+  "dates": [
+   [
+    1961,
+    9,
+    18
+   ]
+  ],
+  "sess": "87-1",
+  "pages": [
+   {
+    "pfx": null,
+    "first": 20018,
+    "last": 20020
+   }
+  ],
+  "pieces": [
+   {
+    "volume": 107,
+    "part": "GPO-CRECB-1961-pt15",
+    "part_title": "Volume 107, Part 15 (September 14, 1961 to September 21, 1961)",
+    "id": "GPO-CRECB-1961-pt15-4-1",
+    "title": "Senate: September 18, 1961",
+    "date": "1961-09-18",
+    "gfirst": 19911,
+    "glast": 20026,
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt15/pdf/GPO-CRECB-1961-pt15-4-1.pdf",
+    "senate": true,
+    "house": false,
+    "gap": 0,
+    "first": 20018,
+    "last": 20020
+   }
+  ],
+  "problems": []
+ },
+ "6.0": {
+  "label": "Apr. 30, 1894, 53-2, Record, p. 4247",
+  "dates": [
+   [
+    1894,
+    4,
+    30
+   ]
+  ],
+  "sess": "53-2",
+  "pages": [
+   {
+    "pfx": null,
+    "first": 4247,
+    "last": 4247
+   }
+  ],
+  "pieces": [
+   {
+    "volume": 26,
+    "part": "GPO-CRECB-1894-pt5-v26",
+    "part_title": "Volume 26, Part 5 (April 24, 1894 to May 21, 1894)",
+    "id": "GPO-CRECB-1894-pt5-v26-6-1",
+    "title": "Senate: April 30, 1894",
+    "date": "1894-04-30",
+    "gfirst": 4245,
+    "glast": 4273,
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1894-pt5-v26/pdf/GPO-CRECB-1894-pt5-v26-6-1.pdf",
+    "senate": true,
+    "house": false,
+    "gap": 0,
+    "first": 4247,
+    "last": 4247
+   }
+  ],
+  "problems": []
+ },
+ "6.1": {
+  "label": "Apr. 13, 1910, 61-2, Record, pp. 4608-10",
+  "dates": [
+   [
+    1910,
+    4,
+    13
+   ]
+  ],
+  "sess": "61-2",
+  "pages": [
+   {
+    "pfx": null,
+    "first": 4608,
+    "last": 4610
+   }
+  ],
+  "pieces": [
+   {
+    "volume": 45,
+    "part": "GPO-CRECB-1910-pt5-v45",
+    "part_title": "Volume 45, Part 5 (April 10, 1910 to May 2, 1910)",
+    "id": "GPO-CRECB-1910-pt5-v45-4-1",
+    "title": "Senate: April 13, 1910",
+    "date": "1910-04-13",
+    "gfirst": 4592,
+    "glast": 4619,
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1910-pt5-v45/pdf/GPO-CRECB-1910-pt5-v45-4-1.pdf",
+    "senate": true,
+    "house": false,
+    "gap": 0,
+    "first": 4608,
+    "last": 4610
+   }
+  ],
+  "problems": []
+ },
+ "7.0": {
+  "label": "July 24, 1947, 80-1, Record, pp. 9994, 9996-97, 10000",
+  "dates": [
+   [
+    1947,
+    7,
+    24
+   ]
+  ],
+  "sess": "80-1",
+  "pages": [
+   {
+    "pfx": null,
+    "first": 9994,
+    "last": 9994
+   },
+   {
+    "pfx": null,
+    "first": 9996,
+    "last": 9997
+   },
+   {
+    "pfx": null,
+    "first": 10000,
+    "last": 10000
+   }
+  ],
+  "pieces": [
+   {
+    "volume": 93,
+    "part": "GPO-CRECB-1947-pt8",
+    "part_title": "Volume 93, Part 8 (July 21, 1947 to November 17, 1947)",
+    "id": "GPO-CRECB-1947-pt8-4-1",
+    "title": "Senate: July 24, 1947",
+    "date": "1947-07-24",
+    "gfirst": 9895,
+    "glast": 10031,
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1947-pt8/pdf/GPO-CRECB-1947-pt8-4-1.pdf",
+    "senate": true,
+    "house": false,
+    "gap": 0,
+    "first": 9994,
+    "last": 9994
+   },
+   {
+    "volume": 93,
+    "part": "GPO-CRECB-1947-pt8",
+    "part_title": "Volume 93, Part 8 (July 21, 1947 to November 17, 1947)",
+    "id": "GPO-CRECB-1947-pt8-4-1",
+    "title": "Senate: July 24, 1947",
+    "date": "1947-07-24",
+    "gfirst": 9895,
+    "glast": 10031,
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1947-pt8/pdf/GPO-CRECB-1947-pt8-4-1.pdf",
+    "senate": true,
+    "house": false,
+    "gap": 0,
+    "first": 9996,
+    "last": 9997
+   },
+   {
+    "volume": 93,
+    "part": "GPO-CRECB-1947-pt8",
+    "part_title": "Volume 93, Part 8 (July 21, 1947 to November 17, 1947)",
+    "id": "GPO-CRECB-1947-pt8-4-1",
+    "title": "Senate: July 24, 1947",
+    "date": "1947-07-24",
+    "gfirst": 9895,
+    "glast": 10031,
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1947-pt8/pdf/GPO-CRECB-1947-pt8-4-1.pdf",
+    "senate": true,
+    "house": false,
+    "gap": 0,
+    "first": 10000,
+    "last": 10000
+   }
+  ],
+  "problems": []
+ },
+ "8.0": {
+  "label": "Feb. 24, 1927, 69-2, Record, pp. 4661-62",
+  "dates": [
+   [
+    1927,
+    2,
+    24
+   ]
+  ],
+  "sess": "69-2",
+  "pages": [
+   {
+    "pfx": null,
+    "first": 4661,
+    "last": 4662
+   }
+  ],
+  "pieces": [
+   {
+    "volume": 68,
+    "part": "GPO-CRECB-1927-pt5-v68",
+    "part_title": "Volume 68, Part 5 (February 24, 1927 to March 4, 1927)",
+    "id": "GPO-CRECB-1927-pt5-v68-1-1",
+    "title": "Senate: February 24, 1927",
+    "date": "1927-02-24",
+    "gfirst": 4637,
+    "glast": 4672,
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1927-pt5-v68/pdf/GPO-CRECB-1927-pt5-v68-1-1.pdf",
+    "senate": true,
+    "house": false,
+    "gap": 0,
+    "first": 4661,
+    "last": 4662
+   }
+  ],
+  "problems": []
+ },
+ "8.2": {
+  "label": "Record, p. 9128",
+  "dates": [
+   [
+    1935,
+    6,
+    12
+   ]
+  ],
+  "sess": "74-1",
+  "pages": [
+   {
+    "pfx": null,
+    "first": 9128,
+    "last": 9128
+   }
+  ],
+  "pieces": [
+   {
+    "volume": 79,
+    "part": "GPO-CRECB-1935-pt8-v79",
+    "part_title": "Volume 79, Part 8 (May 24, 1935 to June 13, 1935)",
+    "id": "GPO-CRECB-1935-pt8-v79-13-1",
+    "title": "Senate: June 12, 1935",
+    "date": "1935-06-12",
+    "gfirst": 9081,
+    "glast": 9191,
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1935-pt8-v79/pdf/GPO-CRECB-1935-pt8-v79-13-1.pdf",
+    "senate": true,
+    "house": false,
+    "gap": 0,
+    "first": 9128,
+    "last": 9128
+   }
+  ],
+  "problems": []
+ },
+ "8.3": {
+  "label": "Feb. 22, 1923, 67-4, Record, p. 4254",
+  "dates": [
+   [
+    1923,
+    2,
+    22
+   ]
+  ],
+  "sess": "67-4",
+  "pages": [
+   {
+    "pfx": null,
+    "first": 4254,
+    "last": 4254
+   }
+  ],
+  "pieces": [
+   {
+    "volume": 64,
+    "part": "GPO-CRECB-1923-pt4-v64",
+    "part_title": "Volume 64, Part 4 (February 8, 1923 to February 22, 1923)",
+    "id": "GPO-CRECB-1923-pt4-v64-15-1",
+    "title": "Senate: February 22, 1923",
+    "date": "1923-02-22",
+    "gfirst": 4213,
+    "glast": 4268,
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1923-pt4-v64/pdf/GPO-CRECB-1923-pt4-v64-15-1.pdf",
+    "senate": true,
+    "house": false,
+    "gap": 0,
+    "first": 4254,
+    "last": 4254
+   }
+  ],
+  "problems": []
+ },
+ "8.4": {
+  "label": "Oct. 14, 1978, 95-2, Record, pp. 37388-90",
+  "dates": [
+   [
+    1978,
+    10,
+    14
+   ]
+  ],
+  "sess": "95-2",
+  "pages": [
+   {
+    "pfx": null,
+    "first": 37388,
+    "last": 37390
+   }
+  ],
+  "pieces": [
+   {
+    "volume": 124,
+    "part": "GPO-CRECB-1978-pt28",
+    "part_title": "Volume 124, Part 28 (October 14, 1978 to October 14, 1978)",
+    "id": "GPO-CRECB-1978-pt28-1-1",
+    "title": "Senate: October 14, 1978",
+    "date": "1978-10-14",
+    "gfirst": 37379,
+    "glast": 38089,
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1978-pt28/pdf/GPO-CRECB-1978-pt28-1-1.pdf",
+    "senate": true,
+    "house": false,
+    "gap": 0,
+    "first": 37388,
+    "last": 37390
+   }
+  ],
+  "problems": []
+ },
+ "8.5": {
+  "label": "Jan. 24, 1938, 75-3, Record, p. 1000",
+  "dates": [
+   [
+    1938,
+    1,
+    24
+   ]
+  ],
+  "sess": "75-3",
+  "pages": [
+   {
+    "pfx": null,
+    "first": 1000,
+    "last": 1000
+   }
+  ],
+  "pieces": [
+   {
+    "volume": 83,
+    "part": "GPO-CRECB-1938-pt1-v83",
+    "part_title": "Volume 83, Part 1 (January 3, 1938 to January 27, 1938)",
+    "id": "GPO-CRECB-1938-pt1-v83-18-1",
+    "title": "Senate: January 24, 1938",
+    "date": "1938-01-24",
+    "gfirst": 936,
+    "glast": 1002,
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1938-pt1-v83/pdf/GPO-CRECB-1938-pt1-v83-18-1.pdf",
+    "senate": true,
+    "house": false,
+    "gap": 0,
+    "first": 1000,
+    "last": 1000
+   }
+  ],
+  "problems": []
+ },
+ "8.6": {
+  "label": "Feb. 29, 1960, 86-2, Record, pp. 3796-99",
+  "dates": [
+   [
+    1960,
+    2,
+    29
+   ]
+  ],
+  "sess": "86-2",
+  "pages": [
+   {
+    "pfx": null,
+    "first": 3796,
+    "last": 3799
+   }
+  ],
+  "pieces": [
+   {
+    "volume": 106,
+    "part": "GPO-CRECB-1960-pt3",
+    "part_title": "Volume 106, Part 3 (February 17, 1960 to March 1, 1960)",
+    "id": "GPO-CRECB-1960-pt3-10-1",
+    "title": "Senate: February 29, 1960",
+    "date": "1960-02-29",
+    "gfirst": 3708,
+    "glast": 3808,
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt3/pdf/GPO-CRECB-1960-pt3-10-1.pdf",
+    "senate": true,
+    "house": false,
+    "gap": 0,
+    "first": 3796,
+    "last": 3799
+   }
+  ],
+  "problems": []
+ },
+ "8.7": {
+  "label": "Mar. 24, 1960, 86-2, Record, pp. 6469-71",
+  "dates": [
+   [
+    1960,
+    3,
+    24
+   ]
+  ],
+  "sess": "86-2",
+  "pages": [
+   {
+    "pfx": null,
+    "first": 6469,
+    "last": 6471
+   }
+  ],
+  "pieces": [
+   {
+    "volume": 106,
+    "part": "GPO-CRECB-1960-pt5",
+    "part_title": "Volume 106, Part 5 (March 15, 1960 to March 29, 1960)",
+    "id": "GPO-CRECB-1960-pt5-8-1",
+    "title": "Senate: March 24, 1960",
+    "date": "1960-03-24",
+    "gfirst": 6425,
+    "glast": 6509,
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt5/pdf/GPO-CRECB-1960-pt5-8-1.pdf",
+    "senate": true,
+    "house": false,
+    "gap": 0,
+    "first": 6469,
+    "last": 6471
+   }
+  ],
+  "problems": []
+ },
+ "8.8": {
+  "label": "Sept. 16, 1961, 87-1, Record, pp. 19857-59",
+  "dates": [
+   [
+    1961,
+    9,
+    16
+   ]
+  ],
+  "sess": "87-1",
+  "pages": [
+   {
+    "pfx": null,
+    "first": 19857,
+    "last": 19859
+   }
+  ],
+  "pieces": [
+   {
+    "volume": 107,
+    "part": "GPO-CRECB-1961-pt15",
+    "part_title": "Volume 107, Part 15 (September 14, 1961 to September 21, 1961)",
+    "id": "GPO-CRECB-1961-pt15-3-2",
+    "title": "Senate: September 16, 1961",
+    "date": "1961-09-16",
+    "gfirst": 19827,
+    "glast": 19899,
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt15/pdf/GPO-CRECB-1961-pt15-3-2.pdf",
+    "senate": true,
+    "house": false,
+    "gap": 0,
+    "first": 19857,
+    "last": 19859
+   }
+  ],
+  "problems": []
+ },
+ "9.0": {
+  "label": "Jan. 29, 1915, 63-2, Record, pp. 2577-78",
+  "dates": [
+   [
+    1915,
+    1,
+    29
+   ]
+  ],
+  "sess": "63-2",
+  "pages": [
+   {
+    "pfx": null,
+    "first": 2577,
+    "last": 2578
+   }
+  ],
+  "pieces": [
+   {
+    "volume": 52,
+    "part": "GPO-CRECB-1915-pt3-v52",
+    "part_title": "Volume 52, Part 3 (January 24, 1915 to February 6, 1915)",
+    "id": "GPO-CRECB-1915-pt3-v52-6-1",
+    "title": "Senate: January 29, 1915",
+    "date": "1915-01-29",
+    "gfirst": 2538,
+    "glast": 2660,
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1915-pt3-v52/pdf/GPO-CRECB-1915-pt3-v52-6-1.pdf",
+    "senate": true,
+    "house": false,
+    "gap": 0,
+    "first": 2577,
+    "last": 2578
+   }
+  ],
+  "problems": []
+ },
+ "9.1": {
+  "label": "Feb. 11, 1915, 63-3, Record, p. 3578",
+  "dates": [
+   [
+    1915,
+    2,
+    11
+   ]
+  ],
+  "sess": "63-3",
+  "pages": [
+   {
+    "pfx": null,
+    "first": 3578,
+    "last": 3578
+   }
+  ],
+  "pieces": [
+   {
+    "volume": 52,
+    "part": "GPO-CRECB-1915-pt4-v52",
+    "part_title": "Volume 52, Part 4 (February 7, 1915 to February 22, 1915)",
+    "id": "GPO-CRECB-1915-pt4-v52-5-1",
+    "title": "Senate: February 11, 1915",
+    "date": "1915-02-11",
+    "gfirst": 3537,
+    "glast": 3579,
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1915-pt4-v52/pdf/GPO-CRECB-1915-pt4-v52-5-1.pdf",
+    "senate": true,
+    "house": false,
+    "gap": 0,
+    "first": 3578,
+    "last": 3578
+   }
+  ],
+  "problems": []
+ },
+ "10.0": {
+  "label": "Feb. 22, 1923, 67-4, Record, p. 4254",
+  "dates": [
+   [
+    1923,
+    2,
+    22
+   ]
+  ],
+  "sess": "67-4",
+  "pages": [
+   {
+    "pfx": null,
+    "first": 4254,
+    "last": 4254
+   }
+  ],
+  "pieces": [
+   {
+    "volume": 64,
+    "part": "GPO-CRECB-1923-pt4-v64",
+    "part_title": "Volume 64, Part 4 (February 8, 1923 to February 22, 1923)",
+    "id": "GPO-CRECB-1923-pt4-v64-15-1",
+    "title": "Senate: February 22, 1923",
+    "date": "1923-02-22",
+    "gfirst": 4213,
+    "glast": 4268,
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1923-pt4-v64/pdf/GPO-CRECB-1923-pt4-v64-15-1.pdf",
+    "senate": true,
+    "house": false,
+    "gap": 0,
+    "first": 4254,
+    "last": 4254
+   }
+  ],
+  "problems": []
+ },
+ "11.0": {
+  "label": "Aug. 15, 1962, 87-2, Record, pp. 16633-34",
+  "dates": [
+   [
+    1962,
+    8,
+    15
+   ]
+  ],
+  "sess": "87-2",
+  "pages": [
+   {
+    "pfx": null,
+    "first": 16633,
+    "last": 16634
+   }
+  ],
+  "pieces": [
+   {
+    "volume": 108,
+    "part": "GPO-CRECB-1962-pt12",
+    "part_title": "Volume 108, Part 12 (August 6, 1962 to August 17, 1962)",
+    "id": "GPO-CRECB-1962-pt12-9-2",
+    "title": "Senate: August 15, 1962",
+    "date": "1962-08-15",
+    "gfirst": 16562,
+    "glast": 16660,
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1962-pt12/pdf/GPO-CRECB-1962-pt12-9-2.pdf",
+    "senate": true,
+    "house": false,
+    "gap": 0,
+    "first": 16633,
+    "last": 16634
+   }
+  ],
+  "problems": []
+ },
+ "12.0": {
+  "label": "June 1, 1953, 83-1, Record, p. 5820",
+  "dates": [
+   [
+    1953,
+    6,
+    1
+   ]
+  ],
+  "sess": "83-1",
+  "pages": [
+   {
+    "pfx": null,
+    "first": 5820,
+    "last": 5820
+   }
+  ],
+  "pieces": [
+   {
+    "volume": 99,
+    "part": "GPO-CRECB-1953-pt5",
+    "part_title": "Volume 99, Part 5 (May 28, 1953 to June 24, 1953)",
+    "id": "GPO-CRECB-1953-pt5-2-1",
+    "title": "Senate: June 1, 1953",
+    "date": "1953-06-01",
+    "gfirst": 5789,
+    "glast": 5842,
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1953-pt5/pdf/GPO-CRECB-1953-pt5-2-1.pdf",
+    "senate": true,
+    "house": false,
+    "gap": 0,
+    "first": 5820,
+    "last": 5820
+   }
+  ],
+  "problems": []
+ },
+ "12.1": {
+  "label": "June 1, 1914, 63-2, Record, pp. 9532-33",
+  "dates": [
+   [
+    1914,
+    6,
+    1
+   ]
+  ],
+  "sess": "63-2",
+  "pages": [
+   {
+    "pfx": null,
+    "first": 9532,
+    "last": 9533
+   }
+  ],
+  "pieces": [
+   {
+    "volume": 51,
+    "part": "GPO-CRECB-1914-pt10-v51",
+    "part_title": "Volume 51, Part 10 (May 28, 1914 to June 12, 1914)",
+    "id": "GPO-CRECB-1914-pt10-v51-3-1",
+    "title": "Senate: June 1, 1914",
+    "date": "1914-06-01",
+    "gfirst": 9500,
+    "glast": 9537,
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1914-pt10-v51/pdf/GPO-CRECB-1914-pt10-v51-3-1.pdf",
+    "senate": true,
+    "house": false,
+    "gap": 0,
+    "first": 9532,
+    "last": 9533
+   }
+  ],
+  "problems": []
+ },
+ "13.0": {
+  "label": "July 24, 1947, 80-1, Record, pp. 9994, 9996-97, 10000",
+  "dates": [
+   [
+    1947,
+    7,
+    24
+   ]
+  ],
+  "sess": "80-1",
+  "pages": [
+   {
+    "pfx": null,
+    "first": 9994,
+    "last": 9994
+   },
+   {
+    "pfx": null,
+    "first": 9996,
+    "last": 9997
+   },
+   {
+    "pfx": null,
+    "first": 10000,
+    "last": 10000
+   }
+  ],
+  "pieces": [
+   {
+    "volume": 93,
+    "part": "GPO-CRECB-1947-pt8",
+    "part_title": "Volume 93, Part 8 (July 21, 1947 to November 17, 1947)",
+    "id": "GPO-CRECB-1947-pt8-4-1",
+    "title": "Senate: July 24, 1947",
+    "date": "1947-07-24",
+    "gfirst": 9895,
+    "glast": 10031,
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1947-pt8/pdf/GPO-CRECB-1947-pt8-4-1.pdf",
+    "senate": true,
+    "house": false,
+    "gap": 0,
+    "first": 9994,
+    "last": 9994
+   },
+   {
+    "volume": 93,
+    "part": "GPO-CRECB-1947-pt8",
+    "part_title": "Volume 93, Part 8 (July 21, 1947 to November 17, 1947)",
+    "id": "GPO-CRECB-1947-pt8-4-1",
+    "title": "Senate: July 24, 1947",
+    "date": "1947-07-24",
+    "gfirst": 9895,
+    "glast": 10031,
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1947-pt8/pdf/GPO-CRECB-1947-pt8-4-1.pdf",
+    "senate": true,
+    "house": false,
+    "gap": 0,
+    "first": 9996,
+    "last": 9997
+   },
+   {
+    "volume": 93,
+    "part": "GPO-CRECB-1947-pt8",
+    "part_title": "Volume 93, Part 8 (July 21, 1947 to November 17, 1947)",
+    "id": "GPO-CRECB-1947-pt8-4-1",
+    "title": "Senate: July 24, 1947",
+    "date": "1947-07-24",
+    "gfirst": 9895,
+    "glast": 10031,
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1947-pt8/pdf/GPO-CRECB-1947-pt8-4-1.pdf",
+    "senate": true,
+    "house": false,
+    "gap": 0,
+    "first": 10000,
+    "last": 10000
+   }
+  ],
+  "problems": []
+ },
+ "13.1": {
+  "label": "July 24, 1947, 80-1, Record, pp. 10007, 10128-29",
+  "dates": [
+   [
+    1947,
+    7,
+    24
+   ]
+  ],
+  "sess": "80-1",
+  "pages": [
+   {
+    "pfx": null,
+    "first": 10007,
+    "last": 10007
+   },
+   {
+    "pfx": null,
+    "first": 10128,
+    "last": 10129
+   }
+  ],
+  "pieces": [
+   {
+    "volume": 93,
+    "part": "GPO-CRECB-1947-pt8",
+    "part_title": "Volume 93, Part 8 (July 21, 1947 to November 17, 1947)",
+    "id": "GPO-CRECB-1947-pt8-4-1",
+    "title": "Senate: July 24, 1947",
+    "date": "1947-07-24",
+    "gfirst": 9895,
+    "glast": 10031,
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1947-pt8/pdf/GPO-CRECB-1947-pt8-4-1.pdf",
+    "senate": true,
+    "house": false,
+    "gap": 0,
+    "first": 10007,
+    "last": 10007
+   },
+   {
+    "volume": 93,
+    "part": "GPO-CRECB-1947-pt8",
+    "part_title": "Volume 93, Part 8 (July 21, 1947 to November 17, 1947)",
+    "id": "GPO-CRECB-1947-pt8-5-1",
+    "title": "Senate: July 25, 1947",
+    "date": "1947-07-25",
+    "gfirst": 10100,
+    "glast": 10190,
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1947-pt8/pdf/GPO-CRECB-1947-pt8-5-1.pdf",
+    "senate": true,
+    "house": false,
+    "gap": 1,
+    "first": 10128,
+    "last": 10129
+   }
+  ],
+  "problems": []
+ },
+ "13.2": {
+  "label": "July 26, 1947, 80-1, Record, pp. 10405-06",
+  "dates": [
+   [
+    1947,
+    7,
+    26
+   ]
+  ],
+  "sess": "80-1",
+  "pages": [
+   {
+    "pfx": null,
+    "first": 10405,
+    "last": 10406
+   }
+  ],
+  "pieces": [
+   {
+    "volume": 93,
+    "part": "GPO-CRECB-1947-pt8",
+    "part_title": "Volume 93, Part 8 (July 21, 1947 to November 17, 1947)",
+    "id": "GPO-CRECB-1947-pt8-6-1",
+    "title": "Senate: July 26, 1947",
+    "date": "1947-07-26",
+    "gfirst": 10290,
+    "glast": 10443,
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1947-pt8/pdf/GPO-CRECB-1947-pt8-6-1.pdf",
+    "senate": true,
+    "house": false,
+    "gap": 0,
+    "first": 10405,
+    "last": 10406
+   }
+  ],
+  "problems": []
+ },
+ "14.0": {
+  "label": "Aug. 20, 1894, 53-2, Record, p. 8620",
+  "dates": [
+   [
+    1894,
+    8,
+    20
+   ]
+  ],
+  "sess": "53-2",
+  "pages": [
+   {
+    "pfx": null,
+    "first": 8620,
+    "last": 8620
+   }
+  ],
+  "pieces": [
+   {
+    "volume": 26,
+    "part": "GPO-CRECB-1894-pt8-v26",
+    "part_title": "Volume 26, Part 8 (July 12, 1894 to August 28, 1894)",
+    "id": "GPO-CRECB-1894-pt8-v26-34-1",
+    "title": "Senate: August 20, 1894",
+    "date": "1894-08-20",
+    "gfirst": 8616,
+    "glast": 8622,
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1894-pt8-v26/pdf/GPO-CRECB-1894-pt8-v26-34-1.pdf",
+    "senate": true,
+    "house": false,
+    "gap": 0,
+    "first": 8620,
+    "last": 8620
+   }
+  ],
+  "problems": []
+ },
+ "14.1": {
+  "label": "July 15, 1890, 51-1, Record, p. 7291",
+  "dates": [
+   [
+    1890,
+    7,
+    15
+   ]
+  ],
+  "sess": "51-1",
+  "pages": [
+   {
+    "pfx": null,
+    "first": 7291,
+    "last": 7291
+   }
+  ],
+  "pieces": [
+   {
+    "volume": 21,
+    "part": "GPO-CRECB-1890-pt8-v21",
+    "part_title": "Volume 21, Part 8 (June 13, 1890 to August 4, 1890)",
+    "id": "GPO-CRECB-1890-pt8-v21-6-1",
+    "title": "Senate: July 15, 1890",
+    "date": "1890-07-15",
+    "gfirst": 7266,
+    "glast": 7292,
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1890-pt8-v21/pdf/GPO-CRECB-1890-pt8-v21-6-1.pdf",
+    "senate": true,
+    "house": false,
+    "gap": 0,
+    "first": 7291,
+    "last": 7291
+   }
+  ],
+  "problems": []
+ },
+ "14.2": {
+  "label": "July 23, 1890, 51-1, Record, p. 7612",
+  "dates": [
+   [
+    1890,
+    7,
+    23
+   ]
+  ],
+  "sess": "51-1",
+  "pages": [
+   {
+    "pfx": null,
+    "first": 7612,
+    "last": 7612
+   }
+  ],
+  "pieces": [
+   {
+    "volume": 21,
+    "part": "GPO-CRECB-1890-pt8-v21",
+    "part_title": "Volume 21, Part 8 (June 13, 1890 to August 4, 1890)",
+    "id": "GPO-CRECB-1890-pt8-v21-13-1",
+    "title": "Senate: July 23, 1890",
+    "date": "1890-07-23",
+    "gfirst": 7585,
+    "glast": 7615,
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1890-pt8-v21/pdf/GPO-CRECB-1890-pt8-v21-13-1.pdf",
+    "senate": true,
+    "house": false,
+    "gap": 0,
+    "first": 7612,
+    "last": 7612
+   }
+  ],
+  "problems": []
+ },
+ "15.0": {
+  "label": "Mar. 31, 1982, 97-2, Record, pp. 6167-70",
+  "dates": [
+   [
+    1982,
+    3,
+    31
+   ]
+  ],
+  "sess": "97-2",
+  "pages": [
+   {
+    "pfx": null,
+    "first": 6167,
+    "last": 6170
+   }
+  ],
+  "pieces": [
+   {
+    "volume": 128,
+    "part": "GPO-CRECB-1982-pt5",
+    "part_title": "Volume 128, Part 5 (March 25, 1982 to April 14, 1982)",
+    "id": "GPO-CRECB-1982-pt5-4-2",
+    "title": "Senate: March 31, 1982",
+    "date": "1982-03-31",
+    "gfirst": 6131,
+    "glast": 6254,
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1982-pt5/pdf/GPO-CRECB-1982-pt5-4-2.pdf",
+    "senate": true,
+    "house": false,
+    "gap": 0,
+    "first": 6167,
+    "last": 6170
+   }
+  ],
+  "problems": []
+ },
+ "17.0": {
+  "label": "Nov. 17, 1942, 77-2, Record, pp. 8897-98",
+  "dates": [
+   [
+    1942,
+    11,
+    17
+   ]
+  ],
+  "sess": "77-2",
+  "pages": [
+   {
+    "pfx": null,
+    "first": 8897,
+    "last": 8898
+   }
+  ],
+  "pieces": [
+   {
+    "volume": 88,
+    "part": "GPO-CRECB-1942-pt7",
+    "part_title": "Volume 88, Part 7 (October 20, 1942 to December 16, 1942)",
+    "id": "GPO-CRECB-1942-pt7-17-1",
+    "title": "Senate: November 17, 1942",
+    "date": "1942-11-17",
+    "gfirst": 8897,
+    "glast": 8922,
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1942-pt7/pdf/GPO-CRECB-1942-pt7-17-1.pdf",
+    "senate": true,
+    "house": false,
+    "gap": 0,
+    "first": 8897,
+    "last": 8898
+   }
+  ],
+  "problems": []
+ },
+ "18.0": {
+  "label": "July 3, 1914, 63-2, Record, p. 11590",
+  "dates": [
+   [
+    1914,
+    7,
+    3
+   ]
+  ],
+  "sess": "63-2",
+  "pages": [
+   {
+    "pfx": null,
+    "first": 11590,
+    "last": 11590
+   }
+  ],
+  "pieces": [
+   {
+    "volume": 51,
+    "part": "GPO-CRECB-1914-pt12-v51",
+    "part_title": "Volume 51, Part 12 (July 1, 1914 to July 21, 1914)",
+    "id": "GPO-CRECB-1914-pt12-v51-3-1",
+    "title": "Senate: July 3, 1914",
+    "date": "1914-07-03",
+    "gfirst": 11580,
+    "glast": 11604,
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1914-pt12-v51/pdf/GPO-CRECB-1914-pt12-v51-3-1.pdf",
+    "senate": true,
+    "house": false,
+    "gap": 0,
+    "first": 11590,
+    "last": 11590
+   }
+  ],
+  "problems": []
+ },
+ "19.0": {
+  "label": "July 1, 1960, 86-2, Record, p. 15430",
+  "dates": [
+   [
+    1960,
+    7,
+    1
+   ]
+  ],
+  "sess": "86-2",
+  "pages": [
+   {
+    "pfx": null,
+    "first": 15430,
+    "last": 15430
+   }
+  ],
+  "pieces": [
+   {
+    "volume": 106,
+    "part": "GPO-CRECB-1960-pt12",
+    "part_title": "Volume 106, Part 12 (July 1, 1960 to August 18, 1960)",
+    "id": "GPO-CRECB-1960-pt12-1-1",
+    "title": "Senate: July 1, 1960",
+    "date": "1960-07-01",
+    "gfirst": 15293,
+    "glast": 15450,
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt12/pdf/GPO-CRECB-1960-pt12-1-1.pdf",
+    "senate": true,
+    "house": false,
+    "gap": 0,
+    "first": 15430,
+    "last": 15430
+   }
+  ],
+  "problems": []
+ },
+ "20.0": {
+  "label": "Sept. 18, 1961, 87-1, Record, pp. 20018-20",
+  "dates": [
+   [
+    1961,
+    9,
+    18
+   ]
+  ],
+  "sess": "87-1",
+  "pages": [
+   {
+    "pfx": null,
+    "first": 20018,
+    "last": 20020
+   }
+  ],
+  "pieces": [
+   {
+    "volume": 107,
+    "part": "GPO-CRECB-1961-pt15",
+    "part_title": "Volume 107, Part 15 (September 14, 1961 to September 21, 1961)",
+    "id": "GPO-CRECB-1961-pt15-4-1",
+    "title": "Senate: September 18, 1961",
+    "date": "1961-09-18",
+    "gfirst": 19911,
+    "glast": 20026,
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt15/pdf/GPO-CRECB-1961-pt15-4-1.pdf",
+    "senate": true,
+    "house": false,
+    "gap": 0,
+    "first": 20018,
+    "last": 20020
+   }
+  ],
+  "problems": []
+ },
+ "21.0": {
+  "label": "Sept. 19, 1986, 99-2, Record, p. 24908",
+  "dates": [
+   [
+    1986,
+    9,
+    19
+   ]
+  ],
+  "sess": "99-2",
+  "pages": [
+   {
+    "pfx": null,
+    "first": 24908,
+    "last": 24908
+   }
+  ],
+  "pieces": [
+   {
+    "volume": 132,
+    "part": "GPO-CRECB-1986-pt17",
+    "part_title": "Volume 132, Part 17 (September 17, 1986 to September 19, 1986)",
+    "id": "GPO-CRECB-1986-pt17-3-2",
+    "title": "Senate: September 19, 1986",
+    "date": "1986-09-19",
+    "gfirst": 24804,
+    "glast": 25060,
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1986-pt17/pdf/GPO-CRECB-1986-pt17-3-2.pdf",
+    "senate": true,
+    "house": false,
+    "gap": 0,
+    "first": 24908,
+    "last": 24908
+   }
+  ],
+  "problems": []
+ },
+ "22.0": {
+  "label": "July 26, 1962, 87-2, Record, pp. 14857-69",
+  "dates": [
+   [
+    1962,
+    7,
+    26
+   ]
+  ],
+  "sess": "87-2",
+  "pages": [
+   {
+    "pfx": null,
+    "first": 14857,
+    "last": 14869
+   }
+  ],
+  "pieces": [
+   {
+    "volume": 108,
+    "part": "GPO-CRECB-1962-pt11",
+    "part_title": "Volume 108, Part 11 (July 20, 1962 to August 3, 1962)",
+    "id": "GPO-CRECB-1962-pt11-5-2",
+    "title": "Senate: July 26, 1962",
+    "date": "1962-07-26",
+    "gfirst": 14857,
+    "glast": 14869,
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1962-pt11/pdf/GPO-CRECB-1962-pt11-5-2.pdf",
+    "senate": true,
+    "house": false,
+    "gap": 0,
+    "first": 14857,
+    "last": 14869
+   }
+  ],
+  "problems": []
+ },
+ "22.1": {
+  "label": "July 27, 1962, 87-2, Record, pp. 14892-93",
+  "dates": [
+   [
+    1962,
+    7,
+    27
+   ]
+  ],
+  "sess": "87-2",
+  "pages": [
+   {
+    "pfx": null,
+    "first": 14892,
+    "last": 14893
+   }
+  ],
+  "pieces": [
+   {
+    "volume": 108,
+    "part": "GPO-CRECB-1962-pt11",
+    "part_title": "Volume 108, Part 11 (July 20, 1962 to August 3, 1962)",
+    "id": "GPO-CRECB-1962-pt11-6-1",
+    "title": "Senate: July 27, 1962",
+    "date": "1962-07-27",
+    "gfirst": 14873,
+    "glast": 14948,
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1962-pt11/pdf/GPO-CRECB-1962-pt11-6-1.pdf",
+    "senate": true,
+    "house": false,
+    "gap": 0,
+    "first": 14892,
+    "last": 14893
+   }
+  ],
+  "problems": []
+ },
+ "22.2": {
+  "label": "Feb. 8, 1949, 80-1, Record, p. 978",
+  "dates": [
+   [
+    1949,
+    2,
+    8
+   ]
+  ],
+  "sess": "80-1",
+  "pages": [
+   {
+    "pfx": null,
+    "first": 978,
+    "last": 978
+   }
+  ],
+  "pieces": [
+   {
+    "volume": 95,
+    "part": "GPO-CRECB-1949-pt1",
+    "part_title": "Volume 95, Part 1 (January 3, 1949 to February 17, 1949)",
+    "id": "GPO-CRECB-1949-pt1-17-1",
+    "title": "Senate: February 8, 1949",
+    "date": "1949-02-08",
+    "gfirst": 933,
+    "glast": 980,
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt1/pdf/GPO-CRECB-1949-pt1-17-1.pdf",
+    "senate": true,
+    "house": false,
+    "gap": 0,
+    "first": 978,
+    "last": 978
+   }
+  ],
+  "problems": []
+ },
+ "24.0": {
+  "label": "Sept. 25, 1986, 99-2, Record, pp. 26137-38",
+  "dates": [
+   [
+    1986,
+    9,
+    25
+   ]
+  ],
+  "sess": "99-2",
+  "pages": [
+   {
+    "pfx": null,
+    "first": 26137,
+    "last": 26138
+   }
+  ],
+  "pieces": [
+   {
+    "volume": 132,
+    "part": "GPO-CRECB-1986-pt18",
+    "part_title": "Volume 132, Part 18 (September 22, 1986 to September 26, 1986)",
+    "id": "GPO-CRECB-1986-pt18-4-1",
+    "title": "Senate: September 25, 1986",
+    "date": "1986-09-25",
+    "gfirst": 26089,
+    "glast": 26190,
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1986-pt18/pdf/GPO-CRECB-1986-pt18-4-1.pdf",
+    "senate": true,
+    "house": false,
+    "gap": 0,
+    "first": 26137,
+    "last": 26138
+   }
+  ],
+  "problems": []
+ }
+}

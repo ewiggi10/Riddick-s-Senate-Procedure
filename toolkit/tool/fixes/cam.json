@@ -1,0 +1,67 @@
+{
+ "config": {
+  "running_head": [
+   "CAMPAIGN EXPENDITURES"
+  ],
+  "kw_main": "campaign",
+  "keywords": [
+   [
+    "campaign",
+    "[Cc]ampaign"
+   ],
+   [
+    "privilege",
+    "[Pp]rivileg"
+   ]
+  ],
+  "word_fixes": {
+   "268": [
+    [
+     "matter.l",
+     "matter."
+    ]
+   ]
+  }
+ },
+ "markers": {
+  "1": {
+   "page": 268,
+   "after": "privileged matter."
+  },
+  "2": {
+   "page": 268,
+   "replace": "2"
+  }
+ },
+ "tokens": {
+  "Conduct-": "Conduct—",
+  "individual-": "individual—"
+ },
+ "seqs": [
+  [
+   [
+    "individ-",
+    "ual-"
+   ],
+   [
+    "individual—"
+   ]
+  ]
+ ],
+ "day_cites": {
+  "2": [
+   "Oct. 31, 1991"
+  ]
+ },
+ "cite_fixes": {
+  "2.0": {
+   "pages": [
+    [
+     29567,
+     29568
+    ]
+   ],
+   "note": "Riddick’s gives only the day, October 31, 1991, with no page, and prints the resolution’s number as “S. Res. 198.” No S. Res. 198 appears in the Senate’s proceedings for that day. The resolution the Senate took up and agreed to that day that makes this change is S. Res. 192 (“regarding a rules change to conform with recent changes enacted into law,” p. 29567). Its section 5, on p. 29568, amends paragraph 3 of Rule XLI by striking “paragraph 2(d)” and inserting “paragraph 4”: the words “paragraph 4 of rule XXVII” that this footnote marks. The 1995 Senate Manual’s own footnote to those words in Rule XLI reads “Reference corrected by S. Res. 192, 102–1, Oct. 31, 1991.” So “198” is a misprint for 192. The pages shown are pp. 29567–29568 of October 31, 1991."
+  }
+ }
+}

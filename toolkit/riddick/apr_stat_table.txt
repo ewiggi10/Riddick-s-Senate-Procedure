@@ -1,0 +1,91 @@
+45
+## Pub. Res. No. 29 15 28  -> 4 granules; match: [('STATUTE-15-Pg28-3', 28, 28, '1867-03-30', '', '[No. 29] Resolution authorizing the Transfer of certain Funds, and providing for the Purchase of Seeds and the')]
+## Pub. Res. No. 11 16 596  -> 4 granules; match: NONE
+     STATUTE-16-Pg595-3 595 596 1871-02-10  [No. 27.] Joint Resolution to exempt certain Boats from the Payment of marine-hospital Dues, and for other Purposes.
+     STATUTE-16-Pg596 596 596 1871-02-10  [No. 28.] A Resolution authorizing the Use of a naval Vessel to transport Breadstuffs to Europe.
+     STATUTE-16-Pg596-2 596 596 1871-02-10  [No. 29.] A Resolution appropriating Money to defray the Expenses of the select Committee of the Senate appointed to inv
+     STATUTE-16-Pg596-3 596 597 1871-02-14  [No. 30.] A Resolution authorizing the Sale of the Chattanooga Rolling-Mill Property at Chattanooga, Tennessee, to the S
+## Pub. Res. No. 10 18 303  -> 1 granules; match: NONE
+     STATUTE-18-Pg295-2 295 309 1873-12-01  Title XVIII Consular Officers
+## Pub. Res. No. 15 21 303  -> 5 granules; match: [('STATUTE-21-Pg303', 303, 303, '1880-02-25', '', '[No. 15.] Joint resolution for the relief of M. M. Herr, and to pay three messengers of the Senate.')]
+## Pub. Res. No.5 22 378  -> 5 granules; match: [('STATUTE-22-Pg378', 378, 378, '1882-02-17', '', '[No. 5.] JOINT RESOLUTION fixing the time when the pay of certain clerks to committees of the House shall begi')]
+## Pub. Res. No.7 22 378  -> 5 granules; match: [('STATUTE-22-Pg378-3', 378, 378, '1882-03-06', '', '[No. 7.] JOINT RESOLUTION authorizing the printing of two thousand five hundred extra copies of the report of ')]
+## Pub. Res. No.8 22 378  -> 5 granules; match: [('STATUTE-22-Pg378-4', 378, 378, '1882-03-10', '', '[No. 8.] JOINT RESOLUTION to authorize the Secretary of War to use hospital tents for the relief of sufferers ')]
+## Pub. Res. No. 10 22 379  -> 5 granules; match: NONE
+     STATUTE-22-Pg378-5 378 379 1882-03-11  [No. 9.] JOINT RESOLUTION authorizing the Secretary of War to use Government vessels for the transportation and distribu
+     STATUTE-22-Pg379 379 379 1882-03-15  [No. 11.] JOINT RESOLUTION to print certain eulogies delivered in Congress upon the late Michael P. O&apos;Connor.
+     STATUTE-22-Pg379-2 379 379 1882-03-21  [No. 12.] JOINT RESOLUTION making a further appropriation to relieve the sufferers by the overflow of the Mississippi Ri
+     STATUTE-22-Pg379-3 379 379 1882-04-01  [No. 15.] JOINT RESOLUTION making an appropriation for filling up, draining, and placing in good sanitary condition the 
+     STATUTE-22-Pg379-4 379 380 1882-04-01  [No. 16.] JOINT RESOLUTION authorizing the Secretary of War to use rations for the relief of destitute persons in the di
+## Pub. Res. No. 39 26 679  -> 4 granules; match: NONE
+     STATUTE-26-Pg679 679 679 1890-08-30  [No. 42.] Joint resolution providing that nothing in the diplomatic and consular appropriation bill shall be construed t
+     STATUTE-26-Pg679-2 679 679 1890-09-01  [No. 43.] Joint resolution amending and construing the act approved July first, eighteen hundred and ninety, in relation
+     STATUTE-26-Pg679-3 679 679 1890-09-01  [No. 44.] Joint resolution appropriating money to the Territory of Oklahoma to relieve destitution therein.
+     STATUTE-26-Pg679-4 679 680 1890-09-19  [No. 45.] Joint resolution to print eulogies on Honorable David Wilber.
+## Pub. Res. No. 14 29 701 702 -> 4 granules; match: [('STATUTE-29-Pg701-2', 701, 701, '1897-02-19', '', '[No. 14.] Joint Resolution To enable the Secretary of the Senate to pay the expenses of the inaugural ceremoni')]
+## Pub. Res. No. 8 30 219  -> 3 granules; match: [('STATUTE-30-Pg219-2', 219, 219, '1897-04-07', '', '[No. 8.] Joint Resolution Authorizing the Secretary of the Navy to transport contributions for the relief of t')]
+## Pub. Res. No. 11 30 220  -> 4 granules; match: [('STATUTE-30-Pg220-2', 220, 220, '1897-05-24', '', '[No. 11.] Joint Resolution Appropriating fifty thousand dollars for the relief of destitute citizens of the Un')]
+## Pub. Res. No. 12 30 220  -> 4 granules; match: [('STATUTE-30-Pg220-3', 220, 220, '1897-06-01', '', '[No. 12.] Joint Resolution In amendment of the joint resolution of April seventh, eighteen hundred and ninety-')]
+## Pub. Res. No. 14 30 221  -> 4 granules; match: [('STATUTE-30-Pg221', 221, 221, '1897-06-09', '', '[No. 14.] Joint Resolution Reappropriating the sum of ten thousand dollars not expended for the relief of suff')]
+## Pub. Res. No. 103 30 419  -> 4 granules; match: NONE
+     STATUTE-30-Pg418-2 418 419 1898-05-18 Public Law 55-344 An Act To abolish the distinction between offered and unoffered lands, and for other purposes.
+     STATUTE-30-Pg419 419 419 1898-05-18 Public Law 55-345 An Act To provide assistance to the inhabitants of Cuba, and arms, munitions, and military stores to the people of the I
+     STATUTE-30-Pg419-2 419 419 1898-05-18 Public Law 55-346 An Act To provide for the increased volume of work in the Adjutant-General&apos;s Department of the Army, due to the cal
+     STATUTE-30-Pg419-3 419 419 1898-05-19 Public Law 55-347 An Act To amend the postal laws relating to use of postal cards.
+## Pub. Res. No. 112 32 198  -> 4 granules; match: [('STATUTE-32-Pg198', 198, 198, '1902-05-13', 'Public Law 57-112', 'An Act For the relief of citizens of the French West Indies.')]
+## Pub. Res. No. 16 34 827  -> 4 granules; match: [('STATUTE-34-Pg827', 827, 827, '1906-04-19', '', '[No. 16.] Joint Resolution For the relief of sufferers from earthquake and conflagration on the Pacific coast.')]
+## Pub. Res. No. 17 34 827  -> 4 granules; match: [('STATUTE-34-Pg827-2', 827, 827, '1906-04-21', '', '[No. 17.] Joint Resolution Construing the joint resolution approved April nineteenth, nineteen hundred and six')]
+## Pub. Res. No. 28 39 434  -> 2 granules; match: NONE
+     STATUTE-39-Pg432 432 434 1916-08-01 Public Law 64-171 An Act To establish a national park in the Territory of Hawaii.
+     STATUTE-39-Pg434 434 435 1916-08-03  Joint Resolution Appropriating $540,000 for the relief of flood sufferers in the States of North Carolina, South Carolin
+## Pub. No. 129 42 357  -> 2 granules; match: [('STATUTE-42-Pg357-2', 357, 357, '1922-01-20', 'Public Law 67-129', 'An Act To authorize the President to transfer certain medical supplies for the relief of the distressed and fa')]
+## Pub. No. 447 43 963  -> 4 granules; match: [('STATUTE-43-Pg963-3', 963, 964, '1925-02-24', 'Public Law 68-447', 'An Act For the relief of sufferers from earthquake in Japan.')]
+## Private No. 396 44 1792  -> 4 granules; match: NONE
+     STATUTE-44-Pg1791-4 1791 1792 1927-02-25  An Act For the relief of the Riverside Contracting Company.
+     STATUTE-44-Pg1792 1792 1792 1927-02-25  An Act For the relief of Alfred F. Land.
+     STATUTE-44-Pg1792-2 1792 1792 1927-02-25  An Act For the relief of Margaret Richards.
+     STATUTE-44-Pg1792-3 1792 1792 1927-02-25  An Act For the payment of damages to certain citizens of New Mexico caused by reason of artificial obstructions to the f
+## Pub. No. 7 45 53  -> 3 granules; match: [('STATUTE-45-Pg53', 53, 53, '1928-01-26', 'Public Law 70-7', 'An Act For the purpose of rehabilitating farm lands in the flood areas.')]
+## Pub. Res. No. 92 45 1306  -> 2 granules; match: NONE
+     STATUTE-45-Pg1305 1305 1306 1929-02-25 Public Law 70-807 An Act To provide for the paving of the Government road, known as the Dry Valley Road, commencing where said road leaves
+     STATUTE-45-Pg1306 1306 1307 1929-02-25  Joint Resolution For the relief of farmers in the storm and flood stricken areas of Virginia, North Carolina, South Caro
+## Pub. Res. No. 33 46 57  -> 3 granules; match: NONE
+     STATUTE-46-Pg57 57 57 1930-01-20  Joint Resolution Making an appropriation for participation by the United States in the celebration of the one thousandth
+     STATUTE-46-Pg57-2 57 57 1930-01-22  Joint Resolution Authorizing the appointment of an ambassador to Poland.
+     STATUTE-46-Pg57-3 57 57 1930-01-22  Joint Resolution To authorize additional appropriations for the relief of Porto Rico.
+## Pub. Res. No. 47 46 78  -> 4 granules; match: NONE
+     STATUTE-46-Pg77-3 77 78 1930-03-03 Public Law 71-62 An Act Granting the consent of Congress to the Morgan&apos;s Louisiana and Texas Railroad and Steamship Company, a corpo
+     STATUTE-46-Pg78 78 78 1930-03-03 Public Law 71-63 An Act To extend the times for commencing and completing the construction of a bridge across the Ohio River approximatel
+     STATUTE-46-Pg78-2 78 78 1930-03-03 Public Law 71-64 An Act To extend the times for commencing and completing the construction of a bridge across the Missouri River at or ne
+     STATUTE-46-Pg78-3 78 79 1930-03-03  Joint Resolution For the relief of farmers in the storm, flood, and/or drought stricken areas of Alabama, Florida, Georg
+## Pub. No. 71 46 84  -> 3 granules; match: [('STATUTE-46-Pg84-3', 84, 85, '1930-03-12', 'Public Law 71-71', 'An Act For the relief of the State of Alabama for damage to and destruction of roads and bridges by floods in ')]
+## Pub. No. 67 46 254  -> 3 granules; match: NONE
+     STATUTE-46-Pg254 254 254 1930-04-24 Public Law 71-169 An Act Granting the consent of Congress to Berks County, State of Pennsylvania, to construct, maintain, and operate a fr
+     STATUTE-46-Pg254-2 254 254 1930-04-24  Joint Resolution To extend the provisions of the joint resolution for the relief of farmers in certain storm, flood, and
+     STATUTE-46-Pg254-3 254 254 1930-04-25 Public Law 71-170 An Act Granting the consent of Congress to Helena S. Raskob to construct a dam across Robins Cove, a tributary of Cheste
+## Pub. No. 267 46 386  -> 3 granules; match: [('STATUTE-46-Pg386-3', 386, 387, '1930-05-27', 'Public Law 71-267', 'An Act For the relief of the State of Georgia for damage to and destruction of roads and bridges by floods in ')]
+## Pub. No. 292 46 489  -> 2 granules; match: [('STATUTE-46-Pg489', 489, 489, '1930-06-02', 'Public Law 71-292', 'An Act For the relief of the State of South Carolina for damage to and destruction of roads and bridges by flo')]
+## Pub. Res. No. 112 46 1032  -> 3 granules; match: NONE
+     STATUTE-46-Pg1030-3 1030 1032 1930-12-20 Public Law 71-550 An Act Making supplemental appropriations to provide for emergency construction on certain public works during the remai
+     STATUTE-46-Pg1032 1032 1032 1930-12-20  Joint Resolution Making an appropriation to supply a deficiency in the appropriation for the fiscal year 1931 for expens
+     STATUTE-46-Pg1032-2 1032 1033 1930-12-20  Joint Resolution For the relief of farmers in the drought and/or storm stricken areas of the United States.
+## Pub. Res. No.2 48 20  -> 3 granules; match: NONE
+     STATUTE-48-Pg16 16 20 1933-03-22 Public Law 73-3 AN ACT To provide revenue by the taxation of certain nonintoxicating liquor, and for other purposes.
+     STATUTE-48-Pg20 20 20 1933-03-22  JOINT RESOLUTION To authorize the Reconstruction Finance Corporation to make loans for financing the repair or reconstru
+     STATUTE-48-Pg20-2 20 21 1933-03-24 Public Law 73-4 AN ACT To provide for direct loans by Federal reserve banks to State banks and trust companies in certain cases, and for
+## Pub. No. 224 49 505  -> 3 granules; match: [('STATUTE-49-Pg505', 505, 505, '1935-07-26', 'Public Law 74-224', 'An Act To amend the Act entitled &quot;An Act authorizing the Reconstruction Finance Corporation to make loans')]
+## Pub. No.5 50 19  -> 3 granules; match: [('STATUTE-50-Pg19', 19, 19, '1937-02-11', 'Public Law 75-5', 'AN ACT To provide for loans made necessary by floods or other catastrophes in the year 1937.')]
+## Pub. No. 110 50 204  -> 3 granules; match: [('STATUTE-50-Pg204', 204, 204, '1937-05-25', 'Public Law 75-110', 'AN ACT For the relief of the State of Maine.')]
+## Pub. No. 438 52 84  -> 3 granules; match: [('STATUTE-52-Pg84', 84, 84, '1938-03-03', 'Public Law 75-438', 'AN ACT To extend the lending authority of the Disaster Loan Corporation to apply to disasters in the year 1938')]
+## Pub. No. 673 52 777  -> 2 granules; match: [('STATUTE-52-Pg777', 777, 777, '1938-06-20', 'Public Law 75-673', 'AN ACT For the relief of the State of Georgia.')]
+## Pub. No.2 53 510  -> 4 granules; match: [('STATUTE-53-Pg510-3', 510, 510, '1939-03-04', 'Public Law 76-2', 'AN ACT To continue the functions of the Reconstruction Finance Corporation, and for other purposes.')]
+## Pub. Law No. 108 55 248  -> 2 granules; match: [('STATUTE-55-Pg248', 248, 250, '1941-06-10', 'Public Law 77-108', 'AN ACT To extend the operations of the Disaster Loan Corporation and the Electric Home and Farm Authority, to ')]
+## Pub. Law No. 132 61 204  -> 1 granules; match: [('STATUTE-61-Pg202-2', 202, 209, '1947-06-30', 'Public Law 80-132', 'JOINT RESOLUTION To extend the succession, lending powers, and the functions of the Reconstruction Finance Cor')]
+## Pub. Law No. 548 62 264  -> 1 granules; match: [('STATUTE-62-Pg261', 261, 266, '1948-05-25', 'Public Law 80-548', 'AN ACT To amend the Reconstruction Finance Corporation Act, as amended, and for other purposes.')]
+## Pub. Law No. 524 62 356  -> 3 granules; match: NONE
+     STATUTE-62-Pg354-3 354 356 1948-06-10 Public Law 80-623 AN ACT To provide for payment of salaries covering periods of separation from the Government service in the case of pers
+     STATUTE-62-Pg356 356 356 1948-06-11 Public Law 80-624 JOINT RESOLUTION To amend section 303 of the Act entitled &quot;An Act to expedite the provision of housing in connectio
+     STATUTE-62-Pg356-2 356 375 1948-06-12 Public Law 80-625 AN ACT To establish the Women&apos;s Army Corps in the Regular Army, to authorize the enlistment and appointment of wome
+## Pub. Law No. 825 62 1101  -> 4 granules; match: [('STATUTE-62-Pg1101-3', 1101, 1101, '1948-06-29', 'Public Law 80-825', 'AN ACT To amend the Reconstruction Finance Corporation Act, as amended.')]
+## Pub. Law No. 134 67 180  -> 3 granules; match: [('STATUTE-67-Pg180', 180, 180, '1953-07-17', 'Public Law 83-134', 'An Act to allow States during major disasters to use or distribute certain surplus equipment and supplies of t')]
+## Pub. Law No. 480 68 454  -> 4 granules; match: [('STATUTE-68-Pg454-2', 454, 459, '1954-07-10', 'Public Law 83-480', 'An Act to authorize the President to use agricultural commodities to improve the foreign relations of the Unit')]

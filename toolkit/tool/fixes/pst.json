@@ -1,0 +1,190 @@
+{
+ "config": {
+  "running_head": [
+   "SENATE PROCEDURE",
+   "POSTPONE, MOTION TO"
+  ],
+  "part": 103,
+  "title": "Postpone, Motion To",
+  "kw_main": "postpone",
+  "keywords": [
+   [
+    "postpone",
+    "[Pp]ostpon|POSTPON|[Ll]ay aside|LAY ASIDE"
+   ]
+  ],
+  "word_fixes": {
+   "998": [
+    [
+     "order.ll",
+     "order. @11",
+     null,
+     517.4064
+    ]
+   ]
+  },
+  "force": {
+   "For other motions in order see also \"Postpone,\" p. 485; \"Post-": "see",
+   "pone, Recommit Motion To,\" p. 1119; \"Postpone, Unfinished": "see",
+   "Business, p. 1378; \"Postponement of Veto Message,\" p. 1385.": "see",
+   "For other motions on postponement out of order, see also \"Lay": "see",
+   "Aside Temporarily,\" pp. 902-904; \"Postpone Motion To Con-": "see",
+   "sider,\" pp. 674-675.": "see"
+  }
+ },
+ "tokens": {
+  "bilL": "bill.",
+  "but:--,-": "but—"
+ },
+ "seqs": [
+  [
+   [
+    "two-",
+    "thirds"
+   ],
+   [
+    "two-thirds"
+   ]
+  ]
+ ],
+ "cite_fixes": {
+  "19.0": {
+   "pages": [
+    [
+     19611,
+     19612
+    ]
+   ],
+   "note": "Riddick’s prints pp. 19630–31 of June 18, 1974, but those pages hold Senator Roth’s remarks on the growth of the public debt and the start of Senator Allen’s reply, with nothing about a motion to postpone. The motion and the ruling are on pp. 19611–19612 of the same day: Mr. Robert C. Byrd says the motion of the Senator from Alabama (Mr. Allen) to postpone the bill “until the next legislative day … became moot with the adjournment of the Senate on yesterday,” and the Acting President pro tempore (Mr. Hughes) rules that, the Senate having adjourned, it “is now in a new legislative day” and the motion is moot. Those pages are shown."
+  },
+  "21.0": {
+   "pages": [
+    [
+     107,
+     108
+    ],
+    [
+     150,
+     151
+    ]
+   ],
+   "note": "Riddick’s prints pp. 245–46 and 350–51, but the Senate’s proceedings of October 4, 1939 are on pp. 81–108 and those of October 6 on pp. 149–172; p. 245 is in the Senate’s proceedings of October 10 (a speech on neutrality) and p. 350 in the House’s of October 12. The passages are on pp. 107–108 (October 4: Mr. Barkley, of Mr. Tobey’s motion to recommit the neutrality resolution, “I think it would be advisable to let the matter go over until Monday,” and Mr. Tobey agrees that the motion “will go over until Monday”) and pp. 150–151 (October 6: Mr. McNary asks whether the motion will come up on Monday, citing pp. 107 and 108, and the Vice President answers that “There is no direction by the Senate to take up the motion on Monday. There is simply a gentleman’s agreement that it shall go over until Monday”). Those pages are shown."
+  }
+ },
+ "extra_notes": {
+  "4.0": "On p. 6553 (April 23, 1959) Mr. Ervin asks “if it is in order for me to move that action on this amendment be deferred until the amendment has been printed,” and the Presiding Officer answers: “It would be in order for the Senator to make such a motion, if the Senator from Kentucky were to yield for that purpose.” The page uses “deferred,” not “postpone,” which is why the word count is zero.",
+  "27.0": "Pages 7633–7637 cover the motion to reconsider the vote on the highway bill veto: on p. 7636 Mr. Dole moves “to postpone the vote on the motion to reconsider until 10 a.m. tomorrow,” Mr. Byrd moves to table that motion, and the motion to table is agreed to, 62 to 37. P. 7633 is where daily page S 4357 begins (the same match was made for Unanimous Consent Agreements). For S 4397, forty daily pages on, p. 7673 is shown: there Mr. Byrd says that “The Senate has not yet voted on the motion to reconsider” and that he will move to go out until the next day. The permanent edition does not print the daily page numbers, so this second match is less certain.",
+  "53.0": "In govinfo’s scan of Riddick’s, the first digit of this Journal page number is blurred (it looks like “?15”); it is read here as 315. Journal p. 315 is right for the day: it prints Mr. Culberson’s order that consideration of S. 5382 be “postponed until December 2, 1912, and in the meantime it is recommitted to the Committee on the Judiciary” with instructions, and Mr. Sutherland’s point of order that the motion is in contravention of the unanimous consent agreement for May 2, 1912."
+ },
+ "page_notes": {},
+ "footnote_pages": {
+  "999": [
+   [
+    12,
+    "July 20, 1945, 79-1, Record, p. 7853."
+   ],
+   [
+    13,
+    "Dec. 10, 1971, 92-1, Record, p. 46120."
+   ],
+   [
+    14,
+    "Dec. 20, 1982, 97-2, Record, p. 32669."
+   ],
+   [
+    15,
+    "See Sept. 30, 1988, 100-2, Record, p. S 13773."
+   ],
+   [
+    16,
+    "Dec. 10, 1982, 97-2, Record, p. 29938."
+   ],
+   [
+    17,
+    "See Dec. 20, 1982, 97-2, Record, pp. 32676-77."
+   ],
+   [
+    18,
+    "See Dec. 10, 1971, 92-1, Record, p. 46120."
+   ]
+  ]
+ },
+ "markers": {
+  "11": {
+   "page": 998,
+   "replace": "@11"
+  },
+  "15": {
+   "page": 999,
+   "replace": "IS"
+  },
+  "16": {
+   "page": 999,
+   "replace": "16"
+  },
+  "17": {
+   "page": 999,
+   "replace": "17"
+  },
+  "18": {
+   "page": 999,
+   "replace": "IS"
+  }
+ },
+ "para_join": [
+  "certain; and",
+  "ments to a Senate",
+  "first legislative day",
+  "pending amendment to a treaty;",
+  "ation of a part",
+  "and report are available;",
+  "a time named."
+ ],
+ "joins": [
+  [
+   "V",
+   "ote"
+  ]
+ ],
+ "fn_replace": {
+  "53": [
+   [
+    "Journal, p\\. '115,",
+    "Journal, p. 315,"
+   ]
+  ],
+  "27": [
+   [
+    "S 4357-61, 84397\\.",
+    "S 4357-61, S 4397."
+   ]
+  ]
+ },
+ "daily_phrases": {
+  "15.0": {
+   "S": "move to postpone the pending bill"
+  },
+  "27.0": {
+   "S": [
+    "move to postpone the vote on the",
+    "has not yet voted on the"
+   ]
+  },
+  "48.0": {
+   "S": "take precedence over the motion"
+  }
+ },
+ "daily_span": {
+  "27.0.S.0": [
+   7633,
+   7637
+  ],
+  "27.0.S.1": [
+   7673,
+   7673
+  ]
+ },
+ "daily_confidence": {
+  "27.0.S.1": "probable"
+ }
+}

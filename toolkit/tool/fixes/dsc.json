@@ -1,0 +1,188 @@
+{
+ "config": {
+  "running_head": [
+   "DISCHARGE OF COMMITTEES",
+   "SENATE PROCEDURE",
+   "DISPLACEMENT OF PENDING BUSINESS"
+  ],
+  "part": 50,
+  "kw_main": "discharge",
+  "keywords": [
+   [
+    "discharge",
+    "[Dd]ischarg"
+   ]
+  ],
+  "page_end": {
+   "807": 255
+  },
+  "word_fixes": {
+   "802": [
+    [
+     "1",
+     "@1",
+     null,
+     514.45
+    ]
+   ],
+   "803": [
+    [
+     "order.IO",
+     "order. @10",
+     null,
+     396.81
+    ]
+   ]
+  }
+ },
+ "tokens": {
+  "ifthe": "if the"
+ },
+ "seqs": [
+  [
+   [
+    "lie",
+    "Over",
+    "one"
+   ],
+   [
+    "lie",
+    "over",
+    "one"
+   ]
+  ]
+ ],
+ "cite_fixes": {
+  "6.3": {
+   "pages": [
+    [
+     5954,
+     5954
+    ]
+   ],
+   "note": "Riddick’s prints “May 27, 1902, 57-1, Record, p. 5954, 12236-37”: the “12236-37” repeats the pages of the Dec. 18, 1945 citation just before it (the 1902 volume’s May 27 pages are 5927–5961), and the whole May 27, 1902 citation is then printed a second time. Only p. 5954 of May 27, 1902 is shown here."
+  },
+  "24.3": {
+   "pages": [
+    [
+     16974,
+     16974
+    ],
+    [
+     16988,
+     16991
+    ]
+   ],
+   "note": "Riddick’s prints “pp 16974; 16988-91” with a semicolon, as if 16988–91 stood alone; they are pages of the same day, Aug. 26, 1959, as footnotes 19 and 26 cite them, so both are shown."
+  },
+  "4.1": {
+   "note": "Riddick’s cites the Senate’s Executive Journal for June 7, 1934, p. 730. The Executive Journal is not on govinfo.gov, so this shows the same day’s Congressional Record instead, p. 10706: Senator Robinson of Arkansas moves that the Committee on Agriculture and Forestry be discharged from the nomination of Rexford G. Tugwell to be Under Secretary of Agriculture; on objection the Presiding Officer says the motion “will go over, under the rule.”"
+  },
+  "4.2": {
+   "note": "Riddick’s cites the Senate’s Executive Journal for June 8, 1934, pp. 737–38. The Executive Journal is not on govinfo.gov, so this shows the same day’s Congressional Record instead: p. 10816, where the Senate takes up Senator Robinson’s motion to discharge the Committee on Agriculture and Forestry from the Tugwell nomination, and p. 10836, where the motion is referred to that committee with instructions to report by noon Tuesday next, and that is agreed to. The debate between (pp. 10817–10835) is not shown."
+  },
+  "1.0": {
+   "pages": [
+    [
+     9820,
+     9822
+    ]
+   ],
+   "note": "Riddick’s cites pp. 9820–21. The question is put there, but the Vice President’s ruling runs on to p. 9822, so that page is shown too."
+  },
+  "2.1": {
+   "pages": [
+    [
+     3190,
+     3190
+    ],
+    [
+     3193,
+     3194
+    ]
+   ],
+   "note": "Riddick’s cites p. 3190, where Senator Pettigrew’s resolution to discharge the Committee on Education and Labor “and that the Senate proceed to consider the same” is read. The point of order against it (Senator Platt of Connecticut: “not in order during the morning hour”), the Chair’s ruling sustaining it, and Pettigrew’s request to modify it are on pp. 3193–3194, so those pages are shown too."
+  },
+  "35.1": {
+   "pages": [
+    [
+     3190,
+     3190
+    ],
+    [
+     3193,
+     3194
+    ]
+   ],
+   "note": "Riddick’s cites p. 3190, where Senator Pettigrew’s resolution to discharge the Committee on Education and Labor “and that the Senate proceed to consider the same” is read. The point of order against it (Senator Platt of Connecticut: “not in order during the morning hour”), the Chair’s ruling sustaining it, and Pettigrew’s request to modify it are on pp. 3193–3194, so those pages are shown too."
+  },
+  "12.1": {
+   "pages": [
+    [
+     6722,
+     6723
+    ]
+   ],
+   "note": "Riddick’s cites p. 6722, where Senator Long begins his motion to take up the bonus bill and discharge the committee instead; McKellar’s point of order and the ruling (“The point of order is sustained. The motion is out of order.”) are at the top of p. 6723, so that page is shown too."
+  },
+  "23.1": {
+   "pages": [
+    [
+     6872,
+     6874
+    ]
+   ],
+   "note": "Riddick’s cites p. 6872, where Senator McKellar moves to take up his motion to discharge entered the day before. Senator Lenroot’s point of order comes on p. 6873 and the Presiding Officer’s ruling on p. 6874 (“To-day is the same legislative day as yesterday, and the motion has not gone over one day under the rule”), so those pages are shown too."
+  },
+  "34.1": {
+   "pages": [
+    [
+     12015,
+     12016
+    ]
+   ],
+   "note": "Riddick’s cites p. 12015, where Senator George’s statement for the Committee on Privileges and Elections begins; his motion that the committee be discharged and its adoption are on p. 12016, so that page is shown too."
+  }
+ },
+ "markers": {
+  "1": {
+   "page": 802,
+   "replace": "@1"
+  },
+  "10": {
+   "page": 803,
+   "replace": "@10"
+  },
+  "18": {
+   "page": 804,
+   "replace": "ls"
+  }
+ },
+ "extra_notes": {
+  "6.4": "Riddick’s prints this citation twice in a row (see the note on the first one).",
+  "25.1": "On p. 5667 (Aug. 1) Senator Cummins submits his resolution to discharge the Committee on Woman Suffrage and it lies over; on p. 5701 (Aug. 2) “The hour of 2 o’clock having arrived, under the rule the resolution goes to the calendar.”",
+  "26.1": "On Feb. 16, 1960 the two discharge resolutions were taken up by unanimous consent and rejected; the point that such a resolution goes to the Calendar at the end of the Morning Hour appears here in the 1959 precedents reprinted on p. 2630.",
+  "23.0": "This Journal page is headed “April 20”: the Senate was still in the legislative day of April 20, 1922, on May 13."
+ },
+ "para_join": [
+  "957-967)."
+ ],
+ "day_cites": {
+  "4": [
+   {
+    "span": "June 7, 1934, 73-2, Executive Journal, p. 730",
+    "kind": "record",
+    "dates": "June 7, 1934",
+    "sess": "73-2",
+    "pages": "p. 10706"
+   },
+   {
+    "span": "June 8, 1934, 73-2, Executive Journal, pp. 737-38",
+    "kind": "record",
+    "dates": "June 8, 1934",
+    "sess": "73-2",
+    "pages": "pp. 10816, 10836"
+   }
+  ]
+ }
+}

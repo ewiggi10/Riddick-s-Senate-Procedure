@@ -1,0 +1,96 @@
+{
+ "config": {
+  "running_head": [
+   "SENATE PROCEDURE",
+   "PRINT IN CONGRESSIONAL RECORD"
+  ],
+  "part": 109,
+  "title": "Private Bills",
+  "kw_main": "private bill",
+  "keywords": [
+   [
+    "private bill",
+    "[Pp]rivate\\s+(bill|claim)|PRIVATE BILL|[Cc]laims?|[Aa]ppropriation|[Mm]ilitary\\s+record|[Nn]aval\\s+record"
+   ]
+  ],
+  "toc_opening": [
+   "Rule "
+  ],
+  "page_start": {
+   "1033": 320
+  },
+  "page_cut": {
+   "1033": [
+    [
+     640,
+     652
+    ]
+   ],
+   "1034": [
+    [
+     370,
+     628
+    ]
+   ]
+  },
+  "word_fixes": {
+   "1033": [
+    [
+     "XVI,l",
+     "XVI,1",
+     null
+    ]
+   ]
+  }
+ },
+ "tokens": {
+  "gIvmg": "giving"
+ },
+ "cite_fixes": {
+  "4.0": {
+   "dates": [
+    [
+     1947,
+     2,
+     10
+    ]
+   ],
+   "note": "The book prints “Feb. 5 and 7, 1947, 80-1, Record, p. 905,” and the text says the ruling came “on February 5, 1947.” Page 905 is the page where the proceedings of Friday, February 7, end (with the day’s nominations) and those of Monday, February 10, 1947, begin. The ruling is in the February 10 proceedings, right after the Chaplain’s prayer: under the heading “Ruling on Bills Proposing Correction of Military Records,” the President pro tempore holds that section 131 of the Reorganization Act (now Rule XIV, paragraph 10) bars a bill of Mr. Langer’s for the relief of Thomas A. Ryland, which would have him “held and considered to have been honorably discharged from the military service,” and that it “cannot be received”; Mr. Langer and Mr. White accept the ruling. No ruling on the subject was found in the proceedings of February 5 or 7. The page shown is p. 905."
+  }
+ },
+ "extra_notes": {
+  "1.0": "On pp. 9761–9762 Mr. Wadsworth asks whether claims bills that direct payments from the Treasury (the Frank Grygla bill and the next one) are not appropriations that the rules send to the Committee on Appropriations. On p. 9762 the Presiding Officer reads the rule (“All general appropriation bills shall be referred to the Committee on Appropriations …”) and is of the opinion that the bill “does not come within the rule, it being not a general appropriation bill.”",
+  "3.0": "On p. 12725 the Vice President says that “upon examining Rule VII” he is convinced that certain bills, petitions and memorials may be left with the Secretary, endorsed with the names of the Senators introducing them; Mr. Smoot quotes paragraph 2 of Rule VII on “bills for the payment of private claims or for the correction of naval or military records.” The questions on the morning hour and on the Chair’s reading of the rule go on through p. 12726.",
+  "3.1": "On p. 752 Mr. Walsh asks whether the Chair’s ruling on what counts as a speech prevents Senators “from filing petitions and introducing bills at the clerk’s desk”; the Vice President: “No; it does not apply to such business in any sense of the word.”",
+  "3.2": "On p. 109, under the heading “Private Bills Introduced,” Mr. Jones of Washington asks whether bills may be introduced while the pending matter is before the Senate; the Vice President answers that public bills may be introduced only by unanimous consent, but “Private bills may be handed to the clerks at the desk after the morning hour.”"
+ },
+ "seqs": [
+  [
+   [
+    "PRIV",
+    "ATE"
+   ],
+   [
+    "PRIVATE"
+   ]
+  ]
+ ],
+ "fn_replace": {
+  "3": [
+   [
+    "par\\. 0;",
+    "par. 6;"
+   ],
+   [
+    "Jan\\. 19, 1935",
+    "Jan. 19, 1938"
+   ]
+  ],
+  "4": [
+   [
+    "SO-I,",
+    "80-1,"
+   ]
+  ]
+ }
+}

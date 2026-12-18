@@ -1,0 +1,757 @@
+{
+"xrefs": [
+{
+"kind": "riddick",
+"title": "Amendments on Table",
+"pages": [
+{
+"pfx": null,
+"first": 32,
+"last": 33
+}
+],
+"block": 20,
+"text": "See also \"Amendments on Table,\" pp. 32-33; \"Reoffering of,\" pp. 46-48.",
+"span": [
+9,
+41
+],
+"pages_list": [
+32,
+33
+],
+"internal": false
+},
+{
+"kind": "riddick",
+"title": "Reoffering of",
+"pages": [
+{
+"pfx": null,
+"first": 46,
+"last": 48
+}
+],
+"block": 20,
+"text": "See also \"Amendments on Table,\" pp. 32-33; \"Reoffering of,\" pp. 46-48.",
+"span": [
+43,
+69
+],
+"pages_list": [
+46,
+47,
+48
+],
+"internal": false
+},
+{
+"kind": "riddick",
+"title": "Amends Bills at Different Places",
+"pages": [
+{
+"pfx": null,
+"first": 112,
+"last": 114
+}
+],
+"block": 27,
+"text": "See also \"Amends Bills at Different Places,\" pp. 112-114.",
+"span": [
+9,
+56
+],
+"pages_list": [
+112,
+113,
+114
+],
+"internal": false
+},
+{
+"kind": "riddick",
+"title": "Drafted Improperly",
+"pages": [
+{
+"pfx": null,
+"first": 116,
+"last": 116
+}
+],
+"block": 39,
+"text": "See also \"Drafted Improperly,\" p. 116.",
+"span": [
+9,
+37
+],
+"pages_list": [
+116
+],
+"internal": false
+},
+{
+"kind": "riddick",
+"title": "Amendments Tabled\u2014Reoffer",
+"pages": [
+{
+"pfx": null,
+"first": 1277,
+"last": 1277
+}
+],
+"block": 111,
+"text": "See also \"Amendments Tabled\u2014Reoffer,\" p. 1277.",
+"span": [
+9,
+45
+],
+"pages_list": [
+1277
+],
+"internal": false
+},
+{
+"kind": "riddick",
+"title": "Continuity of Senate Rules",
+"pages": [
+{
+"pfx": null,
+"first": 1220,
+"last": 1224
+}
+],
+"block": 118,
+"text": "See Rules, \"Continuity of Senate Rules,\" pp. 1220-1224.",
+"span": [
+11,
+54
+],
+"pages_list": [
+1220,
+1221,
+1222,
+1223,
+1224
+],
+"internal": false
+},
+{
+"kind": "riddick",
+"title": "Appeals, Debate of",
+"pages": [
+{
+"pfx": null,
+"first": 724,
+"last": 726
+}
+],
+"block": 120,
+"text": "See also \"Appeals, Debate of,\" pp. 724-726; \"Appeals,\" pp. 145-149.",
+"span": [
+9,
+42
+],
+"pages_list": [
+724,
+725,
+726
+],
+"internal": false
+},
+{
+"kind": "riddick",
+"title": "Appeals",
+"pages": [
+{
+"pfx": null,
+"first": 145,
+"last": 149
+}
+],
+"block": 120,
+"text": "See also \"Appeals, Debate of,\" pp. 724-726; \"Appeals,\" pp. 145-149.",
+"span": [
+44,
+66
+],
+"pages_list": [
+145,
+146,
+147,
+148,
+149
+],
+"internal": false
+},
+{
+"kind": "riddick",
+"title": "Two Cloture Motions Pending\u2014Order of Consideration",
+"pages": [
+{
+"pfx": null,
+"first": 327,
+"last": 328
+}
+],
+"block": 145,
+"text": "See \"Two Cloture Motions Pending\u2014Order of Consideration,\" pp. 327-328.",
+"span": [
+4,
+69
+],
+"pages_list": [
+327,
+328
+],
+"internal": true
+},
+{
+"kind": "riddick",
+"title": "Recognition",
+"pages": [
+{
+"pfx": null,
+"first": 324,
+"last": 324
+}
+],
+"block": 147,
+"text": "See also \"Recognition,\" p. 324; \"Germaneness of Debate,\" p. 310.",
+"span": [
+9,
+30
+],
+"pages_list": [
+324
+],
+"internal": true
+},
+{
+"kind": "riddick",
+"title": "Germaneness of Debate",
+"pages": [
+{
+"pfx": null,
+"first": 310,
+"last": 310
+}
+],
+"block": 147,
+"text": "See also \"Recognition,\" p. 324; \"Germaneness of Debate,\" p. 310.",
+"span": [
+32,
+63
+],
+"pages_list": [
+310
+],
+"internal": true
+},
+{
+"kind": "riddick",
+"title": "Vote on Motion",
+"pages": [
+{
+"pfx": null,
+"first": 328,
+"last": 332
+}
+],
+"block": 181,
+"text": "See \"Vote on Motion,\" pp. 328-332.",
+"span": [
+4,
+33
+],
+"pages_list": [
+328,
+329,
+330,
+331,
+332
+],
+"internal": true
+},
+{
+"kind": "riddick",
+"title": "Dilatory Motions",
+"pages": [
+{
+"pfx": null,
+"first": 800,
+"last": 801
+}
+],
+"block": 189,
+"text": "See also \"Dilatory Motions,\" pp. 800-801; \"Dilatory,\" pp. 1053-1054; \"Quorum Calls,\" pp. 314-318; \"Quorum,\" pp. 1038-1078.",
+"span": [
+9,
+40
+],
+"pages_list": [
+800,
+801
+],
+"internal": false
+},
+{
+"kind": "riddick",
+"title": "Dilatory",
+"pages": [
+{
+"pfx": null,
+"first": 1053,
+"last": 1054
+}
+],
+"block": 189,
+"text": "See also \"Dilatory Motions,\" pp. 800-801; \"Dilatory,\" pp. 1053-1054; \"Quorum Calls,\" pp. 314-318; \"Quorum,\" pp. 1038-1078.",
+"span": [
+42,
+67
+],
+"pages_list": [
+1053,
+1054
+],
+"internal": false
+},
+{
+"kind": "riddick",
+"title": "Quorum Calls",
+"pages": [
+{
+"pfx": null,
+"first": 314,
+"last": 318
+}
+],
+"block": 189,
+"text": "See also \"Dilatory Motions,\" pp. 800-801; \"Dilatory,\" pp. 1053-1054; \"Quorum Calls,\" pp. 314-318; \"Quorum,\" pp. 1038-1078.",
+"span": [
+69,
+96
+],
+"pages_list": [
+314,
+315,
+316,
+317,
+318
+],
+"internal": true
+},
+{
+"kind": "riddick",
+"title": "Quorum",
+"pages": [
+{
+"pfx": null,
+"first": 1038,
+"last": 1078
+}
+],
+"block": 189,
+"text": "See also \"Dilatory Motions,\" pp. 800-801; \"Dilatory,\" pp. 1053-1054; \"Quorum Calls,\" pp. 314-318; \"Quorum,\" pp. 1038-1078.",
+"span": [
+98,
+121
+],
+"pages_list": [
+1038,
+1039,
+1040,
+1041,
+1042,
+1043,
+1044,
+1045,
+1046,
+1047,
+1048,
+1049,
+1050,
+1051,
+1052,
+1053,
+1054,
+1055,
+1056,
+1057,
+1058,
+1059,
+1060,
+1061,
+1062,
+1063,
+1064,
+1065,
+1066,
+1067,
+1068,
+1069,
+1070,
+1071,
+1072,
+1073,
+1074,
+1075,
+1076,
+1077,
+1078
+],
+"internal": false
+},
+{
+"kind": "riddick",
+"title": "Appeals",
+"pages": [
+{
+"pfx": null,
+"first": 145,
+"last": 149
+}
+],
+"block": 202,
+"text": "See also, \"Appeals,\" pp. 145-149.",
+"span": [
+10,
+32
+],
+"pages_list": [
+145,
+146,
+147,
+148,
+149
+],
+"internal": false
+},
+{
+"kind": "riddick",
+"title": "Vote on Motion",
+"pages": [
+{
+"pfx": null,
+"first": 328,
+"last": 332
+}
+],
+"block": 247,
+"text": "See also \"Vote on Motion,\" pp. 328-332.",
+"span": [
+9,
+38
+],
+"pages_list": [
+328,
+329,
+330,
+331,
+332
+],
+"internal": true
+},
+{
+"kind": "riddick",
+"title": "Applicability of Filing a Cloture Motion\u2014Pending Business",
+"pages": [
+{
+"pfx": null,
+"first": 301,
+"last": 304
+}
+],
+"block": 258,
+"text": "See also \"Applicability of Filing a Cloture Motion\u2014Pending Business,\" pp. 301-304.",
+"span": [
+9,
+81
+],
+"pages_list": [
+301,
+302,
+303,
+304
+],
+"internal": true
+},
+{
+"kind": "riddick",
+"title": "Quorum",
+"pages": [
+{
+"pfx": null,
+"first": 1038,
+"last": 1078
+}
+],
+"block": 275,
+"text": "See also \"Quorum,\" pp. 1038-1078.",
+"span": [
+9,
+32
+],
+"pages_list": [
+1038,
+1039,
+1040,
+1041,
+1042,
+1043,
+1044,
+1045,
+1046,
+1047,
+1048,
+1049,
+1050,
+1051,
+1052,
+1053,
+1054,
+1055,
+1056,
+1057,
+1058,
+1059,
+1060,
+1061,
+1062,
+1063,
+1064,
+1065,
+1066,
+1067,
+1068,
+1069,
+1070,
+1071,
+1072,
+1073,
+1074,
+1075,
+1076,
+1077,
+1078
+],
+"internal": false
+},
+{
+"kind": "riddick",
+"title": "Reading of Amendments",
+"pages": [
+{
+"pfx": null,
+"first": 296,
+"last": 297
+}
+],
+"block": 281,
+"text": "See also \"Reading of Amendments,\" pp. 296-297; \"Amendments After Cloture,\" pp. 284-299.",
+"span": [
+9,
+45
+],
+"pages_list": [
+296,
+297
+],
+"internal": true
+},
+{
+"kind": "riddick",
+"title": "Amendments After Cloture",
+"pages": [
+{
+"pfx": null,
+"first": 284,
+"last": 299
+}
+],
+"block": 281,
+"text": "See also \"Reading of Amendments,\" pp. 296-297; \"Amendments After Cloture,\" pp. 284-299.",
+"span": [
+47,
+86
+],
+"pages_list": [
+284,
+285,
+286,
+287,
+288,
+289,
+290,
+291,
+292,
+293,
+294,
+295,
+296,
+297,
+298,
+299
+],
+"internal": true
+},
+{
+"kind": "riddick",
+"title": "Reoffering of",
+"pages": [
+{
+"pfx": null,
+"first": 46,
+"last": 48
+}
+],
+"block": 299,
+"text": "See \"Reoffering of,\" pp. 46-48.",
+"span": [
+4,
+30
+],
+"pages_list": [
+46,
+47,
+48
+],
+"internal": false
+},
+{
+"kind": "riddick",
+"title": "Adjournment Kills Motion to Consider",
+"pages": [
+{
+"pfx": null,
+"first": 657,
+"last": 657
+}
+],
+"block": 321,
+"text": "See also \"Adjournment Kills Motion to Consider\" p. 657; \"Recess\u2014Effect on Motion to Consider,\" p. 676; \"Two Cloture Motions Pending\u2014Order of Consideration,\" p. 327.",
+"span": [
+9,
+54
+],
+"pages_list": [
+657
+],
+"internal": false
+},
+{
+"kind": "riddick",
+"title": "Recess\u2014Effect on Motion to Consider",
+"pages": [
+{
+"pfx": null,
+"first": 676,
+"last": 676
+}
+],
+"block": 321,
+"text": "See also \"Adjournment Kills Motion to Consider\" p. 657; \"Recess\u2014Effect on Motion to Consider,\" p. 676; \"Two Cloture Motions Pending\u2014Order of Consideration,\" p. 327.",
+"span": [
+56,
+101
+],
+"pages_list": [
+676
+],
+"internal": false
+},
+{
+"kind": "riddick",
+"title": "Two Cloture Motions Pending\u2014Order of Consideration",
+"pages": [
+{
+"pfx": null,
+"first": 327,
+"last": 327
+}
+],
+"block": 321,
+"text": "See also \"Adjournment Kills Motion to Consider\" p. 657; \"Recess\u2014Effect on Motion to Consider,\" p. 676; \"Two Cloture Motions Pending\u2014Order of Consideration,\" p. 327.",
+"span": [
+103,
+163
+],
+"pages_list": [
+327
+],
+"internal": true
+},
+{
+"kind": "riddick",
+"title": "Applicability of a Cloture Motion ... ",
+"pages": [
+{
+"pfx": null,
+"first": 300,
+"last": 304
+}
+],
+"block": 344,
+"text": "See \"Applicability of a Cloture Motion ... ,\" pp. 300-304.",
+"span": [
+4,
+57
+],
+"pages_list": [
+300,
+301,
+302,
+303,
+304
+],
+"internal": true
+},
+{
+"kind": "riddick",
+"title": "Debate",
+"pages": [
+{
+"pfx": null,
+"first": 305,
+"last": 308
+}
+],
+"block": 352,
+"text": "See also \"Debate,\" pp. 305-308; \"Debate and Yielding,\" pp. 308-309.",
+"span": [
+9,
+30
+],
+"pages_list": [
+305,
+306,
+307,
+308
+],
+"internal": true
+},
+{
+"kind": "riddick",
+"title": "Debate and Yielding",
+"pages": [
+{
+"pfx": null,
+"first": 308,
+"last": 309
+}
+],
+"block": 352,
+"text": "See also \"Debate,\" pp. 305-308; \"Debate and Yielding,\" pp. 308-309.",
+"span": [
+32,
+66
+],
+"pages_list": [
+308,
+309
+],
+"internal": true
+}
+],
+"files": {}
+}

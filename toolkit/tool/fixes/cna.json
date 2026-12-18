@@ -1,0 +1,97 @@
+{
+ "config": {
+  "running_head": [
+   "CONSTITUTIONAL AMENDMENTS",
+   "SENATE PROCEDURE"
+  ],
+  "part": 37,
+  "kw_main": "constitution",
+  "keywords": [
+   [
+    "constitution",
+    "[Cc]onstitution"
+   ],
+   [
+    "amend",
+    "[Aa]mend"
+   ]
+  ],
+  "toc_opening": [
+   "Article V"
+  ],
+  "text_links": [
+   [
+    "Article V of the Constitution",
+    [
+     "doc-const-art5"
+    ]
+   ]
+  ]
+ },
+ "seqs": [
+  [
+   [
+    "presen",
+    "•."
+   ],
+   [
+    "present."
+   ]
+  ]
+ ],
+ "fn_replace": {
+  "1": [
+   [
+    "Oct \\.2,",
+    "Oct. 2,"
+   ]
+  ],
+  "10": [
+   [
+    "90··1",
+    "90-1"
+   ]
+  ]
+ },
+ "cite_fixes": {
+  "1.6": {
+   "dates": [
+    [
+     1962,
+     3,
+     26
+    ],
+    [
+     1962,
+     3,
+     27
+    ]
+   ],
+   "note": "Riddick’s prints a semicolon after the dates here (“Mar. 26 and 27, 1962; 87-2, Record, pp. 5042-44 …”), which splits the dates from the rest of the citation. It is the same citation footnote 2 prints with a comma: March 26 and 27, 1962, 87th Congress, 2d session, the pages shown here."
+  },
+  "1.3": {
+   "pages": [
+    [
+     671,
+     671
+    ]
+   ],
+   "note": "Riddick’s prints “Jan. 13, 1961, 87-1, Record, p. 617,” but page 617 is not in the proceedings of January 13: it falls on January 11, 1961, in a speech on the cloture rule (Rule XXII) that says nothing about amending the Constitution. Footnote 6 cites the same day as p. 671, and page 671 of January 13, 1961 is the one that fits: there Senator Javits introduced S.J. Res. 29, a joint resolution making Alexander Hamilton’s house, The Grange, a national monument. That is the legislative joint resolution for which Senator Holland’s anti-poll-tax constitutional amendment was substituted on March 26 and 27, 1962, by majority votes (the 1962 pages cited next). So “617” looks like the digits of 671 transposed; page 671 is shown."
+  },
+  "2.3": {
+   "pages": [
+    [
+     671,
+     671
+    ]
+   ],
+   "note": "Riddick’s prints “Jan. 13, 1961, 87-1, Record, p. 617,” but page 617 is not in the proceedings of January 13: it falls on January 11, 1961, in a speech on the cloture rule (Rule XXII) that says nothing about amending the Constitution. Footnote 6 cites the same day as p. 671, and page 671 of January 13, 1961 is the one that fits: there Senator Javits introduced S.J. Res. 29, a joint resolution making Alexander Hamilton’s house, The Grange, a national monument. That is the legislative joint resolution for which Senator Holland’s anti-poll-tax constitutional amendment was substituted on March 26 and 27, 1962, by majority votes (the 1962 pages cited next). So “617” looks like the digits of 671 transposed; page 671 is shown."
+  }
+ },
+ "extra_notes": {
+  "6.0": "Page 671 is where S.J. Res. 29 was introduced (Senator Javits, “providing for the establishing of the former dwelling house of Alexander Hamilton as a national monument”), a joint resolution of ordinary legislation. On March 26 and 27, 1962 (the next citation) the Senate took it up and substituted for its text Senator Holland’s constitutional amendment against poll taxes, then passed it by two-thirds.",
+  "8.1": "On page 15595 the Presiding Officer puts the question on agreeing to the conference report on S.J. Res. 1 (the presidential disability amendment) and the yeas and nays are ordered; the result, “two-thirds of the Senators present and voting having voted in the affirmative, the conference report is agreed to,” is printed on the next page, 15596.",
+  "15.0": "Page 12471 holds the Chair’s statement that it has no authority to pass on a question of constitutionality and its submission of Senator Eastland’s point of order No. 1 (section 10) to the Senate; the vote and the result, “So Mr. EASTLAND’s point of order numbered 1 was not sustained,” are at the top of the next page, 12472.",
+  "17.0": "These are the same pages as footnote 12. Senator Gore makes a point of order that a revenue amendment to a nonrevenue bill is unconstitutional while a motion to table the amendment is pending. The Chair holds that the motion to table, which is not debatable, is voted on first, and that Gore’s point of order would be in order if the motion to table failed, “but no further debate is in order at this time.” The pages do not themselves say in so many words that a constitutional point of order is debatable."
+ }
+}

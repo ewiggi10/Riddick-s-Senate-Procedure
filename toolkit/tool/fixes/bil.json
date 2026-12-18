@@ -1,0 +1,311 @@
+{
+ "config": {
+  "running_head": [
+   "BILLS"
+  ],
+  "kw_main": "bill",
+  "keywords": [
+   [
+    "bill",
+    "[Bb]ill"
+   ],
+   [
+    "resolution",
+    "[Rr]esolution"
+   ]
+  ],
+  "page_end": {
+   "251": 300
+  },
+  "toc_opening": [
+   "U.S. Code",
+   "Rule "
+  ],
+  "subhead_h": [
+   9.3,
+   9.9
+  ],
+  "subhead_kinds": [
+   "small",
+   "body"
+  ],
+  "force": {
+   "[Parchment or Paper for Printing Enrolled Bills or": "label",
+   "Resolutions]": "label",
+   "[Bills, Joint Resolutions, Resolutions, and Preambles": "label",
+   "Thereto]": "label",
+   "See \"Postpone, Motion To,\" pp. 997-1003.": "see"
+  },
+  "word_fixes": {
+   "230": [
+    [
+     "adjourn~",
+     "adjourn-"
+    ]
+   ],
+   "241": [
+    [
+     "so",
+     "80",
+     null,
+     517.7
+    ]
+   ],
+   "244": [
+    [
+     "loa",
+     ""
+    ]
+   ],
+   "245": [
+    [
+     "time.\"I09",
+     "time.\"109"
+    ],
+    [
+     "III",
+     "111",
+     null,
+     586.5
+    ]
+   ]
+  }
+ },
+ "tokens": {
+  "the'": "the",
+  "ai;:o": "also",
+  "174,610-611.": "174, 610-611.",
+  "Bills-Lay": "Bills—Lay",
+  "Bill-Question": "Bill—Question",
+  "Passage-Question": "Passage—Question",
+  "lleading:": "Reading:",
+  "ofproc-": "of proc-",
+  "ingHour.": "ing Hour."
+ },
+ "seqs": [
+  [
+   [
+    "111-",
+    "119;"
+   ],
+   [
+    "111-119;"
+   ]
+  ],
+  [
+   [
+    "cal",
+    "en-",
+    "daf."
+   ],
+   [
+    "calen-",
+    "dar."
+   ]
+  ],
+  [
+   [
+    "engrossmen",
+    "t"
+   ],
+   [
+    "engrossment"
+   ]
+  ],
+  [
+   [
+    "...",
+    ",\""
+   ],
+   [
+    ". . .,\""
+   ]
+  ],
+  [
+   [
+    "two-",
+    "thirds"
+   ],
+   [
+    "two-thirds"
+   ]
+  ]
+ ],
+ "fn_replace": {
+  "45": [
+   [
+    "^&e",
+    "See "
+   ]
+  ],
+  "48": [
+   [
+    "I!ecord",
+    "Record"
+   ]
+  ],
+  "63": [
+   [
+    "dUDlicate",
+    "duplicate"
+   ]
+  ],
+  "74": [
+   [
+    "24142,$",
+    "24142."
+   ]
+  ],
+  "76": [
+   [
+    "See \\.June",
+    "See June"
+   ]
+  ],
+  "83": [
+   [
+    "191\\.5",
+    "1913"
+   ]
+  ],
+  "88": [
+   [
+    "Jun\\(! 18",
+    "June 18"
+   ]
+  ],
+  "95": [
+   [
+    "^9\\. ",
+    ""
+   ]
+  ],
+  "117": [
+   [
+    "19'45",
+    "1945"
+   ]
+  ]
+ },
+ "markers": {
+  "103": {
+   "page": 244,
+   "after": "mittee."
+  }
+ },
+ "day_cites": {
+  "60": [
+   "Jan. 15, 1979"
+  ],
+  "63": [
+   "Dec. 19, 1947"
+  ]
+ },
+ "cite_fixes": {
+  "60.1": {
+   "pages": [
+    [
+     143,
+     143
+    ]
+   ],
+   "note": "Riddick's gives only the day, January 15, 1979, with no page. Page 143 is in the Senate's proceedings for that day: it has the order that during the 96th Congress Senators may bring bills, joint resolutions, concurrent resolutions and simple resolutions to the desk to be received, the kind of order the text quotes."
+  },
+  "63.4": {
+   "pages": [
+    [
+     11709,
+     11709
+    ]
+   ],
+   "note": "Riddick's gives only the day, December 19, 1947, with no page. Page 11709 is in the Senate's proceedings for that day: the Secretary of the Senate reports that he presented S.J. Res. 167 (to aid the stabilization of commodity prices) to the President that day. The Senate's pages for that day do not mention the joint resolution being lost or a duplicate being furnished; that came later."
+  },
+  "108.0": {
+   "pages": [
+    [
+     3693,
+     3697
+    ],
+    [
+     3719,
+     3719
+    ]
+   ],
+   "note": "Riddick's prints “pp. 3593-97,” but pp. 3593–97 are in the House's proceedings for February 25, 1964. The Senate's proceedings for February 26, 1964 run from p. 3679 to p. 3773, and on pp. 3693–97 the Senate debates whether a House bill that has been read twice must be referred to committee when a Senator objects under Rule XIV, as the text describes. So the printed “35” is a misprint for “36”, and pp. 3693–97 are shown, with p. 3719 as printed."
+  },
+  "109.0": {
+   "dates": [
+    [
+     1972,
+     9,
+     5
+    ]
+   ],
+   "note": "Riddick's prints “Aug. 18, 1972, 97-2,” but the Record has no pages 29309–20 for August 18, 1972 (Congress was in its August recess from then until September 5). Pages 29309–20 are in the Senate's proceedings for September 5, 1972, the first day after the recess. On pp. 29309–10 Senator Javits asks whether there is any procedure by which a House bill at the desk can be sent to committee rather than placed on the calendar if a Senator objects after the second reading; Senator Byrd answers that there is no such procedure, and that “there is no way it can be kept off the calendar.” The words the text quotes are the Chair's, the next day, on p. 29445 (the “see also” citation)."
+  },
+  "97.5": {
+   "note": "Page 29504 is not a Senate page: the Senate's proceedings for September 12, 1973 end on p. 29502, and p. 29504 is in the Extensions of Remarks, with nothing on this subject. It is shown as printed. Page 29500 has the Senate's exchange on S. 2410, Senator Cranston's emergency medical services bill: when he asks for its immediate consideration and Senator Griffin objects, they discuss that the objection lets the bill go on the calendar instead of to a committee. The next day, September 13, on p. 29543, the bill is read the second time, Senator Cranston objects under Rule XIV, paragraph 4, and the Chair places it on the calendar; p. 29543 is not in this PDF and may be the page Riddick's meant."
+  },
+  "19.0": {
+   "house_journal": true,
+   "note": "Riddick's says “Journal, p. 1310,” as it does for the Senate Journal, but the Senate Journal for this session has only 770 pages (with its index). Page 1310 is in the House Journal for July 9, 1838, and it has what the text describes: the House changes the Senate's joint resolution (No. 2) authorizing the printing of the Madison papers into a bill, “An act authorizing the printing of the Madison papers,” and passes it. So the House Journal's page is shown, as cited. The Senate's agreement to the House amendments the same day is on p. 580 of the Senate Journal, which is not in this PDF."
+  },
+  "64.0": {
+   "note": "This is a probable match only. A search of the scan's text of the Senate's pages for October 4, 1988 did not find the statement in the text's words. The page shown, p. 28007, has the nearest passage found: during the cloture debate on the parental leave bill, Senator Byrd asks who is the minority member handling the measure, and is told it is Senator Cochran, “as manager on this side or as opponent.” The daily edition's page S 14433 could not be tied to a page of the permanent edition with certainty."
+  },
+  "3.0": {
+   "pages": [
+    [
+     24947,
+     24947
+    ]
+   ],
+   "note": "Riddick's prints p. 24937, but that page holds only the text of the budget reconciliation bill (S. 2706) as passed, printed after the vote on it. Page 24947 has what the text describes: after the roll call on S. 2706, which ran past midnight (the Record's time mark reads 12:10 a.m.), the Presiding Officer announces that under Public Law 99-177, the hour of midnight having arrived, the Senate turns to S.J. Res. 412; the joint resolution is read the third time and the Chair puts the question on its final passage. So the printed “3” is a misprint for “4”, and p. 24947 is shown."
+  }
+ },
+ "extra_notes": {
+  "9.0": "Page 241 is in the Senate's proceedings for January 11, 1955: Senator Dirksen, for himself and four other Senators, submits a resolution on the unity of Ireland as S. Res. 21. The day before, January 10, on p. 162, he had said that he submitted the same resolution the week before as S. Res. 11, and asked unanimous consent that it be reprinted with the names of two more cosponsors, Senators Purtell and Mansfield. The resolution submitted again, with all five names, fits the text's point that such a reprint is not made. Page 162 is not in this PDF.",
+  "39.0": "June 15, 1957 was a Saturday. Page 9176 is in the Senate's proceedings for Friday, June 14, 1957, and it has what the text describes: a bill received from the House while the Senate was in executive session is held at the desk.",
+  "48.3": "Page 4759 is in the Senate's proceedings for May 5, 1952. There the Vice President states that S. 3086 was reported on “Wednesday of last week,” April 30, the date Riddick's gives, during a recess of the Senate, and that its first and second readings are regarded as having been had.",
+  "93.1": "Page 4759 is in the Senate's proceedings for May 5, 1952. There the Vice President states that S. 3086 was reported on “Wednesday of last week,” April 30, the date Riddick's gives, during a recess of the Senate, and that its first and second readings are regarded as having been had.",
+  "79.0": "Footnote 56 cites the same page, 21161, under August 16, 1982, the day it belongs to. On it, Senator Thurmond's bill S. 2838 is read the first time, objection is heard to its second reading and to placing it on the calendar, and the Chair says it will be read the second time on the next legislative day.",
+  "97.4": "On p. 27855 (August 10) Senator Humphrey sends S.J. Res. 257 to the desk; objection is heard to its immediate consideration and to its second reading, so it goes over until the next day. On p. 27893 (August 11) it is read the second time, objection is heard to further proceedings, and under Rule XIV, paragraph 4, it is placed on the calendar.",
+  "97.7": "Page 37725 is in the Senate's proceedings for November 20, 1973. On it S. 2727 is read the second time, Senator Dominick objects to further proceedings, and the bill is placed on the calendar under Rule XIV, paragraph 4, as the text describes.",
+  "66.0": "The Senate adopted the concurrent resolution, S. Con. Res. 68, authorizing official duplicates of the lost conference papers of S. 2097, on March 13, 1972, on p. 7962. Riddick's cites only the House's pages for March 14; p. 7962 is not in this PDF.",
+  "125.0": "Page 342's running head reads “May 6” because the Senate's proceedings for Friday, May 6, 1910 begin near the foot of that page. The passage cited is above it, in the proceedings for May 5: the Senate reconsiders its vote refusing a third reading to H.R. 21079, for the relief of John W. Thomas, and the bill is recommitted to the Committee on Military Affairs."
+ },
+ "page_notes": {
+  "rec/1888-07-05_p5899_5927.pdf#5927": "Page 5927 is in the House's proceedings for July 5, 1888, so its running head reads “Congressional Record — House.” On it the House agrees to the Senate's amendment making its resolution on the enrollment of H.R. 9377 a joint resolution instead of a concurrent one, the change the text describes (the Senate's action is on p. 5899).",
+  "rec/1920-01-13_p1509-1512_1521_1559-1560_1563.pdf#1509": "Page 1509 is in the House's proceedings for January 13, 1920, so its running head reads “Congressional Record — House.” Pages 1509–12 hold the House's action on Senate Joint Resolution 60 (a commission to visit the Virgin Islands), which it changed to a concurrent resolution: the House action the text describes.",
+  "rec/1920-01-13_p1509-1512_1521_1559-1560_1563.pdf#1510": "Page 1510 is in the House's proceedings for January 13, 1920, so its running head reads “Congressional Record — House.” Pages 1509–12 hold the House's action on Senate Joint Resolution 60 (a commission to visit the Virgin Islands), which it changed to a concurrent resolution: the House action the text describes.",
+  "rec/1920-01-13_p1509-1512_1521_1559-1560_1563.pdf#1511": "Page 1511 is in the House's proceedings for January 13, 1920, so its running head reads “Congressional Record — House.” Pages 1509–12 hold the House's action on Senate Joint Resolution 60 (a commission to visit the Virgin Islands), which it changed to a concurrent resolution: the House action the text describes.",
+  "rec/1920-01-13_p1509-1512_1521_1559-1560_1563.pdf#1512": "Page 1512 is in the House's proceedings for January 13, 1920, so its running head reads “Congressional Record — House.” Pages 1509–12 hold the House's action on Senate Joint Resolution 60 (a commission to visit the Virgin Islands), which it changed to a concurrent resolution: the House action the text describes.",
+  "rec/1920-01-13_p1509-1512_1521_1559-1560_1563.pdf#1559": "Page 1559 is in the House's proceedings for January 14, 1920, so its running head reads “Congressional Record — House.” Pages 1559–60 hold the House's resolution asking the Senate to return Senate Joint Resolution 60, so that a proper record of the proceedings can be made, as the text describes.",
+  "rec/1920-01-13_p1509-1512_1521_1559-1560_1563.pdf#1560": "Page 1560 is in the House's proceedings for January 14, 1920, so its running head reads “Congressional Record — House.” Pages 1559–60 hold the House's resolution asking the Senate to return Senate Joint Resolution 60, so that a proper record of the proceedings can be made, as the text describes.",
+  "rec/1935-05-15_p7598.pdf#7598": "Page 7598 is in the House's proceedings for May 15, 1935, so its running head reads “Congressional Record — House.” On it the House receives the President's request for a duplicate of an enrolled bill that was lost after it was presented to him, the case the text describes.",
+  "rec/1939-05-10_p5404.pdf#5404": "Page 5404 is in the House's proceedings for May 10, 1939, so its running head reads “Congressional Record — House.” On it a Member demands the reading of the engrossed copy of a bill after its third reading, and the Speaker pro tempore says that the vote on passage will have to come later, when the engrossed bill can be read: the House precedent this footnote cites.",
+  "rec/1972-03-14_p8195-8196.pdf#8195": "Page 8195 is in the House's proceedings for March 14, 1972, so its running head reads “Congressional Record — House.” Pages 8195–96 hold the House's action on the Senate's concurrent resolution authorizing official duplicates of the lost papers of S. 2097.",
+  "rec/1972-03-14_p8195-8196.pdf#8196": "Page 8196 is in the House's proceedings for March 14, 1972, so its running head reads “Congressional Record — House.” Pages 8195–96 hold the House's action on the Senate's concurrent resolution authorizing official duplicates of the lost papers of S. 2097.",
+  "rec/1973-09-12_p29500_29504.pdf#29504": "Page 29504 is in the Extensions of Remarks, so its running head reads “Extensions of Remarks.” See the orange note above."
+ },
+ "daily_phrases": {
+  "64.0": {
+   "S": "Who\\W+is\\W+the\\W+Senator"
+  },
+  "72.0": {
+   "S": "purposes\\W+of\\W+advancing"
+  },
+  "73.0": {
+   "S": "right\\W+to\\W+have\\W+it"
+  },
+  "78.0": {
+   "S": "objection\\W+is\\W+made\\W+to\\W+further"
+  },
+  "111.0": {
+   "S": "required\\W+to\\W+move\\W+us"
+  }
+ },
+ "daily_confidence": {
+  "64.0.S": "probable"
+ }
+}

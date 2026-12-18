@@ -1,0 +1,525 @@
+{
+ "72.0": {
+  "label": "Nov. 16, 1989, 101-1, Record, pp. S 12856, 12859",
+  "date": "1989-11-16",
+  "began": null,
+  "pieces": [
+   {
+    "pfx": "S",
+    "s_first": 12856,
+    "s_last": 12856,
+    "match_page": 29394,
+    "rpos": 0.23,
+    "first": 29393,
+    "last": 29394,
+    "phrase": "is an amendment to the House amendment",
+    "context": "STRONG. Mr. President, send an amendment to the desk ask for its immediate consideration. is an amendment to the House amendment. The assistant legislative clerk read as follows: The Senator from Colorado [Mr. ARMSTRONG] proposes an amendment numbered 1150 to the amendment of t",
+    "confidence": "probable",
+    "gid": "GPO-CRECB-1989-pt21-1-1",
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1989-pt21/pdf/GPO-CRECB-1989-pt21-1-1.pdf",
+    "gfirst": 29309,
+    "glast": 29466,
+    "gdate": "1989-11-16",
+    "gtitle": "Senate: November 16, 1989",
+    "volume": 135,
+    "part": "GPO-CRECB-1989-pt21"
+   },
+   {
+    "pfx": "S",
+    "s_first": 12859,
+    "s_last": 12859,
+    "match_page": 29396,
+    "rpos": 0.95,
+    "first": 29396,
+    "last": 29397,
+    "phrase": "make a parliamentary inquiry",
+    "context": "ON. That is correct. Mr. WALLOP. Mr. President, will my friend Mr. yield? SIMON. If I may make a parliamentary inquiry, is the assumption of the Senator from Illinois correct that whatever was passed in the Senate version or in the House version or what we have here b",
+    "confidence": "matched",
+    "gid": "GPO-CRECB-1989-pt21-1-1",
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1989-pt21/pdf/GPO-CRECB-1989-pt21-1-1.pdf",
+    "gfirst": 29309,
+    "glast": 29466,
+    "gdate": "1989-11-16",
+    "gtitle": "Senate: November 16, 1989",
+    "volume": 135,
+    "part": "GPO-CRECB-1989-pt21"
+   }
+  ]
+ },
+ "200.0": {
+  "label": "Nov. 19; 1987, 100-1, Record, p. S 16493",
+  "date": "1987-11-19",
+  "began": null,
+  "pieces": [
+   {
+    "pfx": "S",
+    "s_first": 16493,
+    "s_last": 16493,
+    "match_page": 32756,
+    "rpos": 0.08,
+    "first": 32755,
+    "last": 32756,
+    "phrase": "the original papers",
+    "context": "rrect as I was given to understand by the cloakroom for me to say that the papers-that is the original papers-of this conference report now before the Senate were first brought to the Senate desk by the manager on behalf of the Senate on Tuesday evening this",
+    "confidence": "matched",
+    "gid": "GPO-CRECB-1987-pt23-4-1",
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1987-pt23/pdf/GPO-CRECB-1987-pt23-4-1.pdf",
+    "gfirst": 32731,
+    "glast": 32870,
+    "gdate": "1987-11-19",
+    "gtitle": "Senate: November 19, 1987",
+    "volume": 133,
+    "part": "GPO-CRECB-1987-pt23"
+   }
+  ]
+ },
+ "201.0": {
+  "label": "June 28, 1990, 101-2, Record, pp. S 8988-89",
+  "date": "1990-06-28",
+  "began": null,
+  "pieces": [
+   {
+    "pfx": "S",
+    "s_first": 8988,
+    "s_last": 8989,
+    "match_page": 16249,
+    "rpos": 0.54,
+    "first": 16249,
+    "last": 16251,
+    "phrase": "the papers regarding",
+    "context": "SIDING OFFICER. The Mr. from Massachusetts. know Mr. KENNEDY. Mr. President, I uncan that the papers regarding am conference report on the Ameribrating With Disabilities Act are at the In am I correct? signed The PRESIDING OFFICER. The is correct. where Mr. KE",
+    "confidence": "matched",
+    "gid": "GPO-CRECB-1990-pt11-6-2",
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1990-pt11/pdf/GPO-CRECB-1990-pt11-6-2.pdf",
+    "gfirst": 16189,
+    "glast": 16583,
+    "gdate": "1990-06-28",
+    "gtitle": "Senate: June 28, 1990",
+    "volume": 136,
+    "part": "GPO-CRECB-1990-pt11"
+   }
+  ]
+ },
+ "251.0": {
+  "label": "June 24, 1987, 100-1, Record, pp. S 8580-83",
+  "date": "1987-06-24",
+  "began": null,
+  "pieces": [
+   {
+    "pfx": "S",
+    "s_first": 8580,
+    "s_last": 8583,
+    "match_page": 17298,
+    "rpos": 0.66,
+    "first": 17298,
+    "last": 17302,
+    "phrase": "I raise a point of order",
+    "context": "the debt limit, and because that language was not agreed to in any form in either House, I raise a point of order that the conferees on this measure have exceeded their authority by reporting language which is entirely irrelevant to the House and Senatepassed mea",
+    "confidence": "matched",
+    "gid": "GPO-CRECB-1987-pt13-2-2",
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1987-pt13/pdf/GPO-CRECB-1987-pt13-2-2.pdf",
+    "gfirst": 17213,
+    "glast": 17352,
+    "gdate": "1987-06-24",
+    "gtitle": "Senate: June 24, 1987",
+    "volume": 133,
+    "part": "GPO-CRECB-1987-pt13"
+   }
+  ]
+ },
+ "308.1": {
+  "label": "Jan. 6, 1973, 93-1, Record, p. S 295",
+  "date": "1973-01-06",
+  "began": null,
+  "pieces": [
+   {
+    "pfx": "S",
+    "s_first": 295,
+    "s_last": 295,
+    "match_page": 437,
+    "rpos": 0.87,
+    "first": 437,
+    "last": 437,
+    "phrase": "printed as Senate reports",
+    "context": "ative \u00b7 LegReorganization Act, conference reports and statements accompanying them not be printed as Senate reports when the House of Representatives acts first on such reports, or conference reports and sta;tements have been printed as a House report, unless speci",
+    "confidence": "matched",
+    "gid": "GPO-CRECB-1973-pt1-3-2",
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1973-pt1/pdf/GPO-CRECB-1973-pt1-3-2.pdf",
+    "gfirst": 412,
+    "glast": 437,
+    "gdate": "1973-01-06",
+    "gtitle": "Senate: January 6, 1973",
+    "volume": 119,
+    "part": "GPO-CRECB-1973-pt1"
+   }
+  ]
+ },
+ "42.1": {
+  "label": "Sept. 12, 1973, 93-1, Journal, pp. 801, 833",
+  "date": "1973-09-12",
+  "began": null,
+  "jrn": true,
+  "pieces": [
+   {
+    "pfx": "S",
+    "s_first": 801,
+    "s_last": 833,
+    "match_page": 28477,
+    "rpos": 0.12,
+    "first": 28477,
+    "last": 28478,
+    "phrase": "S. 1081",
+    "context": "I ask the Chair to lay before the Senate me s sage from the House of Representative E on S. 1081. The PRESIDING OFFICER (Mr. HATHAWAY) laid before the Senate am e ndments of the House of Representatives to the bill (S. 1081) ''to authorize the Se",
+    "confidence": "matched",
+    "gid": "GPO-CRECB-1973-pt22-2-2",
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1973-pt22/pdf/GPO-CRECB-1973-pt22-2-2.pdf",
+    "gfirst": 28466,
+    "glast": 28584,
+    "gdate": "1973-09-05",
+    "gtitle": "Senate: September 5, 1973",
+    "volume": 119,
+    "part": "GPO-CRECB-1973-pt22"
+   },
+   {
+    "pfx": "S",
+    "s_first": 801,
+    "s_last": 833,
+    "match_page": 29476,
+    "rpos": 0.99,
+    "first": 29476,
+    "last": 29476,
+    "phrase": "CONFEREES ON S. 1081",
+    "context": "of which are insured by the Administrator. MODIFICATION OF ORDER AP\u00b7 POINTING EX OFFICIO CONFEREES ON S. 1081 of Mr. JACKSON. Mr. President, I ask unaniinous consent that the order of",
+    "confidence": "matched",
+    "gid": "GPO-CRECB-1973-pt23-2-2",
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1973-pt23/pdf/GPO-CRECB-1973-pt23-2-2.pdf",
+    "gfirst": 29406,
+    "glast": 29502,
+    "gdate": "1973-09-12",
+    "gtitle": "Senate: September 12, 1973",
+    "volume": 119,
+    "part": "GPO-CRECB-1973-pt23"
+   }
+  ]
+ },
+ "92.2": {
+  "label": "Jan. 6, 1899, 55-3, Journal, p. 42",
+  "date": "1899-01-06",
+  "began": null,
+  "jrn": true,
+  "pieces": [
+   {
+    "pfx": "S",
+    "s_first": 42,
+    "s_last": 42,
+    "match_page": 439,
+    "rpos": 0.99,
+    "first": 439,
+    "last": 440,
+    "phrase": "Senate request a conference",
+    "context": "be engrossed and the bill to be read the third time, Mr. and passed. . _ I move that the Senate request a conference with the bill and amendment. was agreed to.",
+    "confidence": "matched",
+    "gid": "GPO-CRECB-1899-pt1-v32-16-1",
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1899-pt1-v32/pdf/GPO-CRECB-1899-pt1-v32-16-1.pdf",
+    "gfirst": 429,
+    "glast": 442,
+    "gdate": "1899-01-06",
+    "gtitle": "Senate: January 6, 1899",
+    "volume": 32,
+    "part": "GPO-CRECB-1899-pt1-v32"
+   }
+  ]
+ },
+ "104.0": {
+  "label": "Jan. 6, 1899, 55-3, Journal, p. 42",
+  "date": "1899-01-06",
+  "began": null,
+  "jrn": true,
+  "pieces": [
+   {
+    "pfx": "S",
+    "s_first": 42,
+    "s_last": 42,
+    "match_page": 439,
+    "rpos": 0.99,
+    "first": 439,
+    "last": 440,
+    "phrase": "Senate request a conference",
+    "context": "be engrossed and the bill to be read the third time, Mr. and passed. . _ I move that the Senate request a conference with the bill and amendment. was agreed to.",
+    "confidence": "matched",
+    "gid": "GPO-CRECB-1899-pt1-v32-16-1",
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1899-pt1-v32/pdf/GPO-CRECB-1899-pt1-v32-16-1.pdf",
+    "gfirst": 429,
+    "glast": 442,
+    "gdate": "1899-01-06",
+    "gtitle": "Senate: January 6, 1899",
+    "volume": 32,
+    "part": "GPO-CRECB-1899-pt1-v32"
+   }
+  ]
+ },
+ "104.1": {
+  "label": "Feb. 25, 1899, 55-3, Journal, p. 154",
+  "date": "1899-02-25",
+  "began": null,
+  "jrn": true,
+  "pieces": [
+   {
+    "pfx": "S",
+    "s_first": 154,
+    "s_last": 154,
+    "match_page": 2362,
+    "rpos": 0.87,
+    "first": 2362,
+    "last": 2363,
+    "phrase": "ask for a committee",
+    "context": "and the bill to be time. read the thii:il time, and passed. . I now move that the Senate ask for a committee with the House of Representatives on the bill and was agreed to. cm1sent, the Vice-President was authorized to conferees on the part of the Senate; a",
+    "confidence": "matched",
+    "gid": "GPO-CRECB-1899-pt3-v32-5-1",
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1899-pt3-v32/pdf/GPO-CRECB-1899-pt3-v32-5-1.pdf",
+    "gfirst": 2356,
+    "glast": 2394,
+    "gdate": "1899-02-25",
+    "gtitle": "Senate: February 25, 1899",
+    "volume": 32,
+    "part": "GPO-CRECB-1899-pt3-v32"
+   },
+   {
+    "pfx": "S",
+    "s_first": 154,
+    "s_last": 154,
+    "match_page": 2365,
+    "rpos": 0.96,
+    "first": 2365,
+    "last": 2365,
+    "phrase": "reqnest a conference",
+    "context": "be engrossed and the bill to be read the third time, and passed. . I move tha~ the Senate reqnest a conference of Representatives on the bill and amendment. was agreed to. . . . consent, the V1ce-Pres1dent was authorized to on the part of the SenatE:; and Mr.",
+    "confidence": "matched",
+    "gid": "GPO-CRECB-1899-pt3-v32-5-1",
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1899-pt3-v32/pdf/GPO-CRECB-1899-pt3-v32-5-1.pdf",
+    "gfirst": 2356,
+    "glast": 2394,
+    "gdate": "1899-02-25",
+    "gtitle": "Senate: February 25, 1899",
+    "volume": 32,
+    "part": "GPO-CRECB-1899-pt3-v32"
+   },
+   {
+    "pfx": "S",
+    "s_first": 154,
+    "s_last": 154,
+    "match_page": 2386,
+    "rpos": 0.99,
+    "first": 2386,
+    "last": 2387,
+    "phrase": "request a conferenc",
+    "context": "d and the bill to bff time. read the third time, and passed . Mr. I niove that the Senate request a conferenc e of Representatives on the bill and amendment. was ag r eed to . \u00b7 \u00b7",
+    "confidence": "matched",
+    "gid": "GPO-CRECB-1899-pt3-v32-5-1",
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1899-pt3-v32/pdf/GPO-CRECB-1899-pt3-v32-5-1.pdf",
+    "gfirst": 2356,
+    "glast": 2394,
+    "gdate": "1899-02-25",
+    "gtitle": "Senate: February 25, 1899",
+    "volume": 32,
+    "part": "GPO-CRECB-1899-pt3-v32"
+   }
+  ]
+ },
+ "105.2": {
+  "label": "July 29, 1955, 84-1, Journal, p. 559",
+  "date": "1955-07-29",
+  "began": null,
+  "jrn": true,
+  "pieces": [
+   {
+    "pfx": "S",
+    "s_first": 559,
+    "s_last": 559,
+    "match_page": 12036,
+    "rpos": 0.5,
+    "first": 12036,
+    "last": 12036,
+    "phrase": "conference asked by",
+    "context": "tions Committee Senate disagree to \u00b7 the amendments of leaving. I the House, agree to the conference asked by hl~ the House thereon, and that the Chair appoint the conferees on the part of the Senate. \u00b7 thank The motion was agre \u00b7 ed to; and the comment Presi",
+    "confidence": "matched",
+    "gid": "GPO-CRECB-1955-pt9-8-1",
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1955-pt9/pdf/GPO-CRECB-1955-pt9-8-1.pdf",
+    "gfirst": 11952,
+    "glast": 12082,
+    "gdate": "1955-07-29",
+    "gtitle": "Senate: July 29, 1955",
+    "volume": 101,
+    "part": "GPO-CRECB-1955-pt9"
+   }
+  ]
+ },
+ "106.0": {
+  "label": "July 13, 1955, 84-1, Journal, p. 487",
+  "date": "1955-07-13",
+  "began": null,
+  "jrn": true,
+  "pieces": [
+   {
+    "pfx": "S",
+    "s_first": 487,
+    "s_last": 487,
+    "match_page": 10410,
+    "rpos": 0.53,
+    "first": 10410,
+    "last": 10411,
+    "phrase": "H. R. 3990",
+    "context": "ives announcing its this disagreement to the amendment of the cussion Senate to the bill <H. R. 3990) to au- public thorize the Secretary of the Interior to tinue investigate and report to the Congress would on projects for the conservation, devel\u00b7 w",
+    "confidence": "matched",
+    "gid": "GPO-CRECB-1955-pt8-7-1",
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1955-pt8/pdf/GPO-CRECB-1955-pt8-7-1.pdf",
+    "gfirst": 10372,
+    "glast": 10429,
+    "gdate": "1955-07-13",
+    "gtitle": "Senate: July 13, 1955",
+    "volume": 101,
+    "part": "GPO-CRECB-1955-pt8"
+   }
+  ]
+ },
+ "106.1": {
+  "label": "July 30, 1955, 84-1, Journal, p. 571",
+  "date": "1955-07-30",
+  "began": null,
+  "jrn": true,
+  "pieces": [
+   {
+    "pfx": "S",
+    "s_first": 571,
+    "s_last": 571,
+    "match_page": 12271,
+    "rpos": 0.15,
+    "first": 12271,
+    "last": 12272,
+    "phrase": "H. R. 4048",
+    "context": "at the Chair lay before the Senate message from the House of Representatives on the bill <H. R. 4048 > \u0095 The PRESIDING OFFICER laid before the Senate a message from the House of Representatives announcing its disagreement to the amendment of the Sena",
+    "confidence": "matched",
+    "gid": "GPO-CRECB-1955-pt10-1-1",
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1955-pt10/pdf/GPO-CRECB-1955-pt10-1-1.pdf",
+    "gfirst": 12189,
+    "glast": 12341,
+    "gdate": "1955-07-30",
+    "gtitle": "Senate: July 30, 1955",
+    "volume": 101,
+    "part": "GPO-CRECB-1955-pt10"
+   }
+  ]
+ },
+ "108.4": {
+  "label": "Jan. 6, 1899, 55-3, Journal, p. 42",
+  "date": "1899-01-06",
+  "began": null,
+  "jrn": true,
+  "pieces": [
+   {
+    "pfx": "S",
+    "s_first": 42,
+    "s_last": 42,
+    "match_page": 439,
+    "rpos": 0.99,
+    "first": 439,
+    "last": 440,
+    "phrase": "Senate request a conference",
+    "context": "be engrossed and the bill to be read the third time, Mr. and passed. . _ I move that the Senate request a conference with the bill and amendment. was agreed to.",
+    "confidence": "matched",
+    "gid": "GPO-CRECB-1899-pt1-v32-16-1",
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1899-pt1-v32/pdf/GPO-CRECB-1899-pt1-v32-16-1.pdf",
+    "gfirst": 429,
+    "glast": 442,
+    "gdate": "1899-01-06",
+    "gtitle": "Senate: January 6, 1899",
+    "volume": 32,
+    "part": "GPO-CRECB-1899-pt1-v32"
+   }
+  ]
+ },
+ "115.1": {
+  "label": "June 27, 1955, 84-1, Journal, p. 430",
+  "date": "1955-06-27",
+  "began": null,
+  "jrn": true,
+  "pieces": [
+   {
+    "pfx": "S",
+    "s_first": 430,
+    "s_last": 430,
+    "match_page": 9213,
+    "rpos": 0.97,
+    "first": 9213,
+    "last": 9213,
+    "phrase": "disagree \u00b7 to the House amendment",
+    "context": "n Road Grant Lands in Oregon. Mr. JOHNSON of Texas. Mr. President, I move that the Senate disagree \u00b7 to the House amendment and request a conference thereon with the House of Representatives,. and that , the Chair appoint the conferees on the part of the Senate. . The moti",
+    "confidence": "matched",
+    "gid": "GPO-CRECB-1955-pt7-8-1",
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1955-pt7/pdf/GPO-CRECB-1955-pt7-8-1.pdf",
+    "gfirst": 9199,
+    "glast": 9249,
+    "gdate": "1955-06-27",
+    "gtitle": "Senate: June 27, 1955",
+    "volume": 101,
+    "part": "GPO-CRECB-1955-pt7"
+   }
+  ]
+ },
+ "265.0": {
+  "label": "June 28, 1972, 92-2, Journal, p. 643",
+  "date": "1972-06-28",
+  "began": null,
+  "jrn": true,
+  "pieces": [
+   {
+    "pfx": "S",
+    "s_first": 643,
+    "s_last": 643,
+    "match_page": 22797,
+    "rpos": 0.96,
+    "first": 22797,
+    "last": 22797,
+    "phrase": "not be printed as Senate reports",
+    "context": "f the Legislative Reorganization Act, conference reports and statements accompanying them not be printed as Senate reports when the House of Representatives acts first on such report and the conference report and statement have been printed as House reports, unless a spec",
+    "confidence": "matched",
+    "gid": "GPO-CRECB-1972-pt18-2-1",
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1972-pt18/pdf/GPO-CRECB-1972-pt18-2-1.pdf",
+    "gfirst": 22782,
+    "glast": 22956,
+    "gdate": "1972-06-28",
+    "gtitle": "Senate: June 28, 1972",
+    "volume": 118,
+    "part": "GPO-CRECB-1972-pt18"
+   }
+  ]
+ },
+ "308.0": {
+  "label": "June 28, 1972, 92-2, Journal, p. 643",
+  "date": "1972-06-28",
+  "began": null,
+  "jrn": true,
+  "pieces": [
+   {
+    "pfx": "S",
+    "s_first": 643,
+    "s_last": 643,
+    "match_page": 22797,
+    "rpos": 0.96,
+    "first": 22797,
+    "last": 22797,
+    "phrase": "not be printed as Senate reports",
+    "context": "f the Legislative Reorganization Act, conference reports and statements accompanying them not be printed as Senate reports when the House of Representatives acts first on such report and the conference report and statement have been printed as House reports, unless a spec",
+    "confidence": "matched",
+    "gid": "GPO-CRECB-1972-pt18-2-1",
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1972-pt18/pdf/GPO-CRECB-1972-pt18-2-1.pdf",
+    "gfirst": 22782,
+    "glast": 22956,
+    "gdate": "1972-06-28",
+    "gtitle": "Senate: June 28, 1972",
+    "volume": 118,
+    "part": "GPO-CRECB-1972-pt18"
+   }
+  ]
+ }
+}

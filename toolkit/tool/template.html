@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Riddick citation test</title>
+<meta name="claude:search" content="A test page that lists the Congressional Record citations from one section of Riddick's Senate Procedure, Debate of a Unanimous Consent Request, and links each one to scans of only the cited Record pages. Click a citation to see its pages beside the list, switch between book order and date order, and open the cut-out PDF. A citation index and document viewer in a black-and-white government print style.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#111317);--ink:light-dark(#15171a,#e8e8e4);--mute:light-dark(#5b5f66,#a3a7ad);--line:light-dark(#d9dade,#2c3036);--panel:light-dark(#f2f2ef,#1a1d22);--acc:light-dark(#1d3fbb,#93a9ff);--accbg:light-dark(#e6ebfb,#1c2442);--warn:light-dark(#9a3412,#fdba74);--warnbg:light-dark(#fdf0e6,#2d1f14);--ok:light-dark(#166534,#86efac)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(20px,3vw,40px);padding-left:max(4vw,16px);padding-right:max(4vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+header{border-bottom:3px double var(--ink)}
+h1{font:600 clamp(32px,4.4vw,48px)/1.05 "Source Serif 4",Georgia,serif;margin:6px 0 10px}
+.kicker{font:500 15px/1.3 Inter,sans-serif;color:var(--mute);margin:0}
+.lede{max-width:70ch;margin:0 0 18px;font-size:17px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px 28px;max-width:960px;margin:0;padding:0;list-style:none}
+.stats b{display:block;font:600 34px/1.1 "Source Serif 4",Georgia,serif}
+.stats span{font-size:14px;color:var(--mute)}
+.stats .hit b{color:var(--acc)}
+.bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:16px}
+.seg{display:inline-flex;border:1px solid var(--ink);border-radius:8px;overflow:hidden}
+.seg button{font:500 15px Inter,sans-serif;min-height:44px;padding:0 16px;border:0;background:transparent;color:var(--ink);cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+button:focus-visible,a:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.bar small{color:var(--mute);font-size:14px}
+.grid{display:grid;grid-template-columns:minmax(0,1fr);gap:24px}
+@media(min-width:900px){.grid{grid-template-columns:minmax(0,5fr) minmax(0,7fr)}.viewer{position:sticky;top:12px;max-height:calc(100vh - 24px);overflow:auto}}
+ol.list{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.list li{border-bottom:1px solid var(--line);padding:12px 0}
+.fn{font:600 14px Inter,sans-serif;color:var(--mute);margin-bottom:6px}
+.cites{display:flex;flex-wrap:wrap;gap:8px}
+.cite{font:15px/1.3 Inter,sans-serif;text-align:left;min-height:44px;padding:8px 12px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);cursor:pointer}
+.cite:hover{border-color:var(--acc)}
+.cite[aria-current=true]{border-color:var(--acc);background:var(--accbg);box-shadow:inset 0 0 0 1px var(--acc)}
+.cite .pg{color:var(--mute);display:block;font-size:13px}
+.flag{display:inline-block;font-size:13px;color:var(--warn);background:var(--warnbg);border-radius:4px;padding:0 6px;margin-left:6px}
+.row{display:flex;gap:12px;align-items:flex-start;flex-wrap:wrap}
+.row .cite{flex:1 1 260px}
+.row .in{font-size:14px;color:var(--mute);padding-top:10px;flex:0 1 auto}
+.viewer{background:var(--panel);border-radius:10px;padding:16px}
+.viewer h2{font:600 26px/1.15 "Source Serif 4",Georgia,serif;margin:0 0 4px}
+.viewer .sub{color:var(--mute);margin:0 0 12px;font-size:15px}
+.acts{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.acts a,.acts button{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:8px;font:500 15px Inter,sans-serif;text-decoration:none;border:1px solid var(--ink);color:var(--ink);background:transparent;cursor:pointer}
+.acts a.primary{background:var(--acc);border-color:var(--acc);color:light-dark(#fff,#0b0f1e)}
+ul.checks{list-style:none;padding:0;margin:0 0 14px;font-size:15px}
+.checks li{padding:2px 0 2px 26px;position:relative}
+.checks li::before{position:absolute;left:0;font-weight:700}
+.checks .y::before{content:"✓";color:var(--ok)}
+.checks .n::before{content:"!";color:var(--warn);left:6px}
+.pages{display:grid;gap:14px}
+.pages figure{margin:0;overflow:auto;background:#fff;border:1px solid var(--line);border-radius:6px}
+.pages img{display:block;width:100%;height:auto}
+.zoom .pages img{width:220%;max-width:none}
+.pages figcaption{font-size:13px;color:#5b5f66;padding:6px 10px;background:#fff;border-top:1px solid #e3e3e3}
+.empty{color:var(--mute)}
+section.notes h2{font:600 28px/1.1 "Source Serif 4",Georgia,serif;margin:0 0 12px}
+.notes ul{margin:0;padding-left:20px;max-width:75ch}
+.notes li{margin-bottom:8px}
+footer{color:var(--mute);font-size:14px;border-top:1px solid var(--line)}
+footer a{color:inherit}
+</style>
+</head>
+<body>
+<header class="band"><div class="wrap">
+<p class="kicker">Riddick's Senate Procedure (1992) · “Unanimous Consent Agreements,” pp. 1336–1337</p>
+<h1>Debate of a Unanimous Consent Request</h1>
+<p class="lede">Every Congressional Record citation in this section, each linked to a scan of only the pages it cites. Click a citation to see its pages.</p>
+<ul class="stats" id="stats"></ul>
+</div></header>
+
+<main class="band"><div class="wrap">
+<div class="bar">
+<div class="seg" role="group" aria-label="Order">
+<button id="o-book" aria-pressed="true">Book order</button><button id="o-date" aria-pressed="false">By date</button>
+</div>
+<small id="bar-note">As they appear in footnotes 156–167.</small>
+</div>
+<div class="grid">
+<ol class="list" id="list"></ol>
+<aside class="viewer" id="viewer" aria-live="polite"><p class="empty">Choose a citation to see its Record pages here.</p></aside>
+</div>
+</div></main>
+
+<section class="band notes"><div class="wrap">
+<h2>What the test showed</h2>
+<ul id="notes"></ul>
+</div></section>
+
+<footer class="band"><div class="wrap">
+Sources: Riddick's Senate Procedure, S. Doc. 101-28 (1992), and the Congressional Record (Bound Edition), both from <a href="https://www.govinfo.gov/" rel="noopener">govinfo.gov</a>, U.S. Government Publishing Office. Page scans are cut from the official day files without changes.
+</div></footer>
+
+<script>
+{
+const DATA = /*DATA*/null;
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const C = DATA.cites;
+const list = document.getElementById('list'), viewer = document.getElementById('viewer');
+let order = 'book', current = null, zoom = false;
+
+document.getElementById('stats').innerHTML = DATA.stats.map(s =>
+  `<li class="${s.hit ? 'hit' : ''}"><b>${esc(s.n)}</b><span>${esc(s.label)}</span></li>`).join('');
+document.getElementById('notes').innerHTML = DATA.notes.map(n => `<li>${esc(n)}</li>`).join('');
+
+const pagesLabel = c => c.first === c.last ? `p. ${c.first}` : `pp. ${c.first}–${c.last}`;
+const btn = (key, ref) => {
+  const c = C[key];
+  const flag = ref && ref.flag ? `<span class="flag">${esc(ref.flag)}</span>` : '';
+  return `<button class="cite" data-k="${esc(key)}" aria-current="${key === current}">${esc(c.dateShort)}${flag}<span class="pg">Record ${esc(pagesLabel(c))}</span></button>`;
+};
+
+function render() {
+  document.getElementById('o-book').setAttribute('aria-pressed', order === 'book');
+  document.getElementById('o-date').setAttribute('aria-pressed', order === 'date');
+  document.getElementById('bar-note').textContent = order === 'book'
+    ? 'As they appear in footnotes 156–167.' : 'Each distinct citation once, oldest first.';
+  if (order === 'book') {
+    list.innerHTML = DATA.footnotes.map(f =>
+      `<li><div class="fn">Footnote ${esc(f.n)}</div><div class="cites">${f.refs.map(r => btn(r.key, r)).join('')}</div></li>`).join('');
+  } else {
+    const keys = Object.keys(C).sort((a, b) => C[a].date.localeCompare(C[b].date) || C[a].first - C[b].first);
+    list.innerHTML = keys.map(k =>
+      `<li><div class="row">${btn(k)}<span class="in">Footnote${C[k].footnotes.length > 1 ? 's' : ''} ${esc(C[k].footnotes.join(', '))}</span></div></li>`).join('');
+  }
+}
+
+function show(key, scroll) {
+  current = key; const c = C[key];
+  for (const b of list.querySelectorAll('.cite')) b.setAttribute('aria-current', b.dataset.k === key);
+  const checks = c.checks.map(x => `<li class="${x.ok ? 'y' : 'n'}">${esc(x.text)}</li>`).join('');
+  viewer.innerHTML = `<h2>Senate, ${esc(c.dateLong)}</h2>
+    <p class="sub">Congressional Record, vol. ${esc(c.volume)}, ${esc(pagesLabel(c))} · ${esc(c.congressText)}</p>
+    <div class="acts">${c.pdf ? `<a class="primary" href="${esc(c.pdf)}" target="_blank" rel="noopener">Open PDF of ${c.first === c.last ? 'this page' : 'these pages'}</a>` : ''}
+    <a href="${esc(c.dayUrl)}" target="_blank" rel="noopener">Whole day on govinfo.gov</a>
+    <button id="zoom" aria-pressed="${zoom}">${zoom ? 'Fit to width' : 'Enlarge'}</button></div>
+    <ul class="checks">${checks}</ul>
+    <div class="pages">${c.imgs.map((src, i) => `<figure><img src="${esc(src)}" alt="Congressional Record page ${esc(c.first + i)}, ${esc(c.dateLong)}" loading="lazy"><figcaption>Page ${esc(c.first + i)}</figcaption></figure>`).join('')}</div>`;
+  viewer.classList.toggle('zoom', zoom);
+  if (scroll && window.matchMedia('(max-width: 899px)').matches) viewer.scrollIntoView({behavior: 'smooth', block: 'start'});
+  if (scroll) viewer.scrollTop = 0;
+}
+
+list.addEventListener('click', e => { const b = e.target.closest('.cite'); if (b) show(b.dataset.k, true); });
+viewer.addEventListener('click', e => { if (e.target.id === 'zoom') { zoom = !zoom; show(current, false); } });
+document.getElementById('o-book').addEventListener('click', () => { order = 'book'; render(); });
+document.getElementById('o-date').addEventListener('click', () => { order = 'date'; render(); });
+render();
+show(DATA.footnotes[0].refs[0].key, false);
+}
+</script>
+</body>
+</html>

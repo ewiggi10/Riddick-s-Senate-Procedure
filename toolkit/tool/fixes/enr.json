@@ -1,0 +1,387 @@
+{
+ "config": {
+  "running_head": [
+   "SENATE PROCEDURE",
+   "ENROLLED BILLS AND JOINT RESOLUTIONS"
+  ],
+  "part": 57,
+  "title": "Enrolled Bills and Joint Resolutions",
+  "kw_main": "enroll",
+  "keywords": [
+   [
+    "enroll",
+    "[Ee]nroll|ENROLL"
+   ]
+  ],
+  "toc_opening": [
+   "Rule "
+  ],
+  "force": {
+   "[Enrolled Bills Signed by Acting Presi,dent Pro Tempo-": "label",
+   "re When President of Senate and President Pro Tem-": "label",
+   "pore Absent]": "label",
+   "[Secretary of Senate Examines and Certifies Enrolled": "label",
+   "Bills, Amendments and Joint Resolutions]": "label",
+   "For practice of Senate, see also \"Lost in Processing and Dupli-": "see",
+   "cates Furnished,\" p. 238.": "see"
+  },
+  "word_fixes": {
+   "826": [
+    [
+     ",2D",
+     "20",
+     null,
+     640.32
+    ]
+   ],
+   "830": [
+    [
+     "Ibid.",
+     "Ibid.",
+     null,
+     661.5,
+     7.0
+    ],
+    [
+     "•",
+     "",
+     null,
+     664.1
+    ],
+    [
+     "5",
+     "45",
+     null,
+     664.1
+    ]
+   ]
+  },
+  "law_infos": {
+   "rule-I": "The rule quoted at the top of this chapter is paragraph 3 of Rule I (Senate Manual § 1.3), which starts at the foot of the 1st of these 2 pages and ends at the top of the 2nd. Riddick’s quotation matches the 1995 text word for word but for one mark: Riddick’s prints “in open Senate, or, if absent,” the 1995 Manual “in open Senate or, if absent,” with no comma after “Senate.”",
+   "rule-XIV": "The rule quoted at the top of this chapter is paragraph 5 of Rule XIV (Senate Manual § 14.5), on the 2nd of these 3 pages. Riddick’s quotation matches the 1995 text word for word."
+  },
+  "text_links": [
+   [
+    "sections 106 and 107 of title I, U\\.S\\. Code",
+    [
+     "usc-1-106",
+     "usc-1-107"
+    ]
+   ]
+  ]
+ },
+ "tokens": {
+  "Presi,dent": "President",
+  "~ov.": "Nov.",
+  "aUio": "also",
+  "Feb,": "Feb.",
+  "objectien": "objection"
+ },
+ "seqs": [
+  [
+   [
+    "Bills-",
+    "Consideration"
+   ],
+   [
+    "Bills—Consideration"
+   ]
+  ]
+ ],
+ "cite_fixes": {
+  "40.1": {
+   "dates": [
+    [
+     1926,
+     12,
+     13
+    ],
+    [
+     1926,
+     12,
+     20
+    ],
+    [
+     1927,
+     1,
+     17
+    ]
+   ]
+  },
+  "42.4": {
+   "dates": [
+    [
+     1955,
+     7,
+     13
+    ]
+   ],
+   "note": "Riddick’s prints “Jan. 13, 1955, 84-1, Record, p. 10414,” but page 10414 of the 1955 Record is in the proceedings of July 13, 1955, not January 13 (January’s pages run in the hundreds). The page shown is page 10414 of July 13, 1955; the month is evidently misprinted."
+  },
+  "44.8": {
+   "sess": "78-1",
+   "note": "Riddick’s prints “Dec. 21, 1943, 76-1,” but December 21, 1943 fell in the first session of the 78th Congress (78-1); the 76th Congress ended in January 1941. The page shown is p. 551 of the 78th Congress’s first-session Journal."
+  },
+  "43.4": {
+   "note": "Riddick’s cites “May 16, 1935, 74-1, Journal, pp. 252, 353.” Page 353 is May 16, 1935 (the calendar day Thursday, May 16, under the legislative day of May 13): the Senate authorized the President of the Senate “to sign, after the recess of the Senate today, the enrolled bill H. R. 3896.” Page 252 is not May 16: it is the calendar day Friday, April 5, 1935 (legislative day of March 13), where the Senate authorized the Vice President “to sign, after the recess or adjournment of the Senate today, the enrolled joint resolution (H. J. Res. 117) making appropriations for relief purposes.” It fits the sentence too, so both pages are shown as printed; the date printed for page 252 is wrong (April 5, 1935)."
+  },
+  "2.0": {
+   "dates": [
+    [
+     1959,
+     7,
+     30
+    ],
+    [
+     1959,
+     8,
+     4
+    ],
+    [
+     1959,
+     8,
+     6
+    ]
+   ]
+  },
+  "5.0": {
+   "pages": [
+    [
+     1071,
+     1072
+    ]
+   ],
+   "note": "Riddick’s cites p. 1071, where the House’s concurrent resolution correcting the enrollment of H. R. 1017 is laid before the Senate. The statement this footnote supports is at the top of the next page, p. 1072: the President pro tempore says the Senate’s committee “take the certificate of the Committee on Enrolled Bills of the House that the bill has been correctly enrolled. The Chair takes that certificate also, together with the signature of the Speaker, as proof that the enrollment is correct.” Both pages are shown."
+  },
+  "7.8": {
+   "pages": [
+    [
+     2148,
+     2149
+    ]
+   ],
+   "note": "On p. 2148 of February 25, 1893 there is nothing about S. 3811. The President’s return of the bill (S. 3811, the Mobile and Dauphin Island Railroad and Harbor Company) “in compliance with the resolution of the Senate,” the Chair’s suggestion of “a concurrent resolution directing the enrolling clerks to correct that one word,” and the Senate’s reconsideration of the bill’s passage are on the next page, p. 2149; “2148” is evidently a slip for 2149. Pages 2148 and 2149 are shown."
+  },
+  "8.0": {
+   "pages": [
+    [
+     2148,
+     2149
+    ],
+    [
+     2169,
+     2169
+    ]
+   ],
+   "note": "On p. 2148 of February 25, 1893 there is nothing about S. 3811. The President’s return of the bill (S. 3811, the Mobile and Dauphin Island Railroad and Harbor Company) “in compliance with the resolution of the Senate,” the Chair’s suggestion of “a concurrent resolution directing the enrolling clerks to correct that one word,” and the Senate’s reconsideration of the bill’s passage are on the next page, p. 2149; “2148” is evidently a slip for 2149. Pages 2148 and 2149 are shown. Page 2169 holds Mr. Vest’s concurrent resolution authorizing the Committee on Enrolled Bills “to correct the enrolled bill (S. 3811),” and the reconsideration of the morning’s action."
+  },
+  "7.10": {
+   "pages": [
+    [
+     4023,
+     4023
+    ],
+    [
+     4025,
+     4025
+    ]
+   ],
+   "note": "Page 4025 of April 30, 1890 is a House page with nothing on enrollment, and the session is misprinted (April 30, 1890 fell in the 51st Congress, 1st session, not 50-2). The Senate’s resolution correcting an enrolled bill that day is two pages earlier, on p. 4023: the Committee on Enrolled Bills is “directed to strike out from the enrolled copy of the bill (S. 895) to provide a temporary government for the Territory of Oklahoma … the word “west” … and substitute therefor the word “east.”” Both p. 4023 and the printed p. 4025 are shown."
+  },
+  "9.1": {
+   "note": "Page 6181 is not in the proceedings of June 4, 1951: it is a House page of June 6, 1951, where the House took up Senate Concurrent Resolution 33 (changes in the enrollment of S. 435, the Civil Aeronautics Act bill), added Mr. Beckworth’s amendment defining “insurance company,” and concurred. The Senate had adopted S. Con. Res. 33 on June 4, 1951, on p. 6039, which is not shown here."
+  },
+  "15.0": {
+   "note": "Page 6181 is not in the proceedings of June 4, 1951: it is a House page of June 6, 1951, where the House took up Senate Concurrent Resolution 33 (changes in the enrollment of S. 435, the Civil Aeronautics Act bill), added Mr. Beckworth’s amendment defining “insurance company,” and concurred. The Senate had adopted S. Con. Res. 33 on June 4, 1951, on p. 6039, which is not shown here. The Senate’s later concurrence in the House’s amendment, which the sentence mentions, is not on this page."
+  },
+  "10.1": {
+   "note": "These pages of June 1, 1920 are the Senate’s debate on the concurrent resolution declining a mandate over Armenia, not on a resolution to correct an enrolled bill. Mr. Lodge made the point of order that “a concurrent resolution … does not go to the President and never carries legislation,” against Mr. Hitchcock’s amendment; but the Chair “overrules the point of order,” holding the amendment in order. So these pages show the question raised but not decided the way the sentence says. The Journal page (p. 323) records the same."
+  },
+  "22.0": {
+   "note": "Nothing on this page, or anywhere in the Senate’s proceedings of December 19, 1947 (pp. 11673–11720), fits the sentence: p. 11709 only reports that the Secretary presented S. 1770, S. J. Res. 167 and S. J. Res. 170 to the President. No lost bill or copy furnished to the President was found that day; the citation may be misprinted. The page is shown as printed."
+  },
+  "24.1": {
+   "pages": [
+    [
+     2531,
+     2532
+    ]
+   ],
+   "note": "Riddick’s cites p. 2531, where the President returns S. 167 (J. Hudson Kibbe) “in compliance with the resolution of the Senate.” The resolution rescinding the President pro tempore’s signature, reconsidering the bill’s passage and postponing it indefinitely (“the beneficiary of the same being dead”) is on the next page, p. 2532. Both pages are shown."
+  },
+  "33.0": {
+   "pages": [
+    [
+     2227,
+     2228
+    ]
+   ],
+   "note": "Riddick’s cites p. 2227, where the House returns S. 84 and the Senate reconsiders its vote on the House amendments. The President pro tempore’s statement is at the top of the next page, p. 2228: “this enrolled bill will not receive the signature of the President pro tempore, and will be returned by the Secretary with a message stating the reason therefor.” Both pages are shown."
+  },
+  "35.1": {
+   "pages": [
+    [
+     445,
+     445
+    ],
+    [
+     447,
+     447
+    ],
+    [
+     503,
+     503
+    ],
+    [
+     505,
+     505
+    ]
+   ],
+   "note": "These pages show S. Con. Res. 26 of December 13, 1928, to rescind the signing of the enrolled bill H. R. 279 (Howard University), offered on p. 503; but on p. 505 the Senate rejected it, 14 yeas to 54 nays (“So the concurrent resolution was rejected”). Page 505 is shown as well, so the outcome can be seen."
+  },
+  "7.0": {
+   "note": "Riddick’s prints “Nov. 3, 1973,” but p. 35952 is in the Senate’s proceedings of November 5, 1973 (pp. 35884–35954); the Senate did not sit on Saturday, November 3. The page is as printed: H. Con. Res. 373, directing corrections in the enrollment of H.R. 9286, “was agreed to.”"
+  }
+ },
+ "page_notes": {
+  "6181": "A House page: on June 6, 1951 the House took up Senate Concurrent Resolution 33 (changes in the enrollment of S. 435), amended it and concurred.",
+  "7598": "A House page: on May 15, 1935 the House received the President’s message on the loss of the enrolled bill H. R. 6084 and adopted the resolution for a duplicate copy.",
+  "3758": "A House page: on April 28, 1942 the House agreed to the Senate’s concurrent resolution rescinding the signatures and vacating the passage of the bill.",
+  "5069": "A House page: on May 12, 1952 the House agreed to S. Con. Res. 75, rescinding the Speaker’s signature on S. 2307.",
+  "413": "A House page: on December 13, 1926 the House took up the Senate’s request that the Speaker rescind his signature on the enrolled S. 4480; objection was heard.",
+  "414": "A House page: the House’s proceedings of December 13, 1926 on the Senate’s request about S. 4480.",
+  "769": "Page 769 is where the Senate’s proceedings for December 20, 1926 end and the House’s begin; on the House side Mr. Blanton’s inquiry about S. 4480, the Speaker holding the bill still before the House.",
+  "1789": "A House page: on January 17, 1927 the Senate’s request about S. 4480 was laid before the House again; objection was heard and the bill held on the table.",
+  "1790": "A House page: the House’s proceedings of January 17, 1927 on S. 4480.",
+  "1791": "A House page: the House’s proceedings of January 17, 1927 on S. 4480.",
+  "4025": "A House page of April 30, 1890 (see the note: the Senate’s resolution is on p. 4023).",
+  "27203": "Page 27203 is where the Senate’s proceedings for August 7, 1974 end and the House’s begin; the Senate’s agreement to H. Con. Res. 583 is at its top.",
+  "676": "The left column ends the Senate’s proceedings of January 11, 1889, with the resolution on the enrollment of S. 2305; the rest of the page, under the House’s running head, is the House’s meeting that day.",
+  "4538": "Page 4538 holds the end of the Senate’s proceedings of August 2, 1921, with H. Con. Res. 26 laid before the Senate and left on the table on objection; its running head is the House’s because the House’s proceedings begin on this page.",
+  "2740": "Page 2740 holds the end of the Senate’s proceedings of March 3, 1904, with the concurrent resolution rescinding the signing of S. 2323; its running head is the House’s because the House’s proceedings begin on this page."
+ },
+ "extra_notes": {
+  "3.0": "House message and Senate action on \"H. Con. Res. 485) requesting the President to return the enrolled b111 H.R. 11793 ... rescinding the signatures of the Presiding Officers of the two Houses\" and directing a correction in the re-enrollment ($2,000,000 to $200,000,000); 13515: \"The concurrent resolution (H. Con. Res. 485) was agreed to.\"",
+  "4.0": "\"S. CON. RES. 114\" agreed to: the Secretary of the Senate is requested to return to the House the enrolled bill H.R. 1614; \"the action of the Speaker of the House of Representatives Pro Tempore in signing it shall be deemed rescinded and the Clerk of the House shall reenroll the bill with the following corrections\".",
+  "6.0": "House Concurrent Resolution 239 agreed to: \"in the enrollment of general appropriation bills enacted during the remainder of the second session ... the Clerk of the House may correct chapter, title, and section numbers.\" (The text resumes at the top of the third column.)",
+  "6.1": "House Concurrent Resolution 583 \"authorizing the Clerk of the House of Representatives to make corrections in the enrollment of H.R. 69\" (Elementary and Secondary Education Act); 27203: \"the concurrent resolution (H. Con. Res. 583) was considered and agreed to.\"",
+  "6.2": "\"H. CON. RES. 603\": \"in the enrollment of the bill (S. 3066) ... the Secretary of the Senate is authorized and directed to make the following correction\"; \"(H. Con. Res. 603) was agreed to.\"",
+  "6.3": "29925: House Concurrent Resolution 609 laid before the Senate, \"AUTHORIZATION FOR CLERK OF THE HOUSE ... TO MAKE CORRECTIONS IN THE ENROLLMENT OF H.R. 2\"; 29926 its corrections; 29927: \"(H. Con. Res. 609) was agreed to.\"; 29928 conference report on H.R. 2 with mention of the resolution.",
+  "7.2": "House Concurrent Resolution 286 requests the President to return H. R. 1025 (Waymon H. Massey); signatures \"deemed rescinded\"; Clerk \"in the reenrollment of said bill, to make the following corrections\"; Wherry argues the changes \"go beyond the correction of a mere clerical error\"; continued on 15482.",
+  "7.3": "House Concurrent Resolution 31: \"in the enrollment of the blll (H. R. 8505)\" the Clerk is directed to restore a word; the Chair says \"it is a privileged matter.\"",
+  "7.4": "S. Con. Res. 99 requests return of enrolled S. 1654 (Kyra Kite Riddle); signatures \"deemed rescinded\"; Secretary to make the correction \"in the reenrollmen t of said bill\" ($1,764.43 to $1,560.80); Chair: \"It can be considered by unanimous consent\"; agreed to on 11688.",
+  "7.5": "S. Con. Res. 71 requests return of enrolled S. 1746 (war trophies); \"the action of the presiding officers of the two Houses in signing the said bill be deemed to be rescinded\" and the Secretary is to make a correction \"in the reenrollment of said bill\".",
+  "7.9": "House concurrent resolution \"directing the Clerk of the House, in the enrollment of House bill 9416\" (tariff bill) to change paragraph 318; Edmunds: \"it amounts to an amendment of the tariff bill ... I am unwilling to leg- islate on the tariff in this way\"; message that the House agreed to the Senate's amendment of the resolution.",
+  "7.11": "Left column ends the Senate's Jan. 11 proceedings: Senate resolution \"That in the en- rollment of the bill (S. 2305)\" the Committee on Enrolled Bills insert \"Senators\" for \"Senator\". Running head is the House's; the rest of the page is the House meeting of Jan. 11 (prayer, Senate message on conference reports, roll call).",
+  "7.12": "Message that \"the Honse had passed a concurrent resolution directing the Clerk of the House of Representatives to amend the enrollment of the bill (H. R. 9377)\" (legislative appropriation bill); also the Senate requests the House to return S. 899 (Mary M. Briggs) for reconsideration. The resolution itself is laid before the Senate on p. 5899.",
+  "7.13": "Committee on Rules reports back the House concurrent resolution to change \"of\" to \"to\" in the enrolled H. R. 2344 (Melissa G. Polar), finding it a mistake \"of legislation\" reachable \"only by a reconsideration of the vote passing the bill\"; \"The resolution was non-concurred in.\"",
+  "7.14": "Harris's concurrent resolution to correct S. 1063 (D.C. Revised Statutes); Chair: such a resolution \"wouldllave to :pass by unanimous consent\" and suggests \"a concurrent resolution directing a reenrollment of the bill\"; 2959: debate, Harris asks unanimous consent for passage.",
+  "7.15": "S. Con. Res. 54: Secretary of the Senate \"in the enrollment of the bill (S. 3550)\" (convict-made goods) to insert omitted words; Chair: \"a general amendment would nat be in order. An amendment germane to the concurrent resolution, to correct an error, would be in order.\"",
+  "7.16": "House page, June 6: House takes up \"Senate Concurrent Resolution 33\" (Secretary to make changes \"in the enrollment of the bill (S. 435)\", Civil Aeronautics Act), adopts Beckworth's amendment adding a definition of \"insurance company\", and \"The resolution was concurred in.\" (Senate adoption, June 4, is on p. 6039.)",
+  "7.18": "1313 (Feb. 14): Vest's concurrent resolution that \"in the enrollment of the joint resolution (S. R. No. 37)\" the omitted resolving words be inserted; Ingalls objects; 1314 debate. 1444 (Feb. 18): House resolution on the correctly engrossed copy; Vest recounts that the resolution \"was changed into a motion requesting the Honse to send us a correctly engrossed copy\".",
+  "7.19": "Edmunds: the practice \"has been that by a concurrent resolution the enrollment of the bill was agreed to be canceled\" and \"the correct way is by concurrent resolution to set ~ide the enrollment\"; Chair: \"The Chair would not feel at liberty to change an -enrolled bill.\" (S. 2056)",
+  "11.0": "House concurrent resolution on the enrollment of H.R. 9416 (tariff); a Senator says \"if we are to pass this resolution I should like to offer some amendments\"; Edmunds: it \"amounts to an amendment of the tariff bill\"; House agrees to the Senate amendment of the resolution.",
+  "12.0": "Chair on S. Con. Res. 54: \"a general amendment would nat be in order. An · amendment germane to the concurrent resolution, to correct an error, would be in order.\"",
+  "13.0": "House concurrent resolution changing paragraph 318 in the enrollment of the tariff bill; Senators object that it \"amounts to an amendment of the tariff bill as it passed the two Houses\".",
+  "13.1": "5170 (House, June 14, under a Senate running head dated June 16): Neece, Committee on Enrolled Bills, offers the concurrent resolution to change \"of\" to \"to\" in the enrolled H. R. 2344 (Melissa G. Polar). 5234 (June 17): resolution laid before the Senate; Chair: it \"involves the power of the Senate to amend a bill after its passage\"; referred to Committee on Rules. 5326 (June 19): Rules recommends non-concurrence (\"reconsideration would have to take place by unanimous consent in both Houses\"); \"The resolution was non-concurred in.\"",
+  "14.1": "S. Con. Res. 25 agreed to: tariff bill (H. R. 2667) section and paragraph numbers \"inserted or stricken out by the Senate, shall not be treated as amendments of the Senate\", and \"in the enrollment of such bill\" the Clerk of the House may make the needed changes.",
+  "17.0": "House Concurrent Resolution 71 (Secretary of the Senate \"in enrolling the bill (S. 2467)\" to make a change) laid before the Senate; Chair: \"The consideration of the bill ·is suspended for the moment for the consideration of a privileged matter.\"",
+  "17.1": "House Concurrent Resolution 31 (enrollment of H. R. 8505); Chair: \"The parliamentary clerk advises the Chair it is a privileged matter.\"",
+  "18.0": "S. Con. Res. 99 (reenrollment of S. 1654); Wherry: \"Is this a privileged matter\"; Chair: \"It can be considered by unanimous consent\"; considered by unanimous consent while the general appropriation bill was pending.",
+  "18.1": "Chair: such a resolution \"wouldllave to :pass by unanimous consent, inasmuch as it violates the rule in regard to enrolled bills\"; 2959: \"The Chair is still of opinion that the passage of this resolution requires unanimous consent.\"",
+  "18.2": "Tariff-bill enrollment resolution: Edmunds unwilling to consider it because it \"amounts to an amendment of the tariff bill\".",
+  "19.0": "\"S. Con. Res. 113) to correct the enrollment of H.R. 1614\"; Harkin objects; \"Objection is heard. The resolution will go over under the rule.\"",
+  "20.1": "H. Con. Res. 26 (Joint Commission of Agricultural Inquiry) laid before the Senate; Curtis: \"I do not think under the agreement it can be done without unanimous consent\"; Kenyon objects; \"the concurrent resolution will lie on the table.\"",
+  "21.1": "7551 (Senate): H. Con. Res. 21 authorizing the Speaker and President of the Senate \"to sign a duplicate copy of the enrolled bill (H. R. 6084)\" (Ketchikan), agreed to. 7598 (House): the President's message relaying the Interior Secretary's letter reporting \"the loss of enrolled bill H. R. 6084\" and recommending \"a duplicate\"; House adopts the resolution.",
+  "21.2": "President Roosevelt: enrolled S. 3532 (Missouri River bridge at Randolph, Mo.) \"has become lost ... I request that a duplicate bill be authorized\"; concurrent resolution authorizing the officers \"to sign a duplicate copy of the enrolled b111 (S. 3532)\".",
+  "23.0": "\"A joint resolution <H.J. Res. 473> waiving printing on parchment of the enrollment of H.J. Res. 372\" (the debt-limit measure) passed.",
+  "24.3": "Message that \"the House had complied with the request of the Senate to rescind the actid'll of the Speaker in signing the enrolled bill (S. 167) ... had reconsidered its vote on the passage of the bill, and had postponed it indefinitely.\"",
+  "27.1": "S. Con. Res. 16: signatures on enrolled S. 2105 (West Point cadets) \"rescinded\" and the House \"requested to return to the Senate the message announcing its agreement to the amendments of the House\"; Sheppard enters a motion to reconsider; agreed to.",
+  "28.0": "2505 (Apr. 2): Cockrell enters a motion to reconsider passage of H. Res. 210 (Ohio muster-rolls) and the House is asked to return it. 2534 (Apr. 3): message returning it. 2578 (Apr. 4): Chair: it \"was enrolled and signed by the Speaker ... and by the President pro tentpore ..., butthe signature ... has not yet been announced\". 2580: vote on passage reconsidered and the resolution recommitted.",
+  "29.0": "S. Con. Res. 28 agreed to: signing of enrolled S. 2202 (Paul A. Larned) \"is hereby rescinded\" and \"the action of the Senate and the House of Representatives in passing the said bill is hereby vacated.\" No reason (an overlooked amendment) is stated on the page.",
+  "30.0": "Barkley: the Speaker signed H. R. 7297 and it \"has been sent to the Senate for the Vice President's signature\"; motion that the House \"be requested to rescind the action of the Speaker in signing the enrolled bill <H. R. 7297) and to return the engrossed bill to the Senate\" agreed to.",
+  "31.1": "House message: H. R. 5224 (Edward Kershner) \"transmitted to the Senate with the request that the Senate reconsider its action in passing said bill in order that an amendment may be made\"; the votes on third reading and passage are reconsidered, and the bill is considered.",
+  "32.0": "9151: order that the Secretary return enrolled H. R. 10633 (Dr. John B. Read) with the message that a motion to reconsider had been made and the original bill requested; 9152: House returns it, the Speaker \"had signed the above enrolled bill before receiving a message cf recall\". 9261: Edmunds has the vote on passage and \"the order for the third reading be reconsidered and the bill placed on the Calendar\".",
+  "34.1": "President returns S. 2323 (Fort Hall lands); concurrent resolution: signing \"be rescinded, and that in the reenrollment of the bill the word 'thirty-five' ... be stricken out and the word 'thirty-four' be substituted\".",
+  "34.3": "House message agreeing to \"the resolution of the Senate authorizing the cancellation of the signatures of the Speaker ... and the President pro tempore\" to enrolled S. 2323 and correcting an inaccuracy.",
+  "34.5": "S. Con. Res. 71: President requested to return enrolled S. 1746; \"the action of the presiding officers of the two Houses in signing the said bill be deemed to be rescinded\"; re-enrollment with a correction. Passage is not vacated.",
+  "34.7": "President returns enrolled S. 3303 (postal crimes) under a concurrent resolution; Chair doubts acting before the House agrees; Edmunds: the House should assent that \"its enrollment and the signature of its Speaker\" be set aside.",
+  "35.3": "S. Con. Res. 16: the Speaker's and Vice President's signing of enrolled S. 2105 \"rescinded\", the House asked to return its message; agreed to.",
+  "35.4": "5900 (June 2): S. Con. Res. 31 agreed to: Speaker's signing of enrolled S. 1550 (uniforms) \"rescinded\" and the House asked to return its message, \"in order that the amendments may be taken to conference\" (before it went to the President). 6053 (June 4): House has agreed; Senate reconsiders and asks a conference.",
+  "36.0": "S. Con. Res. 28: signing of S. 2202 \"rescinded\"; \"the action of the Senate and the House of Representatives in passing the said bill is hereby vacated.\"",
+  "36.1": "House page: the same Senate concurrent resolution (signing rescinded, passing \"hereby vacated\") read; \"The Senate concurrent resolution was agreed to.\"",
+  "37.1": "Concurrent resolution: signing of S. 2323 \"be rescinded, and that in the reenrollment of the bill\" a word be corrected.",
+  "37.2": "Message that the House passed a concurrent resolution \"to amend the enrollment of the bill (H. R. 9377)\" (taken up on p. 5899). No rescission or vacating on this page.",
+  "37.3": "S. Con. Res. 71: signatures on S. 1746 \"deemed to be rescinded\", correction \"in the reenrollment of said bill\".",
+  "37.6": "Enrolled S. 3303 returned by the President under a concurrent resolution; Edmunds on getting the House's assent to undo \"its enroll- ment and the signature of ita S[peaker]\".",
+  "38.0": "4974 (May 9): S. Con. Res. 75: \"the action of the Speaker ... in signing the enrolled bill (S. 2307) for the relief of Holger Kubischke be rescinded\" and the Secretary \"to reenroll the bill\" with a change; agreed to. 5069 (House, May 12): House agrees to S. Con. Res. 75.",
+  "39.0": "5900: Saltonstall enters a motion to reconsider the vote agreeing to the House amendments to S. 1550, and S. Con. Res. 31 rescinds the Speaker's signing. 6053: House has agreed to it; Senate reconsiders, disagrees to the House amendments, and asks a conference.",
+  "41.0": "\"the Speaker had affixed his signature to the fallowing enrolled bills, which had previously been signed by the _Vice President\" (S. 64, S. 366, ...).",
+  "42.0": "Platt's resolution: Senator Perkins, \"designated by the President pro tempore to perform the duties of the Chair during his temporary absence, be empowered to sign as Acting President pro tempore the enrolled bills and joint resolutions\"; considered by unanimous consent.",
+  "42.2": "Order: if the Vice President or President pro tempore \"is _not available to sign\", Senator McFarland \"authorized to sign such bills or joint resolutions as Acting President pro tempore.\"",
+  "42.3": "Johnson of Texas: during the adjournment \"the Vice President or the present Presiding Officer [Mr. SPARKMAN], as Acting President pro tempore, be au- thorized to sign duly enrolled bills or joint resolutions\"; so ordered.",
+  "44.0": "S. Con. Res. 34 agreed to: \"notwithstanding the adjournment of .t he two Houses until January 2, 1948\", the Speaker and President pro tempore \"authorized to sign enrolled bills 1,\\nd Joint resolutions\".",
+  "44.2": "S. Res. 77 agreed to: the President of the Senate and President pro tempore \"authorized to sign enrolled bills ... during recesses or adjournments of the Senate during the first session of the Seventythird Congress.\"",
+  "44.4": "S. Res. 102 agreed to: the President of the Senate \"authorized to sign, after the adjournment sine die of the present session of Congress, enrolled bills and joint resolutions\".",
+  "44.11": "House Concurrent Resolution No. 39 agreed to: the President of the Senate and the Speaker \"authorized to sign any enrolled bill or joint reso- lution duly passed by the two Houses\" (signing after adjournment).",
+  "44.14": "Chair announces that \"the enrolled joint resolution (S. J. Res. 36)\" (commission to confer with Canada) \"has heretofore been signed by the President pro tempore\".",
+  "46.0": "President pro tempore: \"he has heretofore signed the enrolled joint resolution (S. R. 31)\" (employees' salaries); the announcement was not made then \"because the Senate was not in session\".",
+  "47.1": "16924 (Oct. 22): quorum question while H. R. 18891 (revenue) is signed by the President pro tempore. 16959 (Oct. 23): McCumber: \"he can sign it in h~ own home or in his office\"; Chair cites \"the rule ns it was declared in 1839\"; Jones disputes the Journal. 16968 (Oct. 24): only the reading of Friday's Journal, with Jones asking whether it approves Thursday's.",
+  "48.0": "Vice President on H. R. 5833 (Ida Cottrell Hodgson): \"passed at the first session ... signed by the Speaker ..., but did not arrive at tne Senate in time to be signed\"; he \"believes that he has a right now to attach his signature\".",
+  "1.0": "Riddick’s gives the year and page but no day. Page 47 holds the end of December 21, 1904 and the start of Wednesday, January 4, 1905; in the January 4 proceedings (right-hand column) Mr. Platt, of Connecticut, submits the resolution “That whenever a Senator shall be designated by the President pro tempore to perform the duties of the Chair during his temporary absence he shall be empowered to sign, as acting President pro tempore, duly enrolled bills and joint resolutions,” now paragraph 3 of Rule I. The Record of the same day is cited in footnote 42 (p. 440)."
+ },
+ "fn_text": {
+  "26": "1 U.S.C. 106."
+ },
+ "fn_replace": {
+  "7": [
+   [
+    "~ov\\.",
+    "Nov."
+   ],
+   [
+    "Feb, 14",
+    "Feb. 14"
+   ]
+  ],
+  "9": [
+   [
+    "aUio",
+    "also"
+   ]
+  ],
+  "10": [
+   [
+    "aUio",
+    "also"
+   ]
+  ]
+ },
+ "day_cites": {
+  "9": [
+   {
+    "span": "House precedent, June 4, 1951, 82-1, p. 6181",
+    "kind": "record",
+    "dates": "June 4, 1951",
+    "sess": "82-1",
+    "pages": "p. 6181"
+   }
+  ],
+  "25": [
+   {
+    "span": "303 U.S. 651",
+    "kind": "law",
+    "id": "doc-usrep-303-651"
+   }
+  ],
+  "1": [
+   {
+    "span": "Senate Journal, 1905, 58-3 p. 47",
+    "kind": "journal",
+    "dates": "Jan. 4, 1905",
+    "sess": "58-3",
+    "pages": "p. 47"
+   }
+  ]
+ }
+}

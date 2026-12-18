@@ -1,0 +1,109 @@
+{
+ "config": {
+  "running_head": [
+   "SENATE PROCEDURE",
+   "LIE OVER ONE DAY"
+  ],
+  "part": 81,
+  "title": "Lie on Table",
+  "kw_main": "table",
+  "keywords": [
+   [
+    "table",
+    "[Tt]able|TABLE"
+   ]
+  ],
+  "page_end": {
+   "912": 225
+  },
+  "word_fixes": {
+   "910": [
+    [
+     "committee,l",
+     "committee,1",
+     null,
+     339.2502
+    ]
+   ]
+  }
+ },
+ "tokens": {},
+ "seqs": [],
+ "cite_fixes": {
+  "3.1": {
+   "dates": [
+    [
+     1890,
+     1,
+     8
+    ],
+    [
+     1890,
+     1,
+     9
+    ]
+   ],
+   "pages": [
+    [
+     449,
+     450
+    ],
+    [
+     483,
+     483
+    ]
+   ],
+   "note": "Footnote 3 cites “Jan. 8 and 9, 1890, … Record, p. 449,” one page for two days. P. 449 is in the Record of January 8 only: at the foot of its right-hand column Mr. Call submits a resolution, and at the top of p. 450 he asks that it “lie on the table until to-morrow morning,” which the Vice-President orders. What happened on January 9 is on p. 483 of that day’s Record: Mr. Call claims his resolution should be laid before the Senate as of course; the Journal entry is read (“ordered to lie on the table and be printed”), and Mr. Ingalls says such a resolution “would have no rights under the rules … but is subject to call on motion,” which the Vice-President accepts. Pp. 449–450 and 483 are shown."
+  },
+  "5.0": {
+   "pages": [
+    [
+     1971,
+     1972
+    ]
+   ],
+   "note": "Footnote 5 cites p. 1937 for February 3, 1965, but p. 1937 of that day’s Record holds a debate on foreign policy (Mr. Nasser, Mr. Sukarno) with nothing about a bill lying on the table. The matter Riddick describes is on pp. 1971–1972 of the same day: Mr. Hart reintroduces the truth-in-packaging bill (S. 985), Mr. Dirksen objects to its reference, it is ordered by unanimous consent to lie on the table, and the Presiding Officer says that “the reference would be held over until tomorrow.” Those pages are shown. (Riddick’s figure may be the page of the daily edition, which is not on govinfo for 1965.)"
+  },
+  "7.2": {
+   "pages": [
+    [
+     1971,
+     1972
+    ]
+   ],
+   "note": "Footnote 7 cites p. 1937 for February 3, 1965, but p. 1937 of that day’s Record holds a debate on foreign policy with nothing about a bill lying on the table. The matter is on pp. 1971–1972 of the same day: Mr. Hart asks unanimous consent that the truth-in-packaging bill (S. 985) “lie on the table for 1 week,” and it is “by unanimous consent … ordered to lie on the table.” Those pages are shown. (Riddick’s figure may be the page of the daily edition, which is not on govinfo for 1965.)"
+  }
+ },
+ "markers": {},
+ "extra_notes": {
+  "1.0": "December 7, 1950. Mr. Kem asks that his resolution (S. Res. 371) “lie on the table.” Mr. Connally asks: “Will the resolution not go automatically to the Foreign Relations Committee?” The Vice President: “Not so long as it lies on the table. … the resolution was offered and was ordered to lie on the table, where it will lie until taken from the table. In the absence of a unanimous consent agreement, that would have to be done by motion.”",
+  "2.0": "July 29, 1940. Asked about a resolution coming over from a previous day, the President pro tempore says “Senate Resolution 292 was ordered to lie on the table. It did not go over under the rule. Therefore it does not come up under that order of business.” Mr. Byrd then asks unanimous consent for its present consideration.",
+  "3.6": "July 29, 1940: the same page as footnote 2. Senate Resolution 292 “was ordered to lie on the table” and so is not laid before the Senate as a resolution coming over from a previous day; Mr. Byrd asks unanimous consent to consider it.",
+  "3.0": "May 26, 1939. Mr. Neely’s motion to discharge a committee had been “placed on the table subject to call”; Mr. Barkley: “It was placed on what is known as the Table Calendar, which makes it subject to a motion to proceed to consider the motion to discharge the committee,” and Mr. Neely has moved to proceed to its consideration.",
+  "3.2": "April 8, 1886. Mr. Mitchell of Oregon asks that a memorial “lie on the table until tomorrow morning before it is referred,” and the President pro tempore orders it so, there being no objection.",
+  "3.3": "March 3, 1923. Mr. Lodge: “The resolution is upon the table.” The Vice President: “Resolutions upon the table must be taken up by motion”; it “was ordered to lie on the table on February 26,” and Mr. King moves to proceed to the consideration of S. Res. 454.",
+  "3.4": "May 14, 1921. Mr. Harrison calls up S. Res. 73: “The resolution is not on the calendar; it is on the table.” When Mr. Jones of Washington objects, the Vice President says “The request does not require unanimous consent. The resolution is on the table, and the Senator from Mississippi may move to take it from the table and that the Senate proceed to its consideration.” Mr. Harrison so moves; the motion is lost.",
+  "3.5": "August 4, 1890. Mr. Call asks the Senate to consider his resolution “lying upon the table, subject to call”; the President pro tempore finds it “is not subject to be called in the morning hour,” and Mr. Call: “Then I move to proceed to its consideration.” The motion is lost, and Mr. Aldrich objects to a request for unanimous consent.",
+  "4.0": "P. 18147 is in the Record of Monday, August 29, 1960. Mr. Symington asks whether the Senate must adjourn before his resolution, “lying on the table,” can be taken up; the Presiding Officer, advised by the Parliamentarian, says “the resolution is in its day of introduction and it must wait another legislative day, so if a recess is had the resolution will not be eligible for consideration except by unanimous consent.”",
+  "5.1": "February 4, 1965, the day after the truth-in-packaging bill (S. 985) was introduced. The Vice President explains “there is a difference between a bill being held at the desk and lying on the table”; at the end Mr. Hart asks “that the bill lie on the table until February 18,” so that the question of its reference can be settled then, and the request is granted.",
+  "7.3": "February 4, 1965: the same pages as footnote 5. Mr. Hart asks unanimous consent that the truth-in-packaging bill “lie on the table until February 18,” and the Vice President grants the request.",
+  "6.0": "February 19, 1965. The bill (S. 985) comes before the Senate “for disposition,” the question being its reference: Mr. Hart recalls that the minority leader “asked that it lie on the table” to raise the question of reference, and asks that it be referred to the Committee on Commerce; the debate on which committee should have it runs through these pages.",
+  "7.4": "February 19, 1965: the same pages as footnote 6, where the truth-in-packaging bill, which had lain on the table by unanimous consent, is called up for reference.",
+  "7.1": "June 17, 1954. Mr. Lehman sends to the desk a resolution to revoke Senator McCarthy’s appointment as a committee chairman and asks that it lie on the table; Mr. Knowland objects to its lying on the table, and the Vice President: “Objection is heard. The resolution will be referred to the appropriate committee” (p. 8445), until he rules that a resolution of this type is privileged.",
+  "7.5": "April 28, 1966 (the House’s last pages of the day are at the top; the Senate’s day begins on this page). Under “House Bill Ordered To Lie on the Table,” Mr. Dirksen asks unanimous consent that H.R. 10065, just messaged from the House, “be permitted to lie on the table,” and the request is granted.",
+  "7.6": "June 13, 1950. Asked whether “Unanimous consent will be required … in order to have the resolution lie on the table and not be referred,” the President pro tempore answers “Yes”; Mr. Capehart objects “to having the resolution lie on the table,” and the President pro tempore: “Objection is heard.”",
+  "8.0": "July 11, 1918, the veto of the joint resolution on short-line railroads (S. Doc. No. 207). It is ordered to lie on the table and be printed; when a reference to a committee is discussed, the Presiding Officer holds that the veto message “must lie on the table until called up for action” (p. 8968), and Mr. Pomerene cites Hinds’ Precedents on referring vetoed bills."
+ },
+ "footnote_pages": {
+  "911": [
+   [
+    7,
+    "June 17, 1954, 83-2, Journal, p. 382, Record, pp. 8444-45; Feb. 3, 1965, 89-1, Record, p. 1937; Feb. 4, 1965, 89-1, Record, pp. 2010-11; Feb. 19, 1965, 89-1, Record, pp. 3235-47; Apr. 28, 1966, 89-2, Record, p. 9298; see also June 13, 1950, 81-2, Record, p. 8487."
+   ],
+   [
+    8,
+    "July 11, 1918, 65-2, Record, pp. 8966-68."
+   ]
+  ]
+ }
+}

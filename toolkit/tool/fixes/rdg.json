@@ -1,0 +1,32 @@
+{
+ "config": {
+  "running_head": [
+   "READING"
+  ],
+  "part": 112,
+  "title": "Reading",
+  "kw_main": "reading",
+  "keywords": [
+   [
+    "reading",
+    "[Rr]eading|[Cc]lerk|[Ss]tand"
+   ]
+  ],
+  "word_fixes": {
+   "1079": [
+    [
+     "reading.l",
+     "reading.1",
+     null
+    ]
+   ]
+  },
+  "force": {
+   "Reading By Clerk": "topic"
+  }
+ },
+ "cite_fixes": {},
+ "extra_notes": {
+  "1.0": "On p. 8749, while the assistant legislative clerk is reading the conference report on H.R. 10 (civil rights of institutionalized persons), Mr. Bayh asks, “Is it proper to request that the clerk sit while reading?” The Presiding Officer: “There is nothing in the rules that indicates whether the clerk should sit or stand.” Mr. Thurmond has no objection to his sitting, and the clerk continues to read while sitting."
+ }
+}

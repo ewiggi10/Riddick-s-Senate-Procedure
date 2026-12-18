@@ -1,0 +1,56 @@
+{
+ "config": {
+  "running_head": [
+   "OFFICERS OF THE SENATE",
+   "SENATE PROCEDURE"
+  ],
+  "part": 91,
+  "title": "Official Reporters—Read Back Transcript",
+  "kw_main": "reporter",
+  "keywords": [
+   [
+    "reporter",
+    "[Rr]eporter|REPORTER|[Tt]ranscript|[Rr]ead back|[Rr]ead the"
+   ]
+  ],
+  "page_start": {
+   "955": 530
+  },
+  "page_cut": {
+   "955": [
+    [
+     600,
+     658
+    ]
+   ],
+   "956": [
+    [
+     265,
+     760
+    ]
+   ]
+  },
+  "word_fixes": {
+   "955": [
+    [
+     "Chair.l",
+     "Chair. @1",
+     null,
+     null
+    ]
+   ]
+  }
+ },
+ "markers": {
+  "1": {
+   "page": 955,
+   "replace": "@1"
+  }
+ },
+ "tokens": {
+  "ofthe": "of the"
+ },
+ "extra_notes": {
+  "1.0": "On these pages of December 2, 1969, during the debate on the tax reform bill, Mr. Percy sends four perfecting amendments to the desk and asks that they be considered en bloc. Mr. Gore protests that consent “was not so granted”; the Presiding Officer answers that the Chair “asked if there were objections, and heard none,” and asks: “would the Senator like the record read back?” At the top of p. 36443, when Mr. Gore asks to have the Record read, the Presiding Officer says “The official reporter will read the RECORD” (printed with a question mark), and the Official Reporter of Debates (Mr. Grant E. Perry) reads the exchange back, ending “The PRESIDING OFFICER. Without objection, it is so ordered.” Mr. Gore then withdraws his request."
+ }
+}

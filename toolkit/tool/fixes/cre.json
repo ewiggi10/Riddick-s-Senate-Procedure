@@ -1,0 +1,1009 @@
+{
+ "config": {
+  "running_head": [
+   "CREDENTIALS AND OATH OF OFFICE",
+   "SENATE PROCEDURE"
+  ],
+  "part": 43,
+  "kw_main": "oath",
+  "toc": "heads",
+  "keywords": [
+   [
+    "oath",
+    "[Oo]ath"
+   ],
+   [
+    "credential",
+    "[Cc]redential|certificate"
+   ],
+   [
+    "sworn",
+    "sworn|swear"
+   ],
+   [
+    "seat",
+    "[Ss]eat"
+   ]
+  ],
+  "force": {
+   "\"Gove~nor.": "text",
+   "Credentials Presented En Bloc:": "subhead",
+   "Matters Held Not Privileged:": "subhead",
+   "Practice of Senate in Administering Oaths:": "subhead",
+   "Privileged Status and Precedence of Business:": "subhead",
+   "&e also \"Salaries, etc.,\" pp. 1251-1253.": "see"
+  },
+  "word_fixes": {
+   "703": [
+    [
+     ",",
+     "",
+     null,
+     218.33
+    ]
+   ],
+   "697": [
+    [
+     "\"Gove~nor.",
+     "\"Gove~nor.",
+     null,
+     345.61,
+     8.7
+    ],
+    [
+     "\"Gove~nor.",
+     "\"Gove~nor.",
+     null,
+     506.01,
+     8.7
+    ]
+   ],
+   "698": [
+    [
+     "\"Gove~nor.",
+     "\"Gove~nor.",
+     null,
+     214.45,
+     8.7
+    ]
+   ]
+  },
+  "text_links": [
+   [
+    "as required by the Constitution",
+    [
+     "doc-const-art1-s3c3"
+    ]
+   ],
+   [
+    "under the Constitution(?= to appoint)",
+    [
+     "doc-const-amdt17"
+    ]
+   ],
+   [
+    "[\"“]Lame-Duck[\"”] amendment—\\(Twentieth\\)",
+    [
+     "doc-const-amdt20"
+    ]
+   ]
+  ],
+  "title_override": {
+   "135": "Credentials of Senators-Elect"
+  },
+  "law_notes": {
+   "rule-II": "Riddick's quotes paragraphs 1 and 2 of Rule II, and in the text above prints the forms that are now its paragraph 3. Read side by side with this 1995 text, the wording is the same, with small differences of printing: the Manual writes “Senators elect” without the hyphen in paragraph 1; in the Certificate of Appointment it has no comma after “D——” (“do hereby appoint C—— D—— a Senator”); and its third form reads “in the year of our Lord,” where Riddick's prints “Our Lord.” The Manual's paragraph 3 also says the Secretary of the Senate shall send copies of the forms to each governor and secretary of state, in words close to the 1934 and 1961 resolutions Riddick's quotes in footnote 8."
+  }
+ },
+ "tokens": {
+  "Gove~nor.": "Governor.",
+  "foliows": "follows",
+  "LegislatUre": "Legislature",
+  "&e": "See"
+ },
+ "seqs": [
+  [
+   [
+    "_",
+    "day",
+    "of",
+    "__",
+    ",",
+    "19_,",
+    "AL-_",
+    "_",
+    "_",
+    "B",
+    "was"
+   ],
+   [
+    "____",
+    "day",
+    "of",
+    "________,",
+    "19__,",
+    "A________",
+    "B________",
+    "was"
+   ]
+  ],
+  [
+   [
+    "January,",
+    "19",
+    "__",
+    "."
+   ],
+   [
+    "January,",
+    "19__."
+   ]
+  ],
+  [
+   [
+    "State",
+    "of",
+    "___",
+    "a",
+    "Senator"
+   ],
+   [
+    "State",
+    "of",
+    "________",
+    "a",
+    "Senator"
+   ]
+  ],
+  [
+   [
+    "governor",
+    "___",
+    ","
+   ],
+   [
+    "governor",
+    "________,"
+   ]
+  ],
+  [
+   [
+    "at",
+    "___",
+    "this",
+    "_",
+    "day",
+    "of",
+    "___",
+    ","
+   ],
+   [
+    "at",
+    "________",
+    "this",
+    "____",
+    "day",
+    "of",
+    "________,"
+   ]
+  ],
+  [
+   [
+    "Lord",
+    "19",
+    "__",
+    "."
+   ],
+   [
+    "Lord",
+    "19__."
+   ]
+  ],
+  [
+   [
+    "\"C",
+    "_",
+    "_",
+    "_",
+    "D",
+    "_",
+    "_",
+    "_"
+   ],
+   [
+    "\"C________",
+    "D________,"
+   ]
+  ],
+  [
+   [
+    "\"Gove~nor."
+   ],
+   [
+    "\"Governor."
+   ]
+  ],
+  [
+   [
+    "HE",
+    "___",
+    "F",
+    "___",
+    ","
+   ],
+   [
+    "\"E________",
+    "F________,"
+   ]
+  ],
+  [
+   [
+    "the",
+    "day",
+    "of",
+    "___",
+    ",",
+    "19",
+    "_,",
+    "A",
+    "B",
+    "_",
+    "_",
+    "_",
+    "was"
+   ],
+   [
+    "the",
+    "____",
+    "day",
+    "of",
+    "________,",
+    "19__,",
+    "A________",
+    "B________",
+    "was"
+   ]
+  ],
+  [
+   [
+    "January,",
+    "19",
+    "_,",
+    "to"
+   ],
+   [
+    "January,",
+    "19__,",
+    "to"
+   ]
+  ],
+  [
+   [
+    "the",
+    "___",
+    "of",
+    "C",
+    "_",
+    "_",
+    "_",
+    "D",
+    "_",
+    "_",
+    "_",
+    "."
+   ],
+   [
+    "the",
+    "________",
+    "of",
+    "C________",
+    "D________."
+   ]
+  ],
+  [
+   [
+    "governor",
+    "__",
+    ","
+   ],
+   [
+    "governor",
+    "________,"
+   ]
+  ],
+  [
+   [
+    "at",
+    "this",
+    "_",
+    "day",
+    "of",
+    "__",
+    ","
+   ],
+   [
+    "at",
+    "________",
+    "this",
+    "____",
+    "day",
+    "of",
+    "________,"
+   ]
+  ],
+  [
+   [
+    "Lord",
+    "19_."
+   ],
+   [
+    "Lord",
+    "19__."
+   ]
+  ],
+  [
+   [
+    "\"E",
+    "_",
+    "_",
+    "_",
+    "F",
+    "_",
+    "_",
+    "_"
+   ],
+   [
+    "\"E________",
+    "F________,"
+   ]
+  ],
+  [
+   [
+    "\"G",
+    "_",
+    "_",
+    "H",
+    "___",
+    ","
+   ],
+   [
+    "\"G________",
+    "H________,"
+   ]
+  ],
+  [
+   [
+    "of",
+    "__",
+    ",",
+    "I,",
+    "A",
+    "B",
+    ",",
+    "the"
+   ],
+   [
+    "of",
+    "________,",
+    "I,",
+    "A________",
+    "B________,",
+    "the"
+   ]
+  ],
+  [
+   [
+    "appoint",
+    "C",
+    "D",
+    ",",
+    "a"
+   ],
+   [
+    "appoint",
+    "C________",
+    "D________,",
+    "a"
+   ]
+  ],
+  [
+   [
+    "the",
+    "__",
+    "of",
+    "E",
+    "F",
+    ",",
+    "is"
+   ],
+   [
+    "the",
+    "________",
+    "of",
+    "E________",
+    "F________,",
+    "is"
+   ]
+  ],
+  [
+   [
+    "governor",
+    "_",
+    "_",
+    ","
+   ],
+   [
+    "governor",
+    "________,"
+   ]
+  ],
+  [
+   [
+    "at",
+    "this",
+    "day",
+    "of",
+    "__",
+    ","
+   ],
+   [
+    "at",
+    "________",
+    "this",
+    "________",
+    "day",
+    "of",
+    "____,"
+   ]
+  ],
+  [
+   [
+    "\"G",
+    "_",
+    "_",
+    "_",
+    "H",
+    "_",
+    "_",
+    "_"
+   ],
+   [
+    "\"G________",
+    "H________,"
+   ]
+  ],
+  [
+   [
+    "\"I",
+    "_",
+    "_",
+    "J",
+    "-----."
+   ],
+   [
+    "\"I________",
+    "J________,"
+   ]
+  ],
+  [
+   [
+    "Six-",
+    "Year"
+   ],
+   [
+    "Six-Year"
+   ]
+  ],
+  [
+   [
+    "well-",
+    "bound"
+   ],
+   [
+    "well-bound"
+   ]
+  ],
+  [
+   [
+    "State",
+    "8"
+   ],
+   [
+    "States"
+   ]
+  ],
+  [
+   [
+    "21.)",
+    "."
+   ],
+   [
+    "21.)"
+   ]
+  ],
+  [
+   [
+    "even.",
+    "at"
+   ],
+   [
+    "even",
+    "at"
+   ]
+  ],
+  [
+   [
+    "exam~",
+    "ple,"
+   ],
+   [
+    "example,"
+   ]
+  ],
+  [
+   [
+    "form-the"
+   ],
+   [
+    "form—the"
+   ]
+  ],
+  [
+   [
+    "office-but"
+   ],
+   [
+    "office—but"
+   ]
+  ],
+  [
+   [
+    "Administered-Circumstances"
+   ],
+   [
+    "Administered—Circumstances"
+   ]
+  ],
+  [
+   [
+    "amendment-(Twentieth),"
+   ],
+   [
+    "amendment—(Twentieth),"
+   ]
+  ],
+  [
+   [
+    "Up-Candidate"
+   ],
+   [
+    "Up—Candidate"
+   ]
+  ],
+  [
+   [
+    "execu",
+    "ti",
+    "ve"
+   ],
+   [
+    "executive"
+   ]
+  ],
+  [
+   [
+    "appoint·",
+    "ee"
+   ],
+   [
+    "appointee"
+   ]
+  ],
+  [
+   [
+    "Senator·elect"
+   ],
+   [
+    "Senator-elect"
+   ]
+  ],
+  [
+   [
+    "high·",
+    "est"
+   ],
+   [
+    "highest"
+   ]
+  ],
+  [
+   [
+    "unani·",
+    "mous"
+   ],
+   [
+    "unanimous"
+   ]
+  ],
+  [
+   [
+    "consid~",
+    "eration."
+   ],
+   [
+    "consideration."
+   ]
+  ],
+  [
+   [
+    "SENATORS",
+    "..",
+    "ELECT"
+   ],
+   [
+    "SENATORS-ELECT"
+   ]
+  ],
+  [
+   [
+    "State.",
+    "\""
+   ],
+   [
+    "State.\""
+   ]
+  ]
+ ],
+ "cite_fixes": {
+  "1.0": {
+   "dates": [
+    [
+     1890,
+     12,
+     30
+    ],
+    [
+     1891,
+     1,
+     5
+    ]
+   ]
+  },
+  "13.1": {
+   "dates": [
+    [
+     1961,
+     6,
+     15
+    ],
+    [
+     1961,
+     7,
+     17
+    ]
+   ]
+  },
+  "50.0": {
+   "why": "govinfo.gov's Serial Set has the Senate Journals of the 45th Congress's 2d and 3d sessions only, not its 1st session (October 15 to December 3, 1877)"
+  },
+  "50.1": {
+   "why": "govinfo.gov's Serial Set has the Senate Journals of the 45th Congress's 2d and 3d sessions only, not its 1st session (October 15 to December 3, 1877)"
+  },
+  "65.1": {
+   "sess": "52-1",
+   "note": "Riddick's prints the session as “52-2,” but February 25, 1892 fell in the first session of the 52d Congress (52-1); the second session began in December 1892. This page is from the 52d Congress's first-session Journal."
+  },
+  "21.0": {
+   "pages": [
+    [
+     3,
+     3
+    ],
+    [
+     279,
+     279
+    ],
+    [
+     344,
+     344
+    ],
+    [
+     456,
+     456
+    ]
+   ],
+   "note": "Riddick's prints the first page as “p. 2,” but the Journal of this session has no page 2 of proceedings: it begins on page 3 with Thursday, January 3, 1935, where Rush D. Holt's credentials from West Virginia were laid before the Senate and ordered to be placed on file. Page 3 is shown, as footnote 22 cites it. The other pages are as printed."
+  },
+  "79.0": {
+   "dates": [
+    [
+     1930,
+     12,
+     2
+    ]
+   ],
+   "note": "Riddick's dates this December 1, 1930, but page 5 of the Journal of the 71st Congress, 3d session is in the proceedings of Tuesday, December 2, 1930 (December 1 ends on page 3), the day footnotes 55, 64 and 76 cite for this same page. The page is as printed."
+  }
+ },
+ "markers": {},
+ "extra_notes": {
+  "5.0": "Riddick's gives no date for these pages; they are in the Journal's entry for Monday, January 31, 1938. Page 117 ends the sitting of Friday, January 28, and at its foot begins Monday, January 31; page 118 has Senator Frederick Steiwer's letters resigning “effective January 31, 1938,” and the telegram of Governor Charles H. Martin of Oregon, dated January 29, 1938: “I am today appointing Hon. Alfred Evan Reames, of Medford, Oreg., United States Senator for Oregon, effective February 1, vice Steiwer, resigned.” (Riddick's text spells the name “Reams.”)",
+  "13.1": "Riddick's names two days, June 15 and July 17, 1961, for three pages. Page 10522 is June 15 (John G. Tower of Texas presents his certificate of election and takes the oath) and page 12650 is July 17 (S. Res. 178, fixing the beginning of his term of service as June 15, 1961, is agreed to). Page 12309 is in the proceedings of July 12, 1961, a day Riddick's does not name: there Senator Mansfield reports S. Res. 178 from the Committee on Rules and Administration. All three pages are shown as printed.",
+  "53.0": "The special session of the Senate of the 53d Congress (March 4 to April 15, 1893) has no Journal volume of its own on govinfo.gov: its Journal is bound in the same volume as the 52d Congress, 2d session, with its pages numbered on from it, so “p. 178” is page 178 of that volume. The page carries the proceedings of March 29, 1893.",
+  "22.6": "On page 456 the Journal's own running head reads “May 13,” a printer's slip repeated on the pages around it; the page is in the proceedings of June 19, 1935 (the entry for Thursday, June 20 begins on page 458), where the report of the Committee on Privileges and Elections on the right of Rush D. Holt to his seat is taken up.",
+  "21.0": "On page 456 the Journal's own running head reads “May 13,” a printer's slip repeated on the pages around it; the page is in the proceedings of June 19, 1935 (the entry for Thursday, June 20 begins on page 458), where the report of the Committee on Privileges and Elections on the right of Rush D. Holt to his seat is taken up."
+ },
+ "footnote_pages": {
+  "698": [
+   [
+    8,
+    "Resolved, That the Secretary of the Senate shall send copies of these suggested forms and these resolutions to the executive and secretary of each State wherein an election is about to take place or an appointment is to be made in season that they may use such forms if they see fit. (S. Journal 17, 73-2, Jan. 4, 1934; S. Journal 547, 87-1, July 17, 1961.)"
+   ],
+   [
+    9,
+    "Feb. 4, 1885, 48-2, Record, p. 1244."
+   ],
+   [
+    10,
+    "Feb. 1, 1910, 61-2, Record, pp. 1319-20."
+   ],
+   [
+    11,
+    "Dec. 21, 1905, 59-1, Record, p. 667."
+   ],
+   [
+    12,
+    "June 13, 1906, 59-1, Record, p. 8453."
+   ]
+  ],
+  "709": [
+   [
+    76,
+    "Mar. 3, 1927, 69-2, Journal, pp. 268-69, Record, pp. 5513-19; Dec. 2, 1930, 71-3, Journal, p. 5, Record, p. 32."
+   ],
+   [
+    77,
+    "Dec. 5, 1916, 64-2, Record, pp. 11, 12."
+   ],
+   [
+    78,
+    "Jan. 3, 1947, 80-1, Record, pp. 3-32."
+   ],
+   [
+    79,
+    "Dec. 1, 1930, 71-3, Journal, p. 5."
+   ],
+   [
+    80,
+    "See Dec. 12, 1929, 71-2, Journal, pp. 38, 39, Record, pp. 529, 533."
+   ],
+   [
+    81,
+    "Mar. 3, 1927, 69-2, Journal, pp. 268-69, Record, pp. 5513-19, 5531."
+   ],
+   [
+    82,
+    "Jan. 3, 1951, 82-1, Record, p. 3; Jan. 3, 1953, 83-1, Record, p. 7; Jan. 3, 1941, 77-1, Record, pp. 3-4; see Mar. 27, 1942, 77-2, Record, p. 3063."
+   ],
+   [
+    83,
+    "Ibid."
+   ],
+   [
+    84,
+    "Aug. 5, 1964, 88-2, Record, pp. 18110-111; July 30, 1964, 88-2, Record, pp. 18107-20; Aug. 12 and 13, 1964, 88-2, Record, pp. 19395-413, 19416-22."
+   ]
+  ]
+ },
+ "fn_replace": {
+  "19": [
+   [
+    "Eiden",
+    "Biden"
+   ],
+   [
+    "\\.:lbjection",
+    "objection"
+   ],
+   [
+    "ofthe",
+    "of the"
+   ],
+   [
+    "V ALEO",
+    "VALEO"
+   ],
+   [
+    "'''I do",
+    "\"I do"
+   ],
+   [
+    "God\\.'''",
+    "God.\""
+   ]
+  ],
+  "38": [
+   [
+    "p\\.l\\b",
+    "p. 1"
+   ]
+  ],
+  "47": [
+   [
+    "Nev\\.",
+    "Nov."
+   ]
+  ],
+  "57": [
+   [
+    "1675 \\.",
+    "1675."
+   ]
+  ],
+  "58": [
+   [
+    "Jou:rnal",
+    "Journal"
+   ]
+  ],
+  "18": [
+   [
+    "Journa l",
+    "Journal"
+   ]
+  ],
+  "16": [
+   [
+    "69- Special Session",
+    "69-Special Session"
+   ]
+  ],
+  "7": [
+   [
+    "&e\\b",
+    "See"
+   ]
+  ]
+ },
+ "day_cites": {
+  "6": [
+   {
+    "span": "Senate Journal, 83-1, p. 3",
+    "kind": "journal",
+    "dates": "Jan. 3, 1953",
+    "sess": "83-1",
+    "pages": "p. 3"
+   },
+   {
+    "span": "Record, 83-1, p. 3",
+    "kind": "record",
+    "dates": "Jan. 3, 1953",
+    "sess": "83-1",
+    "pages": "p. 3"
+   }
+  ],
+  "8": [
+   {
+    "span": "S. Journal 17, 73-2, Jan. 4, 1934",
+    "kind": "journal",
+    "dates": "Jan. 4, 1934",
+    "sess": "73-2",
+    "pages": "p. 17"
+   },
+   {
+    "span": "S. Journal 547, 87-1, July 17, 1961",
+    "kind": "journal",
+    "dates": "July 17, 1961",
+    "sess": "87-1",
+    "pages": "p. 547"
+   }
+  ],
+  "19": [
+   {
+    "span": "Jan. 3, 1973, 93-1, Record (daily), p. 7",
+    "kind": "record",
+    "dates": "Jan. 3, 1973",
+    "sess": "93-1",
+    "pages": "p. S 7"
+   },
+   {
+    "span": "Jan. 6, 1973, 93-1, Record (daily), p. 271",
+    "kind": "record",
+    "dates": "Jan. 6, 1973",
+    "sess": "93-1",
+    "pages": "p. S 271"
+   }
+  ],
+  "5": [
+   {
+    "span": "Senate Journal, 75-3, pp. 117-18",
+    "kind": "journal",
+    "dates": "Jan. 31, 1938",
+    "sess": "75-3",
+    "pages": "pp. 117-18"
+   }
+  ]
+ },
+ "daily_phrases": {
+  "19.0": {
+   "S": "SENATOR-ELECT BIDEN"
+  },
+  "19.1": {
+   "S": "Wilmington General Hospital"
+  }
+ },
+ "jrn_search": {
+  "6.0": {
+   "S": "KUCHEL",
+   "pick": 3,
+   "span": [
+    3,
+    3
+   ],
+   "note": "The Senate Journal of the 83d Congress is not on govinfo.gov, so the Record of the same day is shown. On January 3, 1953, the first day of the 83d Congress, the Vice President laid before the Senate the certificate of Governor Earl Warren appointing Thomas H. Kuchel a Senator from California “until the vacancy therein, caused by the resignation of Richard M. Nixon, is filled by election” (Record, p. 3). Kuchel was sworn in later that day with the Senators-elect (p. 8)."
+  },
+  "8.1": {
+   "S": "convenient and sufficient forms",
+   "pick": 12649,
+   "span": [
+    12649,
+    12649
+   ],
+   "note": "The Senate Journal of the 87th Congress is not on govinfo.gov, so the Record of the same day is shown. On July 17, 1961 the Senate agreed to a resolution declaring that “in the opinion of the Senate, the following are convenient and sufficient forms of the certificates of election of a Senator for a six-year term or an unexpired term, or for the appointment of a Senator to fill a vacancy,” with the forms Riddick's prints and the same direction to the Secretary of the Senate (Record, p. 12649)."
+  },
+  "18.0": {
+   "S": "Bethesda Naval Hospital",
+   "pick": 8,
+   "span": [
+    8,
+    8
+   ],
+   "note": "The Senate Journal of the 90th Congress is not on govinfo.gov, so the Record of the same day is shown. On January 10, 1967 the Senate agreed to a resolution authorizing the oath to be administered to Walter F. Mondale, Senator-elect from Minnesota, who was “temporarily unable, by reason of illness at Bethesda Naval Hospital, to appear in person” (Record, p. 8)."
+  },
+  "18.1": {
+   "S": "MONDALE",
+   "pick": 296,
+   "span": [
+    296,
+    296
+   ],
+   "note": "The Senate Journal of the 90th Congress is not on govinfo.gov, so the Record of the same day is shown. On January 12, 1967, under the heading “Administration of oath to Walter F. Mondale, Senator-elect,” the Vice President reported that, as authorized by the Senate's resolution, the oath had been administered to Senator Mondale (Record, p. 296)."
+  },
+  "37.3": {
+   "S": "CREDENTIALS",
+   "pick": 3,
+   "span": [
+    3,
+    4
+   ],
+   "note": "The Senate Journal of the 84th Congress is not on govinfo.gov, so the Record of the same day is shown. On January 5, 1955, the first day of the 84th Congress, the Vice President laid before the Senate certificates of appointment (p. 3); the credentials of Senators elected for 6-year terms, received before the sine die adjournment of December 2, 1954, are recorded on p. 4."
+  },
+  "50.0": {
+   "S": "Spofford",
+   "pick": 78,
+   "span": [
+    78,
+    80
+   ],
+   "note": "govinfo.gov has no Senate Journal for the 45th Congress's 1st session (October 15 to December 3, 1877), so the Record of the same day is shown. On October 17, 1877 a motion was made that the credentials of Henry M. Spofford, claiming a seat from Louisiana, be received and that he be sworn in (p. 78); Senator Hoar raised a question of order on the privilege of credentials under the rule, and the rule was read in the debate (pp. 79–80). Journal pages 16–17 cannot be matched line for line to these pages."
+  },
+  "50.1": {
+   "S": "Kellogg",
+   "pick": 728,
+   "span": [
+    728,
+    730
+   ],
+   "note": "govinfo.gov has no Senate Journal for the 45th Congress's 1st session, so the Record of the same day is shown. On November 28, 1877 the Senate took up the resolution that William Pitt Kellogg is entitled to a seat from Louisiana for six years and be “admitted thereto upon taking the proper oath” (pp. 728–730); the debate turns on whether the question was privileged and the Senate voted by yeas and nays to proceed to its consideration (p. 730)."
+  },
+  "87.0": {
+   "S": "resolution was agreed to",
+   "pick": 19422,
+   "span": [
+    19422,
+    19422
+   ],
+   "note": "The Senate Journal of the 88th Congress is not on govinfo.gov, so the Record of the same day is shown. On August 13, 1964 the Senate, after tabling Senator Prouty's amendment by 68 yeas to 25 nays, agreed to S. Res. 351, affirming that Pierre Salinger is entitled to his seat: “The question is on agreeing to the resolution. The resolution was agreed to.” (Record, p. 19422; the resolution's text is on p. 19396)."
+  }
+ }
+}

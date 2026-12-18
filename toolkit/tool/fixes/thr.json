@@ -1,0 +1,36 @@
+{
+ "config": {
+  "running_head": [
+   "SENATE PROCEDURE",
+   "THREE READINGS OF BILL"
+  ],
+  "part": 136,
+  "title": "Three Readings of Bill and Consideration of Resolution",
+  "kw_main": "reading",
+  "keywords": [
+   [
+    "reading",
+    "[Rr]eading"
+   ]
+  ],
+  "toc_opening": [
+   "Rule "
+  ]
+ },
+ "cite_fixes": {},
+ "extra_notes": {},
+ "tokens": {
+  "mav": "may"
+ },
+ "seqs": [
+  [
+   [
+    "240-",
+    "248."
+   ],
+   [
+    "240-248."
+   ]
+  ]
+ ]
+}

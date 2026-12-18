@@ -1,0 +1,31 @@
+{
+ "config": {
+  "running_head": [
+   "SENATE PROCEDURE"
+  ],
+  "part": 82,
+  "title": "Majority Vote",
+  "kw_main": "majority",
+  "keywords": [
+   [
+    "majority",
+    "[Mm]ajority|MAJORITY"
+   ]
+  ],
+  "page_start": {
+   "912": 230
+  }
+ },
+ "tokens": {
+  "quorum'": "quorum",
+  "business-a": "business—a",
+  "present-with": "present—with"
+ },
+ "seqs": [],
+ "cite_fixes": {},
+ "markers": {},
+ "extra_notes": {
+  "1.0": "September 16, 1961. The Senate is debating Mr. Mansfield’s motion “to proceed to the consideration of Senate Resolution 4, a resolution to amend the cloture rule” (Rule XXII) so that cloture could be adopted by three-fifths of those voting (heading “Cloture—Proposed Amendment of Rule XXII,” p. 19857). A cloture petition had been filed that morning on that motion, “the question of taking up the measure … for the amendment of rule XXII”; Mr. Javits asks whether a point of order may be made against it, and the Vice President answers that the motion and petition follow the procedure in the Senate Manual (p. 19857). Senators argue for “majority rule” in the Senate (Mr. McNamara, Mr. Hart, Mr. Case), and on p. 19859 the Vice President, at Mr. Hill’s request, reads Rule XXII: debate on the motion can be closed only if “two-thirds of the Senators present and voting” agree, and he adds that this is not a ruling on a hypothetical question. These pages show the motion to consider a resolution amending a Senate rule and how it was handled; they do not say in so many words that a majority vote is required to consider such a resolution, which is Riddick’s summary of the precedent."
+ },
+ "page_notes": {}
+}

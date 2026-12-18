@@ -1,0 +1,133 @@
+{
+ "config": {
+  "running_head": [
+   "SENATE PROCEDURE",
+   "PERSONAL PRIVILEGE"
+  ],
+  "part": 100,
+  "title": "Personal Privilege",
+  "kw_main": "personal privilege",
+  "keywords": [
+   [
+    "personal privilege",
+    "[Pp]ersonal\\s+privilege|PERSONAL PRIVILEGE|[Qq]uestion\\s+of\\s+(personal\\s+)?privilege|[Pp]rivilege"
+   ]
+  ],
+  "page_start": {
+   "984": 355
+  },
+  "page_cut": {
+   "984": [
+    [
+     630,
+     644
+    ]
+   ],
+   "986": [
+    [
+     300,
+     700
+    ]
+   ]
+  },
+  "word_fixes": {
+   "984": [
+    [
+     "question,l",
+     "question,1",
+     null
+    ]
+   ]
+  }
+ },
+ "tokens": {
+  "bilJ.": "bill.",
+  "Privilege-When": "Privilege—When",
+  "Session-Executive": "Session—Executive"
+ },
+ "seqs": [
+  [
+   [
+    "897",
+    "-898."
+   ],
+   [
+    "897-898."
+   ]
+  ]
+ ],
+ "cite_fixes": {
+  "5.7": {
+   "dates": [
+    [
+     1940,
+     5,
+     14
+    ]
+   ],
+   "pages": [
+    [
+     6061,
+     6061
+    ]
+   ],
+   "sess": "76-3",
+   "note": "The book prints “May 14, 1940, 75-3, Record, p. 5061.” May 14, 1940 was in the 76th Congress, 3d session, and p. 5061 is in the Senate’s proceedings for April 26, 1940. The ruling is on p. 6061, in the proceedings for May 14, 1940, which is how footnote 6 cites the same day; that page is shown."
+  },
+  "5.8": {
+   "dates": [
+    [
+     1940,
+     4,
+     16
+    ]
+   ],
+   "sess": "76-3",
+   "note": "The book prints “Apr. 15, 1940, 75-3.” Pages 4575 and 4577 are in the Senate’s proceedings for April 16, 1940, in the 76th Congress, 3d session (the same footnote later cites “Apr. 16, 1940, 76-3, Record, p. 4575”)."
+  },
+  "3.1": {
+   "pages": [
+    [
+     11792,
+     11794
+    ]
+   ],
+   "note": "The book cites pp. 11792–93. There Mr. La Follette, rising to “a question in the nature of a question of personal privilege,” moves to take up S. Res. 386, the resolution for investigating the statements on campaign contributions, and Mr. Smoot answers that he yielded only for a question of personal privilege. The ruling itself is on the next page, p. 11794: Mr. Williams makes the point that the motion, “although … not a point of personal privilege,” was “of the very highest privilege,” and the President pro tempore overrules it. Page 11794 is added. The Journal, p. 617, records the same ruling."
+  }
+ },
+ "extra_notes": {
+  "1.0": "February 16, 1925: Mr. Stanley rises to a question of personal privilege to answer a newspaper story; Mr. Shortridge makes the point of order that he is not addressing himself to a question of privilege, and the Presiding Officer holds that “for the last 10 minutes the Senator has not been addressing himself to a question of personal privilege.”",
+  "1.1": "September 16, 1922, during the presentation of petitions and memorials: Mr. Curtis makes the point of order that debate is out of order unless Mr. Heflin is addressing himself to a question of personal privilege, and the Chair sustains it; Mr. Heflin then rises to a question of personal privilege.",
+  "2.0": "April 11, 1951, during the call of the calendar: the Vice President tells Mr. Tobey that “at any time a Senator may rise to a question of personal privilege,” but that “in the midst of the call of the calendar, a Senator who did so would be required to confine himself to the matter of privilege which he raised.”",
+  "2.1": "The same page as footnote 1: the Chair holds that Mr. Stanley has strayed from his question of personal privilege.",
+  "4.0": "The same page as footnote 2: “at any time a Senator may rise to a question of personal privilege if he states the question of personal privilege.”",
+  "5.0": "February 17, 1915: the ruling is on p. 3943, where Mr. Gallinger, who has the floor, says that if Mr. Clarke of Arkansas rises to a question of personal privilege “I must yield,” and the Presiding Officer begins to answer. Pages 3941–3942 hold the debate that leads up to it.",
+  "5.1": "February 19, 1925: Mr. Harreld rises to a question of personal privilege while Mr. Pepper has the floor; the President pro tempore: “The Senator can not rise to a question of personal privilege while a Senator is occupying the floor.”",
+  "5.2": "July 8, 1937: the Journal records that the President pro tempore sustained Mr. Robinson’s point of order against Mr. Burke “on the ground that a question of personal privilege cannot be raised while another Senator has the floor,” and later said: “Senators cannot rise for a question of personal privilege when a Senator is speaking without his personal consent.”",
+  "5.3": "July 8, 1937: Mr. Burke rises to a question of personal privilege during Mr. Logan’s speech, and Mr. Robinson makes the point of order that he is not stating one.",
+  "5.4": "June 12, 1952: Mr. Smith of New Jersey rises to a matter of personal privilege; the Vice President: “The Senator from New Jersey cannot be recognized unless the Senator from California yields to him.”",
+  "5.5": "July 5, 1952: Mr. Benton rises to a matter of personal privilege while Mr. Hickenlooper has the floor; the Vice President: “Unless the Senator from Iowa yields, the Senator from Connecticut cannot pursue that matter.”",
+  "5.6": "March 27, 1947: Mr. Flanders and Mr. Tobey rise to questions of personal privilege while Mr. Wherry has the floor; the President pro tempore reminds Mr. Wherry that he can yield only for a question, and that “the Senator from Nebraska has the floor.”",
+  "5.7": "May 14, 1940: Mr. McCarran twice claims “a point of personal privilege” while Mr. Barkley has the floor; the Presiding Officer: “The Senator from Kentucky is not required to yield on a question of personal privilege.”",
+  "5.8": "April 16, 1940: on p. 4575 Mr. Reed rises to a question of personal privilege while Mr. Smathers has the floor; the Presiding Officer: “The Senator may not take another Senator from the floor on a question of personal privilege.” On p. 4577, with the roles reversed, the Chair says that unless the Senator from Kansas yields, “the Chair is not in position to take him off the floor.”",
+  "5.9": "The same Journal page as above (the book cites the day twice in this footnote).",
+  "5.10": "The same Record page as above (the book cites the day twice in this footnote).",
+  "5.11": "March 13, 1933: the Presiding Officer tells Mr. McCarran that he “cannot interrupt the Senator from Indiana and take him off the floor for the purpose of raising a question of personal privilege”; Mr. Robinson of Indiana then yields to him.",
+  "5.12": "September 21, 1922: Mr. Shortridge rises to a question of personal privilege while Mr. Harrison has the floor, and Mr. Harrison answers that he yields only for a question.",
+  "5.13": "June 3, 1953: Mr. Kerr raises a point of personal privilege during the debate; the Presiding Officer: “The point of personal privilege is out of order.”",
+  "5.14": "June 28, 1939: Mr. Connally rises to a question of personal privilege; the Presiding Officer: “The Senator from Texas cannot take the Senator from New Mexico from the floor.” Mr. Hatch then yields to him.",
+  "5.15": "October 13, 1949: while Mr. Cain has the floor, the Chair rules that the senior Senator from Washington cannot take the junior Senator off the floor, and tells Mr. Magnuson (p. 14413) that without unanimous consent he cannot take the floor on a question of personal privilege.",
+  "5.16": "The same page as the April 16, 1940 citation above: “The Senator may not take another Senator from the floor on a question of personal privilege.”",
+  "6.0": "The same page as footnote 5’s May 14, 1940 citation: “The Senator from Kentucky is not required to yield on a question of personal privilege.”",
+  "6.1": "The same page as footnote 5: the President pro tempore holds that Mr. Wherry has the floor and need yield only for a question.",
+  "6.2": "June 19, 1948: Mr. Lucas twice rises to a question of personal privilege while Mr. Langer has the floor; Mr. Langer declines to yield “for any purpose whatsoever,” and the Presiding Officer: “The Senator declines to yield.”",
+  "6.3": "The same page as footnote 5: Mr. Benton cannot pursue his matter of personal privilege unless Mr. Hickenlooper yields.",
+  "7.0": "December 23, 1982: on p. 33560 the Vice President says the Senator from Kentucky “has the floor and he is not required to yield”; on p. 33561 he answers a parliamentary inquiry: “A Senator is not required to yield on a question of personal privilege raised by another Senator.”",
+  "8.0": "The same page as footnote 1: during the presentation of petitions and memorials, the Chair sustains the point of order that debate is out of order unless the Senator is addressing himself to a question of personal privilege.",
+  "9.0": "March 2, 1927: “Mr. Hale rose to a question of personal privilege; when Mr. Reed of Pennsylvania raised a question of order, viz, that the reading of the Journal could not be interrupted,” and the Vice President held so.",
+  "9.1": "March 2, 1927: during the reading of the Journal Mr. Hale rises to a question of personal privilege, Mr. Reed of Pennsylvania makes the point of order, and the Vice President orders the reading of the Journal to go on (“The regular order is the reading of the Journal”). Mr. Hale makes his statement later, on p. 5292.",
+  "10.0": "February 12, 1927: the Journal records that Mr. Wheeler, “rising to a question of personal privilege,” began a statement about the bill, and Mr. Glass raised the question of order that the matter was not debatable.",
+  "10.1": "February 12, 1927, on Mr. Pepper’s motion to proceed to his motion that the Senate recede from certain Senate amendments to H. R. 2: the Vice President holds the motion not debatable under Rule VIII, Mr. Wheeler rises to a question of personal privilege, and the Vice President rules: “Debate is out of order.”",
+  "12.0": "September 23, 1961: Mr. Gore rises to a point of personal privilege while Mr. Byrd of Virginia has the floor; the Presiding Officer: “The Senator from Virginia would have to yield the floor before the Senator could do so.”"
+ }
+}

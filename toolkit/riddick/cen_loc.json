@@ -1,0 +1,1707 @@
+{
+ "3.1": {
+  "label": "Record, pp. 2081-90, 2103, 2124-30, 2195, 2203-07",
+  "dates": [
+   [
+    1902,
+    2,
+    22
+   ],
+   [
+    1902,
+    2,
+    24
+   ],
+   [
+    1902,
+    2,
+    27
+   ],
+   [
+    1902,
+    2,
+    28
+   ]
+  ],
+  "sess": "57-1",
+  "pages": [
+   {
+    "pfx": null,
+    "first": 2081,
+    "last": 2090
+   },
+   {
+    "pfx": null,
+    "first": 2103,
+    "last": 2103
+   },
+   {
+    "pfx": null,
+    "first": 2124,
+    "last": 2130
+   },
+   {
+    "pfx": null,
+    "first": 2195,
+    "last": 2195
+   },
+   {
+    "pfx": null,
+    "first": 2203,
+    "last": 2207
+   }
+  ],
+  "pieces": [
+   {
+    "volume": 35,
+    "part": "GPO-CRECB-1902-pt3-v35",
+    "part_title": "Volume 35, Part 3 (February 22, 1902 to March 21, 1902)",
+    "id": "GPO-CRECB-1902-pt3-v35-1-1",
+    "title": "Senate: February 22, 1902",
+    "date": "1902-02-22",
+    "gfirst": 2081,
+    "glast": 2100,
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1902-pt3-v35/pdf/GPO-CRECB-1902-pt3-v35-1-1.pdf",
+    "senate": true,
+    "house": false,
+    "gap": 0,
+    "first": 2081,
+    "last": 2090
+   },
+   {
+    "volume": 35,
+    "part": "GPO-CRECB-1902-pt3-v35",
+    "part_title": "Volume 35, Part 3 (February 22, 1902 to March 21, 1902)",
+    "id": "GPO-CRECB-1902-pt3-v35-2-1",
+    "title": "Senate: February 24, 1902",
+    "date": "1902-02-24",
+    "gfirst": 2100,
+    "glast": 2134,
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1902-pt3-v35/pdf/GPO-CRECB-1902-pt3-v35-2-1.pdf",
+    "senate": true,
+    "house": false,
+    "gap": 0,
+    "first": 2103,
+    "last": 2103
+   },
+   {
+    "volume": 35,
+    "part": "GPO-CRECB-1902-pt3-v35",
+    "part_title": "Volume 35, Part 3 (February 22, 1902 to March 21, 1902)",
+    "id": "GPO-CRECB-1902-pt3-v35-2-1",
+    "title": "Senate: February 24, 1902",
+    "date": "1902-02-24",
+    "gfirst": 2100,
+    "glast": 2134,
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1902-pt3-v35/pdf/GPO-CRECB-1902-pt3-v35-2-1.pdf",
+    "senate": true,
+    "house": false,
+    "gap": 0,
+    "first": 2124,
+    "last": 2130
+   },
+   {
+    "volume": 35,
+    "part": "GPO-CRECB-1902-pt3-v35",
+    "part_title": "Volume 35, Part 3 (February 22, 1902 to March 21, 1902)",
+    "id": "GPO-CRECB-1902-pt3-v35-5-1",
+    "title": "Senate: February 27, 1902",
+    "date": "1902-02-27",
+    "gfirst": 2195,
+    "glast": 2197,
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1902-pt3-v35/pdf/GPO-CRECB-1902-pt3-v35-5-1.pdf",
+    "senate": true,
+    "house": false,
+    "gap": 0,
+    "first": 2195,
+    "last": 2195
+   },
+   {
+    "volume": 35,
+    "part": "GPO-CRECB-1902-pt3-v35",
+    "part_title": "Volume 35, Part 3 (February 22, 1902 to March 21, 1902)",
+    "id": "GPO-CRECB-1902-pt3-v35-6-1",
+    "title": "Senate: February 28, 1902",
+    "date": "1902-02-28",
+    "gfirst": 2203,
+    "glast": 2236,
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1902-pt3-v35/pdf/GPO-CRECB-1902-pt3-v35-6-1.pdf",
+    "senate": true,
+    "house": false,
+    "gap": 0,
+    "first": 2203,
+    "last": 2207
+   }
+  ],
+  "problems": []
+ },
+ "4.1": {
+  "label": "Nov. 1 and 4, 1929, 71-1, Record, pp. 5063, 5113",
+  "dates": [
+   [
+    1929,
+    11,
+    1
+   ],
+   [
+    1929,
+    11,
+    4
+   ]
+  ],
+  "sess": "71-1",
+  "pages": [
+   {
+    "pfx": null,
+    "first": 5063,
+    "last": 5063
+   },
+   {
+    "pfx": null,
+    "first": 5113,
+    "last": 5113
+   }
+  ],
+  "pieces": [
+   {
+    "volume": 71,
+    "part": "GPO-CRECB-1929-pt5-v71",
+    "part_title": "Volume 71, Part 5 (October 19, 1929 to November 22, 1929)",
+    "id": "GPO-CRECB-1929-pt5-v71-12-1",
+    "title": "Senate: November 1, 1929",
+    "date": "1929-11-01",
+    "gfirst": 5046,
+    "glast": 5102,
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1929-pt5-v71/pdf/GPO-CRECB-1929-pt5-v71-12-1.pdf",
+    "senate": true,
+    "house": false,
+    "gap": 0,
+    "first": 5063,
+    "last": 5063
+   },
+   {
+    "volume": 71,
+    "part": "GPO-CRECB-1929-pt5-v71",
+    "part_title": "Volume 71, Part 5 (October 19, 1929 to November 22, 1929)",
+    "id": "GPO-CRECB-1929-pt5-v71-14-1",
+    "title": "Senate: November 4, 1929",
+    "date": "1929-11-04",
+    "gfirst": 5113,
+    "glast": 5157,
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1929-pt5-v71/pdf/GPO-CRECB-1929-pt5-v71-14-1.pdf",
+    "senate": true,
+    "house": false,
+    "gap": 0,
+    "first": 5113,
+    "last": 5113
+   }
+  ],
+  "problems": []
+ },
+ "5.1": {
+  "label": "Record, pp. 12729-42",
+  "dates": [
+   [
+    1954,
+    7,
+    30
+   ]
+  ],
+  "sess": "83-2",
+  "pages": [
+   {
+    "pfx": null,
+    "first": 12729,
+    "last": 12742
+   }
+  ],
+  "pieces": [
+   {
+    "volume": 100,
+    "part": "GPO-CRECB-1954-pt10",
+    "part_title": "Volume 100, Part 10 (July 30, 1954 to August 9, 1954)",
+    "id": "GPO-CRECB-1954-pt10-1-1",
+    "title": "Senate: July 30, 1954",
+    "date": "1954-07-30",
+    "gfirst": 12649,
+    "glast": 12760,
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1954-pt10/pdf/GPO-CRECB-1954-pt10-1-1.pdf",
+    "senate": true,
+    "house": false,
+    "gap": 0,
+    "first": 12729,
+    "last": 12742
+   }
+  ],
+  "problems": []
+ },
+ "5.3": {
+  "label": "Dec. 2, 1954, 83-2, Record, pp. 15845-16392",
+  "dates": [
+   [
+    1954,
+    12,
+    2
+   ]
+  ],
+  "sess": "83-2",
+  "pages": [
+   {
+    "pfx": null,
+    "first": 15845,
+    "last": 16392
+   }
+  ],
+  "pieces": [
+   {
+    "volume": 100,
+    "part": "GPO-CRECB-1954-pt12",
+    "part_title": "Volume 100, Part 12 (August 19, 1954 to December 2, 1954)",
+    "id": "GPO-CRECB-1954-pt12-12-1",
+    "title": "Senate: November 29, 1954",
+    "date": "1954-11-29",
+    "gfirst": 16146,
+    "glast": 16180,
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1954-pt12/pdf/GPO-CRECB-1954-pt12-12-1.pdf",
+    "senate": true,
+    "house": false,
+    "gap": 3,
+    "first": 16146,
+    "last": 16180
+   },
+   {
+    "volume": 100,
+    "part": "GPO-CRECB-1954-pt12",
+    "part_title": "Volume 100, Part 12 (August 19, 1954 to December 2, 1954)",
+    "id": "GPO-CRECB-1954-pt12-13-1",
+    "title": "Senate: November 30, 1954",
+    "date": "1954-11-30",
+    "gfirst": 16180,
+    "glast": 16245,
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1954-pt12/pdf/GPO-CRECB-1954-pt12-13-1.pdf",
+    "senate": true,
+    "house": false,
+    "gap": 2,
+    "first": 16181,
+    "last": 16245
+   },
+   {
+    "volume": 100,
+    "part": "GPO-CRECB-1954-pt12",
+    "part_title": "Volume 100, Part 12 (August 19, 1954 to December 2, 1954)",
+    "id": "GPO-CRECB-1954-pt12-14-1",
+    "title": "Senate: December 1, 1954",
+    "date": "1954-12-01",
+    "gfirst": 16245,
+    "glast": 16348,
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1954-pt12/pdf/GPO-CRECB-1954-pt12-14-1.pdf",
+    "senate": true,
+    "house": false,
+    "gap": 1,
+    "first": 16246,
+    "last": 16348
+   },
+   {
+    "volume": 100,
+    "part": "GPO-CRECB-1954-pt12",
+    "part_title": "Volume 100, Part 12 (August 19, 1954 to December 2, 1954)",
+    "id": "GPO-CRECB-1954-pt12-15-1",
+    "title": "Senate: December 2, 1954",
+    "date": "1954-12-02",
+    "gfirst": 16349,
+    "glast": 16408,
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1954-pt12/pdf/GPO-CRECB-1954-pt12-15-1.pdf",
+    "senate": true,
+    "house": false,
+    "gap": 0,
+    "first": 16349,
+    "last": 16392
+   }
+  ],
+  "problems": [
+   "page 15845 not found near 1954-12-02",
+   "page 15846 not found near 1954-12-02",
+   "page 15847 not found near 1954-12-02",
+   "page 15848 not found near 1954-12-02",
+   "page 15849 not found near 1954-12-02",
+   "page 15850 not found near 1954-12-02",
+   "page 15851 not found near 1954-12-02",
+   "page 15852 not found near 1954-12-02",
+   "page 15853 not found near 1954-12-02",
+   "page 15854 not found near 1954-12-02",
+   "page 15855 not found near 1954-12-02",
+   "page 15856 not found near 1954-12-02",
+   "page 15857 not found near 1954-12-02",
+   "page 15858 not found near 1954-12-02",
+   "page 15859 not found near 1954-12-02",
+   "page 15860 not found near 1954-12-02",
+   "page 15861 not found near 1954-12-02",
+   "page 15862 not found near 1954-12-02",
+   "page 15863 not found near 1954-12-02",
+   "page 15864 not found near 1954-12-02",
+   "page 15865 not found near 1954-12-02",
+   "page 15866 not found near 1954-12-02",
+   "page 15867 not found near 1954-12-02",
+   "page 15868 not found near 1954-12-02",
+   "page 15869 not found near 1954-12-02",
+   "page 15870 not found near 1954-12-02",
+   "page 15871 not found near 1954-12-02",
+   "page 15872 not found near 1954-12-02",
+   "page 15873 not found near 1954-12-02",
+   "page 15874 not found near 1954-12-02",
+   "page 15875 not found near 1954-12-02",
+   "page 15876 not found near 1954-12-02",
+   "page 15877 not found near 1954-12-02",
+   "page 15878 not found near 1954-12-02",
+   "page 15879 not found near 1954-12-02",
+   "page 15880 not found near 1954-12-02",
+   "page 15881 not found near 1954-12-02",
+   "page 15882 not found near 1954-12-02",
+   "page 15883 not found near 1954-12-02",
+   "page 15884 not found near 1954-12-02",
+   "page 15885 not found near 1954-12-02",
+   "page 15886 not found near 1954-12-02",
+   "page 15887 not found near 1954-12-02",
+   "page 15888 not found near 1954-12-02",
+   "page 15889 not found near 1954-12-02",
+   "page 15890 not found near 1954-12-02",
+   "page 15891 not found near 1954-12-02",
+   "page 15892 not found near 1954-12-02",
+   "page 15893 not found near 1954-12-02",
+   "page 15894 not found near 1954-12-02",
+   "page 15895 not found near 1954-12-02",
+   "page 15896 not found near 1954-12-02",
+   "page 15897 not found near 1954-12-02",
+   "page 15898 not found near 1954-12-02",
+   "page 15899 not found near 1954-12-02",
+   "page 15900 not found near 1954-12-02",
+   "page 15901 not found near 1954-12-02",
+   "page 15902 not found near 1954-12-02",
+   "page 15903 not found near 1954-12-02",
+   "page 15904 not found near 1954-12-02",
+   "page 15905 not found near 1954-12-02",
+   "page 15906 not found near 1954-12-02",
+   "page 15907 not found near 1954-12-02",
+   "page 15908 not found near 1954-12-02",
+   "page 15909 not found near 1954-12-02",
+   "page 15910 not found near 1954-12-02",
+   "page 15911 not found near 1954-12-02",
+   "page 15912 not found near 1954-12-02",
+   "page 15913 not found near 1954-12-02",
+   "page 15914 not found near 1954-12-02",
+   "page 15915 not found near 1954-12-02",
+   "page 15916 not found near 1954-12-02",
+   "page 15917 not found near 1954-12-02",
+   "page 15918 not found near 1954-12-02",
+   "page 15919 not found near 1954-12-02",
+   "page 15920 not found near 1954-12-02",
+   "page 15921 not found near 1954-12-02",
+   "page 15922 not found near 1954-12-02",
+   "page 15923 not found near 1954-12-02",
+   "page 15924 not found near 1954-12-02",
+   "page 15925 not found near 1954-12-02",
+   "page 15926 not found near 1954-12-02",
+   "page 15927 not found near 1954-12-02",
+   "page 15928 not found near 1954-12-02",
+   "page 15929 not found near 1954-12-02",
+   "page 15930 not found near 1954-12-02",
+   "page 15931 not found near 1954-12-02",
+   "page 15932 not found near 1954-12-02",
+   "page 15933 not found near 1954-12-02",
+   "page 15934 not found near 1954-12-02",
+   "page 15935 not found near 1954-12-02",
+   "page 15936 not found near 1954-12-02",
+   "page 15937 not found near 1954-12-02",
+   "page 15938 not found near 1954-12-02",
+   "page 15939 not found near 1954-12-02",
+   "page 15940 not found near 1954-12-02",
+   "page 15941 not found near 1954-12-02",
+   "page 15942 not found near 1954-12-02",
+   "page 15943 not found near 1954-12-02",
+   "page 15944 not found near 1954-12-02",
+   "page 15945 not found near 1954-12-02",
+   "page 15946 not found near 1954-12-02",
+   "page 15947 not found near 1954-12-02",
+   "page 15948 not found near 1954-12-02",
+   "page 15949 not found near 1954-12-02",
+   "page 15950 not found near 1954-12-02",
+   "page 15951 not found near 1954-12-02",
+   "page 15952 not found near 1954-12-02",
+   "page 15953 not found near 1954-12-02",
+   "page 15954 not found near 1954-12-02",
+   "page 15955 not found near 1954-12-02",
+   "page 15956 not found near 1954-12-02",
+   "page 15957 not found near 1954-12-02",
+   "page 15958 not found near 1954-12-02",
+   "page 15959 not found near 1954-12-02",
+   "page 15960 not found near 1954-12-02",
+   "page 15961 not found near 1954-12-02",
+   "page 15962 not found near 1954-12-02",
+   "page 15963 not found near 1954-12-02",
+   "page 15964 not found near 1954-12-02",
+   "page 15965 not found near 1954-12-02",
+   "page 15966 not found near 1954-12-02",
+   "page 15967 not found near 1954-12-02",
+   "page 15968 not found near 1954-12-02",
+   "page 15969 not found near 1954-12-02",
+   "page 15970 not found near 1954-12-02",
+   "page 15971 not found near 1954-12-02",
+   "page 15972 not found near 1954-12-02",
+   "page 15973 not found near 1954-12-02",
+   "page 15974 not found near 1954-12-02",
+   "page 15975 not found near 1954-12-02",
+   "page 15976 not found near 1954-12-02",
+   "page 15977 not found near 1954-12-02",
+   "page 15978 not found near 1954-12-02",
+   "page 15979 not found near 1954-12-02",
+   "page 15980 not found near 1954-12-02",
+   "page 15981 not found near 1954-12-02",
+   "page 15982 not found near 1954-12-02",
+   "page 15983 not found near 1954-12-02",
+   "page 15984 not found near 1954-12-02",
+   "page 15985 not found near 1954-12-02",
+   "page 15986 not found near 1954-12-02",
+   "page 15987 not found near 1954-12-02",
+   "page 15988 not found near 1954-12-02",
+   "page 15989 not found near 1954-12-02",
+   "page 15990 not found near 1954-12-02",
+   "page 15991 not found near 1954-12-02",
+   "page 15992 not found near 1954-12-02",
+   "page 15993 not found near 1954-12-02",
+   "page 15994 not found near 1954-12-02",
+   "page 15995 not found near 1954-12-02",
+   "page 15996 not found near 1954-12-02",
+   "page 15997 not found near 1954-12-02",
+   "page 15998 not found near 1954-12-02",
+   "page 15999 not found near 1954-12-02",
+   "page 16000 not found near 1954-12-02",
+   "page 16001 not found near 1954-12-02",
+   "page 16002 not found near 1954-12-02",
+   "page 16003 not found near 1954-12-02",
+   "page 16004 not found near 1954-12-02",
+   "page 16005 not found near 1954-12-02",
+   "page 16006 not found near 1954-12-02",
+   "page 16007 not found near 1954-12-02",
+   "page 16008 not found near 1954-12-02",
+   "page 16009 not found near 1954-12-02",
+   "page 16010 not found near 1954-12-02",
+   "page 16011 not found near 1954-12-02",
+   "page 16012 not found near 1954-12-02",
+   "page 16013 not found near 1954-12-02",
+   "page 16014 not found near 1954-12-02",
+   "page 16015 not found near 1954-12-02",
+   "page 16016 not found near 1954-12-02",
+   "page 16017 not found near 1954-12-02",
+   "page 16018 not found near 1954-12-02",
+   "page 16019 not found near 1954-12-02",
+   "page 16020 not found near 1954-12-02",
+   "page 16021 not found near 1954-12-02",
+   "page 16022 not found near 1954-12-02",
+   "page 16023 not found near 1954-12-02",
+   "page 16024 not found near 1954-12-02",
+   "page 16025 not found near 1954-12-02",
+   "page 16026 not found near 1954-12-02",
+   "page 16027 not found near 1954-12-02",
+   "page 16028 not found near 1954-12-02",
+   "page 16029 not found near 1954-12-02",
+   "page 16030 not found near 1954-12-02",
+   "page 16031 not found near 1954-12-02",
+   "page 16032 not found near 1954-12-02",
+   "page 16033 not found near 1954-12-02",
+   "page 16034 not found near 1954-12-02",
+   "page 16035 not found near 1954-12-02",
+   "page 16036 not found near 1954-12-02",
+   "page 16037 not found near 1954-12-02",
+   "page 16038 not found near 1954-12-02",
+   "page 16039 not found near 1954-12-02",
+   "page 16040 not found near 1954-12-02",
+   "page 16041 not found near 1954-12-02",
+   "page 16042 not found near 1954-12-02",
+   "page 16043 not found near 1954-12-02",
+   "page 16044 not found near 1954-12-02",
+   "page 16045 not found near 1954-12-02",
+   "page 16046 not found near 1954-12-02",
+   "page 16047 not found near 1954-12-02",
+   "page 16048 not found near 1954-12-02",
+   "page 16049 not found near 1954-12-02",
+   "page 16050 not found near 1954-12-02",
+   "page 16051 not found near 1954-12-02",
+   "page 16052 not found near 1954-12-02",
+   "page 16053 not found near 1954-12-02",
+   "page 16054 not found near 1954-12-02",
+   "page 16055 not found near 1954-12-02",
+   "page 16056 not found near 1954-12-02",
+   "page 16057 not found near 1954-12-02",
+   "page 16058 not found near 1954-12-02",
+   "page 16059 not found near 1954-12-02",
+   "page 16060 not found near 1954-12-02",
+   "page 16061 not found near 1954-12-02",
+   "page 16062 not found near 1954-12-02",
+   "page 16063 not found near 1954-12-02",
+   "page 16064 not found near 1954-12-02",
+   "page 16065 not found near 1954-12-02",
+   "page 16066 not found near 1954-12-02",
+   "page 16067 not found near 1954-12-02",
+   "page 16068 not found near 1954-12-02",
+   "page 16069 not found near 1954-12-02",
+   "page 16070 not found near 1954-12-02",
+   "page 16071 not found near 1954-12-02",
+   "page 16072 not found near 1954-12-02",
+   "page 16073 not found near 1954-12-02",
+   "page 16074 not found near 1954-12-02",
+   "page 16075 not found near 1954-12-02",
+   "page 16076 not found near 1954-12-02",
+   "page 16077 not found near 1954-12-02",
+   "page 16078 not found near 1954-12-02",
+   "page 16079 not found near 1954-12-02",
+   "page 16080 not found near 1954-12-02",
+   "page 16081 not found near 1954-12-02",
+   "page 16082 not found near 1954-12-02",
+   "page 16083 not found near 1954-12-02",
+   "page 16084 not found near 1954-12-02",
+   "page 16085 not found near 1954-12-02",
+   "page 16086 not found near 1954-12-02",
+   "page 16087 not found near 1954-12-02",
+   "page 16088 not found near 1954-12-02",
+   "page 16089 not found near 1954-12-02",
+   "page 16090 not found near 1954-12-02",
+   "page 16091 not found near 1954-12-02",
+   "page 16092 not found near 1954-12-02",
+   "page 16093 not found near 1954-12-02",
+   "page 16094 not found near 1954-12-02",
+   "page 16095 not found near 1954-12-02",
+   "page 16096 not found near 1954-12-02",
+   "page 16097 not found near 1954-12-02",
+   "page 16098 not found near 1954-12-02",
+   "page 16099 not found near 1954-12-02",
+   "page 16100 not found near 1954-12-02",
+   "page 16101 not found near 1954-12-02",
+   "page 16102 not found near 1954-12-02",
+   "page 16103 not found near 1954-12-02",
+   "page 16104 not found near 1954-12-02",
+   "page 16105 not found near 1954-12-02",
+   "page 16106 not found near 1954-12-02",
+   "page 16107 not found near 1954-12-02",
+   "page 16108 not found near 1954-12-02",
+   "page 16109 not found near 1954-12-02",
+   "page 16110 not found near 1954-12-02",
+   "page 16111 not found near 1954-12-02",
+   "page 16112 not found near 1954-12-02",
+   "page 16113 not found near 1954-12-02",
+   "page 16114 not found near 1954-12-02",
+   "page 16115 not found near 1954-12-02",
+   "page 16116 not found near 1954-12-02",
+   "page 16117 not found near 1954-12-02",
+   "page 16118 not found near 1954-12-02",
+   "page 16119 not found near 1954-12-02",
+   "page 16120 not found near 1954-12-02",
+   "page 16121 not found near 1954-12-02",
+   "page 16122 not found near 1954-12-02",
+   "page 16123 not found near 1954-12-02",
+   "page 16124 not found near 1954-12-02",
+   "page 16125 not found near 1954-12-02",
+   "page 16126 not found near 1954-12-02",
+   "page 16127 not found near 1954-12-02",
+   "page 16128 not found near 1954-12-02",
+   "page 16129 not found near 1954-12-02",
+   "page 16130 not found near 1954-12-02",
+   "page 16131 not found near 1954-12-02",
+   "page 16132 not found near 1954-12-02",
+   "page 16133 not found near 1954-12-02",
+   "page 16134 not found near 1954-12-02",
+   "page 16135 not found near 1954-12-02",
+   "page 16136 not found near 1954-12-02",
+   "page 16137 not found near 1954-12-02",
+   "page 16138 not found near 1954-12-02",
+   "page 16139 not found near 1954-12-02",
+   "page 16140 not found near 1954-12-02",
+   "page 16141 not found near 1954-12-02",
+   "page 16142 not found near 1954-12-02",
+   "page 16143 not found near 1954-12-02",
+   "page 16144 not found near 1954-12-02",
+   "page 16145 not found near 1954-12-02"
+  ]
+ },
+ "5.4": {
+  "label": "Apr. 8, 1952, 82-2, Record, pp. 3701-08",
+  "dates": [
+   [
+    1952,
+    4,
+    8
+   ]
+  ],
+  "sess": "82-2",
+  "pages": [
+   {
+    "pfx": null,
+    "first": 3701,
+    "last": 3708
+   }
+  ],
+  "pieces": [
+   {
+    "volume": 98,
+    "part": "GPO-CRECB-1952-pt3",
+    "part_title": "Volume 98, Part 3 (March 25, 1952 to April 22, 1952)",
+    "id": "GPO-CRECB-1952-pt3-11-1",
+    "title": "Senate: April 8, 1952",
+    "date": "1952-04-08",
+    "gfirst": 3662,
+    "glast": 3716,
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1952-pt3/pdf/GPO-CRECB-1952-pt3-11-1.pdf",
+    "senate": true,
+    "house": false,
+    "gap": 0,
+    "first": 3701,
+    "last": 3708
+   }
+  ],
+  "problems": []
+ },
+ "10.0": {
+  "label": "July 30, 1954, 83-2, Record, pp. 12729-42",
+  "dates": [
+   [
+    1954,
+    7,
+    30
+   ]
+  ],
+  "sess": "83-2",
+  "pages": [
+   {
+    "pfx": null,
+    "first": 12729,
+    "last": 12742
+   }
+  ],
+  "pieces": [
+   {
+    "volume": 100,
+    "part": "GPO-CRECB-1954-pt10",
+    "part_title": "Volume 100, Part 10 (July 30, 1954 to August 9, 1954)",
+    "id": "GPO-CRECB-1954-pt10-1-1",
+    "title": "Senate: July 30, 1954",
+    "date": "1954-07-30",
+    "gfirst": 12649,
+    "glast": 12760,
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1954-pt10/pdf/GPO-CRECB-1954-pt10-1-1.pdf",
+    "senate": true,
+    "house": false,
+    "gap": 0,
+    "first": 12729,
+    "last": 12742
+   }
+  ],
+  "problems": []
+ },
+ "11.0": {
+  "label": "July 31, 1954, 83-2, Record, p. 12893",
+  "dates": [
+   [
+    1954,
+    7,
+    31
+   ]
+  ],
+  "sess": "83-2",
+  "pages": [
+   {
+    "pfx": null,
+    "first": 12893,
+    "last": 12893
+   }
+  ],
+  "pieces": [
+   {
+    "volume": 100,
+    "part": "GPO-CRECB-1954-pt10",
+    "part_title": "Volume 100, Part 10 (July 30, 1954 to August 9, 1954)",
+    "id": "GPO-CRECB-1954-pt10-2-1",
+    "title": "Senate: July 31, 1954",
+    "date": "1954-07-31",
+    "gfirst": 12882,
+    "glast": 12929,
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1954-pt10/pdf/GPO-CRECB-1954-pt10-2-1.pdf",
+    "senate": true,
+    "house": false,
+    "gap": 0,
+    "first": 12893,
+    "last": 12893
+   }
+  ],
+  "problems": []
+ },
+ "12.0": {
+  "label": "July 31, and Aug. 2, 1954, 83-2, Record, pp. 12893-927, 12938-89",
+  "dates": [
+   [
+    1954,
+    7,
+    31
+   ],
+   [
+    1954,
+    8,
+    2
+   ]
+  ],
+  "sess": "83-2",
+  "pages": [
+   {
+    "pfx": null,
+    "first": 12893,
+    "last": 12927
+   },
+   {
+    "pfx": null,
+    "first": 12938,
+    "last": 12989
+   }
+  ],
+  "pieces": [
+   {
+    "volume": 100,
+    "part": "GPO-CRECB-1954-pt10",
+    "part_title": "Volume 100, Part 10 (July 30, 1954 to August 9, 1954)",
+    "id": "GPO-CRECB-1954-pt10-2-1",
+    "title": "Senate: July 31, 1954",
+    "date": "1954-07-31",
+    "gfirst": 12882,
+    "glast": 12929,
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1954-pt10/pdf/GPO-CRECB-1954-pt10-2-1.pdf",
+    "senate": true,
+    "house": false,
+    "gap": 0,
+    "first": 12893,
+    "last": 12927
+   },
+   {
+    "volume": 100,
+    "part": "GPO-CRECB-1954-pt10",
+    "part_title": "Volume 100, Part 10 (July 30, 1954 to August 9, 1954)",
+    "id": "GPO-CRECB-1954-pt10-3-1",
+    "title": "Senate: August 2, 1954",
+    "date": "1954-08-02",
+    "gfirst": 12930,
+    "glast": 13005,
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1954-pt10/pdf/GPO-CRECB-1954-pt10-3-1.pdf",
+    "senate": true,
+    "house": false,
+    "gap": 0,
+    "first": 12938,
+    "last": 12989
+   }
+  ],
+  "problems": []
+ },
+ "13.0": {
+  "label": "Aug. 2, 1954, 83-2, Record, p. 12943",
+  "dates": [
+   [
+    1954,
+    8,
+    2
+   ]
+  ],
+  "sess": "83-2",
+  "pages": [
+   {
+    "pfx": null,
+    "first": 12943,
+    "last": 12943
+   }
+  ],
+  "pieces": [
+   {
+    "volume": 100,
+    "part": "GPO-CRECB-1954-pt10",
+    "part_title": "Volume 100, Part 10 (July 30, 1954 to August 9, 1954)",
+    "id": "GPO-CRECB-1954-pt10-3-1",
+    "title": "Senate: August 2, 1954",
+    "date": "1954-08-02",
+    "gfirst": 12930,
+    "glast": 13005,
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1954-pt10/pdf/GPO-CRECB-1954-pt10-3-1.pdf",
+    "senate": true,
+    "house": false,
+    "gap": 0,
+    "first": 12943,
+    "last": 12943
+   }
+  ],
+  "problems": []
+ },
+ "14.0": {
+  "label": "Nov. 1, 1929, 71-1, Record, p. 5063",
+  "dates": [
+   [
+    1929,
+    11,
+    1
+   ]
+  ],
+  "sess": "71-1",
+  "pages": [
+   {
+    "pfx": null,
+    "first": 5063,
+    "last": 5063
+   }
+  ],
+  "pieces": [
+   {
+    "volume": 71,
+    "part": "GPO-CRECB-1929-pt5-v71",
+    "part_title": "Volume 71, Part 5 (October 19, 1929 to November 22, 1929)",
+    "id": "GPO-CRECB-1929-pt5-v71-12-1",
+    "title": "Senate: November 1, 1929",
+    "date": "1929-11-01",
+    "gfirst": 5046,
+    "glast": 5102,
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1929-pt5-v71/pdf/GPO-CRECB-1929-pt5-v71-12-1.pdf",
+    "senate": true,
+    "house": false,
+    "gap": 0,
+    "first": 5063,
+    "last": 5063
+   }
+  ],
+  "problems": []
+ },
+ "15.0": {
+  "label": "Nov. 4, 1929, 71-1, Record, p. 5113",
+  "dates": [
+   [
+    1929,
+    11,
+    4
+   ]
+  ],
+  "sess": "71-1",
+  "pages": [
+   {
+    "pfx": null,
+    "first": 5113,
+    "last": 5113
+   }
+  ],
+  "pieces": [
+   {
+    "volume": 71,
+    "part": "GPO-CRECB-1929-pt5-v71",
+    "part_title": "Volume 71, Part 5 (October 19, 1929 to November 22, 1929)",
+    "id": "GPO-CRECB-1929-pt5-v71-14-1",
+    "title": "Senate: November 4, 1929",
+    "date": "1929-11-04",
+    "gfirst": 5113,
+    "glast": 5157,
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1929-pt5-v71/pdf/GPO-CRECB-1929-pt5-v71-14-1.pdf",
+    "senate": true,
+    "house": false,
+    "gap": 0,
+    "first": 5113,
+    "last": 5113
+   }
+  ],
+  "problems": []
+ },
+ "16.0": {
+  "label": "Nov. 1 and 4, 1929, 71-1, Record, pp. 5063, 5113",
+  "dates": [
+   [
+    1929,
+    11,
+    1
+   ],
+   [
+    1929,
+    11,
+    4
+   ]
+  ],
+  "sess": "71-1",
+  "pages": [
+   {
+    "pfx": null,
+    "first": 5063,
+    "last": 5063
+   },
+   {
+    "pfx": null,
+    "first": 5113,
+    "last": 5113
+   }
+  ],
+  "pieces": [
+   {
+    "volume": 71,
+    "part": "GPO-CRECB-1929-pt5-v71",
+    "part_title": "Volume 71, Part 5 (October 19, 1929 to November 22, 1929)",
+    "id": "GPO-CRECB-1929-pt5-v71-12-1",
+    "title": "Senate: November 1, 1929",
+    "date": "1929-11-01",
+    "gfirst": 5046,
+    "glast": 5102,
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1929-pt5-v71/pdf/GPO-CRECB-1929-pt5-v71-12-1.pdf",
+    "senate": true,
+    "house": false,
+    "gap": 0,
+    "first": 5063,
+    "last": 5063
+   },
+   {
+    "volume": 71,
+    "part": "GPO-CRECB-1929-pt5-v71",
+    "part_title": "Volume 71, Part 5 (October 19, 1929 to November 22, 1929)",
+    "id": "GPO-CRECB-1929-pt5-v71-14-1",
+    "title": "Senate: November 4, 1929",
+    "date": "1929-11-04",
+    "gfirst": 5113,
+    "glast": 5157,
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1929-pt5-v71/pdf/GPO-CRECB-1929-pt5-v71-14-1.pdf",
+    "senate": true,
+    "house": false,
+    "gap": 0,
+    "first": 5113,
+    "last": 5113
+   }
+  ],
+  "problems": []
+ },
+ "16.1": {
+  "label": "Dec. 2, 1954, 83-2, Record, pp. 15845-16392",
+  "dates": [
+   [
+    1954,
+    12,
+    2
+   ]
+  ],
+  "sess": "83-2",
+  "pages": [
+   {
+    "pfx": null,
+    "first": 15845,
+    "last": 16392
+   }
+  ],
+  "pieces": [
+   {
+    "volume": 100,
+    "part": "GPO-CRECB-1954-pt12",
+    "part_title": "Volume 100, Part 12 (August 19, 1954 to December 2, 1954)",
+    "id": "GPO-CRECB-1954-pt12-12-1",
+    "title": "Senate: November 29, 1954",
+    "date": "1954-11-29",
+    "gfirst": 16146,
+    "glast": 16180,
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1954-pt12/pdf/GPO-CRECB-1954-pt12-12-1.pdf",
+    "senate": true,
+    "house": false,
+    "gap": 3,
+    "first": 16146,
+    "last": 16180
+   },
+   {
+    "volume": 100,
+    "part": "GPO-CRECB-1954-pt12",
+    "part_title": "Volume 100, Part 12 (August 19, 1954 to December 2, 1954)",
+    "id": "GPO-CRECB-1954-pt12-13-1",
+    "title": "Senate: November 30, 1954",
+    "date": "1954-11-30",
+    "gfirst": 16180,
+    "glast": 16245,
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1954-pt12/pdf/GPO-CRECB-1954-pt12-13-1.pdf",
+    "senate": true,
+    "house": false,
+    "gap": 2,
+    "first": 16181,
+    "last": 16245
+   },
+   {
+    "volume": 100,
+    "part": "GPO-CRECB-1954-pt12",
+    "part_title": "Volume 100, Part 12 (August 19, 1954 to December 2, 1954)",
+    "id": "GPO-CRECB-1954-pt12-14-1",
+    "title": "Senate: December 1, 1954",
+    "date": "1954-12-01",
+    "gfirst": 16245,
+    "glast": 16348,
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1954-pt12/pdf/GPO-CRECB-1954-pt12-14-1.pdf",
+    "senate": true,
+    "house": false,
+    "gap": 1,
+    "first": 16246,
+    "last": 16348
+   },
+   {
+    "volume": 100,
+    "part": "GPO-CRECB-1954-pt12",
+    "part_title": "Volume 100, Part 12 (August 19, 1954 to December 2, 1954)",
+    "id": "GPO-CRECB-1954-pt12-15-1",
+    "title": "Senate: December 2, 1954",
+    "date": "1954-12-02",
+    "gfirst": 16349,
+    "glast": 16408,
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1954-pt12/pdf/GPO-CRECB-1954-pt12-15-1.pdf",
+    "senate": true,
+    "house": false,
+    "gap": 0,
+    "first": 16349,
+    "last": 16392
+   }
+  ],
+  "problems": [
+   "page 15845 not found near 1954-12-02",
+   "page 15846 not found near 1954-12-02",
+   "page 15847 not found near 1954-12-02",
+   "page 15848 not found near 1954-12-02",
+   "page 15849 not found near 1954-12-02",
+   "page 15850 not found near 1954-12-02",
+   "page 15851 not found near 1954-12-02",
+   "page 15852 not found near 1954-12-02",
+   "page 15853 not found near 1954-12-02",
+   "page 15854 not found near 1954-12-02",
+   "page 15855 not found near 1954-12-02",
+   "page 15856 not found near 1954-12-02",
+   "page 15857 not found near 1954-12-02",
+   "page 15858 not found near 1954-12-02",
+   "page 15859 not found near 1954-12-02",
+   "page 15860 not found near 1954-12-02",
+   "page 15861 not found near 1954-12-02",
+   "page 15862 not found near 1954-12-02",
+   "page 15863 not found near 1954-12-02",
+   "page 15864 not found near 1954-12-02",
+   "page 15865 not found near 1954-12-02",
+   "page 15866 not found near 1954-12-02",
+   "page 15867 not found near 1954-12-02",
+   "page 15868 not found near 1954-12-02",
+   "page 15869 not found near 1954-12-02",
+   "page 15870 not found near 1954-12-02",
+   "page 15871 not found near 1954-12-02",
+   "page 15872 not found near 1954-12-02",
+   "page 15873 not found near 1954-12-02",
+   "page 15874 not found near 1954-12-02",
+   "page 15875 not found near 1954-12-02",
+   "page 15876 not found near 1954-12-02",
+   "page 15877 not found near 1954-12-02",
+   "page 15878 not found near 1954-12-02",
+   "page 15879 not found near 1954-12-02",
+   "page 15880 not found near 1954-12-02",
+   "page 15881 not found near 1954-12-02",
+   "page 15882 not found near 1954-12-02",
+   "page 15883 not found near 1954-12-02",
+   "page 15884 not found near 1954-12-02",
+   "page 15885 not found near 1954-12-02",
+   "page 15886 not found near 1954-12-02",
+   "page 15887 not found near 1954-12-02",
+   "page 15888 not found near 1954-12-02",
+   "page 15889 not found near 1954-12-02",
+   "page 15890 not found near 1954-12-02",
+   "page 15891 not found near 1954-12-02",
+   "page 15892 not found near 1954-12-02",
+   "page 15893 not found near 1954-12-02",
+   "page 15894 not found near 1954-12-02",
+   "page 15895 not found near 1954-12-02",
+   "page 15896 not found near 1954-12-02",
+   "page 15897 not found near 1954-12-02",
+   "page 15898 not found near 1954-12-02",
+   "page 15899 not found near 1954-12-02",
+   "page 15900 not found near 1954-12-02",
+   "page 15901 not found near 1954-12-02",
+   "page 15902 not found near 1954-12-02",
+   "page 15903 not found near 1954-12-02",
+   "page 15904 not found near 1954-12-02",
+   "page 15905 not found near 1954-12-02",
+   "page 15906 not found near 1954-12-02",
+   "page 15907 not found near 1954-12-02",
+   "page 15908 not found near 1954-12-02",
+   "page 15909 not found near 1954-12-02",
+   "page 15910 not found near 1954-12-02",
+   "page 15911 not found near 1954-12-02",
+   "page 15912 not found near 1954-12-02",
+   "page 15913 not found near 1954-12-02",
+   "page 15914 not found near 1954-12-02",
+   "page 15915 not found near 1954-12-02",
+   "page 15916 not found near 1954-12-02",
+   "page 15917 not found near 1954-12-02",
+   "page 15918 not found near 1954-12-02",
+   "page 15919 not found near 1954-12-02",
+   "page 15920 not found near 1954-12-02",
+   "page 15921 not found near 1954-12-02",
+   "page 15922 not found near 1954-12-02",
+   "page 15923 not found near 1954-12-02",
+   "page 15924 not found near 1954-12-02",
+   "page 15925 not found near 1954-12-02",
+   "page 15926 not found near 1954-12-02",
+   "page 15927 not found near 1954-12-02",
+   "page 15928 not found near 1954-12-02",
+   "page 15929 not found near 1954-12-02",
+   "page 15930 not found near 1954-12-02",
+   "page 15931 not found near 1954-12-02",
+   "page 15932 not found near 1954-12-02",
+   "page 15933 not found near 1954-12-02",
+   "page 15934 not found near 1954-12-02",
+   "page 15935 not found near 1954-12-02",
+   "page 15936 not found near 1954-12-02",
+   "page 15937 not found near 1954-12-02",
+   "page 15938 not found near 1954-12-02",
+   "page 15939 not found near 1954-12-02",
+   "page 15940 not found near 1954-12-02",
+   "page 15941 not found near 1954-12-02",
+   "page 15942 not found near 1954-12-02",
+   "page 15943 not found near 1954-12-02",
+   "page 15944 not found near 1954-12-02",
+   "page 15945 not found near 1954-12-02",
+   "page 15946 not found near 1954-12-02",
+   "page 15947 not found near 1954-12-02",
+   "page 15948 not found near 1954-12-02",
+   "page 15949 not found near 1954-12-02",
+   "page 15950 not found near 1954-12-02",
+   "page 15951 not found near 1954-12-02",
+   "page 15952 not found near 1954-12-02",
+   "page 15953 not found near 1954-12-02",
+   "page 15954 not found near 1954-12-02",
+   "page 15955 not found near 1954-12-02",
+   "page 15956 not found near 1954-12-02",
+   "page 15957 not found near 1954-12-02",
+   "page 15958 not found near 1954-12-02",
+   "page 15959 not found near 1954-12-02",
+   "page 15960 not found near 1954-12-02",
+   "page 15961 not found near 1954-12-02",
+   "page 15962 not found near 1954-12-02",
+   "page 15963 not found near 1954-12-02",
+   "page 15964 not found near 1954-12-02",
+   "page 15965 not found near 1954-12-02",
+   "page 15966 not found near 1954-12-02",
+   "page 15967 not found near 1954-12-02",
+   "page 15968 not found near 1954-12-02",
+   "page 15969 not found near 1954-12-02",
+   "page 15970 not found near 1954-12-02",
+   "page 15971 not found near 1954-12-02",
+   "page 15972 not found near 1954-12-02",
+   "page 15973 not found near 1954-12-02",
+   "page 15974 not found near 1954-12-02",
+   "page 15975 not found near 1954-12-02",
+   "page 15976 not found near 1954-12-02",
+   "page 15977 not found near 1954-12-02",
+   "page 15978 not found near 1954-12-02",
+   "page 15979 not found near 1954-12-02",
+   "page 15980 not found near 1954-12-02",
+   "page 15981 not found near 1954-12-02",
+   "page 15982 not found near 1954-12-02",
+   "page 15983 not found near 1954-12-02",
+   "page 15984 not found near 1954-12-02",
+   "page 15985 not found near 1954-12-02",
+   "page 15986 not found near 1954-12-02",
+   "page 15987 not found near 1954-12-02",
+   "page 15988 not found near 1954-12-02",
+   "page 15989 not found near 1954-12-02",
+   "page 15990 not found near 1954-12-02",
+   "page 15991 not found near 1954-12-02",
+   "page 15992 not found near 1954-12-02",
+   "page 15993 not found near 1954-12-02",
+   "page 15994 not found near 1954-12-02",
+   "page 15995 not found near 1954-12-02",
+   "page 15996 not found near 1954-12-02",
+   "page 15997 not found near 1954-12-02",
+   "page 15998 not found near 1954-12-02",
+   "page 15999 not found near 1954-12-02",
+   "page 16000 not found near 1954-12-02",
+   "page 16001 not found near 1954-12-02",
+   "page 16002 not found near 1954-12-02",
+   "page 16003 not found near 1954-12-02",
+   "page 16004 not found near 1954-12-02",
+   "page 16005 not found near 1954-12-02",
+   "page 16006 not found near 1954-12-02",
+   "page 16007 not found near 1954-12-02",
+   "page 16008 not found near 1954-12-02",
+   "page 16009 not found near 1954-12-02",
+   "page 16010 not found near 1954-12-02",
+   "page 16011 not found near 1954-12-02",
+   "page 16012 not found near 1954-12-02",
+   "page 16013 not found near 1954-12-02",
+   "page 16014 not found near 1954-12-02",
+   "page 16015 not found near 1954-12-02",
+   "page 16016 not found near 1954-12-02",
+   "page 16017 not found near 1954-12-02",
+   "page 16018 not found near 1954-12-02",
+   "page 16019 not found near 1954-12-02",
+   "page 16020 not found near 1954-12-02",
+   "page 16021 not found near 1954-12-02",
+   "page 16022 not found near 1954-12-02",
+   "page 16023 not found near 1954-12-02",
+   "page 16024 not found near 1954-12-02",
+   "page 16025 not found near 1954-12-02",
+   "page 16026 not found near 1954-12-02",
+   "page 16027 not found near 1954-12-02",
+   "page 16028 not found near 1954-12-02",
+   "page 16029 not found near 1954-12-02",
+   "page 16030 not found near 1954-12-02",
+   "page 16031 not found near 1954-12-02",
+   "page 16032 not found near 1954-12-02",
+   "page 16033 not found near 1954-12-02",
+   "page 16034 not found near 1954-12-02",
+   "page 16035 not found near 1954-12-02",
+   "page 16036 not found near 1954-12-02",
+   "page 16037 not found near 1954-12-02",
+   "page 16038 not found near 1954-12-02",
+   "page 16039 not found near 1954-12-02",
+   "page 16040 not found near 1954-12-02",
+   "page 16041 not found near 1954-12-02",
+   "page 16042 not found near 1954-12-02",
+   "page 16043 not found near 1954-12-02",
+   "page 16044 not found near 1954-12-02",
+   "page 16045 not found near 1954-12-02",
+   "page 16046 not found near 1954-12-02",
+   "page 16047 not found near 1954-12-02",
+   "page 16048 not found near 1954-12-02",
+   "page 16049 not found near 1954-12-02",
+   "page 16050 not found near 1954-12-02",
+   "page 16051 not found near 1954-12-02",
+   "page 16052 not found near 1954-12-02",
+   "page 16053 not found near 1954-12-02",
+   "page 16054 not found near 1954-12-02",
+   "page 16055 not found near 1954-12-02",
+   "page 16056 not found near 1954-12-02",
+   "page 16057 not found near 1954-12-02",
+   "page 16058 not found near 1954-12-02",
+   "page 16059 not found near 1954-12-02",
+   "page 16060 not found near 1954-12-02",
+   "page 16061 not found near 1954-12-02",
+   "page 16062 not found near 1954-12-02",
+   "page 16063 not found near 1954-12-02",
+   "page 16064 not found near 1954-12-02",
+   "page 16065 not found near 1954-12-02",
+   "page 16066 not found near 1954-12-02",
+   "page 16067 not found near 1954-12-02",
+   "page 16068 not found near 1954-12-02",
+   "page 16069 not found near 1954-12-02",
+   "page 16070 not found near 1954-12-02",
+   "page 16071 not found near 1954-12-02",
+   "page 16072 not found near 1954-12-02",
+   "page 16073 not found near 1954-12-02",
+   "page 16074 not found near 1954-12-02",
+   "page 16075 not found near 1954-12-02",
+   "page 16076 not found near 1954-12-02",
+   "page 16077 not found near 1954-12-02",
+   "page 16078 not found near 1954-12-02",
+   "page 16079 not found near 1954-12-02",
+   "page 16080 not found near 1954-12-02",
+   "page 16081 not found near 1954-12-02",
+   "page 16082 not found near 1954-12-02",
+   "page 16083 not found near 1954-12-02",
+   "page 16084 not found near 1954-12-02",
+   "page 16085 not found near 1954-12-02",
+   "page 16086 not found near 1954-12-02",
+   "page 16087 not found near 1954-12-02",
+   "page 16088 not found near 1954-12-02",
+   "page 16089 not found near 1954-12-02",
+   "page 16090 not found near 1954-12-02",
+   "page 16091 not found near 1954-12-02",
+   "page 16092 not found near 1954-12-02",
+   "page 16093 not found near 1954-12-02",
+   "page 16094 not found near 1954-12-02",
+   "page 16095 not found near 1954-12-02",
+   "page 16096 not found near 1954-12-02",
+   "page 16097 not found near 1954-12-02",
+   "page 16098 not found near 1954-12-02",
+   "page 16099 not found near 1954-12-02",
+   "page 16100 not found near 1954-12-02",
+   "page 16101 not found near 1954-12-02",
+   "page 16102 not found near 1954-12-02",
+   "page 16103 not found near 1954-12-02",
+   "page 16104 not found near 1954-12-02",
+   "page 16105 not found near 1954-12-02",
+   "page 16106 not found near 1954-12-02",
+   "page 16107 not found near 1954-12-02",
+   "page 16108 not found near 1954-12-02",
+   "page 16109 not found near 1954-12-02",
+   "page 16110 not found near 1954-12-02",
+   "page 16111 not found near 1954-12-02",
+   "page 16112 not found near 1954-12-02",
+   "page 16113 not found near 1954-12-02",
+   "page 16114 not found near 1954-12-02",
+   "page 16115 not found near 1954-12-02",
+   "page 16116 not found near 1954-12-02",
+   "page 16117 not found near 1954-12-02",
+   "page 16118 not found near 1954-12-02",
+   "page 16119 not found near 1954-12-02",
+   "page 16120 not found near 1954-12-02",
+   "page 16121 not found near 1954-12-02",
+   "page 16122 not found near 1954-12-02",
+   "page 16123 not found near 1954-12-02",
+   "page 16124 not found near 1954-12-02",
+   "page 16125 not found near 1954-12-02",
+   "page 16126 not found near 1954-12-02",
+   "page 16127 not found near 1954-12-02",
+   "page 16128 not found near 1954-12-02",
+   "page 16129 not found near 1954-12-02",
+   "page 16130 not found near 1954-12-02",
+   "page 16131 not found near 1954-12-02",
+   "page 16132 not found near 1954-12-02",
+   "page 16133 not found near 1954-12-02",
+   "page 16134 not found near 1954-12-02",
+   "page 16135 not found near 1954-12-02",
+   "page 16136 not found near 1954-12-02",
+   "page 16137 not found near 1954-12-02",
+   "page 16138 not found near 1954-12-02",
+   "page 16139 not found near 1954-12-02",
+   "page 16140 not found near 1954-12-02",
+   "page 16141 not found near 1954-12-02",
+   "page 16142 not found near 1954-12-02",
+   "page 16143 not found near 1954-12-02",
+   "page 16144 not found near 1954-12-02",
+   "page 16145 not found near 1954-12-02"
+  ]
+ },
+ "17.0": {
+  "label": "Oct. 11, 1979",
+  "dates": [
+   [
+    1979,
+    10,
+    11
+   ]
+  ],
+  "sess": null,
+  "pages": [],
+  "pieces": [],
+  "problems": []
+ },
+ "19.1": {
+  "label": "Record, pp. 2081-90",
+  "dates": [
+   [
+    1902,
+    2,
+    22
+   ]
+  ],
+  "sess": "57-1",
+  "pages": [
+   {
+    "pfx": null,
+    "first": 2081,
+    "last": 2090
+   }
+  ],
+  "pieces": [
+   {
+    "volume": 35,
+    "part": "GPO-CRECB-1902-pt3-v35",
+    "part_title": "Volume 35, Part 3 (February 22, 1902 to March 21, 1902)",
+    "id": "GPO-CRECB-1902-pt3-v35-1-1",
+    "title": "Senate: February 22, 1902",
+    "date": "1902-02-22",
+    "gfirst": 2081,
+    "glast": 2100,
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1902-pt3-v35/pdf/GPO-CRECB-1902-pt3-v35-1-1.pdf",
+    "senate": true,
+    "house": false,
+    "gap": 0,
+    "first": 2081,
+    "last": 2090
+   }
+  ],
+  "problems": []
+ },
+ "20.2": {
+  "label": "Record, p. 2103",
+  "dates": [
+   [
+    1902,
+    2,
+    24
+   ]
+  ],
+  "sess": "57-1",
+  "pages": [
+   {
+    "pfx": null,
+    "first": 2103,
+    "last": 2103
+   }
+  ],
+  "pieces": [
+   {
+    "volume": 35,
+    "part": "GPO-CRECB-1902-pt3-v35",
+    "part_title": "Volume 35, Part 3 (February 22, 1902 to March 21, 1902)",
+    "id": "GPO-CRECB-1902-pt3-v35-2-1",
+    "title": "Senate: February 24, 1902",
+    "date": "1902-02-24",
+    "gfirst": 2100,
+    "glast": 2134,
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1902-pt3-v35/pdf/GPO-CRECB-1902-pt3-v35-2-1.pdf",
+    "senate": true,
+    "house": false,
+    "gap": 0,
+    "first": 2103,
+    "last": 2103
+   }
+  ],
+  "problems": []
+ },
+ "20.4": {
+  "label": "Record, pp. 2203-07",
+  "dates": [
+   [
+    1902,
+    2,
+    28
+   ]
+  ],
+  "sess": "57-1",
+  "pages": [
+   {
+    "pfx": null,
+    "first": 2203,
+    "last": 2207
+   }
+  ],
+  "pieces": [
+   {
+    "volume": 35,
+    "part": "GPO-CRECB-1902-pt3-v35",
+    "part_title": "Volume 35, Part 3 (February 22, 1902 to March 21, 1902)",
+    "id": "GPO-CRECB-1902-pt3-v35-6-1",
+    "title": "Senate: February 28, 1902",
+    "date": "1902-02-28",
+    "gfirst": 2203,
+    "glast": 2236,
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1902-pt3-v35/pdf/GPO-CRECB-1902-pt3-v35-6-1.pdf",
+    "senate": true,
+    "house": false,
+    "gap": 0,
+    "first": 2203,
+    "last": 2207
+   }
+  ],
+  "problems": []
+ },
+ "21.0": {
+  "label": "Aug. 2, 1954, 83-2, Record, p. 12943",
+  "dates": [
+   [
+    1954,
+    8,
+    2
+   ]
+  ],
+  "sess": "83-2",
+  "pages": [
+   {
+    "pfx": null,
+    "first": 12943,
+    "last": 12943
+   }
+  ],
+  "pieces": [
+   {
+    "volume": 100,
+    "part": "GPO-CRECB-1954-pt10",
+    "part_title": "Volume 100, Part 10 (July 30, 1954 to August 9, 1954)",
+    "id": "GPO-CRECB-1954-pt10-3-1",
+    "title": "Senate: August 2, 1954",
+    "date": "1954-08-02",
+    "gfirst": 12930,
+    "glast": 13005,
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1954-pt10/pdf/GPO-CRECB-1954-pt10-3-1.pdf",
+    "senate": true,
+    "house": false,
+    "gap": 0,
+    "first": 12943,
+    "last": 12943
+   }
+  ],
+  "problems": []
+ },
+ "22.0": {
+  "label": "Aug. 2, 1954, 83-2, Record, pp. 12943-89",
+  "dates": [
+   [
+    1954,
+    8,
+    2
+   ]
+  ],
+  "sess": "83-2",
+  "pages": [
+   {
+    "pfx": null,
+    "first": 12943,
+    "last": 12989
+   }
+  ],
+  "pieces": [
+   {
+    "volume": 100,
+    "part": "GPO-CRECB-1954-pt10",
+    "part_title": "Volume 100, Part 10 (July 30, 1954 to August 9, 1954)",
+    "id": "GPO-CRECB-1954-pt10-3-1",
+    "title": "Senate: August 2, 1954",
+    "date": "1954-08-02",
+    "gfirst": 12930,
+    "glast": 13005,
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1954-pt10/pdf/GPO-CRECB-1954-pt10-3-1.pdf",
+    "senate": true,
+    "house": false,
+    "gap": 0,
+    "first": 12943,
+    "last": 12989
+   }
+  ],
+  "problems": []
+ },
+ "23.0": {
+  "label": "Apr. 27, 1967, 90-1, Record, p. 10977",
+  "dates": [
+   [
+    1967,
+    4,
+    27
+   ]
+  ],
+  "sess": "90-1",
+  "pages": [
+   {
+    "pfx": null,
+    "first": 10977,
+    "last": 10977
+   }
+  ],
+  "pieces": [
+   {
+    "volume": 113,
+    "part": "GPO-CRECB-1967-pt8",
+    "part_title": "Volume 113, Part 8 (April 17, 1967 to April 27, 1967)",
+    "id": "GPO-CRECB-1967-pt8-9-1",
+    "title": "Senate: April 27, 1967",
+    "date": "1967-04-27",
+    "gfirst": 10977,
+    "glast": 11058,
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1967-pt8/pdf/GPO-CRECB-1967-pt8-9-1.pdf",
+    "senate": true,
+    "house": false,
+    "gap": 0,
+    "first": 10977,
+    "last": 10977
+   }
+  ],
+  "problems": []
+ },
+ "27.0": {
+  "label": "Aug. 2, 1954, 83-2, Record, pp. 12943-89",
+  "dates": [
+   [
+    1954,
+    8,
+    2
+   ]
+  ],
+  "sess": "83-2",
+  "pages": [
+   {
+    "pfx": null,
+    "first": 12943,
+    "last": 12989
+   }
+  ],
+  "pieces": [
+   {
+    "volume": 100,
+    "part": "GPO-CRECB-1954-pt10",
+    "part_title": "Volume 100, Part 10 (July 30, 1954 to August 9, 1954)",
+    "id": "GPO-CRECB-1954-pt10-3-1",
+    "title": "Senate: August 2, 1954",
+    "date": "1954-08-02",
+    "gfirst": 12930,
+    "glast": 13005,
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1954-pt10/pdf/GPO-CRECB-1954-pt10-3-1.pdf",
+    "senate": true,
+    "house": false,
+    "gap": 0,
+    "first": 12943,
+    "last": 12989
+   }
+  ],
+  "problems": []
+ },
+ "29.1": {
+  "label": "Record, pp. 2124-30",
+  "dates": [
+   [
+    1902,
+    2,
+    24
+   ]
+  ],
+  "sess": "57-1",
+  "pages": [
+   {
+    "pfx": null,
+    "first": 2124,
+    "last": 2130
+   }
+  ],
+  "pieces": [
+   {
+    "volume": 35,
+    "part": "GPO-CRECB-1902-pt3-v35",
+    "part_title": "Volume 35, Part 3 (February 22, 1902 to March 21, 1902)",
+    "id": "GPO-CRECB-1902-pt3-v35-2-1",
+    "title": "Senate: February 24, 1902",
+    "date": "1902-02-24",
+    "gfirst": 2100,
+    "glast": 2134,
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1902-pt3-v35/pdf/GPO-CRECB-1902-pt3-v35-2-1.pdf",
+    "senate": true,
+    "house": false,
+    "gap": 0,
+    "first": 2124,
+    "last": 2130
+   }
+  ],
+  "problems": []
+ },
+ "29.2": {
+  "label": "Feb. 27, 1902, 57-1, Record, p. 2195",
+  "dates": [
+   [
+    1902,
+    2,
+    27
+   ]
+  ],
+  "sess": "57-1",
+  "pages": [
+   {
+    "pfx": null,
+    "first": 2195,
+    "last": 2195
+   }
+  ],
+  "pieces": [
+   {
+    "volume": 35,
+    "part": "GPO-CRECB-1902-pt3-v35",
+    "part_title": "Volume 35, Part 3 (February 22, 1902 to March 21, 1902)",
+    "id": "GPO-CRECB-1902-pt3-v35-5-1",
+    "title": "Senate: February 27, 1902",
+    "date": "1902-02-27",
+    "gfirst": 2195,
+    "glast": 2197,
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1902-pt3-v35/pdf/GPO-CRECB-1902-pt3-v35-5-1.pdf",
+    "senate": true,
+    "house": false,
+    "gap": 0,
+    "first": 2195,
+    "last": 2195
+   }
+  ],
+  "problems": []
+ }
+}

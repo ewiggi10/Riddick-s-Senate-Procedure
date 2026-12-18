@@ -1,0 +1,544 @@
+{
+ "config": {
+  "running_head": [
+   "SENATE PROCEDURE",
+   "IMPEACHMENT"
+  ],
+  "part": 69,
+  "title": "Impeachment",
+  "kw_main": "impeach",
+  "keywords": [
+   [
+    "impeach",
+    "[Ii]mpeach|IMPEACH"
+   ]
+  ],
+  "page_cut": {
+   "880": [
+    [
+     500,
+     655
+    ]
+   ]
+  },
+  "toc_opening": [
+   "Constitution",
+   "Rule ",
+   "[Rules of Procedure"
+  ],
+  "force": {
+   "[Rules of Procedure and Practice in the Senate When": "topic",
+   "Sitting on Impeachment Trials 1]": "topic",
+   "Form of updating the question on each article of": "subhead",
+   "impeachment": "subhead",
+   "Form of a subpoena to be issued on the application of": "subhead",
+   "the managers of the impeachment, or of the party im-": "subhead",
+   "peached, or of his counsel": "subhead",
+   "Form of direction for service of said subpoena": "subhead",
+   "Form of oath to be administered to the Members of the": "subhead",
+   "Senate and the Presiding Officer sitting in the trial of": "subhead",
+   "impeachments.": "subhead",
+   "Form of summons to be issued and served upon the": "subhead",
+   "person impeached": "subhead",
+   "Form of precept to be indorsed on said writ of summons": "subhead"
+  },
+  "title_override": {
+   "16": "[Rules of Procedure and Practice in the Senate When Sitting on Impeachment Trials]"
+  },
+  "text_links": [
+   [
+    "Rules of Procedure and Practice in the Senate [Ww]hen [Ss]itting on [Ii]mpeachment [Tt]rials",
+    [
+     "doc-sman-impeach-rules"
+    ]
+   ],
+   [
+    "(?<=The )Constitution(?= provides)",
+    [
+     "doc-const-art1-impeach"
+    ]
+   ],
+   [
+    "Constitution, Article I, Sections 2 and 3",
+    [
+     "doc-const-art1-impeach"
+    ]
+   ]
+  ],
+  "law_targets": {
+   "36": [
+    "doc-sman-impeach-rules"
+   ],
+   "43": [
+    "doc-sman-impeach-rules"
+   ],
+   "100": [
+    "doc-sman-impeach-rules"
+   ],
+   "103": [
+    "doc-sman-impeach-rules"
+   ],
+   "144": [
+    "doc-sman-impeach-rules"
+   ]
+  },
+  "law_infos": {
+   "rule-IV": "Paragraph 1(d), which Riddick\u2019s quotes, is at the top of the second page (Manual page 5, section 4.1d), in the same words: \u201cThe legislative, the executive, the confidential legislative proceedings, and the proceedings when sitting as a Court of Impeachment, shall each be recorded in a separate book.\u201d"
+  }
+ },
+ "tokens": {
+  "oflmpeachment": "of Impeachment",
+  "l(d)": "1(d)",
+  "Ifhe": "If he",
+  "ofprocedure": "of procedure",
+  "onefifth": "one-fifth",
+  "of9:30": "of 9:30",
+  "E.Claiborne": "E. Claiborne",
+  "ajudge": "a judge",
+  "------,": "________,",
+  "ofproce-": "of proce-"
+ },
+ "seqs": [
+  [
+   [
+    "con",
+    "tempts"
+   ],
+   [
+    "contempts"
+   ]
+  ],
+  [
+   [
+    "im",
+    "peachmen",
+    "t."
+   ],
+   [
+    "impeachment."
+   ]
+  ],
+  [
+   [
+    "V",
+    "ote"
+   ],
+   [
+    "Vote"
+   ]
+  ],
+  [
+   [
+    "V",
+    "oting"
+   ],
+   [
+    "Voting"
+   ]
+  ],
+  [
+   [
+    "[J",
+    "ournal"
+   ],
+   [
+    "[Journal"
+   ]
+  ],
+  [
+   [
+    "1",
+    "0'",
+    "clock"
+   ],
+   [
+    "1",
+    "o'clock"
+   ]
+  ],
+  [
+   [
+    "0'",
+    "clock"
+   ],
+   [
+    "o'clock"
+   ]
+  ],
+  [
+   [
+    ".",
+    "AMENDMENTS"
+   ],
+   [
+    "AMENDMENTS"
+   ]
+  ],
+  [
+   [
+    "\"I,",
+    ","
+   ],
+   [
+    "\"I,",
+    "___",
+    ","
+   ]
+  ],
+  [
+   [
+    "issued",
+    "on",
+    "the",
+    "day"
+   ],
+   [
+    "issued",
+    "on",
+    "the",
+    "___",
+    "day"
+   ]
+  ],
+  [
+   [
+    "___",
+    "_",
+    "by"
+   ],
+   [
+    "___",
+    ",",
+    "by"
+   ]
+  ],
+  [
+   [
+    "against",
+    ",",
+    "is"
+   ],
+   [
+    "against",
+    "___",
+    ",",
+    "is"
+   ]
+  ],
+  [
+   [
+    "1.",
+    "Whensoever"
+   ],
+   [
+    "I.",
+    "Whensoever"
+   ]
+  ],
+  [
+   [
+    ".",
+    ".",
+    ".",
+    "\""
+   ],
+   [
+    ".",
+    ".",
+    ".\u201d"
+   ]
+  ]
+ ],
+ "cite_fixes": {
+  "1.0": {
+   "dates": [
+    [
+     1986,
+     8,
+     15
+    ]
+   ],
+   "pages": [
+    [
+     21892,
+     21894
+    ]
+   ],
+   "note": "Riddick\u2019s gives only the day, August 16, 1986, with no page. The Senate\u2019s sitting of Friday, August 15, 1986, ran past midnight into Saturday, August 16 (a House message on p. 21916 is dated \u201c4:02 a.m., Saturday, August 16, 1986\u201d), and the Record prints that whole sitting under August 15. On p. 21892, under \u201cAmendments to Standing Rules of the Senate Relative to Impeachment,\u201d the resolution (S. Res. 479) amending the Rules of Procedure and Practice in the Senate When Sitting on Impeachment Trials \u201cwas considered, agreed to,\u201d and the revised rules are printed in full, running on through p. 21894. The pages shown are pp. 21892\u201321894 of the August 15, 1986 sitting."
+  },
+  "7.0": {
+   "pages": [
+    [
+     21524,
+     21524
+    ],
+    [
+     21616,
+     21616
+    ]
+   ],
+   "note": "Riddick\u2019s gives only the day, August 14, 1986, with no page. On p. 21524 Mr. Dole sends to the desk, for himself and Mr. Byrd, the resolution (S. Res. 481) \u201cto provide for the appointment of a committee to receive and to report evidence with respect to the articles of impeachment against Harry E. Claiborne,\u201d and it is agreed to; its text (\u201cS. Res. 481 Resolved, Pursuant to Rule XI \u2026\u201d) is printed there. P. 21616, under \u201cSubmission of Concurrent and Senate Resolutions,\u201d prints the resolution again in full. Both pages of August 14, 1986 are shown."
+  },
+  "12.0": {
+   "pages": [
+    [
+     26867,
+     26868
+    ]
+   ],
+   "note": "Riddick\u2019s gives only the day, September 30, 1988, with no page. On p. 26867 the clerk reports \u201cA resolution (S. Res. 480) to carry the impeachment proceedings against Judge Alcee L. Hastings over to the 101st Congress\u201d; on p. 26868 it is agreed to and its text is printed. Both pages of September 30, 1988 are shown."
+  },
+  "14.0": {
+   "pages": [
+    [
+     22583,
+     22583
+    ],
+    [
+     22589,
+     22590
+    ]
+   ],
+   "note": "Riddick\u2019s gives only the day, September 10, 1986, with no page. On p. 22583, among the resolutions submitted that day: \u201cBy Mr. THURMOND: S. Res. 489. A resolution proposing a Senate rule for impeachment of convicted felons; to the Committee on Rules and Administration.\u201d The text of the resolution and Mr. Thurmond\u2019s statement on it are printed on pp. 22589\u201322590. The pages shown are pp. 22583 and 22589\u201322590 of September 10, 1986."
+  },
+  "14.1": {
+   "pages": [
+    [
+     349,
+     349
+    ]
+   ],
+   "note": "Riddick\u2019s gives only the day, January 6, 1987, with no page. On p. 349, among the resolutions submitted that day: \u201cBy Mr. THURMOND: S. Res. 48. Resolution proposing a Senate rule with respect to the impeachment of felons; to the Committee on Rules and Administration.\u201d The page shown is p. 349 of January 6, 1987."
+  },
+  "10.0": {
+   "dates": [
+    [
+     1933,
+     3,
+     3
+    ]
+   ],
+   "note": "Riddick\u2019s prints the date as \u201cMar. 28, 1933,\u201d but the second session of the 72d Congress ended on March 4, 1933, and Riddick\u2019s own text says the articles were exhibited \u201con March 3, 1933.\u201d Journal pp. 283\u2013284 are March 3, 1933 (p. 284\u2019s running head reads \u201cMarch 3\u201d): at the foot of the right-hand column of p. 283, under \u201cImpeachment of Judge Harold Louderback,\u201d the managers on the part of the House are announced in the Senate Chamber, and on p. 284 Mr. Browning reads the articles of impeachment. So \u201cMar. 28\u201d is a misprint for \u201cMar. 3\u201d; the cited pages are right and are shown."
+  },
+  "20.0": {
+   "dates": [
+    [
+     1936,
+     4,
+     14
+    ]
+   ],
+   "note": "Riddick\u2019s dates this page April 17, 1936, but Journal p. 217 holds the end of April 13 and then Tuesday, April 14, 1936. On April 14 the impeachment trial was \u201ctemporarily suspended\u201d to receive a message from the President, delivered by his secretary, Mr. Latta. On April 17 (p. 219) the trial adjourned sine die before the Senate went on to legislative business, so it was not an interruption. \u201c17\u201d is probably a misprint for \u201c14\u201d; with it the footnote\u2019s three days (14, 15, 16) run in the same order as its pages (217, 218, 219). The cited page is shown."
+  },
+  "31.1": {
+   "pages": [
+    [
+     47,
+     49
+    ]
+   ],
+   "note": "Riddick\u2019s cites Record pp. 47 and 49, but the excusals by unanimous consent before the oath are on p. 48, which it leaves out: in the left-hand column the Vice President says \u201cthe Senator from California is excused\u201d (Mr. Johnson) and then \u201cthe Senator from Idaho is excused\u201d (Mr. Borah), and the oath is then given to the Senators. Page 47 holds the discussion leading up to it; p. 49 has Mr. Overton and Mr. Lonergan excused at the 4 o\u2019clock sitting. Pages 47\u201349 are shown."
+  },
+  "6.1": {
+   "pages": [
+    [
+     8309,
+     8310
+    ]
+   ],
+   "note": "Riddick\u2019s cites p. 8309, where the resolution (S. Res. 18) begins at the foot of the page; its second paragraph, which Riddick\u2019s also quotes (\u201cUnless otherwise ordered by the Senate, the rules of procedure and practice \u2026\u201d), runs on at the top of p. 8310. Both pages are shown."
+  },
+  "22.0": {
+   "pages": [
+    [
+     29412,
+     29413
+    ],
+    [
+     29520,
+     29520
+    ]
+   ],
+   "note": "Riddick\u2019s cites pp. 29412 and 29520. The preferential motion made by a Senator is Mr. Dole\u2019s motion \u201cthat the Senate not hear additional witnesses in this case,\u201d offered on p. 29412 while a motion of the respondent was pending; it is agreed to, 61 to 32, at the top of p. 29413, which Riddick\u2019s does not cite. Pages 29412\u201329413 and 29520 are shown."
+  }
+ },
+ "markers": {
+  "1": {
+   "page": 866,
+   "head": "[Rules",
+   "replace": "1]"
+  },
+  "37": {
+   "page": 879,
+   "replace": "37"
+  }
+ },
+ "extra_notes": {
+  "4.0": "May 23, 1933. Senate Journal p. 337, left-hand column, under \u201cTuesday, May 23, 1933 / Impeachment of Harold Louderback\u201d: Mr. Ashurst raises a question of a quorum and only 35 Senators answer. On his motion it is \u201cOrdered, That the Sergeant at Arms be directed to request the attendance of the absent Senators\u201d; a quorum still lacking, a second order directs him \u201cto compel the attendance of the absent Senators.\u201d After further Senators arrive, \u201cA quorum being present,\u201d further proceedings under the call are dispensed with.",
+  "4.1": "May 23, 1933. Record p. 3971 (the page shows only the year; it falls in the May 23 proceedings): at the foot of the left-hand column Mr. Ashurst suggests the absence of a quorum, 35 Senators answer, and he moves \u201cthat the Sergeant at Arms be directed to request the attendance of absent Senators.\u201d At the top of the right-hand column, with only 45 present, he moves that the Sergeant at Arms \u201cbe directed to compel the attendance of absent Senators\u201d; once 48 have answered, the order \u201ccompelling the attendance of absent Senators\u201d is vacated by unanimous consent.",
+  "29.0": "May 23, 1933. Senate Journal p. 337, left-hand column, under \u201cTuesday, May 23, 1933 / Impeachment of Harold Louderback\u201d: Mr. Ashurst raises a question of a quorum and only 35 Senators answer. On his motion it is \u201cOrdered, That the Sergeant at Arms be directed to request the attendance of the absent Senators\u201d; a quorum still lacking, a second order directs him \u201cto compel the attendance of the absent Senators.\u201d After further Senators arrive, \u201cA quorum being present,\u201d further proceedings under the call are dispensed with.",
+  "29.1": "May 23, 1933. Record p. 3971 (the page shows only the year; it falls in the May 23 proceedings): at the foot of the left-hand column Mr. Ashurst suggests the absence of a quorum, 35 Senators answer, and he moves \u201cthat the Sergeant at Arms be directed to request the attendance of absent Senators.\u201d At the top of the right-hand column, with only 45 present, he moves that the Sergeant at Arms \u201cbe directed to compel the attendance of absent Senators\u201d; once 48 have answered, the order \u201ccompelling the attendance of absent Senators\u201d is vacated by unanimous consent.",
+  "5.0": "May 15, 1933 (the page\u2019s running head reads \u201cMay 16\u201d because May 16 begins lower down). Senate Journal p. 328, top of the left-hand column: after the respondent moves for a commission to take the deposition of W. S. Leake, \u201cMr. Ashurst raised a question of order, viz, that all such matters should be decided by the Chair without debate.\u201d \u201cThe Vice President stated that, in his opinion, the matter was one for determination by the Senate sitting for the said trial,\u201d and by unanimous consent the matter was held in abeyance until the next day.",
+  "5.1": "May 15, 1933. Record p. 3397, lower half of the left-hand column: on the respondent\u2019s request to take Leake\u2019s deposition, Mr. Ashurst says \u201cAll such matters ought to be decided by the Chair without debate.\u201d The Vice President answers that it \u201cis a matter which should be determined by the court itself\u201d and \u201cit is not a question for the Chair to determine\u201d; on Mr. Sumners\u2019 suggestion the matter is held in abeyance until the next day.",
+  "6.0": "May 28, 1935 (the day\u2019s heading, \u201cCalendar day, Tuesday, May 28, 1935,\u201d is a few pages earlier; no new day begins before this page). Senate Journal p. 391, middle of the left-hand column: \u201cThe Senate proceeded to consider the resolution (S. Res. 18) authorizing the appointment of a committee to receive evidence and take testimony in impeachment trials; and Resolved, That the Senate agree thereto.\u201d The Journal gives only the title, not the text Riddick quotes.",
+  "6.1": "May 28, 1935. Record p. 8309, foot of the right-hand column, under \u201cProcedure in Impeachment Trials\u201d: S. Res. 18, submitted by Mr. Ashurst on January 7, 1935, and reported by the Judiciary Committee on May 20, \u201cwas considered and agreed to, as follows: Resolved, That in the trial of any impeachment the Presiding Officer of the Senate, upon the order of the Senate, shall appoint a committee of 12 Senators to receive evidence and take testimony\u2026\u201d The text breaks off mid-sentence at the foot of the page.",
+  "10.0": "March 3, 1933 (p. 284\u2019s running head reads \u201cMarch 3\u201d). Senate Journal p. 283, lower right-hand column, under \u201cImpeachment of Judge Harold Louderback\u201d: at 12:20 p.m. the managers (Mr. Sumners, Mr. Browning, Mr. Tarver, Mr. LaGuardia and Mr. Sparks) are announced. Mr. Sumners announces that they are present \u201cto exhibit articles of impeachment\u201d against Louderback, the Deputy Sergeant at Arms makes proclamation, and Mr. Sumners reads the House resolution appointing the managers. On p. 284 Mr. Browning \u201cread the articles of impeachment\u201d: the House resolution of February 24, 1933, and Articles I and II.",
+  "11.0": "May 24, 1933. Senate Journal p. 344, right-hand column: on Article V, as amended, the Vice President announces that 45 Senators voted \u201cGuilty\u201d and 34 \u201cnot guilty,\u201d \u201cand that less than two-thirds having voted in favor of his guilt\u201d the respondent was not guilty. He then enters judgment: \u201cOrdered and adjudged, That the said Harold Louderback be, and he is, acquitted of all the charges in said articles made and set forth.\u201d The Senate, sitting for the trial, adjourns sine die at 6:05 p.m.",
+  "17.0": "May 15, 1933. Senate Journal p. 326 (running head \u201cMay 15\u201d), upper right-hand column: \u201cUpon the request of Mr. Sumners, on behalf of the managers\u2026 and by unanimous consent, Ordered, That the clerk of the Committee on the Judiciary of the House of Representatives be permitted to sit with the managers on the part of the House.\u201d A further request that Mr. Bianchi, a San Francisco lawyer, also sit with the managers is put to a vote and agreed to.",
+  "17.1": "May 15, 1933. Record p. 3395, lower left-hand column: Mr. Manager Sumners asks \u201cthe privilege of having the clerk of the Committee on the Judiciary in attendance to assist the managers with regard to the documents they shall use.\u201d The Vice President asks whether the clerk of the Judiciary Committee may \u201csit with the managers? The Chair hears none, and permission is granted.\u201d The request for Mr. Bianchi follows, and the Senate grants it by a voice vote at the top of the right-hand column.",
+  "17.2": "April 8, 1936 (the page has no date line; the day\u2019s heading \u201cWednesday, April 8, 1936\u201d is on p. 496). Senate Journal p. 497, middle of the left-hand column, after a quorum call: \u201cMr. Sumners asked unanimous consent that Elmore Whitehurst, clerk of the Judiciary Committee of the House of Representatives, and Thomas M. Mulherin, special agent, Federal Bureau of Investigation, Department of Justice, be permitted to sit with the House managers,\u201d and the request was granted. Next, \u201cMr. Walsh, of counsel, submitted a request that Ralph O. Cullen be permitted to sit with counsel for respondent, which was also granted.\u201d",
+  "17.3": "April 8, 1936. Record p. 5132, upper left-hand column, under \u201cAssistants to Managers and Counsel\u201d: \u201cIn order to put our procedure in line with the precedents,\u201d Mr. Manager Sumners asks unanimous consent \u201cthat Elmore Whitehurst and Thomas M. Mulherin be permitted to sit with the managers on the part of the House during the progress of the trial,\u201d and it is so ordered. Mr. Walsh, of counsel, makes \u201cthe same request with reference to Mr. Ralph O. Cullen\u201d as an assistant to sit with the respondent\u2019s counsel, and it is ordered. The Record gives the names only; the Journal is what identifies Whitehurst as the Judiciary Committee clerk and Mulherin as an FBI special agent.",
+  "18.0": "April 8, 1936 (the page has no date line; the day\u2019s heading \u201cWednesday, April 8, 1936\u201d is on p. 496). Senate Journal p. 497, middle of the left-hand column, after a quorum call: \u201cMr. Sumners asked unanimous consent that Elmore Whitehurst, clerk of the Judiciary Committee of the House of Representatives, and Thomas M. Mulherin, special agent, Federal Bureau of Investigation, Department of Justice, be permitted to sit with the House managers,\u201d and the request was granted. Next, \u201cMr. Walsh, of counsel, submitted a request that Ralph O. Cullen be permitted to sit with counsel for respondent, which was also granted.\u201d So an FBI special agent (Mulherin) and an assistant to the respondent\u2019s counsel (Cullen) were both given leave to sit in the Chamber, as Riddick says. Mulherin, though, sat with the House managers, not with the defense.",
+  "18.1": "April 8, 1936. Record p. 5132, upper left-hand column, under \u201cAssistants to Managers and Counsel\u201d: \u201cIn order to put our procedure in line with the precedents,\u201d Mr. Manager Sumners asks unanimous consent \u201cthat Elmore Whitehurst and Thomas M. Mulherin be permitted to sit with the managers on the part of the House during the progress of the trial,\u201d and it is so ordered. Mr. Walsh, of counsel, makes \u201cthe same request with reference to Mr. Ralph O. Cullen\u201d as an assistant to sit with the respondent\u2019s counsel, and it is ordered. The Record gives the names only; the Journal is what identifies Whitehurst as the Judiciary Committee clerk and Mulherin as an FBI special agent.",
+  "19.0": "May 24, 1933. Senate Journal p. 339, upper left-hand column: Mr. Ashurst\u2019s order is agreed to: \u201cOrdered, That upon the final vote in the pending impeachment of Harold Louderback, each Senator may, within 2 days after the final vote, file his opinion in writing to be published in the printed proceedings in the case.\u201d",
+  "19.1": "May 24, 1933. Record p. 4083, upper left-hand column: the Chief Clerk reads the order \u201cOrdered, That upon the final vote in the pending impeachment of Harold Louderback, each Senator may, within 2 days after the final vote, file his opinion in writing to be published in the printed proceedings in the case.\u201d The Vice President: \u201cThe Chair hears none, and the order will be entered.\u201d",
+  "20.0": "This page is not April 17. Senate Journal p. 217 has the end of Monday, April 13, 1936 (a conference report on H.R. 11968, the RFC disaster-loan bill, agreed to; recess) and, in the right-hand column, Tuesday, April 14, 1936. On April 14, under \u201cMessage from the President\u201d: \u201cIn the course of the impeachment trial aforesaid, the proceedings were temporarily suspended, and the Senate, in its legislative capacity, received a message from the President of the United States, by Mr. Latta, his secretary.\u201d After the trial adjourned for the day at 1:54 p.m., the Senate did legislative business: it changed the date of the final vote on the Wilkes-Barre court bill (H.R. 11098) to April 29, the Vice President appointed the special committee on 1936 campaign expenditures, a Civil Service Commission report was referred, and an enrolled bill was presented.",
+  "20.1": "April 15, 1936 (running head \u201cFebruary 24,\u201d the legislative day). Senate Journal p. 218: the left-hand column finishes April 14\u2019s legislative business (petitions, committee reports, bills, a House message, an enrolled bill signed, a recess). In the right-hand column, under \u201cWednesday, April 15, 1936,\u201d the trial recesses at 4:45 p.m. Then, under \u201cMessage from the House\u201d: \u201cIn the course of the impeachment trial aforesaid, the proceedings were temporarily suspended, and the Senate, in its legislative capacity, received a message from the House of Representatives, by Mr. Haltigan, one of its clerks.\u201d The message reports the House\u2019s agreement to conference reports on H.R. 3806 (a commercial airport for the District of Columbia), H.R. 11691 (legislative branch appropriations) and H.R. 11968, and the Speaker\u2019s signing of four enrolled bills. A Federal Trade Commission dairy report, a Claims Committee report and a change of reference follow.",
+  "20.2": "April 16, 1936. Senate Journal p. 219: the left-hand column finishes April 15\u2019s legislative business (bills introduced, enrolled bills signed, S. Res. 280, the Olympic Games tax bill H.R. 11327 passed, executive session, recess at 4:55 p.m.). In the right-hand column, under \u201cThursday, April 16, 1936,\u201d the trial adjourns at 5:55 p.m. Then, under \u201cNotice of Motion to Suspend Rule XVI\u201d: \u201cDuring the foregoing proceedings, Mr. Byrnes asked and obtained unanimous consent to submit, as in legislative session, the following notice in writing.\u201d It gives notice of a cotton-ginner amendment to the State\u2013Justice\u2013Commerce\u2013Labor appropriation bill (H.R. 12098). Below that, under \u201cFriday, April 17, 1936,\u201d the trial adjourns sine die, the Senate resumes its legislative session, and it receives a message from the President on presidential approvals.",
+  "24.0": "March 9\u201310, 1936. Senate Journal p. 473 (the first page of the Ritter trial proceedings): on Monday, February 24 legislative day (calendar day Monday, March 9), under the heading \u201cImpeachment of Halstead L. Ritter,\u201d a House message (H. Res. 440) reports the impeachment and names the managers. An order fixes 1 p.m. on Tuesday, March 10 to receive them. On calendar day Tuesday, March 10 the managers appear, proclamation is made and Mr. Hobbs begins reading the articles, which fill pp. 474\u2013477. On p. 477, lower right-hand column, March 10: \u201cOrdered, That William E. Borah, a Senator from the State of Idaho, be designated to administer to the President of the Senate the oath required by the Constitution\u2026 Mr. Borah then administered the following oath to Hon. John N. Garner, Vice President of the United States and President of the Senate,\u201d and \u201cThe Vice President then administered the same oath to the following-named Senators, 57 in number,\u201d and later to five more. Page 478 finishes March 10 (orders, a summons returnable March 12, adjournment) and begins Thursday, March 12 (oath to 17 more Senators, Mr. Costigan excused, the summons returned).",
+  "24.1": "March 9 and 10, 1936. Record p. 3423 (March 9), foot of the right-hand column, under \u201cImpeachment of Halsted L. Ritter\u201d: the Vice President lays the House\u2019s impeachment message before the Senate, and Mr. Ashurst\u2019s order to receive the managers at 1 p.m. the next day follows. Pages 3485\u20133489 (March 10): on p. 3485 the Vice President asks Mr. Bailey to suspend his speech on the Panama Canal bill, the managers are announced and seated, and Mr. Manager Hobbs is asked to read the articles (pp. 3485\u20133488). On p. 3488, lower right-hand column, Mr. Ashurst moves that \u201cthe senior Senator from Idaho [Mr. Borah]\u2026 be now designated by the Senate to administer the oath to the Presiding Officer,\u201d and \u201cMr. Borah advanced to the Vice President\u2019s desk and administered the oath to Vice President Garner as Presiding Officer.\u201d On p. 3489, top left, \u201cthe Vice President administered the oath to the Senators present\u201d; five more are sworn in the right-hand column, and the court adjourns to March 12.",
+  "25.0": "Thursday, May 25, 1933 (legislative day of May 15, so the running head reads \u201cMay 15\u201d). Senate Journal p. 200, right-hand column, under \u201cOriginal Court Papers in Louderback Impeachment Case\u201d: \u201cOrdered, by unanimous consent, that the Secretary of the Senate be, and he is hereby, directed to return to the clerk of the United States District Court for the Northern District of California the original papers filed in said court which were offered in evidence during the proceedings of the Senate sitting for the trial of the impeachment of Harold Louderback.\u201d",
+  "25.1": "May 25, 1933. Record p. 4142, upper right-hand column, under \u201cReturn of Court Records Used in Impeachment Trial\u201d: the Vice President asks that an order be entered \u201creturning papers used in the trial,\u201d and the clerk reads it. In reply to Mr. Norris, the Vice President explains that \u201cthe district court in California desires the return of the original papers.\u201d Then: \u201cWithout objection, the order will be entered.\u201d",
+  "26.0": "May 15, 1933. Senate Journal p. 328, lower left-hand column: during the opening statement for the respondent, \u201cMr. Long propounded a verbal inquiry. Mr. Ashurst raised a question of order, viz, that all questions should be in writing. The Presiding Officer sustained the question of order.\u201d (Mr. Bratton was then in the chair.)",
+  "26.1": "May 15, 1933. Record p. 3408, middle of the right-hand column: Mr. Long asks the Presiding Officer to put a question to counsel. \u201cMr. ASHURST. Mr. President, a point of order. All questions propounded by a Senator must be in writing. The PRESIDING OFFICER. The Chair sustains the point of order. Mr. LONG. That is too much trouble.\u201d",
+  "27.0": "April 8, 1936 (Ritter trial). Record p. 5164, upper right-hand column: Mr. Connally wishes to move \u201cto abrogate the rule requiring questions by Members of the Senate to be written.\u201d When Mr. Ashurst doubts that he himself is in order in discussing it, the Vice President rules: \u201cUnder the present rule, nothing is debatable in the Court.\u201d Connally then asks unanimous consent to let Senators ask questions orally; Mr. La Follette, Mr. Norris and others object.",
+  "28.0": "May 15, 1933. Record p. 3412, right-hand column: as the first witness begins testifying, Mr. Hebert asks, \u201cWould it be in order to call a quorum at this time?\u201d \u201cThe PRESIDING OFFICER. It would be in order.\u201d Hebert suggests the absence of a quorum, the roll is called, and 83 Senators answer.",
+  "31.0": "March 9, 1933. Senate Journal p. 307, the first page of the Louderback trial proceedings, left-hand column: Mr. Borah gives the oath to the Vice President, and 69 Senators answer a quorum call. Then \u201cMr. Johnson and Mr. Borah, for reasons assigned by them, were, by unanimous consent, excused from participation in the proceedings of the Senate sitting for the trial,\u201d and only after that is \u201cthe oath prescribed by law\u2026 administered to the Senators present en bloc\u201d (the list of those sworn leaves out Johnson and Borah). In the right-hand column, at the 4 p.m. session, Mr. Overton and Mr. Lonergan, former House Members, are excused from \u201cfurther participation.\u201d",
+  "31.1": "March 9, 1933. Record p. 47, right-hand column: before the oath, Mr. Borah says he ought not to sit and asks whether to make his excuse \u201cat this time or will it be proper after the oath is taken\u201d; Mr. Ashurst and Mr. Johnson give differing views. Page 49, upper left-hand column (the 4 p.m. session): Mr. Overton and then Mr. Lonergan, who were House Members when Louderback was impeached, ask to be excused from sitting, and no one objects.",
+  "36.0": "May 23\u201324, 1933. Senate Journal pp. 338\u2013344 record the Louderback votes and each excusal. On p. 338, left column (May 23), Mr. Copeland is excused from further participation; at the foot of the right column (May 24), \u201cMr. Glass\u2026 was excused from voting on the articles.\u201d On p. 339, top left, Mr. Lewis and Mr. Gore and Mr. Cutting are excused from voting on the articles, and \u201cMr. Shipstead and Mr. Costigan\u2026 were excused from voting on articles 1, 2, 3, and 4\u201d; in the right column Mr. Pittman is excused, and \u201cMrs. Caraway was, on her own request, excused from voting on said article I.\u201d On p. 340, lower left, Mr. Barkley, Mr. Adams, Mr. Dill, Mr. George, Mr. Couzens, Mr. Capper and Mr. Bulkley are excused on article II. On p. 341, top left, Mrs. Caraway, Mr. Couzens and Mr. Barkley are excused on article III, and in the right column Mr. George is excused on article IV. Pages 342\u2013343 hold only article V\u2019s text, and on p. 344, right column, Mr. Costigan is excused on article V as amended.",
+  "36.1": "May 24, 1933. Record pp. 4082\u20134088. On p. 4082, foot of the left column, Mr. Glass asks to be excused from voting and is excused; in the right column Mr. Lewis, Mr. Byrnes, Mr. Cutting and Mr. Gore are excused, Mr. Copeland notes his excusal of the day before, Mr. Shipstead renews his request to be excused \u201con the first four articles,\u201d and Mr. Costigan asks to be released \u201cfrom voting on any article except article 5.\u201d On p. 4083, right column, Mr. Pittman (by letter read by Mr. Robinson) and Mrs. Caraway (on article I) are excused. On p. 4084 the article II excusals (Mr. Dill, Mr. George, Mr. Couzens, Mr. Capper, Mr. Bulkley, Mr. Barkley, Mr. Adams) run through both columns. On p. 4085, left column, Mrs. Caraway, Mr. Couzens and Mr. Barkley are excused on article III, and in the right column Mr. George on article IV. Page 4086 is article V\u2019s text. At the foot of p. 4087\u2019s right column Mr. Costigan asks to be excused on article V, and at the top of p. 4088 he is \u201cexcused from voting on article V.\u201d",
+  "1.0": "Session of August 15, 1986, which ran past midnight (time stamps \u201c0200\u201d and \u201c0230\u201d on pp. 21891 and 21894), so the adoption fell on August 16. Under the heading \u201cAmendments to Standing Rules of the Senate Relative to Impeachment\u201d (middle column of p. 21892), among calendar items Mr. Dole asked to be passed en bloc: \u201cThe resolution (S. Res. 479) amending the Rules of Procedure and Practice in the Senate When Sitting on Impeachment Trials, was considered, and agreed to.\u201d The full revised rules I\u2013XXVI follow, ending on p. 21894 with Rule XXVI.",
+  "2.0": "October 6, 1986. Under the heading \u201cCourt of Impeachment Schedule,\u201d Mr. Simpson sends to the desk \u201ca unanimous-consent request, on the scheduling of these proceedings\u201d; the clerk reads the order in the right column of p. 29083 (\u201cOrdered, That on Tuesday, October 7, 1986, at the hour of 9:30 a.m., the Senate proceed as a court of impeachment\u201d), and it runs to the top of the left column of p. 29084, where the Presiding Officer rules: \u201cWithout objection, it is so ordered.\u201d Riddick\u2019s text matches the order except in one clause: the Record reads \u201cafter the ascertainment of a quorum, after which during the sessions of the Senate as a court of impeachment the Chair is authorized to ascertain the presence of a quorum, there be 2 hours.\u201d Riddick leaves out \u201cduring the sessions of the Senate as a court of impeachment,\u201d spells out \u201ctwo hours,\u201d and capitalizes \u201cSenate Impeachment Rule 22\u201d (the Record has \u201cSenate impeachment rule 22\u201d).",
+  "15.0": "October 6, 1986. Under the heading \u201cCourt of Impeachment Schedule,\u201d Mr. Simpson sends to the desk \u201ca unanimous-consent request, on the scheduling of these proceedings\u201d; the clerk reads the order in the right column of p. 29083 (\u201cOrdered, That on Tuesday, October 7, 1986, at the hour of 9:30 a.m., the Senate proceed as a court of impeachment\u201d), and it runs to the top of the left column of p. 29084, where the Presiding Officer rules: \u201cWithout objection, it is so ordered.\u201d The order limits argument on motions to 2 hours, sets closed-session deliberation on the motions \u201cuntil no later than the hour of 1:00 p.m.\u201d, divides final arguments \u201cuntil no later than 6:00 p.m.\u201d, and provides that on October 8 the Senate \u201cshall proceed in closed session to deliberate upon the articles of impeachment, and upon completion of its deliberations the Senate shall proceed to a vote.\u201d",
+  "30.0": "October 6, 1986. Under the heading \u201cCourt of Impeachment Schedule,\u201d Mr. Simpson sends to the desk \u201ca unanimous-consent request, on the scheduling of these proceedings\u201d; the clerk reads the order in the right column of p. 29083 (\u201cOrdered, That on Tuesday, October 7, 1986, at the hour of 9:30 a.m., the Senate proceed as a court of impeachment\u201d), and it runs to the top of the left column of p. 29084, where the Presiding Officer rules: \u201cWithout objection, it is so ordered.\u201d The authority is in the second paragraph: \u201cafter the ascertainment of a quorum, after which during the sessions of the Senate as a court of impeachment the Chair is authorized to ascertain the presence of a quorum.\u201d",
+  "3.0": "August 9, 1988. When the Senate reassembled after its 1\u20132 p.m. recess (Senate back at 2:01 p.m.), under the heading \u201cImpeachment of Judge Alcee L. Hastings\u201d (right column, p. 21168), the Secretary to the majority announced the managers. The Sergeant at Arms made proclamation and Mr. Manager Rodino read H. Res. 511 and the 17 articles (pp. 21169\u201321170), ending with the demand at the top of p. 21171. The oath, S. Res. 456 (summons) and the order for a Rules Committee report follow, ending near the top of the left column of p. 21172 (\u201cThe Senate will take further appropriate order and notify the House of Representatives and counsel for Judge Hastings\u201d). Bound edition pp. 21168\u201321172.",
+  "7.0": "August 14, 1986. Middle column of p. 21524: on behalf of himself and Mr. Byrd, Mr. Dole sends to the desk a resolution \u201cfor the appointment of a committee to receive and to report evidence with respect to the articles of impeachment against Judge Harry E. Claiborne\u201d; \u201cThe resolution (S. Res. 481) was agreed to\u201d and its text follows (Secs. 1\u20135), with Dole\u2019s explanation of Rule XI in the right column. P. 21616 reprints it under \u201cSenate Resolution 481\u2014Providing for Appointment of a Committee\u2026\u201d (\u201csubmitted the following resolution; which was considered and agreed to\u201d), but there the last section is misnumbered \u201cSEC. 4.\u201d P. 21524 is the better page. Small differences from Riddick\u2019s quotation: the Record has \u201cto perform the duties and to exercise the powers\u201d and \u201cThe Majority and the Minority Leader.\u201d",
+  "8.0": "March 16, 1989. After both of Judge Hastings\u2019 motions to dismiss were denied, under the heading \u201cCommittee to Receive and Report Evidence in [sic] with Respect to Articles of Impeachment Against Judge Alcee L. Hastings\u201d (p. 4533), the Senate took up S. Res. 38, Mr. Mitchell urged its adoption, and \u201cThe resolution was agreed to.\u201d The text (Secs. 1\u20137) is on p. 4534. There the President pro tempore, \u201cPursuant to Senate Resolution 38, and impeachment rule XI,\u201d appoints the twelve Senators recommended by the two leaders. Bound edition pp. 4533\u20134534.",
+  "9.0": "May 11, 1989. Right after the Nixon articles were exhibited and the oath was given, Mr. Mitchell, for himself and Mr. Dole, sent to the desk \u201ca resolution \u2026 on the appointment of an impeachment trial committee.\u201d \u201cThe resolution (S. Res. 128) was agreed to.\u201d Its text begins on p. 8920 (\u201cthe Presiding Officer shall appoint a committee of twelve senators\u201d) and ends on p. 8921 (\u201cSEC. 7. The Secretary shall notify the House of Representatives and counsel for Judge Walter L. Nixon, Jr.\u201d). On p. 8921 the President pro tempore, \u201cPursuant to Senate Resolution 128,\u201d also names the members. Bound edition pp. 8920\u20138921.",
+  "12.0": "September 30, 1988. Under the heading \u201cCarryover of Impeachment Proceedings to the 101st Congress\u201d (p. 26867), Mr. Byrd has the Senate take up Calendar Order No. 980, \u201cA resolution (S. Res. 480) to carry the impeachment proceedings against Judge Alcee L. Hastings over to the 101st Congress,\u201d and explains the Rules Committee\u2019s recommendations. Mr. Stevens also speaks to it. On p. 26868 \u201cThe resolution (S. Res. 480) was agreed to.\u201d Section 1 reads: \u201cproceedings in the impeachment of Judge Alcee L. Hastings \u2026 shall be continued into the 101st Congress and resumed at a date in that Congress that shall be designated by the Senate.\u201d These pages are the right ones.",
+  "13.0": "August 7, 1986. Mr. Hatfield interrupts the debate on his amendment for \u201ca matter of business.\u201d Under the heading \u201cImpeachment of Judge Harry E. Claiborne\u2014Consideration Date to Be Set Later,\u201d he asks unanimous consent, \u201cnotwithstanding provisions of rule III of the Rules of Procedures and Practices of the Senate when sitting on an impeachment trial that the Senate not proceed to consideration of the articles of impeachment presented on Wednesday, August 6, 1986, until a time to be fixed later by the Senate.\u201d Mr. Byrd joins the request and the Presiding Officer (Mr. Symms) rules \u201cWithout objection, it is so ordered.\u201d The time stamp \u201c1300\u201d printed just after it supports Riddick\u2019s \u201cjust before 1:00 p.m.\u201d",
+  "14.0": "September 10, 1986. P. 22583 has only the one-line listing under \u201cSubmission of Concurrent and Senate Resolutions\u201d: \u201cBy Mr. THURMOND: S. Res. 489. A resolution proposing a Senate rule for impeachment of convicted felons; to the Committee on Rules and Administration.\u201d The resolution itself is on p. 22589, under the heading \u201cSenate Resolution 489\u2014Proposing a Senate Rule for Impeachment of Convicted Felons\u201d (\u201creferred to the Committee on Rules and Administration\u201d). It would add a Rule XXVII providing an expedited vote after six hours of consideration when the accused \u201chas been convicted of a felony.\u201d Mr. Thurmond\u2019s explanation runs onto p. 22590.",
+  "14.1": "January 6, 1987 (100th Congress, 1st session). Under \u201cSubmission of Concurrent and Senate Resolutions\u201d (p. 349): \u201cBy Mr. THURMOND: S. Res. 48. Resolution proposing a Senate Rule with respect to the impeachment of convicted felons; to the Committee on Rules and Administration.\u201d The resolution\u2019s text is not printed that day. The only other mention is Mr. Thurmond\u2019s list of measures he introduced (p. 763: \u201ca resolution creating a new Senate rule for impeachment of convicted felons\u201d). P. 349 is the right page for the referral.",
+  "16.0": "February 22, 1989. Under the heading \u201cUnanimous-Consent Agreement\u201d (right column, p. 2375), Mr. Mitchell describes Judge Hastings\u2019 motions to dismiss articles I\u2013XV and XVII. On p. 2376 he propounds the agreement: the Senate to resume on March 8 at 2:15 p.m. \u201cfor the purpose of hearing arguments on motions by Judge Hastings,\u201d the two motions to be argued as \u201ca single motion \u2026 for a time not exceeding 1 hour on each side,\u201d and deliberation on March 9 at 2:15 p.m. \u201cpursuant to rule XX.\u201d The Presiding Officer rules \u201cWithout objection, it is so ordered.\u201d Bound edition pp. 2375\u20132376.",
+  "21.0": "August 5, 1986. P. 19239: \u201cAt 5:54 p.m., a message from the House of Representatives \u2026 announced that the House has agreed to the following resolution: H. Res 502. Resolution informing the Senate of the impeachment of Harry E. Claiborne.\u201d P. 19320 (left column) is under the heading \u201cImpeachment of Judge Harry E. Claiborne\u201d: \u201cin connection with the communication from the House of Representatives relative to the impeachment,\u201d Mr. Dole sends to the desk the order Riddick quotes, word for word (\u201cat the hour of 1:00 o\u2019clock p.m. on Wednesday, August 6, 1986, notwithstanding the provisions of Rule XXII\u201d). Mr. Byrd notes that this means Rule XXII of the Standing Rules. It is the last business before the Senate recessed \u201cat 10:45 p.m.,\u201d about five hours after the 5:54 message, as Riddick says.",
+  "22.0": "October 8, 1986. Under the heading \u201cImpeachment of Judge Harry E. Claiborne\u2014Court of Impeachment\u201d (right column, p. 29412), the Senate meets in closed session \u201cto consider the remaining motions of the respondent.\u201d In open session at 12:14 p.m., Mr. Dole is recognized. At the top of p. 29413 the clerk reads \u201cMotion by Mr. DOLE that the Senate not hear additional witnesses in this case,\u201d which carries 61\u201332 (\u201cSo the motion was agreed to\u201d). On p. 29520, under \u201cUnanimous-Consent Agreement,\u201d Mr. Dole obtains consent that on October 9 the Senate resume the trial at 10 a.m. and vote between 2 and 3 p.m. on \u201cHow vote you, Senator, guilty or not guilty on articles I through IV?\u201d The respondent\u2019s motions are left without a vote.",
+  "23.0": "February 22, 1989 (pp. 2375\u20132376): under \u201cUnanimous-Consent Agreement,\u201d Mr. Mitchell obtains the agreement for argument on March 8 of Judge Hastings\u2019 motions to dismiss articles I\u2013XV and XVII, \u201ca single motion \u2026 argued for a time not exceeding 1 hour on each side,\u201d with deliberation on March 9. March 6, 1989 (right column of p. 3525 to top of p. 3526): under \u201cUnanimous Consent Agreement\u2014Arguments on Motions Filed by Judge Alcee L. Hastings,\u201d Mr. Mitchell has the order modified so that \u201cproceedings that were scheduled to occur on March 8 and 9 be postponed to occur on Wednesday, March 15 and Thursday, March 16\u201d; \u201cWithout objection, it is so ordered.\u201d Bound edition pp. 2375\u20132376 (S 1496\u201397) and 3525\u20133526 (S 2185).",
+  "32.0": "March 15, 1989. Under the heading \u201cCertain Senators Recused From Participation\u201d (left column, p. 4220), Mr. Mitchell notes that Senators Coats, Jeffords, Lott and Mack were Members of the House when it voted the articles. Each asks unanimous consent to be recused or excused. After each statement the President pro tempore announces, for example, \u201cMr. COATS is excused from further participation in this impeachment for the reasons stated.\u201d The last, Mr. Mack, is on p. 4221. This fits Riddick\u2019s \u201cupon requests granted by the President pro tempore.\u201d Bound edition pp. 4220\u20134221.",
+  "33.0": "September 17, 1986. During the debate on the Rehnquist nomination, under the heading \u201cImpeachment Trial of Judge Harry E. Claiborne,\u201d Mr. Kasten (acting Republican leader), \u201cAs in legislative session,\u201d obtains unanimous consent that, \u201cnotwithstanding the provisions of rule XIX of the Rules of Procedure and Practice in the Senate when sitting on impeachment trials, the chairman\u2014or, in his absence, the vice chairman\u2014of the Special Committee on the Impeachment Trial of Judge Harry E. Claiborne is authorized to permit members of said committee to pose questions orally to the impeached person, witnesses, House managers, and counsels appearing before the committee.\u201d The Presiding Officer rules \u201cWithout objection, it is so ordered.\u201d",
+  "34.0": "October 9, 1986, the day of the votes on the Claiborne articles. Under the heading \u201cAuthority for Record Statements Until Wednesday, October 15, 1986\u201d (right column), Mr. Dole asks \u201cunanimous consent that all Senators may be permitted to insert their statements or their reasons for their votes through Wednesday,\u201d and the President pro tempore rules \u201cWithout objection, it is so ordered.\u201d Earlier on the page, the Senate had deliberated on the articles in closed session from 10 a.m. to 2:51 p.m.",
+  "35.0": "October 9, 1986. On Article III against Judge Claiborne (p. 29872), after the Chair had told Senators they could vote \u201cguilty\u201d or \u201cnot guilty\u201d or \u201cpresent\u201d (bottom of p. 29871), the result was \u201cguilty 46, not guilty 17,\u201d with 35 Senators answering \u201cPresent.\u201d The President pro tempore announced: \u201cLess than two-thirds of the Members having voted guilty, the Senate adjudges that respondent Harry E. Claiborne is not guilty as charged in this article.\u201d Forty-six was more than two-thirds of the 63 who voted guilty or not guilty but less than two-thirds of the 98 present, so the \u201cpresent\u201d votes counted against conviction. The same page has the Article IV vote (89\u20138, 1 present: guilty).",
+  "37.0": "March 16, 1989. After the closed session on Judge Hastings\u2019 motions (middle column, p. 4532), Mr. Mitchell asks \u201cunanimous consent that the voting records of those Senators who were Members of the House of Representatives during the 100th Congress and who have been excused from voting on all questions during the impeachment trail [sic] not be calculated to include any rollcall votes during the trial.\u201d Mr. Dole asks that the agreement \u201cnot be a precedent for calculating voting records on any other occasion,\u201d and Mr. Mitchell explains that \u201cfour Senators were Members of the House.\u201d Bound edition p. 4532 (S 2802)."
+ },
+ "page_notes": {},
+ "blanks": true,
+ "para_join": [
+  "ors.\""
+ ],
+ "footnote_pages": {
+  "879": [
+   [
+    33,
+    "Sept. 17, 1986, 99-2, Record, p. 23750."
+   ],
+   [
+    34,
+    "Oct. 9, 1986, 99-2, Record, p. 29870."
+   ],
+   [
+    35,
+    "Oct. 9, 1986, 99-2, Record, p. 29872."
+   ],
+   [
+    36,
+    "May 24, 1933, 73-1, Journal, pp. 338-44, Record, pp. 4082-88."
+   ],
+   [
+    37,
+    "See Mar. 16, 1989, 101-1, Record, p. S 2802."
+   ]
+  ]
+ },
+ "day_cites": {
+  "1": [
+   "Aug. 16, 1986",
+   {
+    "span": "S. Rpt. 99-401",
+    "kind": "law",
+    "id": "doc-srpt-99-401"
+   }
+  ],
+  "7": [
+   "Aug. 14, 1986"
+  ],
+  "12": [
+   "Sept. 30, 1988"
+  ],
+  "14": [
+   "Sept. 10, 1986",
+   "Jan. 6, 1987"
+  ]
+ },
+ "daily_phrases": {
+  "3.0": {
+   "S": "IMPEACHMENT OF JUDGE ALCEE"
+  },
+  "8.0": {
+   "S": "Pursuant to Senate Resolution 38"
+  },
+  "37.0": {
+   "S": "not be calculated to include any"
+  },
+  "9.0": {
+   "S": "S\\. Res\\. 128"
+  },
+  "16.0": {
+   "S": "argument of motions by Judge"
+  },
+  "23.0": {
+   "S": [
+    "argument of motions by Judge",
+    "CONSENT AGREEMENT ON MOTIONS FILED"
+   ]
+  },
+  "32.0": {
+   "S": "Senator from Mississippi \\[Mr\\. LOTT\\]"
+  }
+ },
+ "daily_pick": {
+  "9.0.S": 8920
+ },
+ "daily_span": {
+  "3.0.S": [
+   21168,
+   21172
+  ],
+  "9.0.S": [
+   8920,
+   8921
+  ],
+  "16.0.S": [
+   2375,
+   2376
+  ],
+  "23.0.S.0": [
+   2375,
+   2376
+  ],
+  "23.0.S.1": [
+   3525,
+   3526
+  ],
+  "32.0.S": [
+   4220,
+   4221
+  ],
+  "37.0.S": [
+   4532,
+   4532
+  ],
+  "8.0.S": [
+   4533,
+   4534
+  ]
+ }
+}

@@ -1,0 +1,156 @@
+{
+ "config": {
+  "running_head": [
+   "CLOSED DOORS"
+  ],
+  "kw_main": "closed",
+  "keywords": [
+   [
+    "closed",
+    "[Cc]losed"
+   ],
+   [
+    "secre",
+    "[Ss]ecre"
+   ],
+   [
+    "doors",
+    "[Dd]oors"
+   ]
+  ],
+  "toc_opening": [
+   "Rule "
+  ],
+  "restyle": {
+   "275": {
+    "fn": "intro"
+   }
+  },
+  "force": {
+   "[Persons Entitled to Floor in Closed Session and": "label",
+   "Confidentiality of Information]": "label"
+  },
+  "word_fixes": {
+   "280": [
+    [
+     "4.24",
+     "4."
+    ]
+   ]
+  },
+  "law_targets": {
+   "3": [
+    "rule-XXXI"
+   ]
+  }
+ },
+ "tokens": {
+  "PrIVI-": "privi-",
+  "dec-": "elec-",
+  "Pl.\"esiding": "Presiding"
+ },
+ "seqs": [
+  [
+   [
+    "also'",
+    "'Definition"
+   ],
+   [
+    "also",
+    "\"Definition"
+   ]
+  ]
+ ],
+ "markers": {
+  "10": {
+   "page": 278,
+   "replace": "Io"
+  },
+  "24": {
+   "page": 280,
+   "after": "March 3 and 4."
+  }
+ },
+ "fn_replace": {
+  "7": [
+   [
+    "1966-the edited",
+    "1966\u2014the edited"
+   ]
+  ],
+  "10": [
+   [
+    "59-Special",
+    "59\u2014Special"
+   ]
+  ]
+ },
+ "day_cites": {
+  "4": [
+   {
+    "span": "Record, pp. 942-43",
+    "kind": "record",
+    "dates": "Jan. 15, 1912",
+    "sess": "62-2",
+    "pages": "pp. 942-43"
+   }
+  ],
+  "7": [
+   {
+    "span": "Record of July 27, 1966, pp. 16581-602",
+    "kind": "record",
+    "dates": "July 27, 1966",
+    "sess": "89-2",
+    "pages": "pp. 16581-602"
+   },
+   {
+    "span": "Record for Oct. 2, 1968, 90-2, p. 29180",
+    "kind": "record",
+    "dates": "Oct. 2, 1968",
+    "sess": "90-2",
+    "pages": "p. 29180"
+   }
+  ],
+  "10": [
+   {
+    "span": "Mar. 17, 1905, 59\u2014Special Session, Record, p. 19",
+    "kind": "record",
+    "dates": "Mar. 17, 1905",
+    "sess": "59-S",
+    "pages": "p. 19"
+   }
+  ]
+ },
+ "cite_fixes": {
+  "7.2": {
+   "dates": [
+    [
+     1966,
+     7,
+     14
+    ]
+   ],
+   "pages": [
+    [
+     15677,
+     15698
+    ]
+   ],
+   "note": "Riddick\u2019s cites \u201cRecord of July 27, 1966, pp. 16581-602\u201d for the edited version of the closed session of July 14, 1966. In the permanent (bound) Record, which govinfo.gov has, pp. 16581\u201316602 are in the Senate\u2019s proceedings for July 21, 1966 and hold the foreign aid debate, with nothing on the closed session. Those page numbers appear to be the daily edition\u2019s for July 27, which govinfo.gov does not have for 1966. The bound Record prints the edited proceedings of the closed session with the day itself, July 14, 1966: the pages shown here, pp. 15677\u201315698, where on p. 15678 the Chair directs the galleries cleared and the doors closed, and on p. 15698 the Senate returns to open session (footnotes 12 and 19 cite these pages)."
+  },
+  "14.0": {
+   "pages": [
+    [
+     15676,
+     15698
+    ]
+   ],
+   "note": "Riddick\u2019s prints \u201cpp. 15667-98\u201d. P. 15667 of July 14, 1966 is an unrelated speech (containerization in the merchant marine), and the closed session on the Central Intelligence Agency resolution begins on pp. 15676\u201315678. The pages shown are pp. 15676\u201315698, the range footnote 12 cites for the same closed session; \u201c15667\u201d looks like the digits 7 and 6 transposed."
+  }
+ },
+ "extra_notes": {
+  "10.0": "P. 19 is where the Senate\u2019s proceedings for March 17, 1905 begin: Senator Morgan, on a question of personal privilege, has a newspaper account of an executive session read, and then reads a resolution of his own. The exchange the text describes is two pages on, on p. 21 (not shown here): Senator Cullom says he will claim the right to interfere and move an executive session, and the Vice President holds that the Senator from Alabama is within his rights in reading his resolution and \u201ccan not be prevented from reading his resolution except by proceeding under this rule\u201d (the closed-doors rule, then Rule XXXV), and that any Senator may at any time move that the doors be closed.",
+  "13.1": "P. 19408 starts with the end of the Extensions of Remarks for May 31, 1972; lower on the page the Senate\u2019s proceedings for Thursday, June 1, 1972 begin. There the President pro tempore says: \u201cThe Senate adjourned in executive session last night; hence it is convening in executive session today.\u201d This is the pattern the text describes for closed sessions: the Senate returns the next day in the kind of session in which it adjourned.",
+  "24.0": "These pages are the closed session of February 21, 1978, on the Panama Canal treaties: on p. 3971 Senator Robert C. Byrd asks unanimous consent that the official reporters take the closed session down verbatim and that the notes be kept secret, and on p. 4007 the Senate agrees that the sanitized version of the day\u2019s remarks be released and that the closed session go on the next day, February 22. The Record\u2019s note at the end of the session (p. 4011) reads: \u201cThis concludes the closed session proceedings of February 21, 1978, the expurgated transcript of which was released on March 3, 1978.\u201d So March 3, 1978, the date Riddick\u2019s gives here and in the text, is the day the transcript was released; the closed sessions themselves were held on February 21 and 22, not on March 3 and 4 as the text says."
+ }
+}

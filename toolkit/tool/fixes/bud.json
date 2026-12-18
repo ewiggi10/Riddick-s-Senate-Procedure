@@ -1,0 +1,7855 @@
+{
+ "config": {
+  "running_head": [
+   "CONGRESSIONAL BUDGET",
+   "SENATE PROCEDURE"
+  ],
+  "part": 34,
+  "kw_main": "budget",
+  "keywords": [
+   [
+    "budget",
+    "[Bb]udget"
+   ],
+   [
+    "waive",
+    "[Ww]aive"
+   ]
+  ],
+  "restyle": {
+   "505": {
+    "fn": "intro"
+   }
+  },
+  "statute_notes": {
+   "507-585": true,
+   "586": [
+    0,
+    400
+   ]
+  },
+  "figures": {
+   "605": {
+    "y": [
+     0,
+     800
+    ],
+    "x": [
+     0,
+     630
+    ],
+    "id": "table-debate",
+    "src": "fig/table-debate.png",
+    "caption": "Table: Debate of measures considered under the provisions of the Congressional Budget and Impoundment Control Act of 1974 (printed sideways)",
+    "alt": "Table: Debate of measures considered under the provisions of the Congressional Budget and Impoundment Control Act of 1974 (note 1). Length of time for debate designated in hours. Columns: general debate (note 2); amendments to (note 3); amendments to amendments (note 3); debatable motions and appeals (note 3); recommit (note 4); conference report (note 5); motions and appeals (note 3); amendments in disagreement (note 6); request for further conference (note 7). Concurrent resolution on budget (305(b)) (note 8): 50; 2; 1; 1; 1; 10; 1; one-half; 1. Revised concurrent resolution on budget (304(a)): 15; 2; 1; 1; 1; 10; 1; one-half; 1. Reconciliation bill: 20; 2; 1; 1; 1; 10; 1; one-half; 1. Reconciliation resolution: 20; 2; 1; 1; 1; 10; 1; one-half; 1. Waiver resolution (303(b)): 1; 0 (note 9); 0 (note 9); one-third; one-third; NA; one-third; NA; NA. Rescission bills: 10; 2; 1; 1; 1; 2; one-half; one-half; 1. Deferral resolution: 10; 0 (note 9); 0 (note 9); 1; 0 (note 9); NA; 0 (note 9); NA; NA. Notes: 1. Further limitations on time for debate by motion in order and not debatable. 2. Definition in each instance includes debate on all amendments thereto (when in order) and debatable motions and appeals in connection therewith and time to be divided between the majority and minority leaders or their designee. 3. Time divided between mover and manager of the measure except if manager in favor thereof the time goes to the minority leader. All amendments must be germane. 4. Recommit out of order unless instructions for not to exceed 3 days, except in case of waiver resolutions with debate divided as in note 3. 5. General debate divided between majority and minority leaders or their designees. 6. Time for debate equally divided between manager and minority leader and any amendment must be germane. Time used counts against 10 hours. 7. Debate divided between manager and minority leader. Debate on instructions to conferees is limited to one-half hour with amendments thereto at 20 minutes with the time equally divided between the mover and the manager of the measure, except if the manager favors the proposition the time goes to the minority leader. 8. Under the Budget Act as amended by Public Law 95-523, Humphrey-Hawkins Act, following the opening statements on the First Concurrent Resolution on the budget by the chairman and ranking minority member of the Senate Budget Committee, there shall be a period of up to 4 hours for debate on economic goals and policies. 9. Not in order.",
+    "wide": true
+   },
+   "615": {
+    "y": [
+     160,
+     700
+    ],
+    "id": "table-points-1",
+    "src": "fig/table-points-1.png",
+    "caption": "Table: points of order under the Congressional Budget Act (part 1 of 4)",
+    "alt": "Table, first part: POINTS OF ORDER UNDER THE CONGRESSIONAL BUDGET ACT, as amended through Public Law 101-508. Columns: Section; Basis for Point of Order; Vote; Application. Section 301(g)(1): Amounts and levels in budget resolution based on more than one set of assumptions. Vote: Majority. Application: Budget resolution; amendments to, conference report thereon. Section 301(i): Budget resolution decreases the excess of social security revenues over social security outlays in any of the fiscal years covered. Vote: 3/5 duly chosen and sworn. Application: Budget resolution, as reported. Section 302(c): Measure provides new budget authority or new spending authority in the jurisdiction of a committee which has received its allocation under 302(a), but has not made its 302(b) suballocations. NOTE: Applicable only to the Appropriaions Committee through FY 1995. Vote: 3/5 duly chosen and sworn. Application: bill, joint resolution, amendment, motion, or conference report. Section 302(f): Measure provides budget outlays, new budget authority, new spending authority in excess of the appropriate allocation reported under: 1) 302(a), or 2) 302(b), or provides social security outlays in excess of such outlays under 302(a). NOTE: Subparagraph 1) not applicable to Appropriations Committee. Vote: 3/5 duly chosen and sworn. Application: bill, joint resolution, amendment, motion, or conference report. Section 303(a): Measure provides new budget authority, change in revenues, change in public debt, new entitlement authority, new spending authority, or outlays, prior to adoption of a budget resolution. Vote: Majority. Application: bill, joint resolution, amendment, motion, or conference report as reported. Section 304(b): Amounts and levels in revised budget resolution based on more than one set of assumptions. Vote: Majority. Application: revised budget resolution; amendment to, or conference report thereon. Section 305(b)(2): Amendments not germane to the provisions of the budget resolution. Vote: 3/5 duly chosen and sworn. Application: amendment to: budget resolution, or reconciliation bill.",
+    "wide": true
+   },
+   "616": {
+    "y": [
+     160,
+     700
+    ],
+    "id": "table-points-2",
+    "src": "fig/table-points-2.png",
+    "caption": "Table: points of order under the Congressional Budget Act (part 2 of 4)",
+    "alt": "Table, continued: points of order under the Congressional Budget Act. Section 305(b)(4): Amendment relating to economic goals (re Employment Act of 1946), unless the budget resolution sets forth such goals. Vote: Majority. Application: amendment to: budget resolution, or reconciliation bill. Section 305(c)(4): Amendment not germane to the provisions of an amendment in disagreement accompanying a conference report on the budget resolution. Vote: 3/5 duly chosen and sworn. Application: amendment to: budget resolution, or reconciliation bill. Section 305(d): Budget resolution or a conference report thereon, if the figures are not mathematically consistent. Vote: Majority. Application: budget resolution, or reconciliation bill; conference report thereon. Section 306: Measure contains matter within the jurisdiction of the Budget Committee, unless it is a bill or resolution reported (or discharged) from the Budget Committee, or it is an amendment to such a bill or resolution. Vote: 3/5 duly chosen and sworn. Application: bill, resolution, amendment, motion, or conference report. Section 310(d)(2): Amendment decreases any specific outlay reductions or reduces revenue increases provided in the reconciliation instructions, and there is no offset. Vote: 3/5 duly chosen and sworn. Application: amendment to reconciliation measure. Section 310(e): The provisions of section 305 concerning Senate consideration of budget resolutions, and conference reports thereon, shall also apply to Senate consideration of reconciliation measures, and conference reports thereon. Section 310(g): Recommendations concerning old-age, survivors, and disability insurance under Title II of Social Security Act. Vote: 3/5 duly chosen and sworn. Application: reconciliation measure, or joint resolution under 258C of Gramm-Rudman; amendments to, or conference reports thereon. Section 311(a)(1): Measure provides new budget authority or new entitlement authority, or loses revenues, such that the levels for the totals of those items in the budget resolution are breached. Vote: 3/5 duly chosen and sworn. Application: bill as reported, joint resolution as reported, amendment, motion, or conference report. Section 311(a)(2): Measure causes level of total new budget authority, budget outlays, or social security outlays set forth in the budget resolution to be exceeded, or causes revenues or social security revenues set forth in the budget resolution to be reduced. Vote: 3/5 duly chosen and sworn. Application: bill, resolution, amendment, motion, or conference report.",
+    "wide": true
+   },
+   "617": {
+    "y": [
+     160,
+     700
+    ],
+    "id": "table-points-3",
+    "src": "fig/table-points-3.png",
+    "caption": "Table: points of order under the Congressional Budget Act (part 3 of 4)",
+    "alt": "Table, continued: points of order under the Congressional Budget Act. Section 313(a): Reconciliation measure contains material extraneous to the reconciliation instructions to a committee. Vote: 3/5 duly chosen and sworn. Application: amendments to reconciliation bill;. Section 313(c): Conference report on reconciliation measure contains certain material extraneous to the reconciliation instructions. Vote: 3/5 duly chosen and sworn. Application: conference report on reconciliation, amendment between Houses on reconciliation. Section 313(d): Reconciliation measure contains several provisions contain extraneous material. Vote: 3/5 duly chosen and sworn. Application: reconciliation; amendments thereto, conference report thereon, amendments between Houses on. Section 401(a): Measure provides new spending authority, and does not make that spending subject to appropriation. Vote: Majority. Application: bill, joint resolution, amendment, motion, or conference report, as reported. Section 401(b): Measure provides new spending authority which becomes effective before the first day of the fiscal year which begins during the calendar year in which the bill or resolution is reported. Vote: Majority. Application: bill, joint resolution, amendment, motion, or conference report, as reported. Section 402(a): Measure provides new credit authority, and does not provided that such authority is subject to appropriations. Vote: Majority. Application: bill, joint resolution, amendment, motion, or conference report, as reported. NOTE: Title VI of the Budget Enforcement Act of 1990 applies during Fiscal Years 1991 - 1995. Section 601(b): Measure exceeds the allocations (discretionary spending limits for a category) in 601(a) or suballocations made under section 602(b) based on these allocations. Vote: 3/5 duly chosen and sworn. Application: budget resolution FY 1992 - 1995, or appropriations FY 1992 or 1993; amendment thereto, or motion, or conference report thereon. Section 602(c): Applies 302(f), except that references to 302(b) allocations are deemed references to allocation under 602(a) or suballocation under 602(b), as applicable, for the FY of the budget resolution or for the total of all FYs made by the joint explanatory statement. Section 605(b): Measure results in a deficit for the first fiscal year covered by the budget resolution that exceeds the MDA for such fiscal year. Vote: Majority. Application: bill, resolution, amendment, motion, or conference report.",
+    "wide": true
+   },
+   "618": {
+    "y": [
+     160,
+     245
+    ],
+    "id": "table-points-4",
+    "src": "fig/table-points-4.png",
+    "caption": "Table: points of order under the Congressional Budget Act (part 4 of 4)",
+    "alt": "Table, end: points of order under the Congressional Budget Act. Section 606(c): Level of total budget outlays in budget resolution for the first fiscal year set forth, exceeds, or would exceed, the recommended levels of revenues set forth for that year by an amount that is greater than the MDA for such fiscal ear under 601(a). Vote: 3/5 duly chosen and sworn. Application: budget resolution for a FY; amendment, thereto, or a conference report thereon.",
+    "wide": true
+   }
+  },
+  "word_fixes": {
+   "593": [
+    [
+     "301\".40",
+     "301\". @40"
+    ]
+   ],
+   "598": [
+    [
+     "306).54",
+     "306). @54"
+    ]
+   ],
+   "599": [
+    [
+     "1,59",
+     "1, @59"
+    ]
+   ],
+   "602": [
+    [
+     "1974.74",
+     "1974. @74"
+    ]
+   ],
+   "607": [
+    [
+     "1983,97",
+     "1983, @97"
+    ]
+   ],
+   "611": [
+    [
+     "311,126",
+     "311, @126"
+    ],
+    [
+     "605(b).127",
+     "605(b). @127"
+    ]
+   ],
+   "612": [
+    [
+     "1978).128",
+     "1978). @128"
+    ]
+   ],
+   "618": [
+    [
+     "306).140",
+     "306). @140"
+    ]
+   ],
+   "619": [
+    [
+     "1990,145",
+     "1990, @145"
+    ],
+    [
+     "303(a).146",
+     "303(a). @146"
+    ]
+   ],
+   "629": [
+    [
+     "303(c).201",
+     "303(c). @201"
+    ]
+   ],
+   "634": [
+    [
+     "1974.224",
+     "1974. @224"
+    ]
+   ],
+   "620": [
+    [
+     "bilU5",
+     "bill. @150"
+    ],
+    [
+     "0",
+     "",
+     null,
+     374.1
+    ]
+   ],
+   "626": [
+    [
+     "impact.l",
+     "impact. @180"
+    ],
+    [
+     "8o",
+     "",
+     null,
+     226.3
+    ]
+   ],
+   "609": [
+    [
+     "1974.1°",
+     "1974. @108"
+    ],
+    [
+     "8",
+     "",
+     null,
+     237.0
+    ]
+   ],
+   "585": [
+    [
+     "(3).",
+     "(3).",
+     null,
+     651.5,
+     8.64
+    ]
+   ]
+  },
+  "centre_rule": "symmetric",
+  "snote_text": {
+   "507": {
+    "band": [
+     630,
+     700
+    ],
+    "notes": [
+     "¹ So in law. Probably should have a period. The first sentence of this paragraph applies only through fiscal year 1991.",
+     "² This paragraph (2) was added by P.L. 101-508, sec. 13211, and is effective for fiscal year 1992 and subsequent fiscal years."
+    ]
+   },
+   "510": {
+    "band": [
+     644,
+     700
+    ],
+    "notes": [
+     "³ Section 13202 of P.L. 101-508 (Budget Enforcement Act of 1990) redesignated subsection (f) as subsection (g) and also transferred and redesignated section 273 of the same Act as subsection (g). It probably should have redesignated section 273 as subsection (f)."
+    ]
+   },
+   "513": {
+    "band": [
+     634,
+     700
+    ],
+    "notes": [
+     "⁴ Most points of order under this title may be waived or suspended in the Senate only by the affirmative vote of three-fifths of the Members duly chosen or sworn. See sec. 904(c) for details.",
+     "⁵ This item should have been amended to reflect the date set forth in section 301(d)."
+    ]
+   },
+   "516": {
+    "band": [
+     658,
+     700
+    ],
+    "notes": [
+     "⁶ This paragraph is only effective for fiscal years 1989 through 1992."
+    ]
+   },
+   "518": {
+    "band": [
+     643,
+     700
+    ],
+    "notes": [
+     "⁷ All references to credit authority in subsections (a), (b), (c), and (f) have been omitted to reflect the changes made by Public Law 101-508, effective for fiscal years beginning after September 30, 1991."
+    ]
+   },
+   "519": {
+    "band": [
+     641,
+     700
+    ],
+    "notes": [
+     "⁸ Effective January 1, 1991 and for fiscal year 1991 only insert “or new credit authority” after “new budget authority”."
+    ]
+   },
+   "529": {
+    "band": [
+     644,
+     700
+    ],
+    "notes": [
+     "⁹ The requirement in the Senate for three-fifths vote to sustain this point of order expires on September 30, 1995."
+    ]
+   },
+   "531": {
+    "band": [
+     649,
+     700
+    ],
+    "notes": [
+     "¹⁰ So in law; “(a)” should have been added."
+    ]
+   },
+   "533": {
+    "band": [
+     651,
+     700
+    ],
+    "notes": [
+     "¹¹ Section 13214(b)(2) and (3) of P.L. 101-508 inadvertently created two subsection (c)'s."
+    ]
+   },
+   "542": {
+    "band": [
+     638,
+     700
+    ],
+    "notes": [
+     "¹² So in law. There is no subsection (b).",
+     "¹³ This title applies only to fiscal years 1991 to 1995. See section 607."
+    ]
+   },
+   "543": {
+    "band": [
+     649,
+     700
+    ],
+    "notes": [
+     "¹⁴ So in law. Paragraphs (3) and (4) should be redesignated as (2) and (3), respectively."
+    ]
+   },
+   "545": {
+    "band": [
+     643,
+     700
+    ],
+    "notes": [
+     "¹⁵ So in law. “(1)” should have been inserted here and paragraphs (1), (2), and (3) should have been redesignated as subparagraphs (A), (B), and (C)."
+    ]
+   },
+   "550": {
+    "band": [
+     647,
+     700
+    ],
+    "notes": [
+     "¹⁶ So in law. A period was omitted."
+    ]
+   },
+   "573": {
+    "band": [
+     646,
+     700
+    ],
+    "notes": [
+     "¹ Probably should have been designated as subsection (j)."
+    ]
+   },
+   "576": {
+    "band": [
+     647,
+     700
+    ],
+    "notes": [
+     "² So in law."
+    ]
+   },
+   "586": {
+    "band": [
+     588,
+     634
+    ],
+    "at": 405,
+    "notes": [
+     "³ P.L. 101-508 amended subsection (b) to read as follows, but also made the following unexecutable amendments to the then existing subsection (b): In subparagraph (C), by striking the final word “and”. In subparagraph (D), by striking the final period and inserting “; and”. By inserting at the end the following new subparagraph: “(E) the second sentence of section 904(c) of the Congressional Budget and Impoundment Control Act of 1974 and the final sentence of section 904(d) of that Act.”."
+    ]
+   }
+  },
+  "statute_caps_h": [
+   6.0,
+   6.7
+  ],
+  "subhead_h": [
+   9.3,
+   9.6
+  ],
+  "subhead_kinds": [
+   "small"
+  ],
+  "force": {
+   "Conferees and Conference Reports:": "topic",
+   "* *": "text"
+  },
+  "toc_opening": [
+   "Budget Act of 1974",
+   "Balanced Budget and Emergency Deficit Control Act of 1985"
+  ],
+  "law_targets": {
+   "16": [],
+   "28": [],
+   "168": [],
+   "746": [
+    "cba-601"
+   ],
+   "748": [
+    "cba-601"
+   ],
+   "753": [
+    "cba-601"
+   ],
+   "859": [],
+   "877": [
+    "cba-302",
+    "cba-310",
+    "cba-311"
+   ],
+   "894": [],
+   "924": [
+    "cba-302",
+    "cba-303",
+    "cba-306"
+   ],
+   "936": [
+    "cba-301"
+   ],
+   "937": [
+    "cba-310"
+   ],
+   "946": [
+    "cba-305",
+    "cba-310"
+   ],
+   "948": [
+    "cba-310"
+   ],
+   "968": [
+    "cba-302"
+   ],
+   "969": [
+    "cba-302"
+   ],
+   "970": [
+    "cba-302"
+   ],
+   "971": [
+    "cba-302"
+   ],
+   "972": [
+    "cba-302",
+    "cba-401"
+   ],
+   "978": [
+    "cba-305"
+   ],
+   "979": [
+    "cba-305"
+   ],
+   "985": [],
+   "989": [],
+   "990": [
+    "cba-305"
+   ],
+   "991": [
+    "cba-305"
+   ],
+   "1011": [
+    "cba-311"
+   ],
+   "1015": [
+    "cba-303"
+   ],
+   "1016": [
+    "cba-311"
+   ],
+   "1020": [
+    "cba-3"
+   ],
+   "1022": [],
+   "1040": [
+    "cba-311"
+   ],
+   "1046": [
+    "cba-306"
+   ],
+   "1055": [],
+   "1070": [],
+   "1075": [
+    "cba-303",
+    "cba-904"
+   ],
+   "1076": [
+    "cba-303"
+   ],
+   "1079": [
+    "cba-311"
+   ],
+   "1081": [
+    "cba-311"
+   ],
+   "1085": [
+    "cba-401"
+   ],
+   "1090": [],
+   "1094": [],
+   "1101": [
+    "cba-401"
+   ],
+   "1103": [
+    "cba-402",
+    "cba-3",
+    "cba-401"
+   ],
+   "1105": [
+    "cba-303"
+   ],
+   "1106": [
+    "cba-303"
+   ],
+   "1107": [
+    "cba-303"
+   ],
+   "1109": [
+    "cba-401",
+    "cba-302"
+   ],
+   "1112": [
+    "cba-401"
+   ],
+   "1113": [
+    "cba-303",
+    "cba-401"
+   ],
+   "1118": [],
+   "1127": [
+    "cba-311"
+   ],
+   "1129": [
+    "cba-311"
+   ],
+   "1130": [
+    "cba-302"
+   ],
+   "1143": [],
+   "1144": [
+    "cba-303"
+   ],
+   "1145": [
+    "cba-303",
+    "cba-904"
+   ],
+   "1146": [
+    "cba-303"
+   ],
+   "1147": [
+    "cba-311"
+   ],
+   "1148": [
+    "cba-302",
+    "cba-303",
+    "cba-312"
+   ],
+   "1157": [],
+   "1186": [],
+   "1187": [],
+   "1197": [
+    "cba-1001"
+   ],
+   "1200": [],
+   "1204": [],
+   "1205": [
+    "cba-311"
+   ],
+   "1214": [
+    "cba-311"
+   ],
+   "1215": [
+    "cba-303"
+   ],
+   "1216": [
+    "cba-311"
+   ],
+   "1217": [
+    "cba-303"
+   ],
+   "1219": [
+    "cba-311",
+    "cba-303"
+   ],
+   "1221": [
+    "cba-311"
+   ],
+   "1222": [
+    "cba-303"
+   ],
+   "1223": [],
+   "1237": [
+    "cba-311"
+   ],
+   "1238": [
+    "cba-904"
+   ],
+   "1239": [],
+   "1240": [],
+   "1241": [
+    "cba-904"
+   ],
+   "1243": [
+    "cba-904"
+   ],
+   "1245": [],
+   "1246": [
+    "cba-904"
+   ],
+   "1247": [
+    "cba-904"
+   ],
+   "1248": [],
+   "1249": [
+    "cba-302",
+    "cba-305"
+   ],
+   "1251": [
+    "cba-904",
+    "cba-310",
+    "cba-305"
+   ],
+   "1257": [
+    "cba-401"
+   ]
+  },
+  "text_links": [
+   [
+    "\\bSEC\\. 3\\.(?=\\s)",
+    [
+     "cba-3"
+    ]
+   ],
+   [
+    "\\bSEC\\. 201\\.(?=\\s)",
+    [
+     "cba-201"
+    ]
+   ],
+   [
+    "\\bSEC\\. 202\\.(?=\\s)",
+    [
+     "cba-202"
+    ]
+   ],
+   [
+    "\\bSEC\\. 203\\.(?=\\s)",
+    [
+     "cba-203"
+    ]
+   ],
+   [
+    "\\bSEC\\. 300\\.(?=\\s)",
+    [
+     "cba-300"
+    ]
+   ],
+   [
+    "\\bSEC\\. 301\\.(?=\\s)",
+    [
+     "cba-301"
+    ]
+   ],
+   [
+    "\\bSEC\\. 302\\.(?=\\s)",
+    [
+     "cba-302"
+    ]
+   ],
+   [
+    "\\bSEC\\. 303\\.(?=\\s)",
+    [
+     "cba-303"
+    ]
+   ],
+   [
+    "\\bSEC\\. 304\\.(?=\\s)",
+    [
+     "cba-304"
+    ]
+   ],
+   [
+    "\\bSEC\\. 305\\.(?=\\s)",
+    [
+     "cba-305"
+    ]
+   ],
+   [
+    "\\bSEC\\. 306\\.(?=\\s)",
+    [
+     "cba-306"
+    ]
+   ],
+   [
+    "\\bSEC\\. 308\\.(?=\\s)",
+    [
+     "cba-308"
+    ]
+   ],
+   [
+    "\\bSEC\\. 309\\.(?=\\s)",
+    [
+     "cba-309"
+    ]
+   ],
+   [
+    "\\bSEC\\. 310\\.(?=\\s)",
+    [
+     "cba-310"
+    ]
+   ],
+   [
+    "\\bSEC\\. 311\\.(?=\\s)",
+    [
+     "cba-311"
+    ]
+   ],
+   [
+    "\\bSEC\\. 312\\.(?=\\s)",
+    [
+     "cba-312"
+    ]
+   ],
+   [
+    "\\bSEC\\. 313\\.(?=\\s)",
+    [
+     "cba-313"
+    ]
+   ],
+   [
+    "\\bSEC\\. 401\\.(?=\\s)",
+    [
+     "cba-401"
+    ]
+   ],
+   [
+    "\\bSEC\\. 402\\.(?=\\s)",
+    [
+     "cba-402"
+    ]
+   ],
+   [
+    "\\bSEC\\. 403\\.(?=\\s)",
+    [
+     "cba-403"
+    ]
+   ],
+   [
+    "\\bSEC\\. 501\\.(?=\\s)",
+    [
+     "cba-501"
+    ]
+   ],
+   [
+    "\\bSEC\\. 502\\.(?=\\s)",
+    [
+     "cba-502"
+    ]
+   ],
+   [
+    "\\bSEC\\. 503\\.(?=\\s)",
+    [
+     "cba-503"
+    ]
+   ],
+   [
+    "\\bSEC\\. 504\\.(?=\\s)",
+    [
+     "cba-504"
+    ]
+   ],
+   [
+    "\\bSEC\\. 505\\.(?=\\s)",
+    [
+     "cba-505"
+    ]
+   ],
+   [
+    "\\bSEC\\. 506\\.(?=\\s)",
+    [
+     "cba-506"
+    ]
+   ],
+   [
+    "\\bSEC\\. 507\\.(?=\\s)",
+    [
+     "cba-507"
+    ]
+   ],
+   [
+    "\\bSEC\\. 601\\.(?=\\s)",
+    [
+     "cba-601"
+    ]
+   ],
+   [
+    "\\bSEC\\. 602\\.(?=\\s)",
+    [
+     "cba-602"
+    ]
+   ],
+   [
+    "\\bSEC\\. 603\\.(?=\\s)",
+    [
+     "cba-603"
+    ]
+   ],
+   [
+    "\\bSEC\\. 604\\.(?=\\s)",
+    [
+     "cba-604"
+    ]
+   ],
+   [
+    "\\bSEC\\. 605\\.(?=\\s)",
+    [
+     "cba-605"
+    ]
+   ],
+   [
+    "\\bSEC\\. 606\\.(?=\\s)",
+    [
+     "cba-606"
+    ]
+   ],
+   [
+    "\\bSEC\\. 904\\.(?=\\s)",
+    [
+     "cba-904"
+    ]
+   ],
+   [
+    "\\bSEC\\. 1001\\.(?=\\s)",
+    [
+     "cba-1001"
+    ]
+   ],
+   [
+    "\\bSEC\\. 1011\\.(?=\\s)",
+    [
+     "cba-1011"
+    ]
+   ],
+   [
+    "\\bSEC\\. 1012\\.(?=\\s)",
+    [
+     "cba-1012"
+    ]
+   ],
+   [
+    "\\bSEC\\. 1013\\.(?=\\s)",
+    [
+     "cba-1013"
+    ]
+   ],
+   [
+    "\\bSEC\\. 1014\\.(?=\\s)",
+    [
+     "cba-1014"
+    ]
+   ],
+   [
+    "\\bSEC\\. 1015\\.(?=\\s)",
+    [
+     "cba-1015"
+    ]
+   ],
+   [
+    "\\bSEC\\. 1016\\.(?=\\s)",
+    [
+     "cba-1016"
+    ]
+   ],
+   [
+    "\\bSEC\\. 1017\\.(?=\\s)",
+    [
+     "cba-1017"
+    ]
+   ],
+   [
+    "\\bSEC\\. 250\\.(?=\\s)",
+    [
+     "cba-grh250"
+    ]
+   ],
+   [
+    "\\bSEC\\. 251\\.(?=\\s)",
+    [
+     "cba-grh251"
+    ]
+   ],
+   [
+    "\\bSEC\\. 252\\.(?=\\s)",
+    [
+     "cba-grh252"
+    ]
+   ],
+   [
+    "\\bSEC\\. 253\\.(?=\\s)",
+    [
+     "cba-grh253"
+    ]
+   ],
+   [
+    "\\bSEC\\. 254\\.(?=\\s)",
+    [
+     "cba-grh254"
+    ]
+   ],
+   [
+    "\\bSEC\\. 255\\.(?=\\s)",
+    [
+     "cba-grh255"
+    ]
+   ],
+   [
+    "\\bSEC\\. 256\\.(?=\\s)",
+    [
+     "cba-grh256"
+    ]
+   ],
+   [
+    "\\bSEC\\. 257\\.(?=\\s)",
+    [
+     "cba-grh257"
+    ]
+   ],
+   [
+    "\\bSEC\\. 258\\.(?=\\s)",
+    [
+     "cba-grh258"
+    ]
+   ],
+   [
+    "\\bSEC\\. 258A\\.(?=\\s)",
+    [
+     "cba-grh258A"
+    ]
+   ],
+   [
+    "\\bSEC\\. 258B\\.(?=\\s)",
+    [
+     "cba-grh258B"
+    ]
+   ],
+   [
+    "\\bSEC\\. 258C\\.(?=\\s)",
+    [
+     "cba-grh258C"
+    ]
+   ],
+   [
+    "\\bSEC\\. 274\\.(?=\\s)",
+    [
+     "cba-grh274"
+    ]
+   ],
+   [
+    "\\bSEC\\. 406\\.(?=\\s)",
+    [
+     "cba-406"
+    ]
+   ],
+   [
+    "\\bSEC\\. 703\\.(?=\\s)",
+    [
+     "cba-703"
+    ]
+   ]
+  ]
+ },
+ "footnote_pages": {
+  "588": [
+   [
+    6,
+    "Aug. 7, 1986, 99-2, Record, pp. 19796-98."
+   ],
+   [
+    7,
+    "Sept. 11, 1990, 101-2, Record, pp. S 12791, 12801-06."
+   ],
+   [
+    8,
+    "June 1, 1989, 101-1, Record, pp. S 5927, 5930-32."
+   ],
+   [
+    9,
+    "June 1, 1989, 101-1, Record, pp. S 5899, 5906."
+   ],
+   [
+    10,
+    "Apr. 30, 1990, 101-2, Record, pp. S 5296, 5351-52."
+   ]
+  ],
+  "590": [
+   [
+    17,
+    "Mar. 13, 1986, 99-2, Record, pp. 4775-81."
+   ],
+   [
+    18,
+    "Pub. L. 93-344, sec. 312(a), as added by Pub. L. 102-508, sec. 13207(bX1), (Nov. 5, 1990)."
+   ],
+   [
+    19,
+    "Sept. 17, 1979, 96-1, Record, pp. 24797, 24803"
+   ],
+   [
+    20,
+    "See May 10, 1985, 99-1, p. 11476."
+   ],
+   [
+    21,
+    "See May 1, 1985, 99-1, Record, pp. 10033-34."
+   ],
+   [
+    22,
+    "July 22, 1982, 97-2, Record, p. 17523."
+   ]
+  ],
+  "595": [
+   [
+    48,
+    "The first agreement of Jan. 30, 1975 (94th Cong., 1st sess.), found at page 1917 of the Record as modified on Apr. 11, 1986 (99-2, Record, pp. 7318-19) is as follows: ORDER GOVERNING REFERRAL OF MATTERS DEALING WITH RESCISSIONS AND DEFERRALS Mr. MCCLELLAN. Mr. President, I ask unanimous consent that all matters now being held at the desk dealing with the rescissions and deferrals be referred jointly to the Committee on Appropriations, the Committee on the Budget, and any other committee which may have legislative jurisdiction over programs dealt with in the matters so referred. also ask unanimous consent that future matters dealing with these subjects be dealt with in the manner, including the time sequences, specified in the Senate Resolution 45, which I have submitted this day. THE PRESIDING OFFICER. Without objection, it is so ordered. Mr. MCCLELLAN. Mr. President, I wish to make this explanation: For a period of time, deferral and rescission messages have been held at the desk and not referred to any committee because of a question of appropriate jurisdiction. This matter has been worked out to the satisfaction of the Democrats in caucus, where the issue was discussed and where, afterward, Senator Muskie, as chairman of the Budget Committee, and I, as chairman of the Appropriations Committee, worked out a solution, as reflected by the resolution which has been submitted. This resolution, this disposition of the matter, has the unanimous approval of the Democratic Caucus. The language of S. Res. 45, to which reference is made above, is as follows: Resolved, 1. That messages received pursuant to title X of the Congressional Budget and Impoundment Control Act be referred concurrently to the Appropriations Committee, to the Budget Committee, and to any other appropriate authorizing committee. 2. That bills, resolutions and joint resolutions introduced with respect to rescissions and deferrals shall be referred to the Appropriations Committee, the Budget Committee, and pending implementation of section 401 of the Congressional Budget Impoundment Control Act and subject to section 401(d), to any other committee exercising jurisdiction over contract and borrowing authority programs as defined by section 401(c)(2) (A) and (B). The Budget Committee and such other committees shall report their views, if any, to the Appropriations Committee within 20 days following referral of such messages, bills, resolutions, or joint resolutions. The Budget Committee's consideration shall extend only to macroeconomic implications, impact on priorities and aggregate spending levels, and the legality of the President's use of the deferral and rescission mechanism under title X. The Appropriations and authorizing committees shall exercise their normal responsibilities over programs and priorities. 3. If any Committee to which a bill or resolution has been referred recommends its passage, the Appropriations Committee shall report that bill or resolution together with its views and reports of the Budget and any appropriate authorizing committees to the Senate within: A. the time remaining under the Act in the case of rescissions, or B. within 20 days in the case of deferrals. 4. The 20 day period referred to herein means 20 calendar days; and for the purposes of computing the 20 days, recesses or adjournments of the Senate for more than 3 days to a day certain shall not be counted; and for recesses and adjournments of more than 30 calendar days, continuous duration or the sine die adjournment of a session, the 20 day period shall begin anew on the day following the reconvening of the Senate. The second agreement of Aug. 4, 1977 (95th Cong., 1st sess.), found at pages 26709-10 of the Record, is as follows: JOINT REFERRAL OF LEGISLATION AFFECTING THE BUDGET PROCESS Mr. MUSKIE. Mr. President, I send a unanimous-consent request to the desk. Mr. President, I ask unanimous consent that legislation affecting the congressional budget process, as described below, be referred jointly to the Committees on the Budget and on Governmental Affairs. If one committee acts to report a jointly referred measure, the other must act within 30 calendar days of the continuous possession, or be automatically discharged. Legislative proposals affecting the congressional budget process to which this order applies are: First. The functions, duties, and powers of the Budget Committee—as described in title I of the act; Second. The functions, duties, and powers of the Congressional Budget Office—as described in titles II and IV of the act; Third. The process by which Congress annually establishes the appropriate levels of budget authority, outlays, revenues, deficits or surpluses, and public debt—including subdivisions thereof. That process includes the establishment of: mandatory ceilings on spending and appropriations; a floor on revenues; timetables for congressional action on concurrent resolutions, on the reporting of authorization bills, and on the enactment of appropriation bills; and enforcement mechanisms for the limits and timetables, all as described in titles III and IV of the act; Fourth. the limiting of back door spending device—as described in title IV of the act; Fifth. The timetables for Presidential submission of appropriations and authorization requests—as described in title VI of the act; Sixth. The definitions of what constitutes impoundment—such as \"rescissions\" and \"deferrals,\" as provided in the Impoundment Control Act, title X; Seventh. The process and determination by which impoundments must be reported to and considered by Congress—as provided in the Impoundment Control Act, title X; Eighth. The mechanisms to insure Executive compliance with the provisions of the Impoundment Control Act, title X—such as GAO review and lawsuits; and Ninth. The provisions which affect the content or determination of amounts included in or excluded from the congressional budget or the calculation of such amounts, including the definition of terms provided by the Budget Act—as set forth in title I thereof. This consent agreement has been worked out carefully by Senator RIBICOFF, who is chairman of the Government Affairs Committee, by Senator PERCY, who is ranking Republican, by myself as chairman of the Committee on the Budget, and by Senator BELLMON as ranking member of the Budget Committee. The attempt is to divide between the two committees those legislative proposals which made an impact on the budget process without denigrating the Committee on Government Affairs general jurisdiction over such budgetary matters. It has been cleared by both committees. It has been examined by the majority leader. I ask for its approval. The PRESIDING OFFICER. Is there objection? Without objection, it is so ordered."
+   ]
+  ],
+  "596": [],
+  "597": [
+   [
+    49,
+    "See May 27, 1987, 100-1, Record, pp. S 7157-58."
+   ],
+   [
+    50,
+    "Dec. 10, 1979, 96-1, Record, pp. 35243-53; Dec. 5, 1979, 96-1, Record, pp. 34662-65."
+   ],
+   [
+    51,
+    "March 22, 1983, 98-1, Record, p. 6590."
+   ]
+  ]
+ },
+ "markers": {
+  "40": {
+   "page": 593,
+   "replace": "@40"
+  },
+  "54": {
+   "page": 598,
+   "replace": "@54"
+  },
+  "59": {
+   "page": 599,
+   "replace": "@59"
+  },
+  "74": {
+   "page": 602,
+   "replace": "@74"
+  },
+  "97": {
+   "page": 607,
+   "replace": "@97"
+  },
+  "126": {
+   "page": 611,
+   "replace": "@126"
+  },
+  "127": {
+   "page": 611,
+   "replace": "@127"
+  },
+  "128": {
+   "page": 612,
+   "replace": "@128"
+  },
+  "140": {
+   "page": 618,
+   "replace": "@140"
+  },
+  "145": {
+   "page": 619,
+   "replace": "@145"
+  },
+  "146": {
+   "page": 619,
+   "replace": "@146"
+  },
+  "201": {
+   "page": 629,
+   "replace": "@201"
+  },
+  "224": {
+   "page": 634,
+   "replace": "@224"
+  },
+  "150": {
+   "page": 620,
+   "replace": "@150"
+  },
+  "180": {
+   "page": 626,
+   "replace": "@180"
+  },
+  "15": {
+   "page": 589,
+   "replace": "15"
+  },
+  "16": {
+   "page": 589,
+   "replace": "IS"
+  },
+  "252": {
+   "page": 639,
+   "replace": "252"
+  },
+  "268": {
+   "page": 641,
+   "replace": [
+    "6",
+    "g"
+   ]
+  },
+  "269": {
+   "page": 641,
+   "replace": "269"
+  },
+  "108": {
+   "page": 609,
+   "replace": "@108"
+  }
+ },
+ "fn_replace": {
+  "95": [
+   [
+    "Pub\\. 1\\.",
+    "Pub. L."
+   ]
+  ],
+  "96": [
+   [
+    "Pub\\. 1\\.",
+    "Pub. L."
+   ]
+  ],
+  "98": [
+   [
+    "Pub\\. 1\\.",
+    "Pub. L."
+   ]
+  ],
+  "100": [
+   [
+    "Pub\\. 1\\.",
+    "Pub. L."
+   ]
+  ],
+  "168": [
+   [
+    "Pub\\. 1\\.",
+    "Pub. L."
+   ],
+   [
+    "of1974",
+    "of 1974"
+   ]
+  ],
+  "204": [
+   [
+    "94'-2",
+    "94-2"
+   ]
+  ],
+  "127": [
+   [
+    "10\\]-508",
+    "101-508"
+   ]
+  ],
+  "18": [
+   [
+    "sec\\.\\ 13207\\(bX1\\),\\ \\(Nov\\.\\ 5,\\ 1990\\)",
+    "sec. 13207(b)(1), (Nov. 5, 1990)"
+   ]
+  ],
+  "35": [
+   [
+    "Record,\\ p\\.\\ 6039,",
+    "Record, p. 6039."
+   ]
+  ],
+  "37": [
+   [
+    "sec,\\ 305\\(b\\)\\(2\\),\\ 310\\(e\\)\\(1\\),",
+    "sec. 305(b)(2), 310(e)(1)."
+   ]
+  ],
+  "38": [
+   [
+    "as\\ amended,\\ sec,\\ 904\\(d\\),",
+    "as amended, sec. 904(d)."
+   ]
+  ],
+  "39": [
+   [
+    "Pub,\\ L\\.\\ 93\\-344,\\ sec\\.\\ 305\\(b\\)\\(2\\)\\ and",
+    "Pub. L. 93-344, sec. 305(b)(2) and"
+   ]
+  ],
+  "40": [
+   [
+    "Pub\\.\\ L,\\ 93\\-344,\\ sec\\.\\ 303\\(a\\)",
+    "Pub. L. 93-344, sec. 303(a)"
+   ]
+  ],
+  "41": [
+   [
+    "Record,\\ p\\.\\ 9315,",
+    "Record, p. 9315."
+   ]
+  ],
+  "48": [
+   [
+    "referred\\.\\ also\\ ask\\ unanimous\\ consent",
+    "referred. I also ask unanimous consent"
+   ],
+   [
+    "described\\ in\\ titles\\ 11\\ and\\ IV\\ of\\ the\\ act",
+    "described in titles II and IV of the act"
+   ],
+   [
+    "described\\ in\\ titles\\ 111\\ and\\ IV\\ of\\ the\\ act",
+    "described in titles III and IV of the act"
+   ],
+   [
+    "the\\ limiting\\ of\\ back\\ door\\ spending\\ device",
+    "the limiting of backdoor spending device"
+   ]
+  ],
+  "63": [
+   [
+    "see\\ ah;\\ o\\ the\\ following",
+    "see also the following"
+   ]
+  ],
+  "99": [
+   [
+    "\\(D\\.G\\.\\ Cir\\.1987\\)",
+    "(D.C. Cir. 1987)"
+   ]
+  ],
+  "107": [
+   [
+    "Pub,\\ L\\.\\ 93\\-344,\\ sec,\\ 303\\(b\\);",
+    "Pub. L. 93-344, sec. 303(b);"
+   ],
+   [
+    "pp\\.\\ 18991,\\ 19011,\\ 19018,",
+    "pp. 18991, 19011, 19018."
+   ]
+  ],
+  "161": [
+   [
+    "sec\\.\\ 310\\(£\\),\\ as\\ enacted",
+    "sec. 310(f), as enacted"
+   ]
+  ],
+  "165": [
+   [
+    "Pub\\.\\ L\\.\\ 93\\-344,\\ sees\\.\\ 305\\(b\\)\\(2\\)",
+    "Pub. L. 93-344, secs. 305(b)(2)"
+   ]
+  ],
+  "173": [
+   [
+    "the\\ provisions\\ ofS\\.\\ 1730\\ into",
+    "the provisions of S. 1730 into"
+   ]
+  ],
+  "176": [
+   [
+    "sec\\.\\ 313\\(b\\)\\(1\\)\\(C\\)\\ ofthe\\ Budget",
+    "sec. 313(b)(1)(C) of the Budget"
+   ]
+  ],
+  "229": [
+   [
+    "May\\ 17,\\ 1\\(77\\)",
+    "May 17, 1977)"
+   ],
+   [
+    "May\\ 17,\\ 1\\(78\\)",
+    "May 17, 1978)"
+   ],
+   [
+    "May\\ 24,\\ 1\\(79\\)",
+    "May 24, 1979)"
+   ],
+   [
+    "June\\ 12,\\ 1\\(80\\)",
+    "June 12, 1980)"
+   ],
+   [
+    "May\\ 21,\\ 1\\(81\\)",
+    "May 21, 1981)"
+   ],
+   [
+    "June\\ 23,\\ 1\\(83\\)",
+    "June 23, 1983)"
+   ],
+   [
+    "May\\ 15,\\ 1\\(86\\)",
+    "May 15, 1986)"
+   ],
+   [
+    "June\\ 6,\\ 1\\(88\\)",
+    "June 6, 1988)"
+   ],
+   [
+    "Oct\\.\\ 9,\\ 1\\(90\\)",
+    "Oct. 9, 1990)"
+   ]
+  ],
+  "230": [
+   [
+    "Dec\\.\\ 12,\\ 1\\(85\\)",
+    "Dec. 12, 1985)"
+   ],
+   [
+    "Mar\\.\\ 20,\\ 1\\(86\\)",
+    "Mar. 20, 1986)"
+   ],
+   [
+    "Oct\\.\\ 17,\\ 1\\(86\\)",
+    "Oct. 17, 1986)"
+   ],
+   [
+    "Dec\\.\\ 22,\\ 1\\(87\\)",
+    "Dec. 22, 1987)"
+   ],
+   [
+    "Oct\\.\\ 27,\\ 1\\(90\\)",
+    "Oct. 27, 1990)"
+   ]
+  ],
+  "232": [
+   [
+    "sec\\.\\ 274\\(0\\(4\\),\\ 99\\ Stat\\.\\ 1100",
+    "sec. 274(f)(4), 99 Stat. 1100"
+   ]
+  ]
+ },
+ "day_cites": {
+  "20": [
+   {
+    "span": "May 10, 1985, 99-1, p. 11476",
+    "kind": "record",
+    "dates": "May 10, 1985",
+    "sess": "99-1",
+    "pages": "p. 11476"
+   }
+  ],
+  "168": [
+   {
+    "span": "Sec. 310(d)(2), Budget Act of 1974",
+    "kind": "law",
+    "id": "cba-310"
+   }
+  ],
+  "97": [
+   {
+    "span": "Chadha v. Immigration and Naturalization Service, 462 U.S. 919 (1983)",
+    "kind": "law",
+    "id": "doc-usrep-462-919"
+   }
+  ],
+  "99": [
+   {
+    "span": "City of New Haven v. United States (D.C. Cir. 1987)",
+    "kind": "law",
+    "id": "doc-newhaven-809-f2d-900"
+   }
+  ],
+  "48": [
+   {
+    "span": "Jan. 30, 1975 (94th Cong., 1st sess.), found at page 1917 of the Record",
+    "kind": "record",
+    "dates": "Jan. 30, 1975",
+    "sess": "94-1",
+    "pages": "p. 1917"
+   },
+   {
+    "span": "Aug. 4, 1977 (95th Cong., 1st sess.), found at pages 26709-10 of the Record",
+    "kind": "record",
+    "dates": "Aug. 4, 1977",
+    "sess": "95-1",
+    "pages": "pp. 26709-10"
+   }
+  ],
+  "63": [
+   {
+    "span": "S. Con. Res. 19, 95-1, (May 17, 1977)",
+    "kind": "record",
+    "dates": "May 17, 1977",
+    "sess": "95-1",
+    "pages": "pp. 15138-15139"
+   },
+   {
+    "span": "S. Con. Res. 80, 95-2, (May 17, 1978)",
+    "kind": "record",
+    "dates": "May 17, 1978",
+    "sess": "95-2",
+    "pages": "pp. 14132-14133"
+   },
+   {
+    "span": "H. Con. Res. 107, 96-1, (May 24, 1979)",
+    "kind": "record",
+    "dates": "May 24, 1979",
+    "sess": "96-1",
+    "pages": "p. 12567"
+   },
+   {
+    "span": "H. Con. Res. 307, 96-2, (June 12, 1980)",
+    "kind": "record",
+    "dates": "June 12, 1980",
+    "sess": "96-2",
+    "pages": "p. 14364"
+   },
+   {
+    "span": "H. Con. Res. 115, 97-1, (May 21, 1981)",
+    "kind": "record",
+    "dates": "May 21, 1981",
+    "sess": "97-1",
+    "pages": "p. 10656"
+   },
+   {
+    "span": "S. Con. Res. 92, 97-2 (June 23, 1982)",
+    "kind": "record",
+    "dates": "June 23, 1982",
+    "sess": "97-2",
+    "pages": "p. 14827"
+   },
+   {
+    "span": "H. Con. Res. 91, 98-1, (June 23, 1983)",
+    "kind": "record",
+    "dates": "June 23, 1983",
+    "sess": "98-1",
+    "pages": "p. 16988"
+   },
+   {
+    "span": "H. Con. Res. 280, 98-2, (Oct. 1, 1984)",
+    "kind": "record",
+    "dates": "Oct. 1, 1984",
+    "sess": "98-2",
+    "pages": "p. 28054"
+   },
+   {
+    "span": "S. Con. Res. 32, 99-1, (Aug. 1, 1985)",
+    "kind": "record",
+    "dates": "Aug. 1, 1985",
+    "sess": "99-1",
+    "pages": "p. 22227"
+   },
+   {
+    "span": "H. Con. Res. 337, 99-2, (May 15, 1986)",
+    "kind": "record",
+    "dates": "May 15, 1986",
+    "sess": "99-2",
+    "pages": "pp. 10953-10954"
+   },
+   {
+    "span": "H. Con. Res. 93, 100-1, (June 25, 1987)",
+    "kind": "record",
+    "dates": "June 25, 1987",
+    "sess": "100-1",
+    "pages": "p. 17303"
+   },
+   {
+    "span": "H. Con. Res. 268, 100-2, (June 6, 1988)",
+    "kind": "record",
+    "dates": "June 6, 1988",
+    "sess": "100-2",
+    "pages": "p. 13427"
+   },
+   {
+    "span": "H. Con. Res. 106, 101-1, (May 18, 1989)",
+    "kind": "record",
+    "dates": "May 18, 1989",
+    "sess": "101-1",
+    "pages": "p. 9775"
+   },
+   {
+    "span": "H. Con. Res. 310, 101-2, (Oct. 9, 1990)",
+    "kind": "record",
+    "dates": "Oct. 9, 1990",
+    "sess": "101-2",
+    "pages": "p. 28076"
+   }
+  ],
+  "229": [
+   {
+    "span": "S. Con. Res. 19, 95-1, (May 17, 1977)",
+    "kind": "record",
+    "dates": "May 17, 1977",
+    "sess": "95-1",
+    "pages": "pp. 15138-15139"
+   },
+   {
+    "span": "S. Con. Res. 80, 95-2, (May 17, 1978)",
+    "kind": "record",
+    "dates": "May 17, 1978",
+    "sess": "95-2",
+    "pages": "pp. 14132-14133"
+   },
+   {
+    "span": "H. Con. Res. 107, 96-1, (May 24, 1979)",
+    "kind": "record",
+    "dates": "May 24, 1979",
+    "sess": "96-1",
+    "pages": "p. 12567"
+   },
+   {
+    "span": "H. Con. Res. 307, 96-2, (June 12, 1980)",
+    "kind": "record",
+    "dates": "June 12, 1980",
+    "sess": "96-2",
+    "pages": "p. 14364"
+   },
+   {
+    "span": "H. Con. Res. 115, 97-1, (May 21, 1981)",
+    "kind": "record",
+    "dates": "May 21, 1981",
+    "sess": "97-1",
+    "pages": "p. 10656"
+   },
+   {
+    "span": "S. Con. Res. 92, 97-2 (June 23, 1982)",
+    "kind": "record",
+    "dates": "June 23, 1982",
+    "sess": "97-2",
+    "pages": "p. 14827"
+   },
+   {
+    "span": "H. Con. Res. 91, 98-1, (June 23, 1983)",
+    "kind": "record",
+    "dates": "June 23, 1983",
+    "sess": "98-1",
+    "pages": "p. 16988"
+   },
+   {
+    "span": "H. Con. Res. 280, 98-2, (Oct. 1, 1984)",
+    "kind": "record",
+    "dates": "Oct. 1, 1984",
+    "sess": "98-2",
+    "pages": "p. 28054"
+   },
+   {
+    "span": "S. Con. Res. 32, 99-1, (Aug. 1, 1985)",
+    "kind": "record",
+    "dates": "Aug. 1, 1985",
+    "sess": "99-1",
+    "pages": "p. 22227"
+   },
+   {
+    "span": "H. Con. Res. 337, 99-2, (May 15, 1986)",
+    "kind": "record",
+    "dates": "May 15, 1986",
+    "sess": "99-2",
+    "pages": "pp. 10953-10954"
+   },
+   {
+    "span": "H. Con. Res. 93, 100-1, (June 25, 1987)",
+    "kind": "record",
+    "dates": "June 25, 1987",
+    "sess": "100-1",
+    "pages": "p. 17303"
+   },
+   {
+    "span": "H. Con. Res. 268, 100-2, (June 6, 1988)",
+    "kind": "record",
+    "dates": "June 6, 1988",
+    "sess": "100-2",
+    "pages": "p. 13427"
+   },
+   {
+    "span": "H. Con. Res. 106, 101-1, (May 18, 1989)",
+    "kind": "record",
+    "dates": "May 18, 1989",
+    "sess": "101-1",
+    "pages": "p. 9775"
+   },
+   {
+    "span": "H. Con. Res. 310, 101-2, (Oct. 9, 1990)",
+    "kind": "record",
+    "dates": "Oct. 9, 1990",
+    "sess": "101-2",
+    "pages": "p. 28076"
+   }
+  ],
+  "163": [
+   {
+    "span": "H.R. 7765, 96-2, (Dec. 3, 1980)",
+    "kind": "record",
+    "dates": "Dec. 3, 1980",
+    "sess": "96-2",
+    "pages": "p. 31724"
+   },
+   {
+    "span": "H.R. 7765, 98-1, (Apr. 5, 1984)",
+    "kind": "record",
+    "dates": "Apr. 5, 1984",
+    "sess": "98-1",
+    "pages": "p. 8077"
+   },
+   {
+    "span": "H.R. 3128, 99-1, (Mar. 20, 1986)",
+    "kind": "record",
+    "dates": "Mar. 20, 1986",
+    "sess": "99-1",
+    "pages": "p. 5803"
+   },
+   {
+    "span": "H.R. 5300, 99-2, (Oct. 17, 1986)",
+    "kind": "record",
+    "dates": "Oct. 17, 1986",
+    "sess": "99-2",
+    "pages": "pp. 33312-33313"
+   },
+   {
+    "span": "H.R. 3545, 100-1, (Dec. 22, 1987)",
+    "kind": "record",
+    "dates": "Dec. 22, 1987",
+    "sess": "100-1",
+    "pages": "pp. 37712-37713"
+   },
+   {
+    "span": "H.R. 3299, 101-1, (Nov. 22, 1989)",
+    "kind": "record",
+    "dates": "Nov. 22, 1989",
+    "sess": "101-1",
+    "pages": "p. 31431"
+   },
+   {
+    "span": "H.R. 5835, 101-2, (Oct. 27, 1990)",
+    "kind": "record",
+    "dates": "Oct. 27, 1990",
+    "sess": "101-2",
+    "pages": "p. 36278"
+   }
+  ],
+  "230": [
+   {
+    "span": "H.R. 7765, 96-2, (Dec. 3, 1980)",
+    "kind": "record",
+    "dates": "Dec. 3, 1980",
+    "sess": "96-2",
+    "pages": "p. 31724"
+   },
+   {
+    "span": "H.R. 7765, 98-1, (Apr. 5, 1984)",
+    "kind": "record",
+    "dates": "Apr. 5, 1984",
+    "sess": "98-1",
+    "pages": "p. 8077"
+   },
+   {
+    "span": "H.R. 3128, 99-1, (Mar. 20, 1986)",
+    "kind": "record",
+    "dates": "Mar. 20, 1986",
+    "sess": "99-1",
+    "pages": "p. 5803"
+   },
+   {
+    "span": "H.R. 5300, 99-2, (Oct. 17, 1986)",
+    "kind": "record",
+    "dates": "Oct. 17, 1986",
+    "sess": "99-2",
+    "pages": "pp. 33312-33313"
+   },
+   {
+    "span": "H.R. 3545, 100-1, (Dec. 22, 1987)",
+    "kind": "record",
+    "dates": "Dec. 22, 1987",
+    "sess": "100-1",
+    "pages": "pp. 37712-37713"
+   },
+   {
+    "span": "H.R. 3299, 101-1, (Nov. 22, 1989)",
+    "kind": "record",
+    "dates": "Nov. 22, 1989",
+    "sess": "101-1",
+    "pages": "p. 31431"
+   },
+   {
+    "span": "H.R. 5835, 101-2, (Oct. 27, 1990)",
+    "kind": "record",
+    "dates": "Oct. 27, 1990",
+    "sess": "101-2",
+    "pages": "p. 36278"
+   }
+  ]
+ },
+ "cite_fixes": {
+  "52.0": {
+   "daily": true,
+   "note": "Riddick's prints these pages without the “S” of the daily edition. In 1987 the bound Record had not reached page 11023 by July 31; these are the daily edition's Senate pages S 11023–25, shown here as they appear in the permanent edition."
+  },
+  "187.1": {
+   "daily": true,
+   "note": "Riddick's prints these pages without the “S” of the daily edition, as for the October 17 pages before them; they are the daily edition's Senate pages S 15740 and S 15756, shown here as they appear in the permanent edition."
+  },
+  "5.0": {
+   "law": "cba-602"
+  },
+  "5.1": {
+   "law": "stat-104-1388.602"
+  },
+  "13.0": {
+   "law": "cba-305"
+  },
+  "13.1": {
+   "law": "stat-104-1388.620"
+  },
+  "18.0": {
+   "law": "cba-312"
+  },
+  "18.1": {
+   "law": "stat-104-1388.618_m",
+   "note": "Riddick's prints “Pub. L. 102-508.” The Budget Enforcement Act of 1990 is title XIII of Public Law 101-508 (November 5, 1990), as the other footnotes print it; this is the section of Public Law 101-508 that the footnote names."
+  },
+  "30.0": {
+   "law": "cba-305"
+  },
+  "37.0": {
+   "law": "cba-305"
+  },
+  "38.0": {
+   "law": "cba-904"
+  },
+  "39.1": {
+   "law": "cba-305"
+  },
+  "40.1": {
+   "law": "cba-303"
+  },
+  "59.0": {
+   "law": "cba-300"
+  },
+  "59.1": {
+   "law": "stat-99-1040"
+  },
+  "60.0": {
+   "law": "cba-301"
+  },
+  "60.1": {
+   "law": "stat-99-1040"
+  },
+  "63.0": {
+   "law": "stat-99-1040"
+  },
+  "66.0": {
+   "law": "cba-305"
+  },
+  "74.0": {
+   "law": "stat-88-309"
+  },
+  "79.0": {
+   "law": "cba-303"
+  },
+  "79.1": {
+   "law": "stat-104-1388.573"
+  },
+  "93.0": {
+   "law": "cba-1013_m",
+   "note": "Riddick's prints “Pub. L. 99-344.” The Congressional Budget and Impoundment Control Act of 1974 is Public Law 93-344, as the other footnotes of this chapter print it; this is the section of Public Law 93-344 that the footnote names, as printed in the 1994 U.S. Code."
+  },
+  "94.0": {
+   "law": "cba-1013_m",
+   "note": "Riddick's prints “Pub. L. 99-344.” The Congressional Budget and Impoundment Control Act of 1974 is Public Law 93-344, as the other footnotes of this chapter print it; this is the section of Public Law 93-344 that the footnote names, as printed in the 1994 U.S. Code."
+  },
+  "94.1": {
+   "law": "stat-101-785"
+  },
+  "95.0": {
+   "law": "cba-1013_m",
+   "note": "Riddick's prints “Pub. L. 99-344.” The Congressional Budget and Impoundment Control Act of 1974 is Public Law 93-344, as the other footnotes of this chapter print it; this is the section of Public Law 93-344 that the footnote names, as printed in the 1994 U.S. Code."
+  },
+  "96.0": {
+   "law": "stat-88-335_m",
+   "note": "Riddick's prints “Pub. L. 99-344.” The Congressional Budget and Impoundment Control Act of 1974 is Public Law 93-344, as the other footnotes of this chapter print it; this is the section of Public Law 93-344 that the footnote names, in the Statutes at Large as enacted in 1974."
+  },
+  "98.0": {
+   "law": "stat-88-335_m",
+   "note": "Riddick's prints “Pub. L. 99-344.” The Congressional Budget and Impoundment Control Act of 1974 is Public Law 93-344, as the other footnotes of this chapter print it; this is the section of Public Law 93-344 that the footnote names, in the Statutes at Large as enacted in 1974."
+  },
+  "100.0": {
+   "law": "cba-1013_m",
+   "note": "Riddick's prints “Pub. L. 99-344.” The Congressional Budget and Impoundment Control Act of 1974 is Public Law 93-344, as the other footnotes of this chapter print it; this is the section of Public Law 93-344 that the footnote names, as printed in the 1994 U.S. Code."
+  },
+  "100.1": {
+   "law": "stat-101-785"
+  },
+  "101.0": {
+   "law": "cba-1017_m",
+   "note": "Riddick's prints “Pub. L. 99-344.” The Congressional Budget and Impoundment Control Act of 1974 is Public Law 93-344, as the other footnotes of this chapter print it; this is the section of Public Law 93-344 that the footnote names, as printed in the 1994 U.S. Code."
+  },
+  "103.0": {
+   "law": "cba-3_m",
+   "note": "Riddick's prints “Pub. L. 99-344.” The Congressional Budget and Impoundment Control Act of 1974 is Public Law 93-344, as the other footnotes of this chapter print it; this is the section of Public Law 93-344 that the footnote names, as printed in the 1994 U.S. Code."
+  },
+  "106.1": {
+   "law": "cba-303"
+  },
+  "107.1": {
+   "law": "cba-303"
+  },
+  "110.1": {
+   "law": "cba-401"
+  },
+  "112.0": {
+   "law": "cba-401"
+  },
+  "121.0": {
+   "law": "cba-312"
+  },
+  "121.1": {
+   "law": "stat-104-1388.618"
+  },
+  "124.0": {
+   "law": "cba-312"
+  },
+  "124.1": {
+   "law": "stat-104-1388.618"
+  },
+  "126.0": {
+   "law": "stat-104-1388.608"
+  },
+  "127.0": {
+   "law": "cba-605"
+  },
+  "127.1": {
+   "law": "stat-104-1388.602"
+  },
+  "130.0": {
+   "law": "cba-312"
+  },
+  "130.1": {
+   "law": "stat-104-1388.618"
+  },
+  "142.0": {
+   "law": "cba-303"
+  },
+  "142.1": {
+   "law": "stat-104-1388.573"
+  },
+  "145.0": {
+   "law": "stat-104-1388.573"
+  },
+  "152.0": {
+   "law": "cba-312"
+  },
+  "152.1": {
+   "law": "stat-104-1388.573"
+  },
+  "154.0": {
+   "law": "cba-312"
+  },
+  "154.1": {
+   "law": "stat-104-1388.618"
+  },
+  "160.0": {
+   "law": "stat-88-316"
+  },
+  "161.0": {
+   "law": "stat-88-316"
+  },
+  "162.0": {
+   "law": "cba-310"
+  },
+  "162.1": {
+   "law": "stat-99-1055"
+  },
+  "163.0": {
+   "law": "stat-99-1055"
+  },
+  "164.0": {
+   "law": "cba-310"
+  },
+  "164.1": {
+   "law": "stat-104-1388.620"
+  },
+  "165.1": {
+   "law": "cba-305"
+  },
+  "168.0": {
+   "law": "stat-99-1040"
+  },
+  "173.0": {
+   "law": "stat-100-390"
+  },
+  "173.1": {
+   "law": "stat-100-1949"
+  },
+  "173.2": {
+   "law": "stat-101-784"
+  },
+  "173.3": {
+   "law": "stat-104-1388.621"
+  },
+  "176.0": {
+   "law": "stat-100-390"
+  },
+  "176.1": {
+   "law": "stat-100-1949"
+  },
+  "176.2": {
+   "law": "stat-104-1388.621"
+  },
+  "209.0": {
+   "law": "cba-303_m",
+   "note": "Riddick's prints “Pub. L. 99-344.” The Congressional Budget and Impoundment Control Act of 1974 is Public Law 93-344, as the other footnotes of this chapter print it; this is the section of Public Law 93-344 that the footnote names, as printed in the 1994 U.S. Code."
+  },
+  "209.1": {
+   "law": "stat-104-1388.573"
+  },
+  "229.0": {
+   "law": "stat-99-1040"
+  },
+  "230.0": {
+   "law": "stat-99-1055"
+  },
+  "232.3": {
+   "law": "stat-99-1079"
+  },
+  "182.0": {
+   "note": "Riddick's text gives the vote as “69 yeas, 39 nays.” The Record shows the motion to waive agreed to by 69 yeas to 31 nays."
+  },
+  "48.0": {
+   "dates": [
+    [
+     1986,
+     4,
+     11
+    ]
+   ],
+   "note": "The footnote gives this citation's date in its words (“as modified on Apr. 11, 1986”), not with the citation; these are the pages of April 11, 1986."
+  },
+  "132.0": {
+   "dates": [
+    [
+     1983,
+     3,
+     22
+    ]
+   ],
+   "pages": [
+    [
+     6626,
+     6628
+    ]
+   ],
+   "note": "Riddick's prints “p. 6753.” Page 6753 is in the House's proceedings of March 23, 1983, on the budget resolution. The ruling the footnote describes is in the Senate's proceedings of March 22, 1983, on pages 6626–6628: Senator Heinz's amendment moving general revenue sharing payments to the beginning of the quarter, Senator Hatfield's point of order under section 311, and the Chair's ruling that the amendment increases outlays for the current fiscal year. Those pages are shown. (Page 6573, which footnote 221 cites for the same day, has the same figures in another order.)"
+  },
+  "63.1": {
+   "pages": [
+    [
+     15138,
+     15139
+    ]
+   ],
+   "note": "Riddick's gives only the date on which S. Con. Res. 19 was adopted, with no page. Shown is the page of the House's proceedings of May 17, 1977 where the final action was taken: House vote (roll no. 252) on Giaimo's motion to concur in the Senate amendment to the House amendment (the budget conference agreement): 'yeas 221, nays 177'; result 'So the motion was agreed to.' on p. 15139."
+  },
+  "63.2": {
+   "pages": [
+    [
+     14132,
+     14133
+    ]
+   ],
+   "note": "Riddick's gives only the date on which S. Con. Res. 80 was adopted, with no page. Shown is the page of the House's proceedings of May 17, 1978 where the final action was taken: House vote (roll no. 327) on Giaimo's motion to concur in the Senate amendment to the House amendment: 'yeas 201, nays 198'; 'So the motion was agreed to.' on p. 14133."
+  },
+  "63.3": {
+   "pages": [
+    [
+     12567,
+     12567
+    ]
+   ],
+   "note": "Riddick's gives only the date on which H. Con. Res. 107 was adopted, with no page. Shown is the page of the House's proceedings of May 24, 1979 where the final action was taken: House vote on Giaimo's motion to concur in the Senate amendment to H. Con. Res. 107: 'there were-yeas 202, nays 196'; 'So the motion was agreed to.'"
+  },
+  "63.4": {
+   "pages": [
+    [
+     14364,
+     14364
+    ]
+   ],
+   "note": "Riddick's gives only the date on which H. Con. Res. 307 was adopted, with no page. Shown is the page of the Senate's proceedings of June 12, 1980 where the final action was taken: Senate vote on the motion that the Senate concur in the House amendment to the Senate amendment: 'The result was announced-yeas 61'; 'So the motion to concur in the House amendment was agreed to.'"
+  },
+  "63.5": {
+   "pages": [
+    [
+     10656,
+     10656
+    ]
+   ],
+   "note": "Riddick's gives only the date on which H. Con. Res. 115 was adopted, with no page. Shown is the page of the Senate's proceedings of May 21, 1981 where the final action was taken: Senate vote on the conference report on H. Con. Res. 115: 'The result was announced-yeas 76', 'So the conference report was agreed to.'"
+  },
+  "63.6": {
+   "pages": [
+    [
+     14827,
+     14827
+    ]
+   ],
+   "note": "Riddick's gives only the date on which S. Con. Res. 92 was adopted, with no page. Shown is the page of the Senate's proceedings of June 23, 1982 where the final action was taken: Senate vote on the motion to concur in the House amendment to S. Con. Res. 92 (the conference substitute): 'announced-yeas 54, nays 45'; 'So the motion to concur in the House amendment was agreed to.'"
+  },
+  "63.7": {
+   "pages": [
+    [
+     16988,
+     16988
+    ]
+   ],
+   "note": "Riddick's gives only the date on which H. Con. Res. 91 was adopted, with no page. Shown is the page of the Senate's proceedings of June 23, 1983 where the final action was taken: Senate vote on the motion to concur in the House amendment (the conference report was deemed agreed to under the UC on p. 16963): 'The result was announced-yeas 51'; 'So the motion to concur in the House amendment was agreed to.'"
+  },
+  "63.8": {
+   "pages": [
+    [
+     28054,
+     28054
+    ]
+   ],
+   "note": "Riddick's gives only the date on which H. Con. Res. 280 was adopted, with no page. Shown is the page of the House's proceedings of October 1, 1984 where the final action was taken: House vote (roll no. 425) on the motion to concur in the Senate amendment (the conference agreement): 'there were-yeas 232, nays ...'; 'So the motion was agreed to.'"
+  },
+  "63.9": {
+   "pages": [
+    [
+     22227,
+     22227
+    ]
+   ],
+   "note": "Riddick's gives only the date on which S. Con. Res. 32 was adopted, with no page. Shown is the page of the Senate's proceedings of August 1, 1985 where the final action was taken: Senate vote on the motion to concur in the House amendment to S. Con. Res. 32: 'announced-yeas 67, nays 32'; 'So the motion to concur in the House amendment was agreed to.'"
+  },
+  "63.10": {
+   "pages": [
+    [
+     10953,
+     10954
+    ]
+   ],
+   "note": "Riddick's gives only the date on which H. Con. Res. 337 was adopted, with no page. Shown is the page of the House's proceedings of May 15, 1986 where the final action was taken: House vote on the question on the concurrent resolution H. Con. Res. 337: 'there were-yeas 245, nays 179'; on p. 10954 its text is inserted into S. Con. Res. 120 ('The Senate concurrent resolution was concurred in'). This is House passage of its own version, not final adoption by Congress (the FY1987 conference report on S. Con. Res. 120 was adopted in late June 1986)."
+  },
+  "63.11": {
+   "pages": [
+    [
+     17303,
+     17303
+    ]
+   ],
+   "note": "Riddick's gives only the date on which H. Con. Res. 93 was adopted, with no page. Shown is the page of the Senate's proceedings of June 24, 1987 where the final action was taken: Senate vote on the conference report on H. Con. Res. 93: 'The result was announced-yeas 53, nays 46'; 'So the conference report was agreed to.' Riddick's date is June 25, 1987; the Record prints this action under June 24, 1987. Not on June 25: the Senate (the second House) agreed to the conference report on June 24, 1987 after House adoption on June 23. On June 25 the House p. 17424 only mentions the resolution's adoption.",
+   "dates": [
+    [
+     1987,
+     6,
+     24
+    ]
+   ]
+  },
+  "63.12": {
+   "pages": [
+    [
+     13427,
+     13427
+    ]
+   ],
+   "note": "Riddick's gives only the date on which H. Con. Res. 268 was adopted, with no page. Shown is the page of the Senate's proceedings of June 6, 1988 where the final action was taken: Senate vote on the budget conference report: 'The result was announced-yeas 58'; 'So the conference report was agreed to.'"
+  },
+  "63.13": {
+   "pages": [
+    [
+     9775,
+     9775
+    ]
+   ],
+   "note": "Riddick's gives only the date on which H. Con. Res. 106 was adopted, with no page. Shown is the page of the Senate's proceedings of May 18, 1989 where the final action was taken: Senate vote on the conference report on H. Con. Res. 106: 'The result was announced-yeas 63, nays 37'; 'So the conference report was agreed to.'"
+  },
+  "63.14": {
+   "pages": [
+    [
+     28076,
+     28076
+    ]
+   ],
+   "note": "Riddick's gives only the date on which H. Con. Res. 310 was adopted, with no page. Shown is the page of the Senate's proceedings of October 8, 1990 where the final action was taken: Senate vote on the conference report on H. Con. Res. 310 (late in the evening): 'The result was announced, yeas 66, nays 33'; 'So, the conference report was agreed to.' Riddick's date is October 9, 1990; the Record prints this action under October 8, 1990. Not on Oct. 9: the Senate agreed on Oct. 8, 1990, after House adoption on Oct. 7. The vote was ordered for 11:30 p.m. and may have ended after midnight. The Oct. 9 Record has no action on it.",
+   "dates": [
+    [
+     1990,
+     10,
+     8
+    ]
+   ]
+  },
+  "229.1": {
+   "pages": [
+    [
+     15138,
+     15139
+    ]
+   ],
+   "note": "Riddick's gives only the date on which S. Con. Res. 19 was adopted, with no page. Shown is the page of the House's proceedings of May 17, 1977 where the final action was taken: House vote (roll no. 252) on Giaimo's motion to concur in the Senate amendment to the House amendment (the budget conference agreement): 'yeas 221, nays 177'; result 'So the motion was agreed to.' on p. 15139."
+  },
+  "229.2": {
+   "pages": [
+    [
+     14132,
+     14133
+    ]
+   ],
+   "note": "Riddick's gives only the date on which S. Con. Res. 80 was adopted, with no page. Shown is the page of the House's proceedings of May 17, 1978 where the final action was taken: House vote (roll no. 327) on Giaimo's motion to concur in the Senate amendment to the House amendment: 'yeas 201, nays 198'; 'So the motion was agreed to.' on p. 14133."
+  },
+  "229.3": {
+   "pages": [
+    [
+     12567,
+     12567
+    ]
+   ],
+   "note": "Riddick's gives only the date on which H. Con. Res. 107 was adopted, with no page. Shown is the page of the House's proceedings of May 24, 1979 where the final action was taken: House vote on Giaimo's motion to concur in the Senate amendment to H. Con. Res. 107: 'there were-yeas 202, nays 196'; 'So the motion was agreed to.'"
+  },
+  "229.4": {
+   "pages": [
+    [
+     14364,
+     14364
+    ]
+   ],
+   "note": "Riddick's gives only the date on which H. Con. Res. 307 was adopted, with no page. Shown is the page of the Senate's proceedings of June 12, 1980 where the final action was taken: Senate vote on the motion that the Senate concur in the House amendment to the Senate amendment: 'The result was announced-yeas 61'; 'So the motion to concur in the House amendment was agreed to.'"
+  },
+  "229.5": {
+   "pages": [
+    [
+     10656,
+     10656
+    ]
+   ],
+   "note": "Riddick's gives only the date on which H. Con. Res. 115 was adopted, with no page. Shown is the page of the Senate's proceedings of May 21, 1981 where the final action was taken: Senate vote on the conference report on H. Con. Res. 115: 'The result was announced-yeas 76', 'So the conference report was agreed to.'"
+  },
+  "229.6": {
+   "pages": [
+    [
+     14827,
+     14827
+    ]
+   ],
+   "note": "Riddick's gives only the date on which S. Con. Res. 92 was adopted, with no page. Shown is the page of the Senate's proceedings of June 23, 1982 where the final action was taken: Senate vote on the motion to concur in the House amendment to S. Con. Res. 92 (the conference substitute): 'announced-yeas 54, nays 45'; 'So the motion to concur in the House amendment was agreed to.'"
+  },
+  "229.7": {
+   "pages": [
+    [
+     16988,
+     16988
+    ]
+   ],
+   "note": "Riddick's gives only the date on which H. Con. Res. 91 was adopted, with no page. Shown is the page of the Senate's proceedings of June 23, 1983 where the final action was taken: Senate vote on the motion to concur in the House amendment (the conference report was deemed agreed to under the UC on p. 16963): 'The result was announced-yeas 51'; 'So the motion to concur in the House amendment was agreed to.'"
+  },
+  "229.8": {
+   "pages": [
+    [
+     28054,
+     28054
+    ]
+   ],
+   "note": "Riddick's gives only the date on which H. Con. Res. 280 was adopted, with no page. Shown is the page of the House's proceedings of October 1, 1984 where the final action was taken: House vote (roll no. 425) on the motion to concur in the Senate amendment (the conference agreement): 'there were-yeas 232, nays ...'; 'So the motion was agreed to.'"
+  },
+  "229.9": {
+   "pages": [
+    [
+     22227,
+     22227
+    ]
+   ],
+   "note": "Riddick's gives only the date on which S. Con. Res. 32 was adopted, with no page. Shown is the page of the Senate's proceedings of August 1, 1985 where the final action was taken: Senate vote on the motion to concur in the House amendment to S. Con. Res. 32: 'announced-yeas 67, nays 32'; 'So the motion to concur in the House amendment was agreed to.'"
+  },
+  "229.10": {
+   "pages": [
+    [
+     10953,
+     10954
+    ]
+   ],
+   "note": "Riddick's gives only the date on which H. Con. Res. 337 was adopted, with no page. Shown is the page of the House's proceedings of May 15, 1986 where the final action was taken: House vote on the question on the concurrent resolution H. Con. Res. 337: 'there were-yeas 245, nays 179'; on p. 10954 its text is inserted into S. Con. Res. 120 ('The Senate concurrent resolution was concurred in'). This is House passage of its own version, not final adoption by Congress (the FY1987 conference report on S. Con. Res. 120 was adopted in late June 1986)."
+  },
+  "229.11": {
+   "pages": [
+    [
+     17303,
+     17303
+    ]
+   ],
+   "note": "Riddick's gives only the date on which H. Con. Res. 93 was adopted, with no page. Shown is the page of the Senate's proceedings of June 24, 1987 where the final action was taken: Senate vote on the conference report on H. Con. Res. 93: 'The result was announced-yeas 53, nays 46'; 'So the conference report was agreed to.' Riddick's date is June 25, 1987; the Record prints this action under June 24, 1987. Not on June 25: the Senate (the second House) agreed to the conference report on June 24, 1987 after House adoption on June 23. On June 25 the House p. 17424 only mentions the resolution's adoption.",
+   "dates": [
+    [
+     1987,
+     6,
+     24
+    ]
+   ]
+  },
+  "229.12": {
+   "pages": [
+    [
+     13427,
+     13427
+    ]
+   ],
+   "note": "Riddick's gives only the date on which H. Con. Res. 268 was adopted, with no page. Shown is the page of the Senate's proceedings of June 6, 1988 where the final action was taken: Senate vote on the budget conference report: 'The result was announced-yeas 58'; 'So the conference report was agreed to.'"
+  },
+  "229.13": {
+   "pages": [
+    [
+     9775,
+     9775
+    ]
+   ],
+   "note": "Riddick's gives only the date on which H. Con. Res. 106 was adopted, with no page. Shown is the page of the Senate's proceedings of May 18, 1989 where the final action was taken: Senate vote on the conference report on H. Con. Res. 106: 'The result was announced-yeas 63, nays 37'; 'So the conference report was agreed to.'"
+  },
+  "229.14": {
+   "pages": [
+    [
+     28076,
+     28076
+    ]
+   ],
+   "note": "Riddick's gives only the date on which H. Con. Res. 310 was adopted, with no page. Shown is the page of the Senate's proceedings of October 8, 1990 where the final action was taken: Senate vote on the conference report on H. Con. Res. 310 (late in the evening): 'The result was announced, yeas 66, nays 33'; 'So, the conference report was agreed to.' Riddick's date is October 9, 1990; the Record prints this action under October 8, 1990. Not on Oct. 9: the Senate agreed on Oct. 8, 1990, after House adoption on Oct. 7. The vote was ordered for 11:30 p.m. and may have ended after midnight. The Oct. 9 Record has no action on it.",
+   "dates": [
+    [
+     1990,
+     10,
+     8
+    ]
+   ]
+  },
+  "163.1": {
+   "pages": [
+    [
+     31724,
+     31724
+    ]
+   ],
+   "note": "Riddick's gives only the date on which H.R. 7765 was passed, with no page. Shown is the page of the Senate's proceedings of December 3, 1980 where the final action was taken: Senate vote on the conference report on H.R. 7765: 'The result was announced-yeas 83'; 'So the conference report was agreed to.'"
+  },
+  "163.2": {
+   "pages": [
+    [
+     8077,
+     8077
+    ]
+   ],
+   "note": "Riddick's gives only the date on which H.R. 4169 was passed, with no page. Shown is the page of the Senate's proceedings of April 5, 1984 where the final action was taken: Senate passage of H.R. 4169 (Omnibus Budget Reconciliation Act of 1983) without amendment: 'The result was announced-yeas 67'; 'So the bill (H.R. 4169) was passed.' Riddick's 'H.R. 7765, 98-1' is a misprint for H.R. 4169 (98th Cong.), which passed the Senate on Apr. 5, 1984 (pp. 8070-8077); enrollment-correction resolution S. Con. Res. 102 is on pp. 8082 and 8091."
+  },
+  "163.3": {
+   "pages": [
+    [
+     5803,
+     5803
+    ]
+   ],
+   "note": "Riddick's gives only the date on which H.R. 3128 was passed, with no page. Shown is the page of the House's proceedings of March 20, 1986 where the final action was taken: House vote (roll no. 66) on the motion to take H.R. 3128 from the Speaker's table, recede, and concur in the Senate amendment: 'there were yeas 230, nays 154'; 'So the motion was agreed to.'"
+  },
+  "163.4": {
+   "pages": [
+    [
+     33312,
+     33313
+    ]
+   ],
+   "note": "Riddick's gives only the date on which H.R. 5300 was passed, with no page. Shown is the page of the Senate's proceedings of October 17, 1986 where the final action was taken: Senate vote on the conference report on H.R. 5300: 'The result was announced-yeas 61'; p. 33313 'So the conference report was agreed to.'"
+  },
+  "163.5": {
+   "pages": [
+    [
+     37712,
+     37713
+    ]
+   ],
+   "note": "Riddick's gives only the date on which H.R. 3545 was passed, with no page. Shown is the page of the Senate's proceedings of December 21, 1987 where the final action was taken: Senate vote on the conference report on H.R. 3545: 'The result was announced-yes 61, nays 28'; p. 37713 'So the conference report on H.R. 3545 was agreed to.' Riddick's date is December 22, 1987; the Record prints this action under December 21, 1987.",
+   "dates": [
+    [
+     1987,
+     12,
+     21
+    ]
+   ]
+  },
+  "163.6": {
+   "pages": [
+    [
+     31431,
+     31431
+    ]
+   ],
+   "note": "Riddick's gives only the date on which H.R. 3299 was passed, with no page. Shown is the page of the Senate's proceedings of November 21, 1989 where the final action was taken: Senate agrees to the conference report on H.R. 3299 by voice vote: 'The question is on agreeing to the conference report. The conference report was agreed to.' Riddick's date is November 22, 1989; the Record prints this action under November 21, 1989. No Nov. 22 proceedings in the bound Record. The final Senate action is dated Nov. 21, 1989 (the House agreed earlier that day, p. 31128). 'The conference report was agreed to' first matches p. 31349 (another conference report), so the phrase is a unique name printed on the same line, in the next column.",
+   "dates": [
+    [
+     1989,
+     11,
+     21
+    ]
+   ]
+  },
+  "163.7": {
+   "pages": [
+    [
+     36278,
+     36278
+    ]
+   ],
+   "note": "Riddick's gives only the date on which H.R. 5835 was passed, with no page. Shown is the page of the Senate's proceedings of October 27, 1990 where the final action was taken: Senate vote on the conference report on H.R. 5835: 'The result was announced-yeas 54'; 'So the conference report was agreed to.'"
+  },
+  "230.1": {
+   "pages": [
+    [
+     31724,
+     31724
+    ]
+   ],
+   "note": "Riddick's gives only the date on which H.R. 7765 was passed, with no page. Shown is the page of the Senate's proceedings of December 3, 1980 where the final action was taken: Senate vote on the conference report on H.R. 7765: 'The result was announced-yeas 83'; 'So the conference report was agreed to.'"
+  },
+  "230.2": {
+   "pages": [
+    [
+     8077,
+     8077
+    ]
+   ],
+   "note": "Riddick's gives only the date on which H.R. 4169 was passed, with no page. Shown is the page of the Senate's proceedings of April 5, 1984 where the final action was taken: Senate passage of H.R. 4169 (Omnibus Budget Reconciliation Act of 1983) without amendment: 'The result was announced-yeas 67'; 'So the bill (H.R. 4169) was passed.' Riddick's 'H.R. 7765, 98-1' is a misprint for H.R. 4169 (98th Cong.), which passed the Senate on Apr. 5, 1984 (pp. 8070-8077); enrollment-correction resolution S. Con. Res. 102 is on pp. 8082 and 8091."
+  },
+  "230.3": {
+   "pages": [
+    [
+     5803,
+     5803
+    ]
+   ],
+   "note": "Riddick's gives only the date on which H.R. 3128 was passed, with no page. Shown is the page of the House's proceedings of March 20, 1986 where the final action was taken: House vote (roll no. 66) on the motion to take H.R. 3128 from the Speaker's table, recede, and concur in the Senate amendment: 'there were yeas 230, nays 154'; 'So the motion was agreed to.'"
+  },
+  "230.4": {
+   "pages": [
+    [
+     33312,
+     33313
+    ]
+   ],
+   "note": "Riddick's gives only the date on which H.R. 5300 was passed, with no page. Shown is the page of the Senate's proceedings of October 17, 1986 where the final action was taken: Senate vote on the conference report on H.R. 5300: 'The result was announced-yeas 61'; p. 33313 'So the conference report was agreed to.'"
+  },
+  "230.5": {
+   "pages": [
+    [
+     37712,
+     37713
+    ]
+   ],
+   "note": "Riddick's gives only the date on which H.R. 3545 was passed, with no page. Shown is the page of the Senate's proceedings of December 21, 1987 where the final action was taken: Senate vote on the conference report on H.R. 3545: 'The result was announced-yes 61, nays 28'; p. 37713 'So the conference report on H.R. 3545 was agreed to.' Riddick's date is December 22, 1987; the Record prints this action under December 21, 1987.",
+   "dates": [
+    [
+     1987,
+     12,
+     21
+    ]
+   ]
+  },
+  "230.6": {
+   "pages": [
+    [
+     31431,
+     31431
+    ]
+   ],
+   "note": "Riddick's gives only the date on which H.R. 3299 was passed, with no page. Shown is the page of the Senate's proceedings of November 21, 1989 where the final action was taken: Senate agrees to the conference report on H.R. 3299 by voice vote: 'The question is on agreeing to the conference report. The conference report was agreed to.' Riddick's date is November 22, 1989; the Record prints this action under November 21, 1989. No Nov. 22 proceedings in the bound Record. The final Senate action is dated Nov. 21, 1989 (the House agreed earlier that day, p. 31128). 'The conference report was agreed to' first matches p. 31349 (another conference report), so the phrase is a unique name printed on the same line, in the next column.",
+   "dates": [
+    [
+     1989,
+     11,
+     21
+    ]
+   ]
+  },
+  "230.7": {
+   "pages": [
+    [
+     36278,
+     36278
+    ]
+   ],
+   "note": "Riddick's gives only the date on which H.R. 5835 was passed, with no page. Shown is the page of the Senate's proceedings of October 27, 1990 where the final action was taken: Senate vote on the conference report on H.R. 5835: 'The result was announced-yeas 54'; 'So the conference report was agreed to.'"
+  }
+ },
+ "seqs": [
+  [
+   [
+    "Tides",
+    "III"
+   ],
+   [
+    "Titles",
+    "III"
+   ]
+  ],
+  [
+   [
+    "latest",
+    "budget'resolu-"
+   ],
+   [
+    "latest",
+    "budget",
+    "resolu-"
+   ]
+  ],
+  [
+   [
+    "of",
+    "titles."
+   ],
+   [
+    "of",
+    "titles"
+   ]
+  ],
+  [
+   [
+    "amend-",
+    "mentkTherefore"
+   ],
+   [
+    "amend-",
+    "ment).",
+    "Therefore"
+   ]
+  ],
+  [
+   [
+    "(Pub.",
+    "1."
+   ],
+   [
+    "(Pub.",
+    "L."
+   ]
+  ],
+  [
+   [
+    "(Pub.",
+    "1."
+   ],
+   [
+    "(Pub.",
+    "L."
+   ]
+  ],
+  [
+   [
+    "(Pub.",
+    "1."
+   ],
+   [
+    "(Pub.",
+    "L."
+   ]
+  ],
+  [
+   [
+    "Pub.",
+    "1."
+   ],
+   [
+    "Pub.",
+    "L."
+   ]
+  ],
+  [
+   [
+    "the",
+    "non",
+    "budgetary"
+   ],
+   [
+    "the",
+    "nonbudgetary"
+   ]
+  ],
+  [
+   [
+    "(Pub.",
+    "1."
+   ],
+   [
+    "(Pub.",
+    "L."
+   ]
+  ],
+  [
+   [
+    "(Pub.",
+    "1."
+   ],
+   [
+    "(Pub.",
+    "L."
+   ]
+  ],
+  [
+   [
+    "defense",
+    "PP",
+    "As"
+   ],
+   [
+    "defense",
+    "PPAs"
+   ]
+  ],
+  [
+   [
+    "of",
+    "1990»"
+   ],
+   [
+    "of",
+    "1990))"
+   ]
+  ],
+  [
+   [
+    "SHORT",
+    "TITLES.-This"
+   ],
+   [
+    "SHORT",
+    "TITLES.—This"
+   ]
+  ],
+  [
+   [
+    "IN",
+    "GENERAL.-For"
+   ],
+   [
+    "IN",
+    "GENERAL.—For"
+   ]
+  ],
+  [
+   [
+    "this",
+    "Act-"
+   ],
+   [
+    "this",
+    "Act—"
+   ]
+  ],
+  [
+   [
+    "means",
+    "authority'"
+   ],
+   [
+    "means",
+    "authority"
+   ]
+  ],
+  [
+   [
+    "BUDGET",
+    "AUTHORITY.-"
+   ],
+   [
+    "BUDGET",
+    "AUTHORITY.—"
+   ]
+  ],
+  [
+   [
+    "IN",
+    "GENERAL.-The"
+   ],
+   [
+    "IN",
+    "GENERAL.—The"
+   ]
+  ],
+  [
+   [
+    "BUDGET",
+    "AUTHORITY.-With"
+   ],
+   [
+    "BUDGET",
+    "AUTHORITY.—With"
+   ]
+  ],
+  [
+   [
+    "BUDGET",
+    "AUTHORITy.-The"
+   ],
+   [
+    "BUDGET",
+    "AUTHORITY.—The"
+   ]
+  ],
+  [
+   [
+    "fiscal",
+    "year-"
+   ],
+   [
+    "fiscal",
+    "year—"
+   ]
+  ],
+  [
+   [
+    "budget\"",
+    "means-"
+   ],
+   [
+    "budget\"",
+    "means—"
+   ]
+  ],
+  [
+   [
+    "States",
+    "that-"
+   ],
+   [
+    "States",
+    "that—"
+   ]
+  ],
+  [
+   [
+    "power",
+    "to-",
+    "m"
+   ],
+   [
+    "power",
+    "to—",
+    "(I)"
+   ]
+  ],
+  [
+   [
+    "TITLE",
+    "II-CONGRESSIONAL"
+   ],
+   [
+    "TITLE",
+    "II—CONGRESSIONAL"
+   ]
+  ],
+  [
+   [
+    "IN",
+    "GENERAL.-"
+   ],
+   [
+    "IN",
+    "GENERAL.—"
+   ]
+  ],
+  [
+   [
+    "Senate,",
+    "with~"
+   ],
+   [
+    "Senate,",
+    "with-"
+   ]
+  ],
+  [
+   [
+    "REVENUE",
+    "ESTIMATEs.-For"
+   ],
+   [
+    "REVENUE",
+    "ESTIMATES.—For"
+   ]
+  ],
+  [
+   [
+    "³",
+    "ApPROPRIATIONS.-There"
+   ],
+   [
+    "³",
+    "APPROPRIATIONS.—There"
+   ]
+  ],
+  [
+   [
+    "BUDGET",
+    "COMMITTEES.-It"
+   ],
+   [
+    "BUDGET",
+    "COMMITTEES.—It"
+   ]
+  ],
+  [
+   [
+    "ON",
+    "ApPROPRIATIONS,"
+   ],
+   [
+    "ON",
+    "APPROPRIATIONS,"
+   ]
+  ],
+  [
+   [
+    "AND",
+    "FINANCE.-At"
+   ],
+   [
+    "AND",
+    "FINANCE.—At"
+   ]
+  ],
+  [
+   [
+    "AND",
+    "MEMBERS.-"
+   ],
+   [
+    "AND",
+    "MEMBERS.—"
+   ]
+  ],
+  [
+   [
+    "JOINT",
+    "COMMITTEES.-At"
+   ],
+   [
+    "JOINT",
+    "COMMITTEES.—At"
+   ]
+  ],
+  [
+   [
+    "FEDERAL",
+    "EXPENDITURES.-"
+   ],
+   [
+    "FEDERAL",
+    "EXPENDITURES.—"
+   ]
+  ],
+  [
+   [
+    "CD",
+    "REPORTS"
+   ],
+   [
+    "(f)",
+    "REPORTS"
+   ]
+  ],
+  [
+   [
+    "BUDGET",
+    "COMMITTEES.-"
+   ],
+   [
+    "BUDGET",
+    "COMMITTEES.—"
+   ]
+  ],
+  [
+   [
+    "paragraph",
+    "(1»"
+   ],
+   [
+    "paragraph",
+    "(1))"
+   ]
+  ],
+  [
+   [
+    "OTHER",
+    "TECHNIQUEs.-The"
+   ],
+   [
+    "OTHER",
+    "TECHNIQUES.—The"
+   ]
+  ],
+  [
+   [
+    "(h)",
+    "STUDIEs.-The"
+   ],
+   [
+    "(h)",
+    "STUDIES.—The"
+   ]
+  ],
+  [
+   [
+    "RIGHT",
+    "To",
+    "Copy.-Except"
+   ],
+   [
+    "RIGHT",
+    "TO",
+    "COPY.—Except"
+   ]
+  ],
+  [
+   [
+    "(b)",
+    "INDEx.-The"
+   ],
+   [
+    "(b)",
+    "INDEX.—The"
+   ]
+  ],
+  [
+   [
+    "(c)",
+    "EXCEPTIONS.-Subsection"
+   ],
+   [
+    "(c)",
+    "EXCEPTIONS.—Subsection"
+   ]
+  ],
+  [
+   [
+    "and",
+    "statistics-"
+   ],
+   [
+    "and",
+    "statistics—"
+   ]
+  ],
+  [
+   [
+    "will",
+    "disclose-"
+   ],
+   [
+    "will",
+    "disclose—"
+   ]
+  ],
+  [
+   [
+    "Cd)",
+    "INFORMATION"
+   ],
+   [
+    "(d)",
+    "INFORMATION"
+   ]
+  ],
+  [
+   [
+    "AND",
+    "MEMBERS.-Sub-"
+   ],
+   [
+    "AND",
+    "MEMBERS.—Sub-"
+   ]
+  ],
+  [
+   [
+    "TITLE",
+    "III-CONGRESSIONAL"
+   ],
+   [
+    "TITLE",
+    "III—CONGRESSIONAL"
+   ]
+  ],
+  [
+   [
+    "on",
+    "amiual"
+   ],
+   [
+    "on",
+    "annual"
+   ]
+  ],
+  [
+   [
+    "THE",
+    "BUDGET.-On"
+   ],
+   [
+    "THE",
+    "BUDGET.—On"
+   ]
+  ],
+  [
+   [
+    "such",
+    "year",
+    ".."
+   ],
+   [
+    "such",
+    "year."
+   ]
+  ],
+  [
+   [
+    "the",
+    "following-"
+   ],
+   [
+    "the",
+    "following—"
+   ]
+  ],
+  [
+   [
+    "if",
+    "an~,"
+   ],
+   [
+    "if",
+    "any,"
+   ]
+  ],
+  [
+   [
+    "program",
+    "established."
+   ],
+   [
+    "program",
+    "established"
+   ]
+  ],
+  [
+   [
+    "CONCURRENT",
+    "RESOLUTION.-The"
+   ],
+   [
+    "CONCURRENT",
+    "RESOLUTION.—The"
+   ]
+  ],
+  [
+   [
+    "budget",
+    "may-"
+   ],
+   [
+    "budget",
+    "may—"
+   ]
+  ],
+  [
+   [
+    "subsection",
+    "(t),"
+   ],
+   [
+    "subsection",
+    "(f),"
+   ]
+  ],
+  [
+   [
+    "where-",
+    "by-"
+   ],
+   [
+    "where-",
+    "by—"
+   ]
+  ],
+  [
+   [
+    "function-",
+    "allevels"
+   ],
+   [
+    "function-",
+    "al",
+    "levels"
+   ]
+  ],
+  [
+   [
+    "OTHER",
+    "COMMITTEES.-Within"
+   ],
+   [
+    "OTHER",
+    "COMMITTEES.—Within"
+   ]
+  ],
+  [
+   [
+    "section",
+    "l105(a)"
+   ],
+   [
+    "section",
+    "1105(a)"
+   ]
+  ],
+  [
+   [
+    "AND",
+    "REPoRT.-In"
+   ],
+   [
+    "AND",
+    "REPORT.—In"
+   ]
+  ],
+  [
+   [
+    "limited",
+    "to-"
+   ],
+   [
+    "limited",
+    "to—"
+   ]
+  ],
+  [
+   [
+    "by",
+    "the."
+   ],
+   [
+    "by",
+    "the"
+   ]
+  ],
+  [
+   [
+    "concurrent",
+    "resolution-"
+   ],
+   [
+    "concurrent",
+    "resolution—"
+   ]
+  ],
+  [
+   [
+    "(1)",
+    "ACHIEVEMENT"
+   ],
+   [
+    "(f)",
+    "ACHIEVEMENT"
+   ]
+  ],
+  [
+   [
+    "REDUCING",
+    "UNEMPLOYMENT.-"
+   ],
+   [
+    "REDUCING",
+    "UNEMPLOYMENT.—"
+   ]
+  ],
+  [
+   [
+    "ECONOMIC",
+    "ASSUMPTIONS.-"
+   ],
+   [
+    "ECONOMIC",
+    "ASSUMPTIONS.—"
+   ]
+  ],
+  [
+   [
+    "WITH",
+    "COMMITTEES.-The"
+   ],
+   [
+    "WITH",
+    "COMMITTEES.—The"
+   ]
+  ],
+  [
+   [
+    "OF",
+    "TOTALS.-"
+   ],
+   [
+    "OF",
+    "TOTALS.—"
+   ]
+  ],
+  [
+   [
+    "of",
+    "Representatives."
+   ],
+   [
+    "of",
+    "Representatives,"
+   ]
+  ],
+  [
+   [
+    "BY",
+    "COMMITTEES.-As"
+   ],
+   [
+    "BY",
+    "COMMITTEES.—As"
+   ]
+  ],
+  [
+   [
+    "agreed",
+    "to-"
+   ],
+   [
+    "agreed",
+    "to—"
+   ]
+  ],
+  [
+   [
+    "OF",
+    "ORDER.-It"
+   ],
+   [
+    "OF",
+    "ORDER.—It"
+   ]
+  ],
+  [
+   [
+    "report,",
+    "providing-"
+   ],
+   [
+    "report,",
+    "providing—"
+   ]
+  ],
+  [
+   [
+    "CONCURRENT",
+    "RESOLUTIONs.-In"
+   ],
+   [
+    "CONCURRENT",
+    "RESOLUTIONS.—In"
+   ]
+  ],
+  [
+   [
+    "OF",
+    "ALLOCATIONS.-At"
+   ],
+   [
+    "OF",
+    "ALLOCATIONS.—At"
+   ]
+  ],
+  [
+   [
+    "(!)",
+    "LEGISLATION"
+   ],
+   [
+    "(f)",
+    "LEGISLATION"
+   ]
+  ],
+  [
+   [
+    "OF",
+    "ORDER.-"
+   ],
+   [
+    "OF",
+    "ORDER.—"
+   ]
+  ],
+  [
+   [
+    "THE",
+    "SENATE.-At"
+   ],
+   [
+    "THE",
+    "SENATE.—At"
+   ]
+  ],
+  [
+   [
+    "section",
+    "401(c)(2»"
+   ],
+   [
+    "section",
+    "401(c)(2))"
+   ]
+  ],
+  [
+   [
+    "this",
+    "paragraph-"
+   ],
+   [
+    "this",
+    "paragraph—"
+   ]
+  ],
+  [
+   [
+    "BUDGET",
+    "COMMITTEEs.-For"
+   ],
+   [
+    "BUDGET",
+    "COMMITTEES.—For"
+   ]
+  ],
+  [
+   [
+    "IN",
+    "GENERAL.-It"
+   ],
+   [
+    "IN",
+    "GENERAL.—It"
+   ]
+  ],
+  [
+   [
+    "which",
+    "provides--"
+   ],
+   [
+    "which",
+    "provides—"
+   ]
+  ],
+  [
+   [
+    "section",
+    "401(c)(2»"
+   ],
+   [
+    "section",
+    "401(c)(2))"
+   ]
+  ],
+  [
+   [
+    "section",
+    "30l."
+   ],
+   [
+    "section",
+    "301."
+   ]
+  ],
+  [
+   [
+    "(b)",
+    "EXCEPTIONS.-"
+   ],
+   [
+    "(b)",
+    "EXCEPTIONS.—"
+   ]
+  ],
+  [
+   [
+    "THE",
+    "SENATE.-"
+   ],
+   [
+    "THE",
+    "SENATE.—"
+   ]
+  ],
+  [
+   [
+    "IN",
+    "GENERAL.-At"
+   ],
+   [
+    "IN",
+    "GENERAL.—At"
+   ]
+  ],
+  [
+   [
+    "ECONOMIC",
+    "ASSUMPTIONs.-The"
+   ],
+   [
+    "ECONOMIC",
+    "ASSUMPTIONS.—The"
+   ]
+  ],
+  [
+   [
+    "AMENDMENTS.-"
+   ],
+   [
+    "AMENDMENTS.—"
+   ]
+  ],
+  [
+   [
+    "section",
+    "301(a»"
+   ],
+   [
+    "section",
+    "301(a))"
+   ]
+  ],
+  [
+   [
+    "THE",
+    "SENATE.-"
+   ],
+   [
+    "THE",
+    "SENATE.—"
+   ]
+  ],
+  [
+   [
+    "THE",
+    "SENATE.-It"
+   ],
+   [
+    "THE",
+    "SENATE.—It"
+   ]
+  ],
+  [
+   [
+    "agreeing",
+    "to-"
+   ],
+   [
+    "agreeing",
+    "to—"
+   ]
+  ],
+  [
+   [
+    "Ex-",
+    "PENDITURES.-"
+   ],
+   [
+    "Ex-",
+    "PENDITURES.—"
+   ]
+  ],
+  [
+   [
+    "Budget",
+    "Office-"
+   ],
+   [
+    "Budget",
+    "Office—"
+   ]
+  ],
+  [
+   [
+    "BUDGET",
+    "ACTION.-"
+   ],
+   [
+    "BUDGET",
+    "ACTION.—"
+   ]
+  ],
+  [
+   [
+    "Such",
+    "reports-"
+   ],
+   [
+    "Such",
+    "reports—"
+   ]
+  ],
+  [
+   [
+    "tion",
+    "(b)(l)"
+   ],
+   [
+    "tion",
+    "(b)(1)"
+   ]
+  ],
+  [
+   [
+    "BUDGET",
+    "ACT.-As"
+   ],
+   [
+    "BUDGET",
+    "ACT.—As"
+   ]
+  ],
+  [
+   [
+    "fiscal",
+    "year-"
+   ],
+   [
+    "fiscal",
+    "year—"
+   ]
+  ],
+  [
+   [
+    "THE",
+    "BUDGET.-A"
+   ],
+   [
+    "THE",
+    "BUDGET.—A"
+   ]
+  ],
+  [
+   [
+    "resolution,",
+    "shall-"
+   ],
+   [
+    "resolution,",
+    "shall—"
+   ]
+  ],
+  [
+   [
+    "by",
+    "which-"
+   ],
+   [
+    "by",
+    "which—"
+   ]
+  ],
+  [
+   [
+    "LEGISLATIVE",
+    "PROCEDURE.-If"
+   ],
+   [
+    "LEGISLATIVE",
+    "PROCEDURE.—If"
+   ]
+  ],
+  [
+   [
+    "(a),",
+    "and-"
+   ],
+   [
+    "(a),",
+    "and—"
+   ]
+  ],
+  [
+   [
+    "RECONCILIATION",
+    "DIRECTIONS.--(l)"
+   ],
+   [
+    "RECONCILIATION",
+    "DIRECTIONS.—(1)"
+   ]
+  ],
+  [
+   [
+    "such",
+    "directions-"
+   ],
+   [
+    "such",
+    "directions—"
+   ]
+  ],
+  [
+   [
+    "(A)",
+    "if-"
+   ],
+   [
+    "(A)",
+    "if—"
+   ]
+  ],
+  [
+   [
+    "section",
+    "30l."
+   ],
+   [
+    "section",
+    "301."
+   ]
+  ],
+  [
+   [
+    "AND",
+    "RESOLUTIONS.-"
+   ],
+   [
+    "AND",
+    "RESOLUTIONS.—"
+   ]
+  ],
+  [
+   [
+    "THE",
+    "SENATE.-"
+   ],
+   [
+    "THE",
+    "SENATE.—"
+   ]
+  ],
+  [
+   [
+    "hours.",
+    "(£)"
+   ],
+   [
+    "hours.",
+    "(f)"
+   ]
+  ],
+  [
+   [
+    "RECONCILIATION",
+    "PROCESS.-It"
+   ],
+   [
+    "RECONCILIATION",
+    "PROCESS.—It"
+   ]
+  ],
+  [
+   [
+    "SECURITY",
+    "ACT.-Not-"
+   ],
+   [
+    "SECURITY",
+    "ACT.—Not-"
+   ]
+  ],
+  [
+   [
+    "311.",
+    "(a)(l)"
+   ],
+   [
+    "311.",
+    "(a)(1)"
+   ]
+  ],
+  [
+   [
+    "OF",
+    "ORDER.-Except"
+   ],
+   [
+    "OF",
+    "ORDER.—Except"
+   ]
+  ],
+  [
+   [
+    "year,",
+    "if-"
+   ],
+   [
+    "year,",
+    "if—"
+   ]
+  ],
+  [
+   [
+    "exceeded,",
+    "Oi'"
+   ],
+   [
+    "exceeded,",
+    "or"
+   ]
+  ],
+  [
+   [
+    "this",
+    "paragraph-"
+   ],
+   [
+    "this",
+    "paragraph—"
+   ]
+  ],
+  [
+   [
+    "security",
+    "revenues."
+   ],
+   [
+    "security",
+    "revenues"
+   ]
+  ],
+  [
+   [
+    "BUDGET",
+    "LEVELS.-For"
+   ],
+   [
+    "BUDGET",
+    "LEVELS.—For"
+   ]
+  ],
+  [
+   [
+    "THE",
+    "HOUsEs.-Each"
+   ],
+   [
+    "THE",
+    "HOUSES.—Each"
+   ]
+  ],
+  [
+   [
+    "THE",
+    "SENATE.-In"
+   ],
+   [
+    "THE",
+    "SENATE.—In"
+   ]
+  ],
+  [
+   [
+    "the",
+    "committee·"
+   ],
+   [
+    "the",
+    "committee"
+   ]
+  ],
+  [
+   [
+    "IN",
+    "GENERAL.-When"
+   ],
+   [
+    "IN",
+    "GENERAL.—When"
+   ]
+  ],
+  [
+   [
+    "EXTRANEOUS",
+    "PROVISIONS.-(l)(A)"
+   ],
+   [
+    "EXTRANEOUS",
+    "PROVISIONS.—(1)(A)"
+   ]
+  ],
+  [
+   [
+    "paragraph",
+    "(l)(A)"
+   ],
+   [
+    "paragraph",
+    "(1)(A)"
+   ]
+  ],
+  [
+   [
+    "paragraph",
+    "(l)(C)"
+   ],
+   [
+    "paragraph",
+    "(1)(C)"
+   ]
+  ],
+  [
+   [
+    "EXTRANEOUS",
+    "MATERIALS.-Upon"
+   ],
+   [
+    "EXTRANEOUS",
+    "MATERIALS.—Upon"
+   ]
+  ],
+  [
+   [
+    "subsections",
+    "(b)(l)(A),",
+    "(b)(l)(B),"
+   ],
+   [
+    "subsections",
+    "(b)(1)(A),",
+    "(b)(1)(B),"
+   ]
+  ],
+  [
+   [
+    "and",
+    "(b)(l)(E)"
+   ],
+   [
+    "and",
+    "(b)(1)(E)"
+   ]
+  ],
+  [
+   [
+    "310,",
+    "upon-"
+   ],
+   [
+    "310,",
+    "upon—"
+   ]
+  ],
+  [
+   [
+    "subsections",
+    "(b)(l)(A),"
+   ],
+   [
+    "subsections",
+    "(b)(1)(A),"
+   ]
+  ],
+  [
+   [
+    "(b)(1)(B),",
+    "(b)(l)(D),",
+    "(b)(l)(E),"
+   ],
+   [
+    "(b)(1)(B),",
+    "(b)(1)(D),",
+    "(b)(1)(E),"
+   ]
+  ],
+  [
+   [
+    "OF",
+    "ORDER.-Notwithstanding"
+   ],
+   [
+    "OF",
+    "ORDER.—Notwithstanding"
+   ]
+  ],
+  [
+   [
+    "OF",
+    "LEVELs.-For"
+   ],
+   [
+    "OF",
+    "LEVELS.—For"
+   ]
+  ],
+  [
+   [
+    "TITLE",
+    "IV-ADDITIONAL"
+   ],
+   [
+    "TITLE",
+    "IV—ADDITIONAL"
+   ]
+  ],
+  [
+   [
+    "THORITY.-It",
+    "shall"
+   ],
+   [
+    "THORITY.—It",
+    "shall"
+   ]
+  ],
+  [
+   [
+    "ENTITLEMENT",
+    "AUTHORITY.-"
+   ],
+   [
+    "ENTITLEMENT",
+    "AUTHORITY.—"
+   ]
+  ],
+  [
+   [
+    "(c)",
+    "DEFINITIONS.-"
+   ],
+   [
+    "(c)",
+    "DEFINITIONS.—"
+   ]
+  ],
+  [
+   [
+    "or",
+    "permanent)-"
+   ],
+   [
+    "or",
+    "permanent)—"
+   ]
+  ],
+  [
+   [
+    "Acts.",
+    "."
+   ],
+   [
+    "Acts."
+   ]
+  ],
+  [
+   [
+    "(d)",
+    "EXCEPTIONS.-"
+   ],
+   [
+    "(d)",
+    "EXCEPTIONS.—"
+   ]
+  ],
+  [
+   [
+    "is",
+    "derived-"
+   ],
+   [
+    "is",
+    "derived—"
+   ]
+  ],
+  [
+   [
+    "extent",
+    "that-"
+   ],
+   [
+    "extent",
+    "that—"
+   ]
+  ],
+  [
+   [
+    "CREDIT",
+    "AUTHORITY.-It"
+   ],
+   [
+    "CREDIT",
+    "AUTHORITY.—It"
+   ]
+  ],
+  [
+   [
+    "(b)",
+    "DEFINITION.-For"
+   ],
+   [
+    "(b)",
+    "DEFINITION.—For"
+   ]
+  ],
+  [
+   [
+    "such",
+    "committee-"
+   ],
+   [
+    "such",
+    "committee—"
+   ]
+  ],
+  [
+   [
+    "TITLE",
+    "V-CREDIT"
+   ],
+   [
+    "TITLE",
+    "V—CREDIT"
+   ]
+  ],
+  [
+   [
+    "are",
+    "to-"
+   ],
+   [
+    "are",
+    "to—"
+   ]
+  ],
+  [
+   [
+    "this",
+    "title-"
+   ],
+   [
+    "this",
+    "title—"
+   ]
+  ],
+  [
+   [
+    "flow",
+    "from-"
+   ],
+   [
+    "flow",
+    "from—"
+   ]
+  ],
+  [
+   [
+    "IN",
+    "GENERAL.-For"
+   ],
+   [
+    "IN",
+    "GENERAL.—For"
+   ]
+  ],
+  [
+   [
+    "(b)",
+    "DELEGATION.-The"
+   ],
+   [
+    "(b)",
+    "DELEGATION.—The"
+   ]
+  ],
+  [
+   [
+    "(c)",
+    "COOR1,INATION"
+   ],
+   [
+    "(c)",
+    "COORDINATION"
+   ]
+  ],
+  [
+   [
+    "BUDGET",
+    "OFFICE.-In"
+   ],
+   [
+    "BUDGET",
+    "OFFICE.—In"
+   ]
+  ],
+  [
+   [
+    "COST",
+    "ESTIMATEs.-The"
+   ],
+   [
+    "COST",
+    "ESTIMATES.—The"
+   ]
+  ],
+  [
+   [
+    "PROGRAM",
+    "CosTs.-The"
+   ],
+   [
+    "PROGRAM",
+    "COSTS.—The"
+   ]
+  ],
+  [
+   [
+    "(D",
+    "ADMINISTRATIVE"
+   ],
+   [
+    "(f)",
+    "ADMINISTRATIVE"
+   ]
+  ],
+  [
+   [
+    "ADMINISTRATIVE",
+    "CosTs.-The"
+   ],
+   [
+    "ADMINISTRATIVE",
+    "COSTS.—The"
+   ]
+  ],
+  [
+   [
+    "PRESIDENT'S",
+    "BUDGET.-Beginning"
+   ],
+   [
+    "PRESIDENT'S",
+    "BUDGET.—Beginning"
+   ]
+  ],
+  [
+   [
+    "(b)",
+    "ApPROPRIATIONS",
+    "REQUIRED.-Notwithstanding"
+   ],
+   [
+    "(b)",
+    "APPROPRIATIONS",
+    "REQUIRED.—Notwithstanding"
+   ]
+  ],
+  [
+   [
+    "extent",
+    "that-"
+   ],
+   [
+    "extent",
+    "that—"
+   ]
+  ],
+  [
+   [
+    "MANDATORY",
+    "PROGRAMS.-Subsection"
+   ],
+   [
+    "MANDATORY",
+    "PROGRAMS.—Subsection"
+   ]
+  ],
+  [
+   [
+    "program",
+    "that-"
+   ],
+   [
+    "program",
+    "that—"
+   ]
+  ],
+  [
+   [
+    "BUDGET",
+    "ACCOUNTING.-"
+   ],
+   [
+    "BUDGET",
+    "ACCOUNTING.—"
+   ]
+  ],
+  [
+   [
+    "(e)",
+    "MODIFICATIONS.-A"
+   ],
+   [
+    "(e)",
+    "MODIFICATIONS.—A"
+   ]
+  ],
+  [
+   [
+    "(f)",
+    "REESTIMATEs.-When"
+   ],
+   [
+    "(f)",
+    "REESTIMATES.—When"
+   ]
+  ],
+  [
+   [
+    "ADMINISTRATIVE",
+    "EXPENSES.-All"
+   ],
+   [
+    "ADMINISTRATIVE",
+    "EXPENSES.—All"
+   ]
+  ],
+  [
+   [
+    "OF",
+    "ApPROPRIATIONS"
+   ],
+   [
+    "OF",
+    "APPROPRIATIONS"
+   ]
+  ],
+  [
+   [
+    "FOR",
+    "CosTs.-There"
+   ],
+   [
+    "FOR",
+    "COSTS.—There"
+   ]
+  ],
+  [
+   [
+    "FINANCING",
+    "ACCOUNTs.-In"
+   ],
+   [
+    "FINANCING",
+    "ACCOUNTS.—In"
+   ]
+  ],
+  [
+   [
+    "FINANCING",
+    "ACCOUNTS.-"
+   ],
+   [
+    "FINANCING",
+    "ACCOUNTS.—"
+   ]
+  ],
+  [
+   [
+    "LIQUIDATING",
+    "ACCOUNTS.-If"
+   ],
+   [
+    "LIQUIDATING",
+    "ACCOUNTS.—If"
+   ]
+  ],
+  [
+   [
+    "OF",
+    "ApPROPRIATIONS"
+   ],
+   [
+    "OF",
+    "APPROPRIATIONS"
+   ]
+  ],
+  [
+   [
+    "PENSES.-There",
+    "are"
+   ],
+   [
+    "PENSES.—There",
+    "are"
+   ]
+  ],
+  [
+   [
+    "(D",
+    "REINSURANCE.-Nothing"
+   ],
+   [
+    "(f)",
+    "REINSURANCE.—Nothing"
+   ]
+  ],
+  [
+   [
+    "AND",
+    "ASSISTANCE.-Nothing"
+   ],
+   [
+    "AND",
+    "ASSISTANCE.—Nothing"
+   ]
+  ],
+  [
+   [
+    "IN",
+    "GENERAL.-"
+   ],
+   [
+    "IN",
+    "GENERAL.—"
+   ]
+  ],
+  [
+   [
+    "OTHER",
+    "LAws.-This"
+   ],
+   [
+    "OTHER",
+    "LAWS.—This"
+   ]
+  ],
+  [
+   [
+    "OF",
+    "COLLECTIONs.-Collections"
+   ],
+   [
+    "OF",
+    "COLLECTIONS.—Collections"
+   ]
+  ],
+  [
+   [
+    "TITLE",
+    "VI-BUDGET"
+   ],
+   [
+    "TITLE",
+    "VI—BUDGET"
+   ]
+  ],
+  [
+   [
+    "(a)",
+    "DEFINITIONS.-As"
+   ],
+   [
+    "(a)",
+    "DEFINITIONS.—As"
+   ]
+  ],
+  [
+   [
+    "DEFICIT",
+    "AMOUNT.-The"
+   ],
+   [
+    "DEFICIT",
+    "AMOUNT.—The"
+   ]
+  ],
+  [
+   [
+    "amount\"",
+    "means--"
+   ],
+   [
+    "amount\"",
+    "means—"
+   ]
+  ],
+  [
+   [
+    "SPENDING",
+    "LIMIT.-The"
+   ],
+   [
+    "SPENDING",
+    "LIMIT.—The"
+   ]
+  ],
+  [
+   [
+    "limit\"",
+    "means-"
+   ],
+   [
+    "limit\"",
+    "means—"
+   ]
+  ],
+  [
+   [
+    "year",
+    "1991-"
+   ],
+   [
+    "year",
+    "1991—"
+   ]
+  ],
+  [
+   [
+    "year",
+    "1992-"
+   ],
+   [
+    "year",
+    "1992—"
+   ]
+  ],
+  [
+   [
+    "year",
+    "1993-"
+   ],
+   [
+    "year",
+    "1993—"
+   ]
+  ],
+  [
+   [
+    "DISCRETIONARY",
+    "SPENDING.-"
+   ],
+   [
+    "DISCRETIONARY",
+    "SPENDING.—"
+   ]
+  ],
+  [
+   [
+    "SPENDING",
+    "ALLOCATIONS.-"
+   ],
+   [
+    "SPENDING",
+    "ALLOCATIONS.—"
+   ]
+  ],
+  [
+   [
+    "OF",
+    "REPRESENTATIVES.-"
+   ],
+   [
+    "OF",
+    "REPRESENTATIVES.—"
+   ]
+  ],
+  [
+   [
+    "AMONG",
+    "COMMITTEEs.-The"
+   ],
+   [
+    "AMONG",
+    "COMMITTEES.—The"
+   ]
+  ],
+  [
+   [
+    "years)",
+    "of-"
+   ],
+   [
+    "years)",
+    "of—"
+   ]
+  ],
+  [
+   [
+    "DOUBLE",
+    "COUNTING.-Any"
+   ],
+   [
+    "DOUBLE",
+    "COUNTING.—Any"
+   ]
+  ],
+  [
+   [
+    "OF",
+    "AMOUNTS.-The"
+   ],
+   [
+    "OF",
+    "AMOUNTS.—The"
+   ]
+  ],
+  [
+   [
+    "amounts",
+    "a11o-"
+   ],
+   [
+    "amounts",
+    "allo-"
+   ]
+  ],
+  [
+   [
+    "AMONG",
+    "COMMITTEEs.-The"
+   ],
+   [
+    "AMONG",
+    "COMMITTEES.—The"
+   ]
+  ],
+  [
+   [
+    "levels",
+    "of-"
+   ],
+   [
+    "levels",
+    "of—"
+   ]
+  ],
+  [
+   [
+    "NOT",
+    "ALLOCATED.-(A)"
+   ],
+   [
+    "NOT",
+    "ALLOCATED.—(A)"
+   ]
+  ],
+  [
+   [
+    "zero",
+    ".for"
+   ],
+   [
+    "zero",
+    "for"
+   ]
+  ],
+  [
+   [
+    "BY",
+    "COMMITTEES.-"
+   ],
+   [
+    "BY",
+    "COMMITTEES.—"
+   ]
+  ],
+  [
+   [
+    "APPROPRIATIONS",
+    "COMMITTEES.-As"
+   ],
+   [
+    "APPROPRIATIONS",
+    "COMMITTEES.—As"
+   ]
+  ],
+  [
+   [
+    "subsection",
+    "(a)(I)(A)"
+   ],
+   [
+    "subsection",
+    "(a)(1)(A)"
+   ]
+  ],
+  [
+   [
+    "THE",
+    "SENATE.-"
+   ],
+   [
+    "THE",
+    "SENATE.—"
+   ]
+  ],
+  [
+   [
+    "(c)",
+    "ApPLICATION"
+   ],
+   [
+    "(c)",
+    "APPLICATION"
+   ]
+  ],
+  [
+   [
+    "THIS",
+    "SECTION.-In"
+   ],
+   [
+    "THIS",
+    "SECTION.—In"
+   ]
+  ],
+  [
+   [
+    "(d)",
+    "ApPLICATION"
+   ],
+   [
+    "(d)",
+    "APPLICATION"
+   ]
+  ],
+  [
+   [
+    "TO",
+    "1995.-In"
+   ],
+   [
+    "TO",
+    "1995.—In"
+   ]
+  ],
+  [
+   [
+    "(e),",
+    "Cf),"
+   ],
+   [
+    "(e),",
+    "(f),"
+   ]
+  ],
+  [
+   [
+    "THE",
+    "HOUSE.-",
+    "¹⁵"
+   ],
+   [
+    "THE",
+    "HOUSE.—¹⁵"
+   ]
+  ],
+  [
+   [
+    "the",
+    "budget-"
+   ],
+   [
+    "the",
+    "budget—"
+   ]
+  ],
+  [
+   [
+    "(2)",
+    "REvIsEn",
+    "ALLOCATIONS.-"
+   ],
+   [
+    "(2)",
+    "REVISED",
+    "ALLOCATIONS.—"
+   ]
+  ],
+  [
+   [
+    "ING.-If",
+    "a"
+   ],
+   [
+    "ING.—If",
+    "a"
+   ]
+  ],
+  [
+   [
+    "section",
+    "l105(a)"
+   ],
+   [
+    "section",
+    "1105(a)"
+   ]
+  ],
+  [
+   [
+    "REGARDING",
+    "PAY·AS·YOU-GO",
+    "RE·"
+   ],
+   [
+    "REGARDING",
+    "PAY-AS-YOU-GO",
+    "RE-"
+   ]
+  ],
+  [
+   [
+    "OF",
+    "REPRESENTATIVES.-If"
+   ],
+   [
+    "OF",
+    "REPRESENTATIVES.—If"
+   ]
+  ],
+  [
+   [
+    "that",
+    "fIscal"
+   ],
+   [
+    "that",
+    "fiscal"
+   ]
+  ],
+  [
+   [
+    "concurrent",
+    "resolution-"
+   ],
+   [
+    "concurrent",
+    "resolution—"
+   ]
+  ],
+  [
+   [
+    "net",
+    "defIcit"
+   ],
+   [
+    "net",
+    "deficit"
+   ]
+  ],
+  [
+   [
+    "OF",
+    "PAy-As-You-Go"
+   ],
+   [
+    "OF",
+    "PAY-AS-YOU-GO"
+   ]
+  ],
+  [
+   [
+    "OF",
+    "REPRESENTATIVEs.-In"
+   ],
+   [
+    "OF",
+    "REPRESENTATIVES.—In"
+   ]
+  ],
+  [
+   [
+    "(a)",
+    "ApPLICATION"
+   ],
+   [
+    "(a)",
+    "APPLICATION"
+   ]
+  ],
+  [
+   [
+    "SECTION",
+    "311(a).-(1)"
+   ],
+   [
+    "SECTION",
+    "311(a).—(1)"
+   ]
+  ],
+  [
+   [
+    "THE",
+    "SENATE.-"
+   ],
+   [
+    "THE",
+    "SENATE.—"
+   ]
+  ],
+  [
+   [
+    "BUDGET",
+    "RESOLUTIONs.-In"
+   ],
+   [
+    "BUDGET",
+    "RESOLUTIONS.—In"
+   ]
+  ],
+  [
+   [
+    "OF",
+    "REPRESENTATIVES.-It"
+   ],
+   [
+    "OF",
+    "REPRESENTATIVES.—It"
+   ]
+  ],
+  [
+   [
+    "THE",
+    "SENATE.-It"
+   ],
+   [
+    "THE",
+    "SENATE.—It"
+   ]
+  ],
+  [
+   [
+    "ADJUSTMENTS.-(l)",
+    "Notwithstanding"
+   ],
+   [
+    "ADJUSTMENTS.—(1)",
+    "Notwithstanding"
+   ]
+  ],
+  [
+   [
+    "increased",
+    "by-"
+   ],
+   [
+    "increased",
+    "by—"
+   ]
+  ],
+  [
+   [
+    "TITLE",
+    "VII-PROGRAM"
+   ],
+   [
+    "TITLE",
+    "VII—PROGRAM"
+   ]
+  ],
+  [
+   [
+    "congressional",
+    "bUdgetmaking."
+   ],
+   [
+    "congressional",
+    "budgetmaking."
+   ]
+  ],
+  [
+   [
+    "proposals",
+    "for-"
+   ],
+   [
+    "proposals",
+    "for—"
+   ]
+  ],
+  [
+   [
+    "TITLE",
+    "IX-MISCELLANEOUS"
+   ],
+   [
+    "TITLE",
+    "IX—MISCELLANEOUS"
+   ]
+  ],
+  [
+   [
+    "601",
+    "(a»"
+   ],
+   [
+    "601",
+    "(a))"
+   ]
+  ],
+  [
+   [
+    "the",
+    "Congress-"
+   ],
+   [
+    "the",
+    "Congress—"
+   ]
+  ],
+  [
+   [
+    "(c)",
+    "WAIvER.-Sections"
+   ],
+   [
+    "(c)",
+    "WAIVER.—Sections"
+   ]
+  ],
+  [
+   [
+    "302(c),",
+    "302(£),"
+   ],
+   [
+    "302(c),",
+    "302(f),"
+   ]
+  ],
+  [
+   [
+    "310(d)(2),",
+    "310(£),"
+   ],
+   [
+    "310(d)(2),",
+    "310(f),"
+   ]
+  ],
+  [
+   [
+    "258B(£)(1),",
+    "258B(h)(1),"
+   ],
+   [
+    "258B(f)(1),",
+    "258B(h)(1),"
+   ]
+  ],
+  [
+   [
+    "TITLE",
+    "X-IMPOUNDMENT"
+   ],
+   [
+    "TITLE",
+    "X—IMPOUNDMENT"
+   ]
+  ],
+  [
+   [
+    "construed",
+    "as-"
+   ],
+   [
+    "construed",
+    "as—"
+   ]
+  ],
+  [
+   [
+    "this",
+    "part-"
+   ],
+   [
+    "this",
+    "part—"
+   ]
+  ],
+  [
+   [
+    "authority\"",
+    "includes-"
+   ],
+   [
+    "authority\"",
+    "includes—"
+   ]
+  ],
+  [
+   [
+    "SPECIAL",
+    "MESSAGE.-Whenever"
+   ],
+   [
+    "SPECIAL",
+    "MESSAGE.—Whenever"
+   ]
+  ],
+  [
+   [
+    "message",
+    "specifying-"
+   ],
+   [
+    "message",
+    "specifying—"
+   ]
+  ],
+  [
+   [
+    "FOR",
+    "OBLIGATION.-Any"
+   ],
+   [
+    "FOR",
+    "OBLIGATION.—Any"
+   ]
+  ],
+  [
+   [
+    "SPECIAL",
+    "MESSAGE.-Whenever"
+   ],
+   [
+    "SPECIAL",
+    "MESSAGE.—Whenever"
+   ]
+  ],
+  [
+   [
+    "message",
+    "specifying-"
+   ],
+   [
+    "message",
+    "specifying—"
+   ]
+  ],
+  [
+   [
+    "LEGISLATIVE",
+    "POLIcY.-Deferrals"
+   ],
+   [
+    "LEGISLATIVE",
+    "POLICY.—Deferrals"
+   ]
+  ],
+  [
+   [
+    "permissible",
+    "only-"
+   ],
+   [
+    "permissible",
+    "only—"
+   ]
+  ],
+  [
+   [
+    "(c)",
+    "EXCEPTION.-The"
+   ],
+   [
+    "(c)",
+    "EXCEPTION.—The"
+   ]
+  ],
+  [
+   [
+    "AND",
+    "SENATE.-Each"
+   ],
+   [
+    "AND",
+    "SENATE.—Each"
+   ]
+  ],
+  [
+   [
+    "COMPTROLLER",
+    "GENERAL.-A"
+   ],
+   [
+    "COMPTROLLER",
+    "GENERAL.—A"
+   ]
+  ],
+  [
+   [
+    "respect",
+    "to--"
+   ],
+   [
+    "respect",
+    "to——"
+   ]
+  ],
+  [
+   [
+    "SUPPLEMENTARY",
+    "MESSAGES.-If"
+   ],
+   [
+    "SUPPLEMENTARY",
+    "MESSAGES.—If"
+   ]
+  ],
+  [
+   [
+    "BUDGET",
+    "AUTHORITY.-"
+   ],
+   [
+    "BUDGET",
+    "AUTHORITY.—"
+   ]
+  ],
+  [
+   [
+    "such",
+    "month-"
+   ],
+   [
+    "such",
+    "month—"
+   ]
+  ],
+  [
+   [
+    "SPECIAL",
+    "MESSAGE.-If"
+   ],
+   [
+    "SPECIAL",
+    "MESSAGE.—If"
+   ]
+  ],
+  [
+   [
+    "United",
+    "States-"
+   ],
+   [
+    "United",
+    "States—"
+   ]
+  ],
+  [
+   [
+    "SPECIAL",
+    "MESSAGE.-If"
+   ],
+   [
+    "SPECIAL",
+    "MESSAGE.—If"
+   ]
+  ],
+  [
+   [
+    "(a)",
+    "REFERRAL.-Any"
+   ],
+   [
+    "(a)",
+    "REFERRAL.—Any"
+   ]
+  ],
+  [
+   [
+    "OF",
+    "COMMITTEE.-"
+   ],
+   [
+    "OF",
+    "COMMITTEE.—"
+   ]
+  ],
+  [
+   [
+    "THE",
+    "SENATE.-"
+   ],
+   [
+    "THE",
+    "SENATE.—"
+   ]
+  ],
+  [
+   [
+    "Act",
+    "of1990))"
+   ],
+   [
+    "Act",
+    "of",
+    "1990))"
+   ]
+  ],
+  [
+   [
+    "PART",
+    "C-EMERGENCY"
+   ],
+   [
+    "PART",
+    "C—EMERGENCY"
+   ]
+  ],
+  [
+   [
+    "OF",
+    "CONTENTS.-"
+   ],
+   [
+    "OF",
+    "CONTENTS.—"
+   ]
+  ],
+  [
+   [
+    "QUESTRATION.-This",
+    "part"
+   ],
+   [
+    "QUESTRATION.—This",
+    "part"
+   ]
+  ],
+  [
+   [
+    "through",
+    "sequestration-"
+   ],
+   [
+    "through",
+    "sequestration—"
+   ]
+  ],
+  [
+   [
+    "(c)",
+    "DEFINITIONS.-"
+   ],
+   [
+    "(c)",
+    "DEFINITIONS.—"
+   ]
+  ],
+  [
+   [
+    "part:",
+    "."
+   ],
+   [
+    "part:"
+   ]
+  ],
+  [
+   [
+    "the",
+    "out",
+    "years."
+   ],
+   [
+    "the",
+    "outyears."
+   ]
+  ],
+  [
+   [
+    "resources\"",
+    "means-"
+   ],
+   [
+    "resources\"",
+    "means—"
+   ]
+  ],
+  [
+   [
+    "spending\"",
+    "means-"
+   ],
+   [
+    "spending\"",
+    "means—"
+   ]
+  ],
+  [
+   [
+    "section",
+    "H05(a)"
+   ],
+   [
+    "section",
+    "1105(a)"
+   ]
+  ],
+  [
+   [
+    "term",
+    "\"out",
+    "year\""
+   ],
+   [
+    "term",
+    "\"outyear\""
+   ]
+  ],
+  [
+   [
+    "1991-1995",
+    "ENFORCEMENT.-"
+   ],
+   [
+    "1991-1995",
+    "ENFORCEMENT.—"
+   ]
+  ],
+  [
+   [
+    "(1)",
+    "SEQUESTRATION.-Within"
+   ],
+   [
+    "(1)",
+    "SEQUESTRATION.—Within"
+   ]
+  ],
+  [
+   [
+    "A",
+    "BREACH.-Each"
+   ],
+   [
+    "A",
+    "BREACH.—Each"
+   ]
+  ],
+  [
+   [
+    "calculated",
+    "by-"
+   ],
+   [
+    "calculated",
+    "by—"
+   ]
+  ],
+  [
+   [
+    "MILITARY",
+    "PERSONNEL.-If"
+   ],
+   [
+    "MILITARY",
+    "PERSONNEL.—If"
+   ]
+  ],
+  [
+   [
+    "PART-YEAR",
+    "APPROPRIATIONS.-If,"
+   ],
+   [
+    "PART-YEAR",
+    "APPROPRIATIONS.—If,"
+   ]
+  ],
+  [
+   [
+    "subtracted",
+    "from-"
+   ],
+   [
+    "subtracted",
+    "from—"
+   ]
+  ],
+  [
+   [
+    "(5)",
+    "LOOK-BACK.-If,"
+   ],
+   [
+    "(5)",
+    "LOOK-BACK.—If,"
+   ]
+  ],
+  [
+   [
+    "WITHIN-SESSION",
+    "SEQUESTRATION.-If"
+   ],
+   [
+    "WITHIN-SESSION",
+    "SEQUESTRATION.—If"
+   ]
+  ],
+  [
+   [
+    "OMB",
+    "ESTIMATES.-As"
+   ],
+   [
+    "OMB",
+    "ESTIMATES.—As"
+   ]
+  ],
+  [
+   [
+    "SPENDING",
+    "LIMITs.-(I)"
+   ],
+   [
+    "SPENDING",
+    "LIMITS.—(1)"
+   ]
+  ],
+  [
+   [
+    "section",
+    "1l05(a)"
+   ],
+   [
+    "section",
+    "1105(a)"
+   ]
+  ],
+  [
+   [
+    "each",
+    "out",
+    "year"
+   ],
+   [
+    "each",
+    "outyear"
+   ]
+  ],
+  [
+   [
+    "AND",
+    "DEFINITIONs.-The"
+   ],
+   [
+    "AND",
+    "DEFINITIONS.—The"
+   ]
+  ],
+  [
+   [
+    "Governmental",
+    "Mfairs"
+   ],
+   [
+    "Governmental",
+    "Affairs"
+   ]
+  ],
+  [
+   [
+    "IN",
+    "INFLATION.-(i)"
+   ],
+   [
+    "IN",
+    "INFLATION.—(i)"
+   ]
+  ],
+  [
+   [
+    "inflation",
+    "shaH"
+   ],
+   [
+    "inflation",
+    "shall"
+   ]
+  ],
+  [
+   [
+    "CREDIT",
+    "REESTIMATES.-For"
+   ],
+   [
+    "CREDIT",
+    "REESTIMATES.—For"
+   ]
+  ],
+  [
+   [
+    "section",
+    "1l05(a)"
+   ],
+   [
+    "section",
+    "1105(a)"
+   ]
+  ],
+  [
+   [
+    "IRS",
+    "FUNDING.-To"
+   ],
+   [
+    "IRS",
+    "FUNDING.—To"
+   ]
+  ],
+  [
+   [
+    "forth",
+    "below-"
+   ],
+   [
+    "forth",
+    "below—"
+   ]
+  ],
+  [
+   [
+    "DEBT",
+    "FORGIVENESS.-If,"
+   ],
+   [
+    "DEBT",
+    "FORGIVENESS.—If,"
+   ]
+  ],
+  [
+   [
+    "IMF",
+    "FUNDING.-If,"
+   ],
+   [
+    "IMF",
+    "FUNDING.—If,"
+   ]
+  ],
+  [
+   [
+    "EMERGENCY",
+    "APPROPRIATIONS.-(i)"
+   ],
+   [
+    "EMERGENCY",
+    "APPROPRIATIONS.—(i)"
+   ]
+  ],
+  [
+   [
+    "THORITY.-(i)",
+    "For"
+   ],
+   [
+    "THORITY.—(i)",
+    "For"
+   ]
+  ],
+  [
+   [
+    "OUTLAY",
+    "ALLOWANCE.-If"
+   ],
+   [
+    "OUTLAY",
+    "ALLOWANCE.—If"
+   ]
+  ],
+  [
+   [
+    "1992-1995",
+    "ENFORCEMENT.-The"
+   ],
+   [
+    "1992-1995",
+    "ENFORCEMENT.—The"
+   ]
+  ],
+  [
+   [
+    "SEQUESTRATION;",
+    "LOOK-BACK.-Within"
+   ],
+   [
+    "SEQUESTRATION;",
+    "LOOK-BACK.—Within"
+   ]
+  ],
+  [
+   [
+    "paragraph",
+    "(2»."
+   ],
+   [
+    "paragraph",
+    "(2))."
+   ]
+  ],
+  [
+   [
+    "by",
+    "adding-"
+   ],
+   [
+    "by",
+    "adding—"
+   ]
+  ],
+  [
+   [
+    "resulting",
+    "from-"
+   ],
+   [
+    "resulting",
+    "from—"
+   ]
+  ],
+  [
+   [
+    "DEFICIT",
+    "INCREASE.-(1)"
+   ],
+   [
+    "DEFICIT",
+    "INCREASE.—(1)"
+   ]
+  ],
+  [
+   [
+    "(A)",
+    "FIRST.-All"
+   ],
+   [
+    "(A)",
+    "FIRST.—All"
+   ]
+  ],
+  [
+   [
+    "(B)",
+    "SECOND.-If"
+   ],
+   [
+    "(B)",
+    "SECOND.—If"
+   ]
+  ],
+  [
+   [
+    "(C)",
+    "THIRD.-(i)"
+   ],
+   [
+    "(C)",
+    "THIRD.—(i)"
+   ]
+  ],
+  [
+   [
+    "Cd)",
+    "OMB"
+   ],
+   [
+    "(d)",
+    "OMB"
+   ]
+  ],
+  [
+   [
+    "OMB",
+    "ESTIMATES.-As"
+   ],
+   [
+    "OMB",
+    "ESTIMATES.—As"
+   ]
+  ],
+  [
+   [
+    "Ce)",
+    "EMERGENCY"
+   ],
+   [
+    "(e)",
+    "EMERGENCY"
+   ]
+  ],
+  [
+   [
+    "EMERGENCY",
+    "LEGISLATION.-If,"
+   ],
+   [
+    "EMERGENCY",
+    "LEGISLATION.—If,"
+   ]
+  ],
+  [
+   [
+    "(a)",
+    "SEQuEsTRATION.-Within"
+   ],
+   [
+    "(a)",
+    "SEQUESTRATION.—Within"
+   ]
+  ],
+  [
+   [
+    "(b)",
+    "ExcEss"
+   ],
+   [
+    "(b)",
+    "EXCESS"
+   ]
+  ],
+  [
+   [
+    "DEFICIT;",
+    "MARGIN.-The"
+   ],
+   [
+    "DEFICIT;",
+    "MARGIN.—The"
+   ]
+  ],
+  [
+   [
+    "year,",
+    "minus-"
+   ],
+   [
+    "year,",
+    "minus—"
+   ]
+  ],
+  [
+   [
+    "THE",
+    "SEQUESTRATION.-To"
+   ],
+   [
+    "THE",
+    "SEQUESTRATION.—To"
+   ]
+  ],
+  [
+   [
+    "(d)",
+    "DEFENsE.-Each"
+   ],
+   [
+    "(d)",
+    "DEFENSE.—Each"
+   ]
+  ],
+  [
+   [
+    "(e)",
+    "NON-DEFENSE.-Actions"
+   ],
+   [
+    "(e)",
+    "NON-DEFENSE.—Actions"
+   ]
+  ],
+  [
+   [
+    "(1)",
+    "FIRST.-All"
+   ],
+   [
+    "(1)",
+    "FIRST.—All"
+   ]
+  ],
+  [
+   [
+    "(2)",
+    "SECOND.-If"
+   ],
+   [
+    "(2)",
+    "SECOND.—If"
+   ]
+  ],
+  [
+   [
+    "(3)",
+    "THIRD.-(A)"
+   ],
+   [
+    "(3)",
+    "THIRD.—(A)"
+   ]
+  ],
+  [
+   [
+    "except",
+    "that-"
+   ],
+   [
+    "except",
+    "that—"
+   ]
+  ],
+  [
+   [
+    "PART-YEAR",
+    "ApPROPRIATIONS.-"
+   ],
+   [
+    "PART-YEAR",
+    "APPROPRIATIONS.—"
+   ]
+  ],
+  [
+   [
+    "BUDGET",
+    "ASSUMPTIONs.-For"
+   ],
+   [
+    "BUDGET",
+    "ASSUMPTIONS.—For"
+   ]
+  ],
+  [
+   [
+    "252.",
+    "•"
+   ],
+   [
+    "252."
+   ]
+  ],
+  [
+   [
+    "PART-YEAR",
+    "APPROPRIATIONS.-If,"
+   ],
+   [
+    "PART-YEAR",
+    "APPROPRIATIONS.—If,"
+   ]
+  ],
+  [
+   [
+    "subtracted",
+    "from-"
+   ],
+   [
+    "subtracted",
+    "from—"
+   ]
+  ],
+  [
+   [
+    "DEFICIT",
+    "AMOUNTS.-"
+   ],
+   [
+    "DEFICIT",
+    "AMOUNTS.—"
+   ]
+  ],
+  [
+   [
+    "(1)",
+    "ADJUSTMENTS.-"
+   ],
+   [
+    "(1)",
+    "ADJUSTMENTS.—"
+   ]
+  ],
+  [
+   [
+    "if",
+    "applicable),"
+   ],
+   [
+    "if",
+    "applicable)."
+   ]
+  ],
+  [
+   [
+    "section",
+    "251(b),"
+   ],
+   [
+    "section",
+    "251(b)."
+   ]
+  ],
+  [
+   [
+    "that",
+    "year,"
+   ],
+   [
+    "that",
+    "year."
+   ]
+  ],
+  [
+   [
+    "OF",
+    "ADJUSTMENTs.-The"
+   ],
+   [
+    "OF",
+    "ADJUSTMENTS.—The"
+   ]
+  ],
+  [
+   [
+    "by",
+    "adding-"
+   ],
+   [
+    "by",
+    "adding—"
+   ]
+  ],
+  [
+   [
+    "that",
+    "year,"
+   ],
+   [
+    "that",
+    "year."
+   ]
+  ],
+  [
+   [
+    "graph",
+    "(A),",
+    "."
+   ],
+   [
+    "graph",
+    "(A)."
+   ]
+  ],
+  [
+   [
+    "subparagraph",
+    "(C),"
+   ],
+   [
+    "subparagraph",
+    "(C)."
+   ]
+  ],
+  [
+   [
+    "DEPOSIT",
+    "INSURANCE.-"
+   ],
+   [
+    "DEPOSIT",
+    "INSURANCE.—"
+   ]
+  ],
+  [
+   [
+    "INITIAL",
+    "ESTIMATEs.-The"
+   ],
+   [
+    "INITIAL",
+    "ESTIMATES.—The"
+   ]
+  ],
+  [
+   [
+    "(2)",
+    "REESTIMATEs.-For"
+   ],
+   [
+    "(2)",
+    "REESTIMATES.—For"
+   ]
+  ],
+  [
+   [
+    "(a)",
+    "TIMETABLE.-The"
+   ],
+   [
+    "(a)",
+    "TIMETABLE.—The"
+   ]
+  ],
+  [
+   [
+    "OF",
+    "REPORTS.-Each"
+   ],
+   [
+    "OF",
+    "REPORTS.—Each"
+   ]
+  ],
+  [
+   [
+    "DEFICIT",
+    "AMOUNTS.-With"
+   ],
+   [
+    "DEFICIT",
+    "AMOUNTS.—With"
+   ]
+  ],
+  [
+   [
+    "section",
+    "253(g)(1)(B»."
+   ],
+   [
+    "section",
+    "253(g)(1)(B))."
+   ]
+  ],
+  [
+   [
+    "PREVIEW",
+    "REPORTS.-"
+   ],
+   [
+    "PREVIEW",
+    "REPORTS.—"
+   ]
+  ],
+  [
+   [
+    "REPORTING",
+    "REQUIREMENT.-On"
+   ],
+   [
+    "REPORTING",
+    "REQUIREMENT.—On"
+   ]
+  ],
+  [
+   [
+    "SEQUESTRATION",
+    "REPORT.-The"
+   ],
+   [
+    "SEQUESTRATION",
+    "REPORT.—The"
+   ]
+  ],
+  [
+   [
+    "SEQUESTRATION",
+    "REPORTS.-The"
+   ],
+   [
+    "SEQUESTRATION",
+    "REPORTS.—The"
+   ]
+  ],
+  [
+   [
+    "SEQUESTRATION",
+    "REPORTs.-The"
+   ],
+   [
+    "SEQUESTRATION",
+    "REPORTS.—The"
+   ]
+  ],
+  [
+   [
+    "OF",
+    "DIFFERENCEs.-The"
+   ],
+   [
+    "OF",
+    "DIFFERENCES.—The"
+   ]
+  ],
+  [
+   [
+    "MILITARY",
+    "PERSONNEL.-On"
+   ],
+   [
+    "MILITARY",
+    "PERSONNEL.—On"
+   ]
+  ],
+  [
+   [
+    "(D",
+    "SEQUESTRATION"
+   ],
+   [
+    "(f)",
+    "SEQUESTRATION"
+   ]
+  ],
+  [
+   [
+    "UPDATE",
+    "REPORTs.-On"
+   ],
+   [
+    "UPDATE",
+    "REPORTS.—On"
+   ]
+  ],
+  [
+   [
+    "SEQUESTRATION",
+    "REPORTS.-"
+   ],
+   [
+    "SEQUESTRATION",
+    "REPORTS.—"
+   ]
+  ],
+  [
+   [
+    "REPORTING",
+    "REQUIREMENT.-On"
+   ],
+   [
+    "REPORTING",
+    "REQUIREMENT.—On"
+   ]
+  ],
+  [
+   [
+    "sequestration",
+    "report,·updated"
+   ],
+   [
+    "sequestration",
+    "report,",
+    "updated"
+   ]
+  ],
+  [
+   [
+    "SEQUESTRATION",
+    "REPORTs.-The"
+   ],
+   [
+    "SEQUESTRATION",
+    "REPORTS.—The"
+   ]
+  ],
+  [
+   [
+    "the",
+    "budg~t"
+   ],
+   [
+    "the",
+    "budget"
+   ]
+  ],
+  [
+   [
+    "SEQUESTRATION",
+    "REPORTs.-The"
+   ],
+   [
+    "SEQUESTRATION",
+    "REPORTS.—The"
+   ]
+  ],
+  [
+   [
+    "each",
+    "out",
+    "year"
+   ],
+   [
+    "each",
+    "outyear"
+   ]
+  ],
+  [
+   [
+    "OF",
+    "DIFFERENCEs.-The"
+   ],
+   [
+    "OF",
+    "DIFFERENCES.—The"
+   ]
+  ],
+  [
+   [
+    "PRESIDENTIAL",
+    "ORDER.-On"
+   ],
+   [
+    "PRESIDENTIAL",
+    "ORDER.—On"
+   ]
+  ],
+  [
+   [
+    "AND",
+    "ORDER.-If"
+   ],
+   [
+    "AND",
+    "ORDER.—If"
+   ]
+  ],
+  [
+   [
+    "COMPLIANCE",
+    "REPORT.-On"
+   ],
+   [
+    "COMPLIANCE",
+    "REPORT.—On"
+   ]
+  ],
+  [
+   [
+    "report",
+    "on-"
+   ],
+   [
+    "report",
+    "on—"
+   ]
+  ],
+  [
+   [
+    "(l)",
+    "the"
+   ],
+   [
+    "(1)",
+    "the"
+   ]
+  ],
+  [
+   [
+    "LOW-GROWTH",
+    "REPORT.-At"
+   ],
+   [
+    "LOW-GROWTH",
+    "REPORT.—At"
+   ]
+  ],
+  [
+   [
+    "gress",
+    "if-"
+   ],
+   [
+    "gress",
+    "if—"
+   ]
+  ],
+  [
+   [
+    "TECHNICAL",
+    "ASSUMPTIONS.-In"
+   ],
+   [
+    "TECHNICAL",
+    "ASSUMPTIONS.—In"
+   ]
+  ],
+  [
+   [
+    "section",
+    "1l05(a)"
+   ],
+   [
+    "section",
+    "1105(a)"
+   ]
+  ],
+  [
+   [
+    "BENEFITs.-Benefits",
+    "payable"
+   ],
+   [
+    "BENEFITS.—Benefits",
+    "payable"
+   ]
+  ],
+  [
+   [
+    "VETERANS",
+    "PROGRAMs.-The"
+   ],
+   [
+    "VETERANS",
+    "PROGRAMS.—The"
+   ]
+  ],
+  [
+   [
+    "NET",
+    "INTEREST.-No"
+   ],
+   [
+    "NET",
+    "INTEREST.—No"
+   ]
+  ],
+  [
+   [
+    "TAX",
+    "CREDIT.-Payments"
+   ],
+   [
+    "TAX",
+    "CREDIT.—Payments"
+   ]
+  ],
+  [
+   [
+    "UNOBLIGATED",
+    "BALANCEs.-Unobligated"
+   ],
+   [
+    "UNOBLIGATED",
+    "BALANCES.—Unobligated"
+   ]
+  ],
+  [
+   [
+    "(£)",
+    "CERTAIN"
+   ],
+   [
+    "(f)",
+    "CERTAIN"
+   ]
+  ],
+  [
+   [
+    "PROGRAM",
+    "BASES.-Outlays"
+   ],
+   [
+    "PROGRAM",
+    "BASES.—Outlays"
+   ]
+  ],
+  [
+   [
+    "MILITARY",
+    "PERSONNEL.-"
+   ],
+   [
+    "MILITARY",
+    "PERSONNEL.—"
+   ]
+  ],
+  [
+   [
+    "SPENDING",
+    "INCREASES.-Automatic"
+   ],
+   [
+    "SPENDING",
+    "INCREASES.—Automatic"
+   ]
+  ],
+  [
+   [
+    "(D",
+    "EFFECTS"
+   ],
+   [
+    "(l)",
+    "EFFECTS"
+   ]
+  ],
+  [
+   [
+    "OF",
+    "SEQUESTRATION.-The"
+   ],
+   [
+    "OF",
+    "SEQUESTRATION.—The"
+   ]
+  ],
+  [
+   [
+    "IN",
+    "GENERAL.-For"
+   ],
+   [
+    "IN",
+    "GENERAL.—For"
+   ]
+  ],
+  [
+   [
+    "the",
+    "out",
+    "years"
+   ],
+   [
+    "the",
+    "outyears"
+   ]
+  ],
+  [
+   [
+    "RECEIPTs.-For",
+    "the"
+   ],
+   [
+    "RECEIPTS.—For",
+    "the"
+   ]
+  ],
+  [
+   [
+    "each",
+    "out",
+    "year,"
+   ],
+   [
+    "each",
+    "outyear,"
+   ]
+  ],
+  [
+   [
+    "IN",
+    "GENERAL.-Laws"
+   ],
+   [
+    "IN",
+    "GENERAL.—Laws"
+   ]
+  ],
+  [
+   [
+    "EXCEPTIONS.-(A)",
+    "No"
+   ],
+   [
+    "EXCEPTIONS.—(A)",
+    "No"
+   ]
+  ],
+  [
+   [
+    "or",
+    "out",
+    "years."
+   ],
+   [
+    "or",
+    "outyears."
+   ]
+  ],
+  [
+   [
+    "(e)",
+    "Excise"
+   ],
+   [
+    "(C)",
+    "Excise"
+   ]
+  ],
+  [
+   [
+    "rates.",
+    "."
+   ],
+   [
+    "rates."
+   ]
+  ],
+  [
+   [
+    "TRUST",
+    "FUND.-Notwithstanding"
+   ],
+   [
+    "TRUST",
+    "FUND.—Notwithstanding"
+   ]
+  ],
+  [
+   [
+    "APPROPRIATIONs.-For",
+    "the"
+   ],
+   [
+    "APPROPRIATIONS.—For",
+    "the"
+   ]
+  ],
+  [
+   [
+    "each",
+    "out",
+    "year"
+   ],
+   [
+    "each",
+    "outyear"
+   ]
+  ],
+  [
+   [
+    "CURRENT-YEAR",
+    "APPROPRIATIONS.-Budgetary"
+   ],
+   [
+    "CURRENT-YEAR",
+    "APPROPRIATIONS.—Budgetary"
+   ]
+  ],
+  [
+   [
+    "HOUSING",
+    "CONTRAcTs.-New"
+   ],
+   [
+    "HOUSING",
+    "CONTRACTS.—New"
+   ]
+  ],
+  [
+   [
+    "ADMINISTRATIVE",
+    "EXPENSES.-Budgetary"
+   ],
+   [
+    "ADMINISTRATIVE",
+    "EXPENSES.—Budgetary"
+   ]
+  ],
+  [
+   [
+    "ANNUALIZATION;",
+    "·OFFSET"
+   ],
+   [
+    "ANNUALIZATION;",
+    "OFFSET"
+   ]
+  ],
+  [
+   [
+    "PAY",
+    "ABSORPTION.-Cur-"
+   ],
+   [
+    "PAY",
+    "ABSORPTION.—Cur-"
+   ]
+  ],
+  [
+   [
+    "INFLATORs.-The",
+    "inflator"
+   ],
+   [
+    "INFLATORS.—The",
+    "inflator"
+   ]
+  ],
+  [
+   [
+    "CURRENT-YEAR",
+    "APPROPRIATIONS.-If,"
+   ],
+   [
+    "CURRENT-YEAR",
+    "APPROPRIATIONS.—If,"
+   ]
+  ],
+  [
+   [
+    "(d)",
+    "Up-To-DATE",
+    "CONCEPTs.-In"
+   ],
+   [
+    "(d)",
+    "UP-TO-DATE",
+    "CONCEPTS.—In"
+   ]
+  ],
+  [
+   [
+    "or",
+    "out",
+    "year,"
+   ],
+   [
+    "or",
+    "outyear,"
+   ]
+  ],
+  [
+   [
+    "A",
+    "Low"
+   ],
+   [
+    "A",
+    "LOW"
+   ]
+  ],
+  [
+   [
+    "GROWTH",
+    "REPORT.-"
+   ],
+   [
+    "GROWTH",
+    "REPORT.—"
+   ]
+  ],
+  [
+   [
+    "TRIGGER.-Whenever",
+    "CBO"
+   ],
+   [
+    "TRIGGER.—Whenever",
+    "CBO"
+   ]
+  ],
+  [
+   [
+    "Leader",
+    ".of"
+   ],
+   [
+    "Leader",
+    "of"
+   ]
+  ],
+  [
+   [
+    "the",
+    "f6rm"
+   ],
+   [
+    "the",
+    "form"
+   ]
+  ],
+  [
+   [
+    "paragraph",
+    "(2»"
+   ],
+   [
+    "paragraph",
+    "(2))"
+   ]
+  ],
+  [
+   [
+    "section",
+    "n",
+    "03"
+   ],
+   [
+    "section",
+    "1103"
+   ]
+  ],
+  [
+   [
+    "JOINT",
+    "RESOLUTION.-"
+   ],
+   [
+    "JOINT",
+    "RESOLUTION.—"
+   ]
+  ],
+  [
+   [
+    "COMMITTEE",
+    "ACTION.-Each"
+   ],
+   [
+    "COMMITTEE",
+    "ACTION.—Each"
+   ]
+  ],
+  [
+   [
+    "JOINT",
+    "RESOLUTION.-"
+   ],
+   [
+    "JOINT",
+    "RESOLUTION.—"
+   ]
+  ],
+  [
+   [
+    "House,",
+    "then-"
+   ],
+   [
+    "House,",
+    "then—"
+   ]
+  ],
+  [
+   [
+    "(B)(D",
+    "In"
+   ],
+   [
+    "(B)(i)",
+    "In"
+   ]
+  ],
+  [
+   [
+    "the",
+    "Se:aate."
+   ],
+   [
+    "the",
+    "Senate."
+   ]
+  ],
+  [
+   [
+    "SEQUESTRATION",
+    "PROCEDUREs.-Upon"
+   ],
+   [
+    "SEQUESTRATION",
+    "PROCEDURES.—Upon"
+   ]
+  ],
+  [
+   [
+    "section",
+    "(a)-"
+   ],
+   [
+    "section",
+    "(a)—"
+   ]
+  ],
+  [
+   [
+    "SEQUESTRATION",
+    "PROCEDURES.-"
+   ],
+   [
+    "SEQUESTRATION",
+    "PROCEDURES.—"
+   ]
+  ],
+  [
+   [
+    "JOINT",
+    "RESOLUTION.-At"
+   ],
+   [
+    "JOINT",
+    "RESOLUTION.—At"
+   ]
+  ],
+  [
+   [
+    "JOINT",
+    "RESOLUTIONS.-"
+   ],
+   [
+    "JOINT",
+    "RESOLUTIONS.—"
+   ]
+  ],
+  [
+   [
+    "TO",
+    "COMMITTEE.-A"
+   ],
+   [
+    "TO",
+    "COMMITTEE.—A"
+   ]
+  ],
+  [
+   [
+    "THE",
+    "SENATE.-On"
+   ],
+   [
+    "THE",
+    "SENATE.—On"
+   ]
+  ],
+  [
+   [
+    "tion",
+    "(a)."
+   ],
+   [
+    "tion",
+    "(a),"
+   ]
+  ],
+  [
+   [
+    "THE",
+    "SENATE.-"
+   ],
+   [
+    "THE",
+    "SENATE.—"
+   ]
+  ],
+  [
+   [
+    "FINAL",
+    "PASSAGE.-Immediately"
+   ],
+   [
+    "FINAL",
+    "PASSAGE.—Immediately"
+   ]
+  ],
+  [
+   [
+    "(5)",
+    "ApPEALS.-Appeals"
+   ],
+   [
+    "(5)",
+    "APPEALS.—Appeals"
+   ]
+  ],
+  [
+   [
+    "(6)",
+    "CoNFERENCE",
+    "REPORTs.-In"
+   ],
+   [
+    "(6)",
+    "CONFERENCE",
+    "REPORTS.—In"
+   ]
+  ],
+  [
+   [
+    "OTHER",
+    "HOUSE.-If,"
+   ],
+   [
+    "OTHER",
+    "HOUSE.—If,"
+   ]
+  ],
+  [
+   [
+    "the",
+    "Senate-"
+   ],
+   [
+    "the",
+    "Senate—"
+   ]
+  ],
+  [
+   [
+    "but",
+    "e",
+    "(iD(I)"
+   ],
+   [
+    "but",
+    "(ii)(I)"
+   ]
+  ],
+  [
+   [
+    "HOUSE",
+    "RESOLUTION.-If"
+   ],
+   [
+    "HOUSE",
+    "RESOLUTION.—If"
+   ]
+  ],
+  [
+   [
+    "subsection",
+    "Ca)"
+   ],
+   [
+    "subsection",
+    "(a)"
+   ]
+  ],
+  [
+   [
+    "AMONG",
+    "DE}<'ENSE"
+   ],
+   [
+    "AMONG",
+    "DEFENSE"
+   ]
+  ],
+  [
+   [
+    "Ca)",
+    "Subject"
+   ],
+   [
+    "(a)",
+    "Subject"
+   ]
+  ],
+  [
+   [
+    "under",
+    "subsectionCa)"
+   ],
+   [
+    "under",
+    "subsection",
+    "(a)"
+   ]
+  ],
+  [
+   [
+    "year",
+    "unless-"
+   ],
+   [
+    "year",
+    "unless—"
+   ]
+  ],
+  [
+   [
+    "(f)(l)",
+    "A"
+   ],
+   [
+    "(f)(1)",
+    "A"
+   ]
+  ],
+  [
+   [
+    "(g)(I)",
+    "In"
+   ],
+   [
+    "(g)(1)",
+    "In"
+   ]
+  ],
+  [
+   [
+    "(h)(l)",
+    "No"
+   ],
+   [
+    "(h)(1)",
+    "No"
+   ]
+  ],
+  [
+   [
+    "quorum",
+    "can"
+   ],
+   [
+    "quorum",
+    "call"
+   ]
+  ],
+  [
+   [
+    "joint",
+    "resolution'"
+   ],
+   [
+    "joint",
+    "resolution"
+   ]
+  ],
+  [
+   [
+    "and",
+    "401(b)(1»"
+   ],
+   [
+    "and",
+    "401(b)(1))"
+   ]
+  ],
+  [
+   [
+    "(1)",
+    "If,"
+   ],
+   [
+    "(l)",
+    "If,"
+   ]
+  ],
+  [
+   [
+    "following",
+    "procedu!\"es"
+   ],
+   [
+    "following",
+    "procedures"
+   ]
+  ],
+  [
+   [
+    "section",
+    "Cd)"
+   ],
+   [
+    "section",
+    "(d)"
+   ]
+  ],
+  [
+   [
+    "the",
+    "Senate-"
+   ],
+   [
+    "the",
+    "Senate—"
+   ]
+  ],
+  [
+   [
+    "subsection",
+    "Cd)"
+   ],
+   [
+    "subsection",
+    "(d)"
+   ]
+  ],
+  [
+   [
+    "THE",
+    "SENATE.-"
+   ],
+   [
+    "THE",
+    "SENATE.—"
+   ]
+  ],
+  [
+   [
+    "PRESIDENTIAL",
+    "ORDER.-After"
+   ],
+   [
+    "PRESIDENTIAL",
+    "ORDER.—After"
+   ]
+  ],
+  [
+   [
+    "COMMITTEE",
+    "ACTION",
+    ".-After"
+   ],
+   [
+    "COMMITTEE",
+    "ACTION.—After"
+   ]
+  ],
+  [
+   [
+    "OF",
+    "COMMITTEEs.-Committees"
+   ],
+   [
+    "OF",
+    "COMMITTEES.—Committees"
+   ]
+  ],
+  [
+   [
+    "COMMITTEE",
+    "ACTION.-Upon"
+   ],
+   [
+    "COMMITTEE",
+    "ACTION.—Upon"
+   ]
+  ],
+  [
+   [
+    "OF",
+    "ORDER.-It"
+   ],
+   [
+    "OF",
+    "ORDER.—It"
+   ]
+  ],
+  [
+   [
+    "thereon",
+    "if-"
+   ],
+   [
+    "thereon",
+    "if—"
+   ]
+  ],
+  [
+   [
+    "CERTAIN",
+    "AMENDMENTs.-In"
+   ],
+   [
+    "CERTAIN",
+    "AMENDMENTS.—In"
+   ]
+  ],
+  [
+   [
+    "(7)",
+    "DEFINITION.-For"
+   ],
+   [
+    "(7)",
+    "DEFINITION.—For"
+   ]
+  ],
+  [
+   [
+    "(b)",
+    "PROCEDURES.-"
+   ],
+   [
+    "(b)",
+    "PROCEDURES.—"
+   ]
+  ],
+  [
+   [
+    "IN",
+    "GENERAL.-Except"
+   ],
+   [
+    "IN",
+    "GENERAL.—Except"
+   ]
+  ],
+  [
+   [
+    "ON",
+    "DEBATE.-Debate"
+   ],
+   [
+    "ON",
+    "DEBATE.—Debate"
+   ]
+  ],
+  [
+   [
+    "ON",
+    "AMENDMENTs.-Section"
+   ],
+   [
+    "ON",
+    "AMENDMENTS.—Section"
+   ]
+  ],
+  [
+   [
+    "THE",
+    "HOusE.-Any"
+   ],
+   [
+    "THE",
+    "HOUSE.—Any"
+   ]
+  ],
+  [
+   [
+    "(5)",
+    "DEFINITloN.-For"
+   ],
+   [
+    "(5)",
+    "DEFINITION.—For"
+   ]
+  ],
+  [
+   [
+    "PART",
+    "E-MISCELLANEOUS"
+   ],
+   [
+    "PART",
+    "E—MISCELLANEOUS"
+   ]
+  ],
+  [
+   [
+    "(D",
+    "ALTERNATIVE"
+   ],
+   [
+    "(f)",
+    "ALTERNATIVE"
+   ]
+  ],
+  [
+   [
+    "RECTORS.-"
+   ],
+   [
+    "RECTORS.—"
+   ]
+  ],
+  [
+   [
+    "or",
+    "251(c)(l)"
+   ],
+   [
+    "or",
+    "251(c)(1)"
+   ]
+  ],
+  [
+   [
+    "251",
+    "(a){2)(B)"
+   ],
+   [
+    "251",
+    "(a)(2)(B)"
+   ]
+  ],
+  [
+   [
+    "IN",
+    "GENERAL.-"
+   ],
+   [
+    "IN",
+    "GENERAL.—"
+   ]
+  ],
+  [
+   [
+    "EXPIRATION.-Part",
+    "C"
+   ],
+   [
+    "EXPIRATION.—Part",
+    "C"
+   ]
+  ],
+  [
+   [
+    "sections",
+    "n05(D"
+   ],
+   [
+    "sections",
+    "1105(f)"
+   ]
+  ],
+  [
+   [
+    "and",
+    "H06(c)"
+   ],
+   [
+    "and",
+    "1106(c)"
+   ]
+  ],
+  [
+   [
+    "TRUST",
+    "FUNDs.-The"
+   ],
+   [
+    "TRUST",
+    "FUNDS.—The"
+   ]
+  ],
+  [
+   [
+    "(and",
+    "311(a»"
+   ],
+   [
+    "(and",
+    "311(a))"
+   ]
+  ],
+  [
+   [
+    "the",
+    "'Senate"
+   ],
+   [
+    "the",
+    "Senate"
+   ]
+  ],
+  [
+   [
+    "Budget",
+    "Authority-When"
+   ],
+   [
+    "Budget",
+    "Authority—When"
+   ]
+  ],
+  [
+   [
+    "the",
+    "bil1."
+   ],
+   [
+    "the",
+    "bill."
+   ]
+  ],
+  [
+   [
+    "paragraph",
+    "l(e)(1),"
+   ],
+   [
+    "paragraph",
+    "1(e)(1),"
+   ]
+  ],
+  [
+   [
+    "(e)(l)",
+    "COMMITTEE"
+   ],
+   [
+    "(e)(1)",
+    "COMMITTEE"
+   ]
+  ],
+  [
+   [
+    "THE",
+    "DUTY-"
+   ],
+   [
+    "THE",
+    "DUTY—"
+   ]
+  ],
+  [
+   [
+    "that",
+    "wou1d"
+   ],
+   [
+    "that",
+    "would"
+   ]
+  ],
+  [
+   [
+    "THE",
+    "SENATE.-"
+   ],
+   [
+    "THE",
+    "SENATE.—"
+   ]
+  ],
+  [
+   [
+    "THE",
+    "SENATE.-It"
+   ],
+   [
+    "THE",
+    "SENATE.—It"
+   ]
+  ],
+  [
+   [
+    "agreeing",
+    "to-"
+   ],
+   [
+    "agreeing",
+    "to—"
+   ]
+  ],
+  [
+   [
+    "extent,",
+    "or.in"
+   ],
+   [
+    "extent,",
+    "or",
+    "in"
+   ]
+  ],
+  [
+   [
+    "Act",
+    "'of"
+   ],
+   [
+    "Act",
+    "of"
+   ]
+  ],
+  [
+   [
+    "be",
+    "de-"
+   ],
+   [
+    "be",
+    "debatable.[158]"
+   ]
+  ],
+  [
+   [
+    "section",
+    "310(±)"
+   ],
+   [
+    "section",
+    "310(f)"
+   ]
+  ],
+  [
+   [
+    "subparagraph",
+    "(d)(l)(C)"
+   ],
+   [
+    "subparagraph",
+    "(d)(1)(C)"
+   ]
+  ],
+  [
+   [
+    "subparagraph",
+    "(d)(l)(A)"
+   ],
+   [
+    "subparagraph",
+    "(d)(1)(A)"
+   ]
+  ],
+  [
+   [
+    "subparagraph",
+    "(d)(l)(D)"
+   ],
+   [
+    "subparagraph",
+    "(d)(1)(D)"
+   ]
+  ],
+  [
+   [
+    "graph",
+    "(d)(l)(A)"
+   ],
+   [
+    "graph",
+    "(d)(1)(A)"
+   ]
+  ],
+  [
+   [
+    "subparagraph",
+    "(d)(l)(A)"
+   ],
+   [
+    "subparagraph",
+    "(d)(1)(A)"
+   ]
+  ],
+  [
+   [
+    "permit",
+    "out",
+    "year"
+   ],
+   [
+    "permit",
+    "outyear"
+   ]
+  ],
+  [
+   [
+    "against",
+    "out",
+    "year"
+   ],
+   [
+    "against",
+    "outyear"
+   ]
+  ],
+  [
+   [
+    "Senate",
+    "ilthat"
+   ],
+   [
+    "Senate",
+    "\"that"
+   ]
+  ],
+  [
+   [
+    "the",
+    "ACt,"
+   ],
+   [
+    "the",
+    "Act,"
+   ]
+  ],
+  [
+   [
+    "construed",
+    "as-"
+   ],
+   [
+    "construed",
+    "as—"
+   ]
+  ],
+  [
+   [
+    "(l)",
+    "asserting"
+   ],
+   [
+    "(1)",
+    "asserting"
+   ]
+  ],
+  [
+   [
+    "the",
+    "\"out",
+    "year\""
+   ],
+   [
+    "the",
+    "\"outyear\""
+   ]
+  ],
+  [
+   [
+    "the",
+    "\"out",
+    "year\""
+   ],
+   [
+    "the",
+    "\"outyear\""
+   ]
+  ],
+  [
+   [
+    "the",
+    "Budget."
+   ],
+   [
+    "the",
+    "Budget"
+   ]
+  ],
+  [
+   [
+    "the",
+    "re·"
+   ],
+   [
+    "the",
+    "re-"
+   ]
+  ],
+  [
+   [
+    "Committee.",
+    "2"
+   ],
+   [
+    "Committee."
+   ]
+  ],
+  [
+   [
+    "budget",
+    "CBO",
+    "sequestration",
+    "preview",
+    "report.",
+    "submission."
+   ],
+   [
+    "budget",
+    "submission.",
+    "…",
+    "CBO",
+    "sequestration",
+    "preview",
+    "report."
+   ]
+  ]
+ ],
+ "tokens": {
+  "302(£)": "302(f)",
+  "310(£)": "310(f)",
+  "258B(£)(1)": "258B(f)(1)",
+  "of1987)": "of 1987)"
+ },
+ "leaders": true,
+ "para_split": [
+  "April 1 …",
+  "5 days before",
+  "August 10 …",
+  "August 20 …",
+  "10 days after end",
+  "15 days after end",
+  "30 days later"
+ ],
+ "daily_phrases": {
+  "1.1": {
+   "S": "will try to be brief"
+  },
+  "7.0": {
+   "S": [
+    "NO\\. 2629 .Purpose",
+    "raise a point of order under section 302"
+   ]
+  },
+  "8.0": {
+   "S": [
+    "AMENDMENT NO\\. 11 ?7 .Purpose",
+    "therefore, make the points"
+   ]
+  },
+  "9.0": {
+   "S": [
+    "for federal prison space",
+    "302.0 of the Budget Act because"
+   ]
+  },
+  "10.0": {
+   "S": [
+    "\\$19,100,000 available",
+    "raise the point of order against the underlying"
+   ]
+  },
+  "11.0": {
+   "S": [
+    "Purpose: To amend the Internal Revenue Code of 1986 to increase",
+    "I make point of order under sections"
+   ]
+  },
+  "47.0": {
+   "S": "making a 311 budget"
+  },
+  "49.0": {
+   "S": "budget neutral on the basis"
+  },
+  "52.0": {
+   "S": "Purpose: To reduce spending for fiscal"
+  },
+  "56.0": {
+   "S": [
+    "Purpose: To grant the power to the President",
+    "that it violates section 306 of"
+   ]
+  },
+  "57.0": {
+   "S": "pending question is the committee amendment"
+  },
+  "58.0": {
+   "S": "NO\\. 1995 .Purpose"
+  },
+  "61.2": {
+   "S": "Con\\. Res\\. 110"
+  },
+  "62.0": {
+   "S": "CoN\\. RES\\. 119"
+  },
+  "73.0": {
+   "S": "raise a point of order that the con"
+  },
+  "80.0": {
+   "S": "825 violates section 311"
+  },
+  "119.0": {
+   "S": [
+    "AMENDMENT ON PAGE 41",
+    "904 of the Budget to waive"
+   ]
+  },
+  "123.0": {
+   "S": "bill 3167, violates"
+  },
+  "125.0": {
+   "S": "NO\\. 1534 .Purpose"
+  },
+  "133.0": {
+   "S": "bring the bill in compliance"
+  },
+  "135.0": {
+   "S": [
+    "AMENDMENT 52",
+    "Florida will make a motion to waive"
+   ]
+  },
+  "136.0": {
+   "S": [
+    "AMENDMENT NO\\. 11 7",
+    "make the points of"
+   ]
+  },
+  "137.0": {
+   "S": [
+    "increase the tax on ciga",
+    "I will make a point of order"
+   ]
+  },
+  "150.0": {
+   "S": "bring the bill in compliance"
+  },
+  "151.0": {
+   "S": [
+    "bill would go back on the calendar, I",
+    "point of order is sustained"
+   ]
+  },
+  "178.0": {
+   "S": "Purpose: To provide for risk"
+  },
+  "188.0": {
+   "S": [
+    "prescribe standards for determining",
+    "3024, is not germane"
+   ]
+  },
+  "179.0": {
+   "S": "BYRD RULE PAGE 1017"
+  },
+  "180.0": {
+   "S": "provision cited by the senior"
+  },
+  "170.0": {
+   "S": "To provide savings provisions"
+  },
+  "181.0": {
+   "S": [
+    "T ?o d ?eposit all",
+    "AMENDMENT NO 3039"
+   ]
+  },
+  "182.0": {
+   "S": "yeas are 69"
+  },
+  "169.0": {
+   "S": [
+    "exclude charitable contrib",
+    "3037 MOTION TO WAIVE"
+   ]
+  },
+  "189.0": {
+   "S": [
+    "impose a surtax on income over",
+    "Senator from Iowa is not germane",
+    "3035 MOTION TO WAIVE"
+   ]
+  },
+  "187.1": {
+   "S": [
+    "provide substitute revenue",
+    "the yeas are 45"
+   ]
+  },
+  "177.0": {
+   "S": "highway formula from 85"
+  },
+  "187.0": {
+   "S": [
+    "provide alternative revenue provisions",
+    "pending Conrad amendment is not"
+   ]
+  },
+  "171.1": {
+   "S": "does not reduce the deficit"
+  },
+  "190.0": {
+   "S": [
+    "bered 3040",
+    "Senator from Ohio is not germane"
+   ]
+  },
+  "191.0": {
+   "S": "numbered 3046"
+  },
+  "224.0": {
+   "S": "revenue floor"
+  },
+  "225.0": {
+   "S": "delay for 1 year the effective"
+  },
+  "272.0": {
+   "S": "delay for 1 year the effective"
+  },
+  "226.0": {
+   "S": [
+    "NO\\. 444 to delay",
+    "I move to waive those"
+   ]
+  },
+  "227.0": {
+   "S": [
+    "section 904 of the Congres",
+    "yeas 96"
+   ]
+  },
+  "275.0": {
+   "S": [
+    "section 904 of the Congres",
+    "yeas 96"
+   ]
+  },
+  "233.0": {
+   "S": "operation of sequestration"
+  },
+  "240.0": {
+   "S": "order to move to waive the Budget Act"
+  },
+  "257.0": {
+   "S": "moves that sections 310"
+  },
+  "251.0": {
+   "S": "section 904, to waive"
+  },
+  "255.0": {
+   "S": "waive sections 302"
+  },
+  "256.0": {
+   "S": "to-be-offered"
+  },
+  "260.0": {
+   "S": "numbered 231"
+  },
+  "273.0": {
+   "S": "purposes of the bill"
+  },
+  "274.0": {
+   "S": [
+    "compels me to raise a point",
+    "I make the point of"
+   ]
+  },
+  "276.0": {
+   "S": "make only one point of order"
+  },
+  "277.0": {
+   "S": "AMENDMENT NO\\. 1534 .Purpose"
+  }
+ },
+ "daily_confidence": {
+  "1.1.S": "probable",
+  "49.0.S": "probable",
+  "62.0.S": "probable",
+  "273.0.S": "probable"
+ },
+ "extra_notes": {},
+ "daily_pick": {},
+ "jrn_search": {
+  "61.1": {
+   "S": "REPORTS OF COMMITTEES RE",
+   "days": [
+    "1984-04-24"
+   ],
+   "pick": 9663,
+   "span": [
+    9663,
+    9663
+   ],
+   "note": "The Senate was in adjournment from April 13 to April 24, 1984. Under an order of April 13, committees could report on April 18; the Record of April 24 prints those reports on this page, among them the Budget Committee's S. Con. Res. 106, the budget resolution the footnote names. The discharge of H. Con. Res. 280 itself was not found in the Record of April 24 to May 1, 1984."
+  }
+ },
+ "page_notes": {
+  "9315": "A House page: the footnote cites the House's proceedings of May 12, 1981 on purpose (“In the House, an amendment ...”); this page has the House's debate, in the Committee of the Whole, on the amendment and the point of order against it.",
+  "15138": "A House page: the final action on S. Con. Res. 19 was taken in the House, on May 17, 1977.",
+  "15139": "A House page: the final action on S. Con. Res. 19 was taken in the House, on May 17, 1977.",
+  "14132": "A House page: the final action on S. Con. Res. 80 was taken in the House, on May 17, 1978.",
+  "14133": "A House page: the final action on S. Con. Res. 80 was taken in the House, on May 17, 1978.",
+  "12567": "A House page: the final action on H. Con. Res. 107 was taken in the House, on May 24, 1979.",
+  "28054": "A House page: the final action on H. Con. Res. 280 was taken in the House, on October 1, 1984.",
+  "10953": "A House page: the final action on H. Con. Res. 337 was taken in the House, on May 15, 1986.",
+  "10954": "A House page: the final action on H. Con. Res. 337 was taken in the House, on May 15, 1986.",
+  "5803": "A House page: the final action on H.R. 3128 was taken in the House, on March 20, 1986."
+ }
+}

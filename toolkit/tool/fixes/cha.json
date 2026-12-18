@@ -1,0 +1,64 @@
+{
+ "config": {
+  "running_head": [
+   "CHARTS ALLOWED ON SENATE FLOOR",
+   "CERTIFICATE OF ELECTIONS"
+  ],
+  "kw_main": "chart",
+  "keywords": [
+   [
+    "chart",
+    "[Cc]hart"
+   ],
+   [
+    "exhibit",
+    "[Ee]xhibit"
+   ]
+  ],
+  "page_start": {
+   "273": 500
+  },
+  "page_cut": {
+   "273": [
+    [
+     636,
+     650
+    ]
+   ]
+  },
+  "word_fixes": {
+   "273": [
+    [
+     "displays.l",
+     "displays."
+    ]
+   ]
+  },
+  "law_targets": {
+   "1": [
+    "sman-98"
+   ]
+  }
+ },
+ "tokens": {},
+ "markers": {
+  "1": {
+   "page": 273,
+   "after": "such displays."
+  }
+ },
+ "footnote_pages": {
+  "273": [
+   [
+    1,
+    "See Rules and Manual United States Senate, Sen. Doc. 100-1, 100th Cong., section 98."
+   ]
+  ],
+  "274": [
+   [
+    2,
+    "See Nov. 21, 1967, 90-1, Record, p. 33527."
+   ]
+  ]
+ }
+}

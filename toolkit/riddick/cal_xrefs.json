@@ -1,0 +1,396 @@
+{
+"xrefs": [
+{
+"kind": "riddick",
+"title": "Vote on Amendments by Yeas and Nays",
+"pages": [
+{
+"pfx": null,
+"first": 267,
+"last": 267
+}
+],
+"block": 29,
+"text": "See also \"Vote on Amendments by Yeas and Nays,\" p. 267.",
+"span": [
+9,
+54
+],
+"pages_list": [
+267
+],
+"internal": true
+},
+{
+"kind": "riddick",
+"title": "Consideration, Question of",
+"pages": [
+{
+"pfx": null,
+"first": 655,
+"last": 682
+}
+],
+"block": 92,
+"text": "See \"Consideration, Question of,\" pp. 655-682.",
+"span": [
+4,
+45
+],
+"pages_list": [
+655,
+656,
+657,
+658,
+659,
+660,
+661,
+662,
+663,
+664,
+665,
+666,
+667,
+668,
+669,
+670,
+671,
+672,
+673,
+674,
+675,
+676,
+677,
+678,
+679,
+680,
+681,
+682
+],
+"internal": false
+},
+{
+"kind": "riddick",
+"title": "Calendar, Debate Under Call of",
+"pages": [
+{
+"pfx": null,
+"first": 728,
+"last": 730
+}
+],
+"block": 96,
+"text": "See \"Calendar, Debate Under Call of,\" pp. 728-730.",
+"span": [
+4,
+49
+],
+"pages_list": [
+728,
+729,
+730
+],
+"internal": false
+},
+{
+"kind": "riddick",
+"title": "Germaneness of Debate",
+"pages": [
+{
+"pfx": null,
+"first": 742,
+"last": 745
+}
+],
+"block": 102,
+"text": "See \"Germaneness of Debate,\" pp. 742-745.",
+"span": [
+4,
+40
+],
+"pages_list": [
+742,
+743,
+744,
+745
+],
+"internal": false
+},
+{
+"kind": "riddick",
+"title": "Bills and Resolutions on Calendar",
+"pages": [
+{
+"pfx": null,
+"first": 256,
+"last": 257
+}
+],
+"block": 104,
+"text": "See \"Bills and Resolutions on Calendar,\" pp. 256-257.",
+"span": [
+4,
+52
+],
+"pages_list": [
+256,
+257
+],
+"internal": true
+},
+{
+"kind": "riddick",
+"title": "Measures Passed Over\u2014Return to",
+"pages": [
+{
+"pfx": null,
+"first": 261,
+"last": 261
+}
+],
+"block": 108,
+"text": "See also \"Measures Passed Over\u2014Return to,\" p. 261.",
+"span": [
+9,
+49
+],
+"pages_list": [
+261
+],
+"internal": true
+},
+{
+"kind": "riddick",
+"title": "Printed Daily",
+"pages": [
+{
+"pfx": null,
+"first": 258,
+"last": 258
+}
+],
+"block": 113,
+"text": "See \"Printed Daily,\" p. 258.",
+"span": [
+4,
+27
+],
+"pages_list": [
+258
+],
+"internal": true
+},
+{
+"kind": "riddick",
+"title": "Motions To Recommit\u2014Not in Order and When Not in Order",
+"pages": [
+{
+"pfx": null,
+"first": 1115,
+"last": 1118
+}
+],
+"block": 115,
+"text": "See \"Motions To Recommit\u2014Not in Order and When Not in Order,\" pp. 1115-1118.",
+"span": [
+4,
+75
+],
+"pages_list": [
+1115,
+1116,
+1117,
+1118
+],
+"internal": false
+},
+{
+"kind": "riddick",
+"title": "Calendar Call, Motions To Reconsider During",
+"pages": [
+{
+"pfx": null,
+"first": 1128,
+"last": 1128
+}
+],
+"block": 117,
+"text": "See \"Calendar Call, Motions To Reconsider During,\" p. 1128.",
+"span": [
+4,
+58
+],
+"pages_list": [
+1128
+],
+"internal": false
+},
+{
+"kind": "riddick",
+"title": "Bills and Resolutions on Calendar",
+"pages": [
+{
+"pfx": null,
+"first": 256,
+"last": 258
+}
+],
+"block": 119,
+"text": "See \"Bills and Resolutions on Calendar,\" pp. 256-258; \"Reports,\" pp. 1176-1201.",
+"span": [
+4,
+52
+],
+"pages_list": [
+256,
+257,
+258
+],
+"internal": true
+},
+{
+"kind": "riddick",
+"title": "Reports",
+"pages": [
+{
+"pfx": null,
+"first": 1176,
+"last": 1201
+}
+],
+"block": 119,
+"text": "See \"Bills and Resolutions on Calendar,\" pp. 256-258; \"Reports,\" pp. 1176-1201.",
+"span": [
+54,
+78
+],
+"pages_list": [
+1176,
+1177,
+1178,
+1179,
+1180,
+1181,
+1182,
+1183,
+1184,
+1185,
+1186,
+1187,
+1188,
+1189,
+1190,
+1191,
+1192,
+1193,
+1194,
+1195,
+1196,
+1197,
+1198,
+1199,
+1200,
+1201
+],
+"internal": false
+},
+{
+"kind": "riddick",
+"title": "Amendments to Bill on Call of Calendar",
+"pages": [
+{
+"pfx": null,
+"first": 256,
+"last": 256
+}
+],
+"block": 121,
+"text": "See \"Amendments to Bill on Call of Calendar,\" p. 256.",
+"span": [
+4,
+52
+],
+"pages_list": [
+256
+],
+"internal": true
+},
+{
+"kind": "riddick",
+"title": "Special Orders",
+"pages": [
+{
+"pfx": null,
+"first": 1258,
+"last": 1264
+}
+],
+"block": 125,
+"text": "See \"Special Orders,\" pp. 1258-1264.",
+"span": [
+4,
+35
+],
+"pages_list": [
+1258,
+1259,
+1260,
+1261,
+1262,
+1263,
+1264
+],
+"internal": false
+},
+{
+"kind": "riddick",
+"title": "Day",
+"pages": [
+{
+"pfx": null,
+"first": 712,
+"last": 715
+}
+],
+"block": 132,
+"text": "See \"Day,\" pp. 712-715.",
+"span": [
+4,
+22
+],
+"pages_list": [
+712,
+713,
+714,
+715
+],
+"internal": false
+},
+{
+"kind": "riddick",
+"title": "Disorderly Language, Use of, in Debate, and Restrictions on",
+"pages": [
+{
+"pfx": null,
+"first": 738,
+"last": 742
+}
+],
+"block": 134,
+"text": "See \"Disorderly Language, Use of, in Debate, and Restrictions on,\" pp. 738-742.",
+"span": [
+4,
+78
+],
+"pages_list": [
+738,
+739,
+740,
+741,
+742
+],
+"internal": false
+}
+],
+"files": {}
+}

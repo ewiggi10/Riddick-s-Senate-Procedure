@@ -1,0 +1,415 @@
+{
+ "footnote_pages": {
+  "1346": [
+   [
+    239,
+    "June 14, 1965, 89-1, Record, pp. 13537-38; June 26, 1963, 88-1, Record, pp. 11692-94."
+   ],
+   [
+    240,
+    "June 27, 1973, 93-1, Record, pp. 21615-17."
+   ],
+   [
+    241,
+    "July 14, 1975, 94-1, Record, pp. 22560-61."
+   ],
+   [
+    242,
+    "Jan. 30, 1980, 96-2, Record, pp. 1193-1207."
+   ],
+   [
+    243,
+    "July 31, 1975, 94-1, Record, pp. 26372-76; July 23, 1976, 94-2, Record, pp. 23669-70."
+   ],
+   [
+    244,
+    "June 2, 1980, 96-2, Record, pp. 12946-51."
+   ],
+   [
+    245,
+    "Dec. 3, 1985, 99-1, Record, p. 33915."
+   ]
+  ],
+  "1359": [
+   [
+    332,
+    "Oct. 18, 1990, 101-2, Record, pp. 15782-83."
+   ],
+   [
+    333,
+    "Oct. 10, 1990, 101-2, Record, p. 14851."
+   ],
+   [
+    334,
+    "Apr. 22, 1985, 99-1, Record, p. 8613."
+   ],
+   [
+    335,
+    "Jan. 26, 1950, 81-2, Record, pp. 951, 953-54, 985-87."
+   ],
+   [
+    336,
+    "Dec. 14, 1926, 69-2, Journal, p. 37."
+   ],
+   [
+    337,
+    "Feb. 11 and 12, 1915, 63-3, Journal, pp. 102, 106, Record, pp. 3543, 3627."
+   ]
+  ],
+  "1367": [
+   [
+    375,
+    "May 11, 1983, 98-1, Record, p. 11811."
+   ],
+   [
+    376,
+    "Nov. 13, 1985, 99-1, Record, p. 31671; Oct. 8, 1987, 100-1, Record, p. S 13811."
+   ],
+   [
+    377,
+    "May 21, 1986, 99-2, Record, p. 11705."
+   ],
+   [
+    378,
+    "Nov. 23, 1985, 99-1, Record, p. 33481."
+   ]
+  ],
+  "1340": [
+   [
+    191,
+    "See Mar. 9, 1956, 84-2, Record, p. 4376; Mar. 16, 1956, 84-2, Record, p. 4958; Aug. 18, 1959, 86-1, Record, pp. 16154-55."
+   ],
+   [
+    192,
+    "See June 28, 1956, 84-2, Record, p. 11246."
+   ],
+   [
+    193,
+    "Aug. 17, 1954, 83-2, Record, p. 14728."
+   ],
+   [
+    194,
+    "Aug. 9, 1984, 98-2, Record, p. 23265."
+   ],
+   [
+    195,
+    "See Sept. 29, 1987, 100-1, Record, p. S 13048."
+   ],
+   [
+    196,
+    "See Sept. 27, 1986, 99-2, Record, pp. 26598-99."
+   ],
+   [
+    197,
+    "May 22, 1952, 82-2, Record, pp. 5758-59."
+   ],
+   [
+    198,
+    "May 12, 1982, 97-2, Record, p. 9623."
+   ]
+  ]
+ },
+ "markers": {
+  "18": {
+   "page": 1316,
+   "replace": "Is"
+  },
+  "278": {
+   "page": 1350,
+   "after": "not being germane."
+  },
+  "283": {
+   "page": 1351,
+   "after": "is raised."
+  },
+  "304": {
+   "page": 1354,
+   "after": "the same terms."
+  },
+  "314": {
+   "page": 1356,
+   "after": "be recognized."
+  }
+ },
+ "tokens": {
+  "reserv~d": "reserved",
+  "amend~ent": "amendment",
+  "a~endment": "amendment",
+  "operatinb": "operating",
+  "ischarged": "is charged",
+  "Actof1959:": "Act of 1959;",
+  "relief-": "relief;",
+  "Act·": "Act;",
+  "clealing": "dealing",
+  "Of.": "of.",
+  "mav": "may",
+  "a3\"reement": "agreement",
+  "bil1": "bill",
+  "Parliamentarian'": "Parliamentarian",
+  "of9": "of,",
+  "operatinb'": "operating",
+  "'1336-": "1336-"
+ },
+ "joins": [
+  [
+   "com",
+   "panion"
+  ],
+  [
+   "excl",
+   "uded"
+  ],
+  [
+   "amendmen",
+   "ts"
+  ],
+  [
+   "germane",
+   "ness"
+  ],
+  [
+   "man",
+   "power"
+  ],
+  [
+   "of",
+   "9"
+  ]
+ ],
+ "fn_text": {
+  "331": "June 6, 1986, 99-2, Record, pp. 12887-88.",
+  "373": "Oct. 2, 1986, 99-2, Record, p. 27914; Nov. 22, 1985, 99-1, Record, p. 33355; Mar. 11, 1983, 98-1, Record, p. 4944; June 2, 1981, 97-1, Record, p. 11111.",
+  "374": "Sept. 19, 1988, 100-2, Record, p. S 12801.",
+  "111": "See \"Debate of a Unanimous Consent Agreement,\" pp. 1336-1337.",
+  "195": "See Sept. 29, 1987, 100-1, Record, p. S 13048.",
+  "344": "Jan. 20, 1987, 100-1, Record, p. S 887.",
+  "181": "Sept. 26, 1983, 98-1, Record, p. 25755; Mar. 17, 1987, 100-1, Record, p. S 3210.",
+  "339": "Jan. 26, 1950, 81-2, Record, pp. 951, 953-54."
+ },
+ "forms": [
+  {
+   "text": "Ordered, by unanimous consent, that on the calendar day of __________, 19___, at not later than _____ o'clock p.m. the Senate will proceed to vote, without further debate, upon any amendment that may be pending, any amendment that may be offered, and upon the bill (____________________), ______________________________ through the regular parliamentary stages to its final disposition; and that after the hour of _____ o'clock p.m., on said calendar day, no Senator shall speak more than once or longer than ____ minutes upon the bill, or more than once or longer than ____ minutes upon any amendment offered thereto."
+  },
+  {
+   "rule": true
+  },
+  {
+   "text": "Ordered, That, effective on _______, 19___, at the conclusion of routine morning business, during the further consideration of the bill ______________________________ debate on any amendment, motion, or appeal, except a motion to lay on the table, shall be limited to ____ hours, to be equally divided and controlled by the mover of any such amendment or motion and the majority leader: *Provided*, That in the event the majority leader is in favor of any such amendment or motion; the time in opposition thereto shall be controlled by the minority leader or some Senator designated by him: *Provided further*, That no amendment that is not germane to the provisions of the said bill shall be received."
+  },
+  {
+   "text": "Ordered further, That on the question of the final passage of the said bill debate shall be limited to ____ hours, to be equally divided and controlled, respectively, by the majority and minority leaders: *Provided*, That the said leaders, or either of them, may, from the time under their control on the passage of the said bill, allot additional time to any Senator during the consideration of any amendment, motion, or appeal."
+  },
+  {
+   "text": "Ordered, That when the Senate proceeds to the consideration, of ______, a bill, ______________________________, debate on any amendment in the first degree shall be limited to __ hour (except _____ amendments by the Senator from ________ (_______), on ______________, on each of which there shall be ____ hours), to be equally divided and controlled by the mover of such and the manager of the bill; debate on any amendment in the second degree shall be limited to ____ minutes, to be equally divided {1313} and controlled by the mover of such and the manager of the bill; and debate on any debatable motion, appeal, or point of order which is submitted or on which the Chair entertains debate shall be limited to ____ minutes, to be equally divided and controlled by the mover of such and the manager of the bill: *Provided*, That in the event that the manager of the bill is in favor of any such amendment or motion, the time in opposition thereto shall be controlled by the minority leader or his designee: *Provided further*, That no amendment that is not germane to the provisions of the said bill shall be received."
+  },
+  {
+   "text": "Ordered further, That on the question of final passage of the said bill, debate shall be limited to ____ hours, to be equally divided and controlled, respectively, by the Senator from ________ (_______) and the Senator from ________ (_______): *Provided*, That the said Senators, or either of them, may, from the time under their control on the passage of the said bill, allot additional time to any Senator during the consideration of any amendment, debatable motion, appeal, or point of order."
+  }
+ ],
+ "cite_fixes": {
+  "231.1": {
+   "dates": [
+    [
+     1968,
+     9,
+     11
+    ]
+   ],
+   "note": "The book prints the year as 1965, but its session (90-2) is 1968, and these pages are in the Senate's proceedings for September 11, 1968 (footnote 230 cites the same day)."
+  },
+  "277.0": {
+   "dates": [
+    [
+     1976,
+     5,
+     26
+    ]
+   ],
+   "note": "The book prints \"Mar. 26, 1976,\" but these pages are in the Senate's proceedings for May 26, 1976."
+  },
+  "332.0": {
+   "daily": true,
+   "note": "The book leaves off the \"S\": in 1990, page 15782 of the permanent edition falls in June, so this is the daily edition's page S 15782 for October 18, 1990."
+  },
+  "333.0": {
+   "daily": true,
+   "note": "The book leaves off the \"S\": in 1990, page 14851 of the permanent edition falls in June, so this is the daily edition's page S 14851 for October 10, 1990."
+  },
+  "8.6": {
+   "pages": [
+    [
+     12147,
+     12148
+    ]
+   ],
+   "note": "The book prints pp. 12747-48, but those pages are in the House's Extensions of Remarks for May 4, 1978. In the Senate's proceedings for May 2, 1978, pp. 12147-48 carry a unanimous consent request to act before time had expired, which fits this footnote, so this link goes there; the book's page number is probably a misprint."
+  },
+  "335.0": {
+   "note": "Pages 985-87 are in the House part of that day's Record. The Senate's proceedings for Jan. 26, 1950 run from p. 933 to p. 958, and the discussion this footnote describes is on pp. 951 and 953-54. The book's \"985-87\" may be a misprint; the pages are included as printed."
+  }
+ },
+ "daily_phrases": {
+  "8.7": {
+   "S": "\\bin\\W+order\\W+until\\W+the\\W+allotted\\b"
+  },
+  "24.0": {
+   "S": "\\bSenator\\W+from\\W+Washington\\W+would\\W+be\\b"
+  },
+  "42.0": {
+   "S": "\\bdrug\\W+interdiction\\W+and\\W+eradication\\W+efforts\\b"
+  },
+  "47.0": {
+   "S": "\\bstriking\\W+of\\W+the\\W+text\\W+to\\b"
+  },
+  "55.0": {
+   "S": "\\bto\\W+order\\W+by\\W+the\\W+Presiding\\b"
+  },
+  "60.0": {
+   "S": "\\bwithout\\W+that\\W+being\\W+stripped\\W+off\\b"
+  },
+  "96.0": {
+   "S": "\\bam\\W+not\\W+that\\W+poor\\W+The\\b"
+  },
+  "96.1": {
+   "S": "\\bdid\\W+not\\W+ing\\W+The\\W+PRESIDING\\b"
+  },
+  "96.2": {
+   "S": "\\bfrom\\W+Texas\\W+Mr\\W+GRAMM\\W+and\\b"
+  },
+  "96.3": {
+   "S": "\\bAMENDMENT\\W+NO\\W+2785\\W+The\\W+ACTING\\b"
+  },
+  "97.0": {
+   "S": "\\bwhen\\W+The\\W+PRESIDING\\W+OFFICER\\W+Who\\b"
+  },
+  "115.0": {
+   "S": "\\bD'AMATO\\W+Mr\\W+President\\W+reserving\\W+the\\b"
+  },
+  "116.0": {
+   "S": "\\bof\\W+time\\W+forward\\W+to\\W+allow\\b"
+  },
+  "135.0": {
+   "S": "\\bPRESIDING\\W+OFFICER\\W+The\\W+menici\\W+unanimous\\b"
+  },
+  "169.0": {
+   "S": "\\bwith\\W+the\\W+Parliamentarian\\W+certain\\W+Mr\\b"
+  },
+  "169.1": {
+   "S": "\\baction\\W+To\\W+the\\W+contrary\\W+it\\b"
+  },
+  "170.0": {
+   "S": "\\bwas\\W+duly\\W+recognized\\W+by\\W+the\\b"
+  },
+  "171.0": {
+   "S": "\\bam\\W+not\\W+that\\W+poor\\W+The\\b"
+  },
+  "171.1": {
+   "S": "\\bdid\\W+not\\W+ing\\W+The\\W+PRESIDING\\b"
+  },
+  "171.2": {
+   "S": "\\bfrom\\W+Texas\\W+Mr\\W+GRAMM\\W+and\\b"
+  },
+  "171.3": {
+   "S": "\\bAMENDMENT\\W+NO\\W+2785\\W+The\\W+ACTING\\b"
+  },
+  "172.0": {
+   "S": "\\bwhen\\W+The\\W+PRESIDING\\W+OFFICER\\W+Who\\b"
+  },
+  "181.1": {
+   "S": "\\bMr\\W+President\\W+under\\W+the\\W+law\\b"
+  },
+  "187.1": {
+   "S": [
+    "\\bfrom\\W+Idaho\\W+is\\W+added\\W+for\\b",
+    "\\bknow\\W+the\\W+Senator\\W+previously\\W+requested\\b"
+   ]
+  },
+  "195.0": {
+   "S": "\\bmorning\\W+or\\W+would\\W+we\\W+proceed\\b"
+  },
+  "199.0": {
+   "S": "\\bbe\\W+no\\W+time\\W+for\\W+debate\\b"
+  },
+  "218.1": {
+   "S": "\\bbe\\W+no\\W+time\\W+for\\W+debate\\b"
+  },
+  "226.0": {
+   "S": "\\bThe\\W+Senator\\W+from\\W+Indiana\\W+Mr\\b"
+  },
+  "233.0": {
+   "S": "\\binquiry\\W+The\\W+PRESIDING\\W+OFFICER\\W+Again\\b"
+  },
+  "323.0": {
+   "S": "\\bon\\W+the\\W+Treasury\\W+appropriations\\W+bill\\b"
+  },
+  "324.0": {
+   "S": "\\bconsent\\W+request\\W+permit\\W+any\\W+point\\b"
+  },
+  "332.0": {
+   "S": "\\bis\\W+amended\\W+by\\W+striking\\W+l,900,000,000,000\\b"
+  },
+  "333.0": {
+   "S": "\\bthe\\W+time\\W+having\\W+expired\\W+until\\b"
+  },
+  "344.0": {
+   "S": "\\bvote\\W+will\\W+rollment\\W+occur\\W+on\\b"
+  },
+  "347.0": {
+   "S": "\\bis\\W+not\\W+because\\W+of\\W+the\\b"
+  },
+  "347.1": {
+   "S": "\\bbelieve\\W+that\\W+there\\W+would\\W+be\\b"
+  },
+  "374.0": {
+   "S": "\\bOFFICER\\W+The\\W+setting\\W+Senator\\W+Mr\\b"
+  },
+  "376.1": {
+   "S": "\\btime\\W+The\\W+Senator\\W+from\\W+Rhode\\b"
+  },
+  "384.0": {
+   "S": "\\bthe\\W+remainder\\W+of\\W+my\\W+Baucus\\b"
+  }
+ },
+ "config": {
+  "law_targets": {
+   "69": [
+    "cba-305"
+   ],
+   "80": [
+    "cba-305"
+   ],
+   "91": [
+    "cba-310",
+    "cba-305"
+   ],
+   "233": [
+    "cba-305"
+   ],
+   "413": [
+    "cba-310",
+    "cba-305"
+   ]
+  },
+  "force": {
+   "[Forms of Agreements-Examples of Forms Which": "topic",
+   "Have Been Used by the Senate]": "topic"
+  },
+  "toc_opening": [
+   "Forms of Agreements"
+  ]
+ },
+ "page_notes": {
+  "985": "Page 985 is in the House's proceedings for January 26, 1950, so its running head reads “Congressional Record — House.” The book cites it as printed; see the note above on why “985-87” may be a misprint.",
+  "986": "Page 986 is in the House's proceedings for January 26, 1950, so its running head reads “Congressional Record — House.” The book cites it as printed; see the note above on why “985-87” may be a misprint.",
+  "987": "Page 987 is in the House's proceedings for January 26, 1950, so its running head reads “Congressional Record — House.” The book cites it as printed; see the note above on why “985-87” may be a misprint.",
+  "36776": "Page 36776 is headed “Extensions of Remarks,” but its first column finishes the Senate's list of nominations for the day."
+ },
+ "daily_confidence": {
+  "96.3.S": "probable",
+  "169.1.S": "probable",
+  "171.3.S": "probable"
+ },
+ "extra_notes": {
+  "332.0": "Later the same day, on pp. 30657–58 of the permanent edition, the Chair tells the Senator from New York, who had been recognized under the agreement, that he must send his amendment to the desk, and the Senator asks whether he could raise his point of order. Those pages are not in this PDF; they are in the whole day on govinfo.gov."
+ }
+}

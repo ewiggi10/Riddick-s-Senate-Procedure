@@ -1,0 +1,102 @@
+{
+ "config": {
+  "running_head": [
+   "SENATE PROCEDURE"
+  ],
+  "part": 101,
+  "title": "Photographs of Chamber",
+  "kw_main": "photograph",
+  "keywords": [
+   [
+    "photograph",
+    "[Pp]hotograph|PHOTOGRAPH"
+   ]
+  ],
+  "page_start": {
+   "986": 300
+  }
+ },
+ "tokens": {
+  "ofthe": "of the"
+ },
+ "cite_fixes": {
+  "3.0": {
+   "pages": [
+    [
+     14871,
+     14871
+    ]
+   ],
+   "note": "Riddick’s gives only the day the resolution was adopted, June 5, 1987, with no page. On p. 14871 Mr. Byrd, for himself and Mr. Dole, sends S. Res. 228 to the desk, “authorizing the taking of a photograph in the Chamber of the United States Senate”; the Senate agrees to it. It suspends paragraph 1 of rule IV of the Rules for the Regulation of the Senate Wing (“prohibiting the taking of pictures in the Senate Chamber”) so that the National Geographic Society may photograph the Senate “in actual session.” (The resolution is also printed among the day’s submitted resolutions on p. 14866.) The page shown is p. 14871 of June 5, 1987."
+  },
+  "3.1": {
+   "pages": [
+    [
+     5268,
+     5268
+    ]
+   ],
+   "note": "Riddick’s gives only the day the resolution was adopted, March 18, 1985, with no page. On p. 5268 the Senate takes up S. Res. 100, “authorizing the taking of a photograph in the Chamber of the United States Senate,” and agrees to it: it suspends paragraph 1 of Rule IV so that the National Geographic Society may photograph the Senate “in actual session on March 19, 1985, immediately following the first MX vote.” The page shown is p. 5268 of March 18, 1985."
+  },
+  "3.2": {
+   "pages": [
+    [
+     11391,
+     11391
+    ]
+   ],
+   "note": "Riddick’s gives only the day the resolution was adopted, May 6, 1983, with no page. On p. 11391 the Senate takes up S. Res. 136, “suspending paragraph 1 of rule IV of the rules for the regulation of the Senate wing … to permit a photograph of the Senate Chamber,” and agrees to it. The page shown is p. 11391 of May 6, 1983."
+  },
+  "3.3": {
+   "pages": [
+    [
+     25665,
+     25665
+    ]
+   ],
+   "note": "Riddick’s gives only the day the resolution was adopted, September 17, 1984, with no page. On p. 25665 the Senate takes up S. Res. 442, “authorizing the taking of a photograph in the Chamber of the United States Senate on Tuesday, September 25, 1984, at 2 p.m.,” and agrees to it: the National Geographic Society may photograph the Senate “in actual session.” The page shown is p. 25665 of September 17, 1984."
+  },
+  "3.4": {
+   "pages": [
+    [
+     2257,
+     2257
+    ]
+   ],
+   "note": "Riddick’s gives only the day the resolution was adopted, February 17, 1981, with no page. At the top of p. 2257 the clerk reads S. Res. 73, “suspending paragraph 1 of Rule IV of the Rules for the Regulation of the Senate Wing of the United States Capitol to permit a photograph of the Senate in session,” and the Senate agrees to it. The page shown is p. 2257 of February 17, 1981."
+  },
+  "3.5": {
+   "pages": [
+    [
+     21582,
+     21582
+    ]
+   ],
+   "note": "Riddick’s gives only the day the resolution was adopted, July 31, 1979, with no page. On p. 21582, under the heading “Photograph of the Senate in Session,” the Senate agrees to S. Res. 210, which suspends paragraph 1 of rule IV so that the United States Capitol Historical Society may photograph the Senate “in actual session.” The page shown is p. 21582 of July 31, 1979."
+  }
+ },
+ "extra_notes": {
+  "1.0": "On p. 10568, under the heading “Photograph-Taking in Senate Chamber,” Mr. Wherry asks whether it is not against the rules to take a picture of the Senate while it is in session, and the Vice President answers, “It is against the rules.” He adds that if any photographer took a picture of the Chamber while the Senate was in session, the Sergeant at Arms should see that it is not developed.",
+  "2.0": "The Senate was then sitting in the old Senate Chamber. On p. 8810 Mr. Lucas asks unanimous consent for four photographers to take pictures of the Senate “while in session at this time,” noting that pictures were taken when the Senate met in that chamber in 1940. Mr. Wherry withdraws his objection; the Vice President says it is “not to be regarded as a precedent,” and there is no objection.",
+  "2.1": "On p. 8886, under the heading “Motion Pictures of the Senate,” Mr. Lucas asks unanimous consent for two more motion-picture cameramen to take pictures of the Senate in action, saying this will be the last such request; the Vice President hears no objection.",
+  "3.2": "Unlike the other resolutions in this footnote, S. Res. 136 suspends the rule “to conduct, when the Senate is not in session, such tests as may be appropriate for the making of a photograph of the Senate Chamber.”"
+ },
+ "fn_replace": {
+  "3": [
+   [
+    "S\\. Res, 210",
+    "S. Res. 210"
+   ]
+  ]
+ },
+ "day_cites": {
+  "3": [
+   "June 5, 1987",
+   "Mar. 18, 1985",
+   "May 6, 1983",
+   "Sept. 17, 1984",
+   "Feb. 17, 1981",
+   "July 31, 1979"
+  ]
+ }
+}

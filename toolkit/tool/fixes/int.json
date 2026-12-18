@@ -1,0 +1,164 @@
+{
+ "config": {
+  "running_head": [
+   "COMMITTEE ON INTELLIGENCE",
+   "COMMITrEE ON INTELLIGENCE",
+   "COMMITI'EE ON INTELLIGENCE",
+   "COMMI'ITEE ON INTELLIGENCE",
+   "SENATE PROCEDURE"
+  ],
+  "part": 26,
+  "kw_main": "intelligence",
+  "keywords": [
+   [
+    "intelligence",
+    "[Ii]ntelligence"
+   ],
+   [
+    "ethics",
+    "[Ee]thics|S\\. ?Res\\. ?4\\b"
+   ]
+  ],
+  "force": {
+   "Senate Resolution 400, 94th Congress, as": "major",
+   "Amended": "major",
+   "Audit Staff:": "topic"
+  },
+  "text_links": [
+   [
+    "Senate Resolution 400, 94th Congress, as Amended",
+    [
+     "sman-79.13-all"
+    ]
+   ],
+   [
+    "Congressional Record, June 28, 1980, p\\. S8819, daily ed\\.",
+    [
+     "doc-rec-1980-06-28-p17700"
+    ]
+   ],
+   [
+    "S\\. Rep\\. No\\. 95-217, pp\\. 17-19",
+    [
+     "doc-srpt-95-217-p17"
+    ]
+   ],
+   [
+    "Public Law 96-450",
+    [
+     "stat-94-1981"
+    ]
+   ],
+   [
+    "Pub\\. L\\. 95-911",
+    [
+     "stat-92-1795"
+    ]
+   ]
+  ],
+  "law_targets": {
+   "34": [
+    "cba-301"
+   ]
+  },
+  "law_notes": {
+   "cba-301": "Riddick's quotes the resolution's reference to “the views and estimates described in section 301(c) of the Congressional Budget Act of 1974,” as the 1995 Senate Manual also prints it. Section 301 of the Act is 2 U.S.C. 632 in the Code; in the 1994 edition shown here the committees' views and estimates are subsection (d), “Views and estimates of other committees,” on the second page, because the section was rewritten after the resolution was adopted in 1976."
+  }
+ },
+ "tokens": {
+  "(a)(l)": "(a)(1)",
+  "(b)(l)": "(b)(1)",
+  "offifteen": "of fifteen",
+  "offunds": "of funds",
+  "ofintelligence:": "of intelligence:",
+  "30l(c)": "301(c)",
+  "202(0": "202(i)",
+  "lOOth": "100th",
+  "standing·": "standing",
+  "effective·": "effective",
+  "dosed": "closed",
+  "Trrr.E": "TITLE",
+  "V-ACCOUNTABILITY": "V—ACCOUNTABILITY",
+  "1947(50": "1947 (50",
+  "(a)To": "(a) To",
+  "shall-": "shall—",
+  "pp.17-19.)": "pp. 17-19.)"
+ },
+ "seqs": [
+  [
+   [
+    "(4)",
+    "(A)",
+    "of",
+    "subsection"
+   ],
+   [
+    "(4)(A)",
+    "of",
+    "subsection"
+   ]
+  ],
+  [
+   [
+    "signif·",
+    "icant"
+   ],
+   [
+    "significant"
+   ]
+  ],
+  [
+   [
+    "(22",
+    "U",
+    ".S.C.",
+    "2422),"
+   ],
+   [
+    "(22",
+    "U.S.C.",
+    "2422),"
+   ]
+  ],
+  [
+   [
+    "Intelligence.",
+    ".",
+    ".."
+   ],
+   [
+    "Intelligence."
+   ]
+  ],
+  [
+   [
+    "States,including"
+   ],
+   [
+    "States, including"
+   ]
+  ]
+ ],
+ "para_join": [
+  "tral Intelligence.",
+  "tral Intelligence.",
+  "visions of the",
+  "visions of the"
+ ],
+ "day_cites": {
+  "1": [
+   "Feb. 4, 1977"
+  ]
+ },
+ "cite_fixes": {
+  "1.0": {
+   "pages": [
+    [
+     3691,
+     3691
+    ]
+   ],
+   "note": "Riddick's gives only the day, February 4, 1977, with no page. That day the Senate agreed to S. Res. 4, the Committee System Reorganization Amendments of 1977, by a roll-call vote at the top of p. 3691 of the bound Record: “So the resolution (S. Res. 4), as amended, was agreed to.” The resolution renamed the Select Committee on Standards and Conduct the Select Committee on Ethics. The page shown is p. 3691 of February 4, 1977."
+  }
+ }
+}

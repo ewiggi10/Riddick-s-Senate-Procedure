@@ -1,0 +1,392 @@
+0 title/major: <p.225> BILLS
+1 p/intro: The procedures in the Senate for the consideration of bills and joint resolutions are the same for all practical purposes, and they can be contrasted to those procedures for the consideration of concurrent and simple resolutions. When operating under Rule VII, during the transaction of routine morning business, the Chair calls for the introduction of bills and joint resolutions as a single class. Likewise, under Rule XIV, both bills and joint resolutions are treated as a class. For example, "whenever a bill or joint resolution is offered, its introduction shall, if objected to, be postponed for one day." The rule also requires that bills and joint resolutions be read three times on separate "legislative days" before passage. They are required to be read twice before reference to a committee or before amendments thereto are in order. This is not required in the case of concurrent and simple resolutions.
+2 p/intro: Bills and joint resolutions, whether House or Senate, except joint resolutions proposing amendments to the Constitution, are submitted to the President for his signature. Concurrent and simple resolutions are not sent to the President for signature.
+3 p/intro: In modern usage, the contents of bills and joint resolutions often become indistinguishable. It is not uncommon to find that a proposed piece of legislation (in identical language) is introduced in the Senate as a Senate bill and introduced in the House as a joint resolution, or vice versa. While at one time there might have been definite distinctions between the two types of proposed legislation, they have for all practical purposes been lost.
+4 p/intro: Until 1944, when bills became law they were printed in the Statutes at Large as public or private laws, while joint resolutions were printed up as public or private resolutions. That is no longer the case. Since 1944, they are all printed in the Statutes as public or private laws.
+5 p/intro: Under the law, the enacting clause of all Acts of Congress shall be in the following form: "Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled." The resolving clause of all joint resolutions shall be in the following form: "Resolved by the Senate and House of Representatives of the United States of America in Congress assembled."
+6 p/intro: Bills and resolutions can only be introduced in the Senate by Senators; and unless otherwise ordered or the rule is waived, all bills and resolutions are referred to the appropriate committee except when referral to committee is obviated under either paragraph 4 or 6 of Rule XIV.
+7 p/intro: If the committee to which a bill or resolution has been referred reports it, it is placed on the Calendar in the section entitled "General Orders," in the chronological order in which it was reported. Once reported, it stays there for the duration of a Congress or until it is disposed of on a "Call of the Calendar," brought up on motion by a majority vote or by consent of the <p.226> Senate, considered by unanimous consent, or otherwise removed from the Calendar by order of the Senate.
+8 p/intro: When a bill or joint resolution is before the Senate for consideration, it is open to debate and to amendment, and as long as any Senator seeks recognition to debate the measure or to offer an amendment thereto (assuming debate and amendments are not precluded by unanimous consent or cloture), the Senate cannot proceed to the third reading or passage of the measure.
+9 p/intro: After the passage of a bill or joint resolution, if it is a Senate measure, it is engrossed before it is messaged to the House; if it is a House measure, the Senate amendment or amendments, if any, are engrossed before the measure as so amended is messaged back to the House.
+10 p/intro: If there are differences between the two Houses on any measure which cannot be resolved by amendments between the Houses, the measure is generally sent to conference to resolve such differences. The report of the conference committee must be approved by both Houses in identical form before the measure is enrolled (printed on parchment) and made available for the signatures of the Presiding Officers of the two Houses. At this point, the enrolled measure is by custom signed first by the Speaker of the House and then by the Presiding Officer of the Senate, before being presented to the President for his signature.
+11 head/topic: U.S. Code on Printing of Bills and Laws
+12 p/body: Title 1 of the United States Code (sections 101-107) embodies the following provisions of the laws regarding the style and forms in which acts are to be passed and, of course, bills and resolutions are drawn in the same fashion for printing:
+13 label: [Enacting Clause]
+14 p/form: The enacting clause of all Acts of Congress shall be in the following form: "Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled." (July 30, 1947, ch. 388, 61 Stat. 634.)
+15 label: [Resolving Clause]
+16 p/form: The resolving clause of all joint resolutions shall be in the following form: "Resolved by the Senate and House of Representatives of the United States of America in Congress assembled." (July 30, 1947, ch. 388, 61 Stat. 634.)
+17 label: [Enacting or Resolving Words After First Section]
+18 p/form: No enacting or resolving words shall be used in any section of an Act or resolution of Congress except in the first. (July 30, 1947, ch. 388, 61 Stat. 634.)
+19 label: <p.227> [Numbering of Sections, Single Proposition]
+20 p/form: Each section shall be numbered, and shall contain, as nearly as may be, a single proposition of enactment. (July 30, 1947, ch. 388, 61 Stat. 634.)
+21 label: [Title of Appropriation Acts]
+22 p/form: The style and title of all Acts making appropriations for the support of Government shall be as follows: "An Act making appropriations (here insert the object) for the year ending September 30, (here insert the calendar year)." (July 30, 1947, ch. 388, 61 Stat. 634; July 12, 1974, Pub. L. 93-344, Title V, sec. 506(a), 88 Stat. 322.)
+23 label: [Printing Bills and Joint Resolutions]
+24 p/form: Every bill or joint resolution in each House of Congress shall, when such bill or resolution passes either House, be printed, and such printed copy shall be called the engrossed bill or resolution as the case may be. Said engrossed bill or resolution shall be signed by the Clerk of the House or the Secretary of the Senate, and shall be sent to the other House, and in that form shall be dealt with by that House and its officers, and, if passed, returned signed by said Clerk or Secretary. When such bill, or joint resolution shall have passed both Houses, it shall be printed and shall then be called the enrolled bill, or joint resolution, as the case may be, and shall be signed by the presiding officers of both Houses and sent to the President of the United States. During the last six days of a session such engrossing and enrolling of bills and joint resolutions may be done otherwise than as above prescribed, upon the order of Congress by concurrent resolution. (July 30, 1947, ch. 388, 61 Stat. 634.)
+25 label: [Promulgation of Laws]
+26 p/form: Whenever a bill, order, resolution, or vote of the Senate and House of Representatives, having been approved by the President, or not having been returned by him with his objections, becomes a law or takes effect, it shall forthwith be received by the Archivist of the United States from the President; and whenever a bill, order, resolution, or vote is returned by the President with his objections, and, on being reconsidered, is agreed to be passed, and is approved by two-thirds of both Houses of Congress, and thereby becomes a law or takes effect, it shall be received by the Archivist of the United States from the President of the Senate, or Speaker of the House of Representatives in whichsoever House it shall last have been so approved, and he shall carefully preserve the originals. (Added Oct. 31, 1951, ch. 655, § 2(b), 65 Stat. 710.)
+27 label: [Amendments to Constitution]
+28 p/form: Whenever official notice is received at the National Archives and Records Administration that any amendment proposed to the Constitution of the United States has been adopted, according to the provisions of the Constitution, the Archivist of the United States shall forthwith cause the amendment to be published, with his certificate, <p.228> specifying the States by which the same may have been adopted, and that the same has become valid, to all intents and purposes, as a part of the Constitution of the United States. (Added Oct. 31, 1951, ch. 655, § 2(b), 65 Stat. 710.)
+29 label: [Parchment or Paper for Printing Enrolled Bills or Resolutions]
+30 p/form: Enrolled bills and resolutions of either House of Congress shall be printed on parchment or paper of suitable quality as shall be determined by the Joint Committee on Printing. (July 30, 1947, ch. 388 61 Stat. 635.)
+31 head/major: Rule VII, Paragraphs 1, 3, and 6
+32 label: [Introduction of Bills]
+33 p/form: 1. On each legislative day after the Journal is read, the Presiding Officer on demand of any Senator shall lay before the Senate messages from the President, reports and communications from the heads of Departments, and other communications addressed to the Senate, and such bills, joint resolutions, and other messages from the House of Representatives as may remain upon his table from any previous day's session undisposed of. The Presiding Officer on demand of any Senator shall then call for, in the following order:
+34 p/form: The presentation of petitions and memorials.
+35 p/form: Reports of committees.
+36 p/form: The introduction of bills and joint resolutions.
+37 p/form: The submission of other resolutions.
+38 p/form: All of which shall be received and disposed of in such order, unless unanimous consent shall be otherwise given, with newly offered resolutions being called for before resolutions coming over from a previous legislative day are laid before the Senate.
+39 p/form: 3. The Presiding Officer may at any time lay, and it shall be in order at any time for a Senator to move to lay, before the Senate, any bill or other matter sent to the Senate by the President or the House of Representatives for appropriate action allowed under the rules and any question pending at that time shall be suspended for this purpose. Any motion so made shall be determined without debate.
+40 p/form: 6. Senators having petitions, memorials, bills, or resolutions to present after the morning hour may deliver them in the absence of objection to the Presiding Officer's desk, endorsing upon them their names, and with the approval of the Presiding Officer, they shall be entered on the Journal with the names of the Senators presenting them and in the absence of objection shall be considered as having been read twice and referred to the appropriate committees, and a transcript of such entries shall be furnished to the official reporter of debates for publication in the Congressional Record, under the direction of the Secretary of the Senate.
+41 head/major: <p.229> Rule XIV
+42 label: [Bills, Joint Resolutions, Resolutions, and Preambles Thereto]
+43 p/form: 1. Whenever a bill or joint resolution shall be offered, its introduction shall, if objected to, be postponed for one day.
+44 p/form: 2. Every bill and joint resolution shall receive three readings previous to its passage which readings on demand of any Senator shall be on three different legislative days, and the Presiding Officer shall give notice at each reading whether it be the first, second, or third: Provided, That each reading may be by title only, unless the Senate in any case shall otherwise order.
+45 p/form: 3. No bill or joint resolution shall be committed or amended until it shall have been twice read, after which it may be referred to a committee; bills and joint resolutions introduced on leave, and bills and joint resolutions from the House of Representatives, shall be read once, and may be read twice, if not objected to, on the same day for reference, but shall not be considered on that day nor debated, except for reference, unless by unanimous consent.
+46 p/form: 4. Every bill and joint resolution reported from a committee, not having previously been read, shall be read once, and twice, if not objected to, on the same day, and placed on the Calendar in the order in which the same may be reported; and every bill and joint resolution introduced on leave, and every bill and joint resolution of the House of Representatives which shall have received a first and second reading without being referred to a committee, shall, if objection be made to further proceeding thereon, be placed on the Calendar.
+47 p/form: 5. All bills, amendments, and joint resolutions shall be examined under the supervision of the Secretary of the Senate before they go out of the possession of the Senate, and all bills and joint resolutions which shall have passed both Houses shall be examined under the supervision of the Secretary of the Senate, to see that the same are correctly enrolled, and, when signed by the Speaker of the House and the President of the Senate, the Secretary of the Senate shall forthwith present the same, when they shall have originated in the Senate, to the President of the United States and report the fact and date of such presentation to the Senate.
+48 p/form: 6. All other resolutions shall lie over one day for consideration, if not referred, unless by unanimous consent the Senate shall otherwise direct. When objection is heard to the immediate consideration of a resolution or motion when it is submitted, it shall be placed on the Calendar under the heading of "Resolutions and Motions over, under the Rule," to be laid before the Senate on the next legislative day when there is no further morning business but before the close of morning business and before the termination of the morning hour.
+49 p/form: 7. When a bill or joint resolution shall have been ordered to be read a third time, it shall not be in order to propose amendments, unless by unanimous consent, but it shall be in order at any time before the passage of any bill or resolution to move its commitment; and when the bill or resolution shall again be reported from the committee it shall be placed on the Calendar.
+50 p/form: <p.230> 8. When a bill or resolution is accompanied by a preamble, the question shall first be put on the bill or resolution and then on the preamble, which may be withdrawn by a mover before an amendment of the same, or ordering of the yeas and nays; or it may be laid on the table without prejudice to the bill or resolution, and shall be a final disposition of such preamble.
+51 p/form: 9. Whenever a private bill, except a bill for a pension, is under consideration, it shall be in order to move the adoption of a resolution to refer the bill to the Chief Commissioner of the Court of Claims for a report in conformity with section 2509 of title 28, United States Code.
+52 p/form: 10. No private bill or resolution (including so-called omnibus claims or pension bills), and no amendment to any bill or resolution, authorizing or directing (1) the payment of money for property damages, personal injuries, or death, for which a claim may be filed under chapter 171 of title 28, United States Code, or for a pension (other than to carry out a provision of law or treaty stipulation); (2) the construction of a bridge across a navigable stream; or (3) the correction of a military or naval record, shall be received or considered.
+53 head/topic: Amendments to:
+54 see: See "Amendments," pp. 24-125; "When Not in Order," pp. 111-119; "Call Up for Senate Consideration," pp. 33-49.
+55 head/topic: Bills on Calendar:
+56 see: See "Calendar," pp. 253-267; "Placed on Calendar-Objection Heard to Consideration After Second Reading," pp. 243-244.
+57 head/topic: Consideration of:
+58 see: See "Consideration, Question of," pp. 655-682; "Business Pending Before Committee, p. 661.
+59 head/topic: Consideration of and Passage by Unanimous Consent:
+60 p/body: The Senate has by unanimous consent provided in advance that upon receipt of a House bill in the Senate the following actions be deemed to have occurred: The bill be considered, all after its enacting clause be stricken and the text of a Senate bill as amended be inserted in its place, the bill be read a third time and passed, the Senate insist on its amendment, and the Chair appoint conferees. [1]
+61 p/body: On another occasion, unanimous consent was obtained for the Senate to receive a House bill during an adjourn- <p.231> ment of the Senate and for the bill upon its receipt to be considered and agreed to. [2]
+62 head/topic: Consideration of and Vote on Required by Statute:
+63 p/body: On one occasion, the Chair on its own initiative put the question on the passage of a measure the vote on passage of which was required by statute to occur by the end of a certain calendar day, immediately after announcing the result of a roll call vote which began before midnight on that day, and which concluded at approximately 12:10 a.m. the following day. [3]
+64 head/topic: Constitutionality of a Bill:
+65 see: See "Constitutionality of Amendments," pp. 52-54, 685.
+66 head/topic: Co-Sponsors:
+67 p/body: A Senator may introduce a bill or resolution for himself and as many other Senators as may see fit to join him; [4] in one case all 96 Senators joined each other on the same bill. [5] Unanimous consent is required for any Senator to add his name to a bill or resolution which has been introduced or submitted, [6] or to add the names of additional Senators as co-sponsors of a bill when the bill is next printed or reported. [7] The Joint Committee on Printing, as authorized by law, has adopted a resolution providing that the Public Printer shall not reprint any bill or joint resolution or amendment for the purpose of adding the names of additional sponsors, [8] and unanimous consent given by the Senate to reprint a measure for the purpose of adding additional names will not be honored by the Government Printing Office. [9]
+68 p/body: There is no rule authorizing a bill introduced by one Senator for himself and a number of other Senators to be designated by a specific name as to authors. [10]
+69 p/body: <p.232> On June 10, 1937, by unanimous consent, the name of a Senator was added as a co-sponsor of a resolution after its passage. [11]
+70 p/body: In 1913, a ruling was made that a resolution should be introduced by one Senator only, and not by one Senator for himself and another jointly. [12]
+71 p/body: Bills cannot be held at the desk for more than the day introduced for adding additional co-sponsors, except by unanimous consent. [13]
+72 head/topic: Debate of:
+73 see: See "Debate," pp. 716-797.
+74 head/topic: Desk Copy of Bill:
+75 p/body: When a bill under consideration by the Senate is ordered reprinted showing the amendments adopted by the Senate, the original official desk copy will continue to be used at the desk in the consideration of further amendments to be proposed thereto. [14]
+76 p/body: On one occasion the Senate used as the desk copy of a measure a committee print thereof in the absence of the printed version of the measure; [15] on another occasion by unanimous consent the Senate used as the desk copy of a measure a committee print of a House bill after granting unanimous consent that the provisions of the Senate companion measure for that bill be included as Senate amendments thereto. [16]
+77 head/topic: Division of Questions on Passage:
+78 see: See "Division of Pending Question," pp. 807-812.
+79 head/topic: Enacting or Resolving Words After First Section:
+80 p/body: It is not in order for an amendment to contain either a preamble or a resolving clause. [17]
+81 head/topic: <p.233> Enrollment Not on Parchment Paper:
+82 p/body: The Congress on one occasion passed, and the President signed, a joint resolution waiving the requirement contained in sections 106 and 107 of Title I, U.S. Code, that enrolled bills be printed on parchment paper, for the enrollment of a specific measure, and providing that such enrollment be in such form as may be certified by the Committee on House Administration. [18]
+83 head/topic: Form of Bills and Resolutions Changed:
+84 see: See also "Constitutional Amendments," pp. 683-686.
+85 p/body: The form of legislative proposals, by unanimous consent, or without objection, has been changed after their introduction.
+86 p/body: In 1838, the House changed a Senate joint resolution to a bill, and the Senate on the same day agreed to the House amendment. [19] In 1921, a Senate joint resolution, which requested the President to negotiate a treaty, was changed to a Senate resolution. [20] Senate joint resolutions on different occasions have been changed to Senate concurrent resolutions; [21] and in 1884, a joint resolution was changed in form to a Senate bill and passed as such. [22]
+87 p/body: As a courtesy to the House of Representatives in 1912, a House joint resolution was changed by amendment in the Senate to a House concurrent resolution, instead of adopting an original Senate concurrent resolution in lieu of the joint resolution and the latter was indefinitely postponed. [23] In 1940, when a joint resolution was reached on the call of the Calendar, a Senate resolution was submitted in lieu thereof and passed, by unanimous consent, and the joint resolution was indefinitely postponed. [24]
+88 p/body: During the consideration of a Senate concurrent resolution a motion to change it to a joint resolution is not in order, [25] but in 1888 a motion was agreed to which changed a House concurrent resolution to that of a joint <p.234> resolution, [26] and a similar action was taken in 1896. [27] In 1906, a concurrent resolution which contained a legislative provision was changed by unanimous consent to that of a joint resolution and passed, [28] and under a ruling of the Chair in 1951, such action can be taken by unanimous consent only. [29]
+89 p/body: In 1920, the House changed a Senate joint resolution to a concurrent resolution, in which amendments the Senate concurred; subsequently, in order to permit a proper parliamentary record of the proceedings to be made, the House passed a concurrent resolution embracing the same language; the Senate then reconsidered its vote agreeing to the House amendments to the joint resolution, and ordered it returned to the House, pursuant to its request, and agreed to the House concurrent resolution. [30]
+90 p/body: Concurrent resolutions have been changed to simple resolutions [31] and in 1892, when this was done on one occasion, it was held on appeal to be in the nature of a new resolution and would have to lie over 1 day on an objection. [32]
+91 p/body: On March 25, 1938, by unanimous consent the form of a Senate resolution, under consideration, was changed to that of a joint resolution and passed, [33] and on April 2, 1951, the Chair ruled that during the consideration of a Senate resolution, a motion to change its character to that of a joint resolution is not in order. [34]
+92 p/body: Senate simple resolutions by unanimous consent have been changed to concurrent resolutions. [35]
+93 p/body: In 1951, by unanimous consent, a concurrent resolution not before the Senate for consideration was modified by its author. [36]
+94 head/topic: Held at Desk by Unanimous Consent:
+95 p/body: When a bill is ordered held at the desk by unanimous consent it takes unanimous consent to take it from the <p.235> desk to allow any other proceeding to occur thereon, [37] or to proceed to its consideration. [38]
+96 head/topic: House Language in Bill Not Subject to a Point of Order:
+97 see: See "House Language," pp. 171, 174, 610-611.
+98 head/topic: House-Passed Bills—Lay Before Senate:
+99 p/body: Under Rule VII, paragraph 3, the Presiding Officer may, at any time, lay before the Senate any bill or other matter sent to the Senate by the President or the House of Representatives. For disposition of such matters, see "Calendar," pp. 253-267, and "References to Committees," pp. 1150-1169.
+100 p/body: A bill that may be received from the House of Representatives while the Senate is in executive session will be held at the desk until the Senate returns to legislative session; [39] it is not in order to lay such a message before the Senate while that body is in executive session. [40]
+101 head/topic: House-Passed Bills, Reference of:
+102 see: See "References to Committees," pp. 1150-1169.
+103 head/topic: Interpretation of Bills:
+104 see: See also "Interpretation of Amendments," p. 64.
+105 p/body: It is not in order for the Chair, on the question of final passage of a bill, to attempt to analyze such bill or describe its provisions. [41]
+106 head/topic: Introduction:
+107 p/body: Under Rule VII, the introduction of bills and joint resolutions is in order on a new legislative day during the transaction of morning business, following the submission of reports of committees and before the submission (or consideration) of other resolutions. [42] After this period <p.236> has expired or during the consideration of unfinished business Senators may introduce bills in the absence of objections by presenting them to the Presiding Officer's desk, which, with the approval of the Presiding Officer, shall be referred and entered on the Journal, "with the names of the Senators presenting them" and the Secretary of the Senate shall furnish a transcript of such entries to the official reporter of debates for publication in the Record. [43]
+108 p/body: Unanimous consent is required for the introduction of public bills and resolutions while the unfinished business is pending or at any time during a legislative day, except during the period prescribed by Rule VII [44] for the morning business; for example, the introduction of public bills and resolutions is not in order except by unanimous consent: during the correction of the Journal, [45] during consideration of a resolution opposing the seating of a Senator-elect; [46] during the consideration of a conference report under a unanimous consent agreement for a vote thereon at a specified hour; [47] or during a recess. [48]
+109 p/body: It is not in order, under the rule, for a Senator to interrupt a Senator having the floor for the purpose of introducing a bill or making a report, [49] even during the Morning Hour.
+110 p/body: Under the recent practices of the Senate, a Senator, in the course of a speech, frequently allows himself to be interrupted by another for the introduction of a bill or other matter, but if he yields over an objection or in the face of a notice that a point of order will be made, or if a point of order is made, the yielding would terminate his right to the floor, [50] unless unanimous consent is given for that purpose. [51]
+111 p/body: <p.237> Under a unanimous consent order to consider unobjected to bills on the Calendar only and transact no other business, the introduction of a joint resolution is not in order upon objection. [52]
+112 p/body: A Senator may object to the introduction of a bill, [53] in which case it may be introduced on the next legislative day as a matter of right. [54]
+113 p/body: Under Rule XIV, paragraph 1, whenever objection is made to the introduction of a bill, its introduction must be postponed for 1 legislative day, under the rule, [55] but the bill may be introduced as a matter of right during morning business on the next legislative day. [56]
+114 p/body: When a bill is sent to the desk and unanimous consent is requested for its immediate consideration, until that request is granted the bill is not considered to be introduced, is not numbered, has no official status, and the Chair cannot interpret its contents. [57]
+115 p/body: It is customary at the beginning of a session of Congress to await the delivery of the President's State of the Union message before the introduction of bills. [58] In recent years this practice has been modified somewhat.
+116 p/body: Debate during the introduction of bills is out of order. See "Morning Business," pp. 918-926, and "Debate," pp. 716-797.
+117 p/body: It is not in order during the introduction of bills and joint resolutions to read a speech into the Record over an objection. [59]
+118 head/topic: Introduction by General Order:
+119 p/body: The following excerpt from the Record, is the form of a general order to introduce bills and submit resolutions and amendments during the remainder of that Congress by presenting them at the desk of the Presiding Officer, obtained on March 7, 1974, by unanimous consent:
+120 p/form: <p.238> Mr. Robert C. Byrd. Mr. President, I ask unanimous consent that during the remainder of this Congress it be in order for the proper members of the staff to receive bills, resolutions, and amendments at the desk when signed and presented by a Senator at any time during the day of a session of the Senate when no question is raised thereon, and that in accordance with the rules, it be in order to refer them to the appropriate committee or to refer the amendments, or order them printed and to lie on the table, as requested by the said Senator. [60]
+121 head/topic: Lie on Table:
+122 see: See "Lie on Table," pp. 910-911.
+123 head/topic: Lie Over One Day:
+124 p/body: On objection, introduction of a bill must be postponed 1 day. See "Introduction," pp. 235-237; see also "Over Under the Rule," pp. 957-967.
+125 head/topic: Lost in Processing and Duplicates Furnished:
+126 p/body: Bills have been lost or mislaid during the period of processing them. The Senate has furnished the House of Representatives, in compliance with its request, copies of engrossed bills that had been lost. [61] The House of Representatives has furnished the Senate, in compliance with its request, copies of certain engrossed House bills that had been lost or mislaid. [62]
+127 p/body: Likewise, duplicate enrolled bills pursuant to a request of the President, have been supplied him to take the place of original bills which were lost after they were presented to him. [63]
+128 head/topic: Managers of a Bill:
+129 p/body: In the absence of an official designation, the Senator who occupies the seat of the Majority Leader is assumed to be manager of the measure as the designee of such leader, and the Senator who occupies the seat of the Mi- <p.239> nority Leader is assumed to be the minority manager as the designee of that leader. [64]
+130 head/topic: Morning Business:
+131 p/body: Introduction of bills is a portion of morning business. See also "Morning Business," pp. 918-926.
+132 head/topic: Numbering of Bills:
+133 p/body: By unanimous consent in 1973, a bill was held at the desk for printing until a particular number was reached. [65]
+134 head/topic: Original Bills Reported by Committee:
+135 see: See "Original Bills Reported by," p. 408.
+136 head/topic: Original Papers Lost:
+137 p/body: The original papers having been lost, after the passage of a bill by both Houses and a request for a conference having been granted, the Senate adopted a concurrent resolution to authorize the preparation of official duplicates. [66]
+138 head/topic: Passage of Bill—Question Not Divisible:
+139 see: See "Division of Pending Question," pp. 807-812.
+140 head/topic: Passage of Bill Vacated:
+141 see: See "Concurrent Resolutions," pp. 442-448.
+142 head/topic: Passage—Question on:
+143 p/body: When a House bill has been amended by the Senate, the question, after the third reading of the bill, is on the passage of the bill as amended. [67]
+144 head/topic: Placed on Calendar:
+145 see: See "Placed on Calendar-Objection Heard to Consideration After Second Reading," pp. 243-244.
+146 head/topic: <p.240> Postponement of:
+147 see: See "Postpone, Motion To," pp. 997-1003.
+148 head/topic: Preambles:
+149 see: See "Preambles," pp. 1005-1007.
+150 head/topic: President's Signature:
+151 see: See "President of the United States," pp. 1008-1018.
+152 head/topic: Private Bills:
+153 see: See "Private Bills," pp. 1033-1034.
+154 head/topic: Reading of Bill:
+155 see: See also "Introduction," pp. 235-237; "Reading," pp. 43-45, 1079; "Reading on Motion . . .," pp. 974-975; "Reading of Resolution," p. 1208.
+156 head/subhead: Bills Read Three Times Before Passage:
+157 p/body: Every bill and joint resolution shall receive three readings previous to its passage, which readings on demand of any Senator shall be on three different legislative days, except by unanimous consent, "and the Presiding Officer shall give notice at each reading whether it be the first, second, or third: Provided, That each reading may be by title only, unless the Senate in any case shall otherwise order." [68]
+158 p/body: Upon the timely demand of any Senator the three readings of a bill must occur on separate legislative days. [69]
+159 p/body: Rule XIV, paragraphs 2 and 3, provides that each of the three readings may be by title only unless the Senate in any case shall order otherwise. This order can be either by motion or by unanimous consent. If it is by motion and debate is permitted during the period of morning business, then the motion itself may be debated within the confines of that permitted debate. [70]
+160 p/body: <p.241> A Senator may move that one of the three required readings of a bill be a reading in full. [71]
+161 p/body: The Chair has stated in response to an inquiry that a pro forma session does not count as a legislative day for the purpose of advancing legislation under Rule XIV. [72]
+162 head/subhead: First and Second Reading Before Reference:
+163 see: See also "Bills and Resolutions, Reference to Committees," pp. 1154-1158.
+164 p/body: A bill that has been introduced may be read for the first time as a matter of right. [73]
+165 p/body: If a bill is introduced and read a first time, objection to a second reading will put that matter over one legislative day. [74]
+166 p/body: Bills and joint resolutions when introduced are read twice before their reference to the appropriate committees, [75] and a motion to place a bill on the Calendar or to refer it to a committee is not in order until it had its second reading. [76]
+167 p/body: A bill which has received its first reading on a previous legislative day will, when read the second time on the next legislative day, be referred to committee if no objection to further proceeding thereon is heard. [77] If an objection to further proceeding thereon is heard at that point, the bill or joint resolution will be placed on the calendar. [78]
+168 p/body: A bill must be read twice on separate legislative days before it can be referred, except by unanimous consent. [79]
+169 p/body: Under an agreement for the transaction of morning business, a bill introduced may be read the first time by title under the rule, and a second time by unanimous consent. [80]
+170 p/body: If objection is heard to the introduction of a public bill or joint resolution, that measure may be read the first time on the next legislative day, [81] and the second read- <p.242> ing, when objected to at the time of the first reading, must be postponed for 1 day, [82] since a bill or resolution may not be read a second time on the same day of its first reading upon objection being made. [83]
+171 p/body: If an objection is made to the second reading at time of introduction, it should be laid before the Senate for a second reading on the next day when the order of introduction of bills and joint resolutions is reached. [84]
+172 p/body: The second reading of a bill having been objected to on the day of its introduction, a motion made on a subsequent day, after the close of the morning business, that it be read a second time was held to be in order. [85]
+173 p/body: In one case in 1885, when the second reading at length was asked for and objected to, the Presiding Officer put the question to the Senate for decision. [86]
+174 p/body: The requirement of the second paragraph of Rule XIV, relating to reading of bills, will be satisfied by the reading of the bills the first and second times by title only, as determined by decision of the Chair on June 6 and 10, 1913, and as Rule XIV was amended on June 14, 1914. [87] If objection is made to the second reading of a House bill on the day of its first reading, it will go over a legislative day, when it will be read a second time. [88]
+175 p/body: A bill accompanying a report of a special joint committee may be read the first time by title, but, upon objection, its second reading must be postponed for 1 day; following its second reading, a motion to refer such bill to a standing committee is in order. [89]
+176 p/body: A committee, under the rule, is authorized to report an original bill or joint resolution, which, after its second reading, shall be placed upon the Calendar in the order in which it was reported, [90] in lieu of a bill previously re- <p.243> ferred to it. [91] Such a bill or joint resolution when reported shall be read once only upon objection being made to a second reading, which then goes over for 1 day. [92]
+177 p/body: The first and second readings of an original bill reported under an order of the Senate, during a recess of the Senate, were subsequently regarded as having been had. [93]
+178 p/body: A motion that the second reading of a bill be by title only and that such bill be printed in full in the Record is in order and not debatable, but under the rule, it would be subject to division on demand. [94]
+179 head/subhead: House Bills Read Before Reference:
+180 p/body: A bill received from the House may be read for the first time while the Senate is considering another bill, but no bill may be read more than once on the same legislative day without unanimous consent. [95]
+181 p/body: A bill received from the House may be read for the first time while the Senate is considering a matter under cloture. [96]
+182 head/subhead: Placed on Calendar-Objection Heard to Consideration After Second Reading:
+183 see: See also "Bills and Resolutions, Reference to Committees," pp. 1154-1158; "Calendar of Business," pp. 256-258.
+184 p/body: After a bill or joint resolution has been read a second time, if objection is heard to its further consideration at that time, under Rule XIV, paragraph 4, the bill will be placed on the Calendar by order of the Chair. [97]
+185 p/body: Under Rule XIV, paragraph 4, a joint resolution which has had its first reading on one legislative day, and then received its second reading on the next legislative day, was placed on the calendar upon objection to further consideration thereon. [98]
+186 p/body: <p.244> A bill which had its first reading on a given legislative day was read a second time on the next legislative day during the standing order of the Majority Leader, and when objection was heard to further proceedings thereon was placed on the calendar under Rule XIV. [99]
+187 p/body: A bill which has had its first reading and has remained at the desk pending its second reading on the next legislative day will be read the second time on that next legislative day during [100] or at the end [101] of the Morning Business, and upon objection to further consideration thereon will be placed on the calendar. [102]
+188 p/body: When a bill is laid before the Senate which came over from the House, it will be read a first time, and if an objection to its second reading is heard, the second reading will go over until the next legislative day. After the second reading, if objection is heard to its further consideration at that time, the bill will be ordered placed on the Calendar. This technique is used to get a House-passed bill on the Senate Calendar without reference to a committee. [103]
+189 head/subhead: Placed on Calendar Versus Referred to Committee:
+190 p/body: The precedents in the previous subsection reflect the current practice of the Senate. However, earlier precedents have provided that bills and joint resolutions could not be placed on the Calendar after second reading, but had to be referred to committee.
+191 p/body: In 1919, the Vice President ruled that a joint resolution which had been read for the second time must be referred to a committee, despite the contention of a Senator that Rule XIV, paragraph 4 required that it be placed on the Calendar. The Senator had argued that his objection to the referral of the bill to committee constituted the kind of objection to "further proceeding thereon" which would result in the measure being placed on the Calendar. [104] At times, however a Senate bill upon introduction or House bill which had been messaged to the Senate, would be placed on the Calendar instead of being referred, upon <p.245> objection to further proceedings thereon after second reading, under rule XIV, paragraph 4. [105]
+192 p/body: In 1948, the Senate took the same position as the Vice President had in 1919 when it declined to sustain a point of order submitted to it by the President pro tempore which claimed that a House bill which had been read the second time should be placed on the Calendar, if objection were made to further proceedings thereon. [106]
+193 p/body: The Senate reversed these earlier precedents in 1957, when it overruled a point of order submitted to it by the Vice President. The point of order argued that Rule XXV by using the language "shall be referred to committee" with respect to every committee, required referral of measures to committee, notwithstanding the language of Rule XIV providing for the placement of measures on the Calendar. [107]
+194 p/body: The issue was again joined in 1964 when the Chair overruled a point of order that claimed that Rule XXV mandated the referral of a House bill that had been read twice, after a Senator objected to further proceedings thereon and asked that the bill be placed on the Calendar. An appeal from that ruling was taken, and laid on the table. [108]
+195 p/body: In 1972, in response to parliamentary inquiries whether a bill that had been read twice could be referred to committee, the Chair stated that if objection were heard "there is no way in which that can be done at this time." [109]
+196 head/subhead: Third Reading:
+197 p/body: In the consideration of a bill or joint resolution, when the stage is reached that no amendment is pending and no one is seeking recognition, the measure is ordered engrossed (or the Senate amendments to a House measure) and read a third time. [110] The Presiding Officer is required to order the third reading of a bill if no amendments are pending and no Senator is seeking recognition. [111] The bill can be advanced to third reading in the <p.246> absence of any question being raised, or upon demand, it can be determined by a roll call vote, it being a definite action on the bill on the part of the Senate. [112]
+198 p/body: It is appropriate to request the yeas and nays on a third reading of a measure. [113]
+199 p/body: After a bill or joint resolution has been read a third time, [114] or has been engrossed and read a third time, [115] or a substitute amendment for a bill has been adopted and the bill read a third time, [116] an amendment is not in order except by unanimous consent, [117] unless its previous action is reconsidered; [118] likewise, should a vote rejecting a joint resolution be reconsidered, an amendment thereto is not in order unless the votes ordering the engrossment and third reading of the bill have been reconsidered. [119]
+200 p/body: By unanimous consent, an amendment may be added to a bill after it has passed, as was done on one occasion in 1888, when an order was adopted changing the Journal to show that the bill was amended prior to its third reading and passage. [120]
+201 p/body: In the case of the third reading, further amendments will be in order if a Senator was trying to get recognition at the time the third reading was had. [121]
+202 p/body: Amendments are not in order after third readings of a measure, but debate remains in order after a third reading just as it was before a third reading; [122] therefore, a Senator may still be recognized after the third reading of a measure has been requested. [123]
+203 p/body: <p.247> After the third reading of a bill, a motion to reconsider the vote agreeing to an amendment is not in order until the vote ordering the engrossment and third reading has first been reconsidered. [124]
+204 p/body: The Senate on one occasion having refused to order the third reading of a bill reconsidered that vote subsequently, and then recommitted the bill. [125]
+205 p/body: A demand for the reading of an engrossed bill prior to the usual reading of the bill by title on its third reading would defer action on its passage until the bill had been engrossed and the copy received from the printer. [126]
+206 p/body: After a bill or joint resolution has been read the third time, and the question stated to be on its passage, a demand that it have its third reading on another day is not in order. [127] Likewise, the reading of the text of a bill is not in order after the amendments have been engrossed and the bill has been read the third time. [128]
+207 head/subhead: Third Reading and Engrossment:
+208 p/body: In 1938, on one occasion, the Senate refused to order the engrossment and third reading of a bill. [129]
+209 p/body: After a bill has been read the third time, a demand for the reading of the engrossed bill is not in order. [130]
+210 p/body: In 1960, a motion was made to reconsider the vote by which a bill was read the third time, and that motion was laid on the table. [131]
+211 head/subhead: Title Only, Read on Motion To Consider:
+212 p/body: A Senator who makes a motion to proceed to the consideration of a bill is entitled to have the title, but not the body of the bill, read. [132]
+213 head/subhead: Various Practices Under the Rule:
+214 p/body: While a bill is being read for information, debate is not in order. [133]
+215 p/body: <p.248> The reading of a bill for the information of the Senate is not in order on a motion to proceed to its consideration. [134]
+216 p/body: A motion to proceed to the consideration of a bill having been agreed to, debate is in order prior to the reading of the bill. [135]
+217 p/body: An appropriation bill, previously read twice and referred under the rule, when subsequently taken up for consideration may be read at length upon demand, under the custom of the Senate; a demand, however, that it be again read for the consideration of amendments is not in order, but the amendments are subject to consideration without a further reading. [136] Under such circumstances, it is only necessary to read the amendments. [137] When the formal reading of a bill has been demanded, the original text of the bill, and not a committee substitute reported therefor, should be read. [138]
+218 p/body: A rollcall vote on a motion to proceed to the consideration of a bill, after a response has been made, cannot be interrupted by a demand for the reading of the bill; after such bill has been taken up, it would be in order to demand its reading. [139]
+219 head/topic: Reading of Bill Introduced During Recess Under Order Waived:
+220 see: See "First and Second Reading Before Reference," pp. 241-242.
+221 head/topic: Recommit:
+222 see: See "Recommit," pp. 1106-1123.
+223 head/topic: Recommit on Point of Order:
+224 see: See "Point of Order-Resolution Recommitted," p. 1119.
+225 head/topic: Reconsider:
+226 see: See "Reconsideration," pp. 1124-1149.
+227 head/topic: <p.249> Reference:
+228 see: See "References to Committees," pp. 1150-1169.
+229 head/topic: Reports:
+230 see: See "Reports," pp. 1176-1201.
+231 head/topic: Resolutions, Introduction of:
+232 see: See "Submittal of Resolutions," pp. 1210-1211.
+233 head/topic: Resolutions, Reading of:
+234 see: See also "Reading of Resolution," p. 1208.
+235 p/body: Concurrent and simple resolutions are not required to be read twice before reference and a third time before passage, as is the case for bills and joint resolutions as provided for under Rule XIV; however, if a resolution is submitted and immediate consideration thereof is requested, an objection under Rule XIV, paragraph 6, requires the resolution to go over a day. [140]
+236 p/body: Concurrent resolutions do not require the approval of the President, nor do they require three readings. [141]
+237 head/topic: Third Reading:
+238 see: See "Third Reading," pp. 245-247.
+239 head/topic: Titles of Bills and Resolutions:
+240 see: See also "Titles of Bills and Resolutions," p. 1293.
+241 p/body: The Senate has invoked cloture on two titles of a bill en bloc pursuant to the provisions of a unanimous consent agreement. [142]
+242 head/topic: Typographical Errors:
+243 p/body: Typographical errors in a printed Senate bill, as compared with the bill introduced, can be corrected without motion being made therefor. [143]
+244 head/topic: <p.250> Withdrawn:
+245 see: See "Postpone, Motion To," pp. 997-1003.
+246 head/major: <p.251> BILLS APPROVED BY BOTH HOUSES NOT OPEN TO AMENDMENT
+247 see: See "Amendments Between Houses," pp. 126-143.
+
+fn 1 (p.230): June 26, 1984, 98-2, Record, p. 18637.
+fn 2 (p.231): July 11, 1985, 99-1, Record, p. 18855.
+fn 3 (p.231): Sept. 19, 1986, 99-2, Record, p. 24937.
+fn 4 (p.231): See Jan. 23 and 30, 1961, 87-1, Record, pp. 1104-05, 1405; Feb. 20, 1961, 82-1, Record, p. 2350; Jan. 30, and 31, 1958, 85-2, Record, pp. 1323, 1418; Dec. 19, 1947, 80-1, Record, p. 11674; see also Feb. 16, 1967, 90-1, Record, p. 3730.
+fn 5 (p.231): Apr. 2, 1937, 75-1, Journal, pp. 194-95, Record, p. 3061; this was before the membership was increased to 100.
+fn 6 (p.231): Jan. 13, 1953, 83-1, Record, p. 352.
+fn 7 (p.231): Oct. 11, 1949, 81-1, Record, p. 14173; Oct. 19, 1949, 81-1, Record, p. 15031.
+fn 8 (p.231): Mar. 21, 1951, 82-1, Record, p. 2723.
+fn 9 (p.231): Jan. 6, 1955, 84-1, Record, p. 241.
+fn 10 (p.231): Mar. 12, 1952, 82-2, Record, p. 2141.
+fn 11 (p.232): June 10, 1937, 75-1, Record, p. 5515.
+fn 12 (p.232): Oct. 27, 1913, 63-1, Record, p. 5798.
+fn 13 (p.232): See Feb. 16, 1967, 90-1, Record, p. 3730.
+fn 14 (p.232): June 10, 1935, 74-1, Record, p. 8940; June 22, 1932, 72-1, Record, p. 13643; May 19, 1953, 83-1, Record, p. 5084.
+fn 15 (p.232): Dec. 16, 1982, 97-2, Record, p. 31313.
+fn 16 (p.232): July 23, 1984, 98-2, Record, pp. 20499, 20507.
+fn 17 (p.232): June 18, 1984, 98-2, Record, p. 16913.
+fn 18 (p.233): Dec. 10, 1985, 99-1, Record, p. 35552.
+fn 19 (p.233): July 9, 1838, 25-2, Journal, p. 1310.
+fn 20 (p.233): June 6, 1921, 67-1, Journal, p. 130, Record, p. 2136.
+fn 21 (p.233): Oct. 30, 1919, 66-1, Journal, p. 264, Record, p. 7755; Feb. 15, 1884, 48-1, Record, pp. 1142-43.
+fn 22 (p.233): Mar. 12, 1884, 48-1, Journal, p. 417, Record, p. 1790.
+fn 23 (p.233): Apr. 13, 1912, 62-2, Record, pp. 4702-04.
+fn 24 (p.233): Feb. 1, 1940, 76-3, Journal, p. 100, Record, pp. 904-05.
+fn 25 (p.233): See Mar. 21, 1951, 82-1, Record, pp. 2746-47.
+fn 26 (p.234): July 5, 1888, 50-1, Journal, pp. 1062-63, Record, pp. 5899, 5927.
+fn 27 (p.234): May 28, 1896, 54-1, Journal, p. 355, Record, p. 5828.
+fn 28 (p.234): Jan. 30, 1906, 59-1, Journal, p. 140, Record, p. 1758.
+fn 29 (p.234): Mar. 21, 1951, 82-1, Record, pp. 2746-47.
+fn 30 (p.234): Jan. 13, 14 and 15, 1920, 66-2, Journal, pp. 76-79, Record, pp. 1509-12, 1521, 1559-60, 1563.
+fn 31 (p.234): Feb. 8, 1940, 76-3, Record, p. 1218; June 16, 1938, 75-3, Record, p. 9549.
+fn 32 (p.234): Aug. 5, 1892, 52-1, Journal, pp. 423-24, Record, pp. 7070-71.
+fn 33 (p.234): Mar. 25, 1938, 75-3, Journal, p. 245, Record, p. 4085.
+fn 34 (p.234): Apr. 2, 1951, 82-1, Record, p. 3065.
+fn 35 (p.234): Feb. 2, 1903, 57-2, Record, p. 1562; Apr. 25, 1904, 58-2, Journal, p. 432.
+fn 36 (p.234): Apr. 13, 1951, 82-1, Record, p. 3858.
+fn 37 (p.235): Dec. 21, 1982, 97-2, Record, pp. 33107-08.
+fn 38 (p.235): Sept. 30, 1982, 97-2, Record, p. 26414.
+fn 39 (p.235): See June 15, 1957, 85-1, Record, p. 9176.
+fn 40 (p.235): See June 18, 1957, 85-1, Record, pp. 9431-33.
+fn 41 (p.235): Aug. 31, 1922, 67-2, Record, p. 12032.
+fn 42 (p.235): Rule VII, par. 1.
+fn 43 (p.236): See Dec. 6, 1927, 70-1, Record, p. 109; July 10, 1937, 75-1, Journal, p. 407, Record, p. 7018; Rule VII, par. 2; Jan. 19, 1938, 75-3, Record, p. 752; Aug. 2, 1917, 65-1, Record, p. 5693.
+fn 44 (p.236): Mar. 31, 1939, 76-1, Record, p. 3619; see Rule VII; Jan. 19, 1938, 75-3, Record, p. 752; June 28, 1945, 79-1, Record, p. 6904; Dec. 21, 1945, 79-1, Record, p. 12511; July 25, 1914, 63-2, Record, pp. 12725-26; Jan. 23, 1896, 54-1, Record, p. 904; July 10, 1937, 75-1, Journal, p. 407, Record, p. 7018.
+fn 45 (p.236): See Jan. 30, 1946, 79-2, Record, p. 557.
+fn 46 (p.236): See Dec. 6, 1927, 70-1, Record, p. 109.
+fn 47 (p.236): Dec. 23, 1913, 63-2, Record, p. 1471.
+fn 48 (p.236): Jan. 19, 1938, 75-3, Record, p. 752; Sept. 10, 1942, 77-2, Record, p. 7098; Feb. 5, 1954, 83-2, Record, p. 1390, Apr. 30, 1952, 82-2, Record, p. 4759.
+fn 49 (p.236): Aug. 18, 1914, 63-2, Record, p. 13902.
+fn 50 (p.236): See Mar. 21, 1939, 76-1, Record, p. 3052; Mar. 28, 1938, 75-3, Record, p. 4205; Nov. 18, 1921, 67-1, Record, p. 7895; June 10, 1913, 63-1, Record, p. 1935.
+fn 51 (p.236): July 10, 1937, 75-1, Journal, p. 407.
+fn 52 (p.237): Aug. 15, 1914, 63-2, Record, pp. 13783-84.
+fn 53 (p.237): Aug. 3, 1982, 97-2, Record, p. 19134; Aug. 12, 1982, 97-2, Record p. 20935.
+fn 54 (p.237): Aug. 12, 1982, 97-2, Record, p. 20935.
+fn 55 (p.237): Rule XIV, paragraph 1; Oct. 15, 1981, 97-1, Record, p. 24142; May 11, 1894, 53-2, Record, p. 4590; June 5, 1913, 63-1, Journal, p. 84, Record, p. 1899; Apr. 18 and 25, 1921, 67-1, Journal, 44, 52, Record, pp. 382, 595; Apr. 2, 1926, 69-1, Journal, p. 277, Record, pp. 6764-65; July 1, 1946, 79-2, Record, p. 8017; see also June 29, 1946, 79-2, Record, pp. 7950, 7954-55.
+fn 56 (p.237): Aug. 16, 1982, 97-2, Record, p. 21161.
+fn 57 (p.237): Mar. 5, 1986, 99-2, Record, pp. 3681-82.
+fn 58 (p.237): Jan. 3, 1941, 77-1, Record, p. 5.
+fn 59 (p.237): Feb. 26, 1924, 68-1, Record, p. 3136.
+fn 60 (p.238): Mar. 7, 1974, 93-2, Record, p. 5768; See also proceedings for Jan. 15, 1979, for such an order for the 96th Congress.
+fn 61 (p.238): July 19, 1886, 49-1, Record, p. 7147; Jan. 10, 1887, 49-2, Record, p. 474; Feb. 7, 1887, 49-2, Record, p. 1438; Jan. 31, 1895, 53-3, Record, p. 1562.
+fn 62 (p.238): May 15 and 16, 1894, 53-2, Record, pp. 4747, 4796; June 28, 1906, 59-1, Record, p. 9472.
+fn 63 (p.238): May 15, 1935, 74-1, Record, p. 7598; May 15, 1935, 74-1, Journal, p. 346, Record, p. 7598; May 27, 1938, 75-3, Record, p. 7601; Dec. 19, 1947, S.J. Res. 167 was presented to the President but lost and a duplicate was furnished.
+fn 64 (p.239): Oct. 4, 1988, 100-2, Record, p. S 14433; Nov. 13, 1985, 99-1, Record, p. 31671.
+fn 65 (p.239): May 17, 1973, 93-1, Record, p. 16145.
+fn 66 (p.239): Mar. 13 and 14, 1972, 92-2, Record, pp. 8195-96.
+fn 67 (p.239): See May 29, 1956, 84-2, Record, pp. 9248-50.
+fn 68 (p.240): Rule XIV, par. 2; Mar. 4, 1929, 70-2, Journal, p. 273; July 2, 1946, 79-2, Record, pp. 8093, 8096-97; July 3, 1946, 79-2, Journal, p. 395, Record, p. 8202; May 9 and 13, 1913, 63-1, Record, pp. 1393, 1408, 1409, 1495; Apr. 29, 1971, 92-1, Record, pp. 12779-81; Apr. 30, 1971, 92-1, Record, pp. 12792-93; Oct. 17, 1977, 95-1, Record, p. 33832.
+fn 69 (p.240): Dec. 20, 1982, 97-2, Record, pp. 32663-64.
+fn 70 (p.240): See Nov. 29, 1982, 97-2, Record, p. 27664.
+fn 71 (p.241): Dec. 10, 1982, 97-2, Record, p. 29910.
+fn 72 (p.241): See Feb. 26, 1987, 100-1, Record, p. S 2647.
+fn 73 (p.241): May 1, 1987, 100-1, Record, p. S 5794.
+fn 74 (p.241): Oct. 15, 1981, 97-1, Record, p. 24142.
+fn 75 (p.241): Rule XIV, par. 3.
+fn 76 (p.241): See June 4, 1900, 56-1, Record, p. 6523.
+fn 77 (p.241): Mar. 10, 1986, 99-2, Record, p. 4153.
+fn 78 (p.241): Mar. 11, 1987, 100-1, Record pp. S 2965-66.
+fn 79 (p.241): Rule XIV, pars. 2 and 3; Aug. 12, 1982, 97-2, Record, p. 21161; Aug. 6, 1971, 92-1, Record, pp. 30213-16; Sept. 8, 1971, 92-1, Record, p. 30889; Dec. 12, 1969, 91-1, Record, pp. 38717-18; May 22, 1978, 95-2, Record, pp. 14765-66.
+fn 80 (p.241): See Aug. 9, 1960, 86-2, Record, pp. 16009-19.
+fn 81 (p.241): June 5, 1913, 63-1, Journal, p. 84, Record, p. 1899.
+fn 82 (p.242): Ibid.
+fn 83 (p.242): Mar. 4, 1929, 70-2, Journal, p. 273; Apr. 18 and 25, 1921, 67-1, Journal, pp. 44, 52, Record, pp. 382, 595; July 2, 1946, 79-2, Record, pp. 8093, 8096-97; July 3, 1946, 79-2, Journal, p. 395, Record, p. 8202; May 9 and 13, 1913, 63-1, Record, pp. 1393, 1408-09, 1495.
+fn 84 (p.242): June 30 and July 1, 1884, 48-1, Record, pp. 5773, 5822, 5825-26; Aug. 19, 1960, 86-2, Record, pp. 16739, 16741-42; Sept. 5, 1959, 86-1, Record, pp. 18200-201; Aug. 22 and 23, 1958, 85-2, Record, pp. 19088-89, 19164, 19347; Aug. 5, 1971, Record, pp. 30046-48; Apr. 29, 1971, 92-1, Record, pp. 12779-81; Apr. 30, 1971, 92-1, Record, pp. 12792-93; Oct. 17, 1977, 95-1, Record, p. 33832.
+fn 85 (p.242): Aug. 14 and 16, 1911, 62-1, Journal, p. 172, Record, pp. 3877-78, 3997-99.
+fn 86 (p.242): Feb. 28, 1885, 48-2, Record, p. 2281.
+fn 87 (p.242): June 6 and 10, 1913, 63-1, Record, pp. 1903, 1932-33.
+fn 88 (p.242): June 19, 1957, 85-1, Record, pp. 9618-26; June 18, 1957, 85-1, Record, p. 9506; Aug. 1, 1955, 84-1, Record, pp. 12545, 12571; May 3, 1948, 80-2, Record, pp. 5170-76; Aug. 5, 1971, 92-1, Record, pp. 30046-48.
+fn 89 (p.242): Apr. 26 and 29, 1926, 69-1, Record, pp. 8203-04, 8411-12.
+fn 90 (p.242): Dec. 7, 1920, 66-3, Journal, p. 7, Record, pp. 18, 24.
+fn 91 (p.243): Apr. 22, 1914, 63-2, Journal, p. 244, Record, pp. 7069-70.
+fn 92 (p.243): Dec. 7, 1920, 66-3, Journal, p. 7, Record, pp. 18, 24.
+fn 93 (p.243): Feb. 5, 1954, 83-2, Record, p. 1390; Apr. 30, 1952, 82-2, Record, p. 4759.
+fn 94 (p.243): See June 20, 1957, 85-1, Record, p. 9778; see also Rule XV, paragraph 3.
+fn 95 (p.243): Aug. 2, 1983, 98-1, Record, pp. 22143-44.
+fn 96 (p.243): Aug. 3, 1983, 98-1, Record, p. 22450.
+fn 97 (p.243): Aug. 5, 1971, 92-1, Record, pp. 30046-48; Aug. 6, 1971, 92-1, Record, pp. 30213-16; Sept. 8, 1971, 92-1, Record, p. 30889; Apr. 29 and 30, 1971, 92-1, Record, pp. 12779-81, 12792-93; Aug. 10, 1972, 92-2, Record, pp. 27855, 27892-93; Sept. 12, 1973, 93-1, Record, pp. 29500, 29504; Oct. 9 and 10, 1973, 93-1, Record, pp. 33235, 33489; Nov. 19, 1973, 93-1, Record, p. 37725; Jan. 27, 1975, 94-1, Record, pp. 1304-07; see also Mar. 6, 1978, 95-2, Record, p. 5615; May 22, 1978, 95-2, Record, pp. 14765-66; Apr. 9, 1979, 96-1, Record, pp. 7630-31; Sept. 29, 1977, 95-1, Record, pp. 31660-61.
+fn 98 (p.243): Nov. 29, 1982, 97-2, Record, pp. 27664-65.
+fn 99 (p.244): Aug. 17, 1982, 97-2, Record, pp. 21657-58.
+fn 100 (p.244): Sept. 14, 1982, 97-2, Record, p. 23364; Nov. 20, 1980, 96-2, Record, p. 30345.
+fn 101 (p.244): May 25, 1982, 97-2, Record, pp. 11583-84.
+fn 102 (p.244): May 25, 1982, 97-2, Record, pp. 11583-84; Sept. 14, 1982, 97-2, Record, p. 23364; Nov. 20, 1980, 96-2, Record, p. 30345.
+fn 103 (p.244): Dec. 12, 1969, 91-1, Record, pp. 38717-18; Aug. 16, 1978, 95-2, Record, p. 26393.
+fn 104 (p.244): May 23, 1919, Record, pp. 128-129.
+fn 105 (p.245): Mar. 2, 1931, 71-3, Journal, p. 309; Jan. 16, 1932, 72-1, Journal, p. 154.
+fn 106 (p.245): May 3 and 4, 1948, 80-2, Record, pp. 5170-72, 5176, 5219-29.
+fn 107 (p.245): June 20, 1957, 85-1, Journal, pp. 332-333, Record, pp. 9777-9827, 9814.
+fn 108 (p.245): Feb. 26, 1964, 88-2, Record, pp. 3593-97, 3719.
+fn 109 (p.245): See Aug. 18, 1972, 97-2, Record, pp. 29309-20; see also Sept. 6, 1972, 92-2, Record, pp. 29445-46.
+fn 110 (p.245): See Aug. 20, 1960, 86-2, Record, p. 16910.
+fn 111 (p.245): Apr. 23, 1987, 100-1, Record, p. S 5369.
+fn 112 (p.246): Sept. 13, 1977, 95-1, Record, pp. 29080-81.
+fn 113 (p.246): Sept. 19, 1986, 99-2, Record, p. 24917.
+fn 114 (p.246): Sept. 6, 1888, 50-1, Record, p. 8335; Apr. 2, 1952, 82-2, Record, p. 3370; June 14, 1954, 83-2, Record, p. 8153; July 23, 1953, 83-1, Record, p. 9616; July 5, 1952, 82-2, Record, p. 9491; Jan. 14, 1921, 66-3, Record, p. 1415; Feb. 10, 1919, 65-3, Record, pp. 3052, 3060; Apr. 2, 1952, 82-2, Record, p. 3370.
+fn 115 (p.246): Jan. 10, 1907, 59-2, Record, p. 894.
+fn 116 (p.246): Aug. 4, 1972, 92-2, Record, pp. 26891-92.
+fn 117 (p.246): Feb. 1, 1945, 79-1, Record, p. 691; Apr. 10, 1945, 79-1, Record, p. 3248; July 27, 1955, 84-1, Record, pp. 11667-68; June 28, 1955, 84-1, Record, pp. 9337-38; June 10, 1948, 80-2, Record, p. 7680; Dec. 18, 1945, 79-1, Record, p. 12254; Feb. 10, 1919, 65-3, Record, pp. 3052, 3060; see also Mar. 8, 1941, 77-1, Record, p. 2096; Apr. 8, 1943, 78-1, Record, pp. 3122-23; Feb. 7, 1944, 78-1, Record, p. 1291; Apr. 2, 1936, 74-2, Record, pp. 4799-4804; Oct. 12, 1978, 95-2, Record, p. 36244.
+fn 118 (p.246): Mar. 12, 1940, 76-3, Record, p. 2695; see also Apr. 8, 1943, 78-1, Record, pp. 3122-23; Feb. 7, 1944, 78-1, Record, p. 1291.
+fn 119 (p.246): May 22, 1934, 73-2, Record, p. 9241.
+fn 120 (p.246): Apr. 4, 1888, 50-1, Record, p. 2683.
+fn 121 (p.246): June 14, 1943, 78-1, Record, p. 5824.
+fn 122 (p.246): Dec. 18, 1982, 97-2, Record, p. 32331.
+fn 123 (p.246): Dec. 18, 1982, 97-2, Record, p. 32324.
+fn 124 (p.247): Mar. 19, 1934, 73-2, Record, p. 4818.
+fn 125 (p.247): May 4 and 5, 1910, 61-2, Journal, pp. 338, 342, Record, pp. 5768, 5820.
+fn 126 (p.247): May 27, 1940, 76-3, Record, p. 6903; May 10, 1939, 76-1, Record, p. 5404; Sept. 10, 1959, 86-1, Record, p. 18914.
+fn 127 (p.247): June 7, 1924, 68-1, Record, p. 11137.
+fn 128 (p.247): Feb. 28, 1925, 68-2, Record, p. 5007.
+fn 129 (p.247): Apr. 14, 1938, 75-3, Journal, p. 309, Record, p. 5409.
+fn 130 (p.247): See May 27, 1940, 76-3, Record, p. 6903.
+fn 131 (p.247): Apr. 7, 1960, 86-2, Record, p. 7563.
+fn 132 (p.247): Aug. 10, 1962, 87-2, Record, p. 16124.
+fn 133 (p.247): July 5, 1921, 67-1, Journal, p. 181, Record, pp. 3347-48; see also Mar. 2, 1911, 61-3, Record, p. 3877.
+fn 134 (p.248): July 5, 1921, 67-1, Journal, p. 181, Record, pp. 3347-48.
+fn 135 (p.248): Feb. 20, 1895, 53-3, Record, p. 2430.
+fn 136 (p.248): Mar. 3, 1919, 65-3, Record, p. 4897.
+fn 137 (p.248): See Dec. 9, 1914, 63-3, Record, p. 47.
+fn 138 (p.248): See May 19, 1926, 69-1, Record, p. 9681.
+fn 139 (p.248): Jan. 27, 1915, 63-3, Journal, p. 75, Record, p. 2405.
+fn 140 (p.249): See Rule XIV on bills, joint resolutions and resolutions, requiring reading thereof; see also Dec. 8, 1826, 19-2, Journal, p. 28.
+fn 141 (p.249): Dec. 8, 1826, 19-2, Journal, p. 28.
+fn 142 (p.249): Aug. 13, 1986, 99-2, Record, p. 21295.
+fn 143 (p.249): June 26, 1913, 63-1, Record, p. 2179.

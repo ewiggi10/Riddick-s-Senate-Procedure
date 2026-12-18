@@ -1,0 +1,109 @@
+{
+ "config": {
+  "running_head": [
+   "MOTIONS",
+   "SENATE PROCEDURE",
+   "NEW LEGISLATIVE DAY"
+  ],
+  "part": 87,
+  "title": "Motions",
+  "kw_main": "motion",
+  "keywords": [
+   [
+    "motion",
+    "[Mm]otion|MOTION"
+   ]
+  ],
+  "page_start": {
+   "934": 300
+  },
+  "page_cut": {
+   "934": [
+    [
+     640,
+     653
+    ]
+   ]
+  },
+  "word_fixes": {
+   "936": [
+    [
+     "untimely.lo",
+     "untimely. @10",
+     null,
+     null
+    ]
+   ]
+  }
+ },
+ "markers": {
+  "10": {
+   "page": 936,
+   "replace": "@10"
+  }
+ },
+ "cite_fixes": {
+  "1.0": {
+   "pages": [
+    [
+     7505,
+     7505
+    ]
+   ],
+   "note": "Riddick prints p. 7305, but p. 7305 of the 1928 Record is a House page of April 26. The ruling is on the Senate's page for the date Riddick gives, May 1, 1928, p. 7505, shown here: Mr. Reed of Pennsylvania asks, “Does not a Senator lose the floor when he presents a motion which is put to a vote?” and the Vice President answers, “The Senator is correct,” adding that “the Chair will have to abide by the rule, which is that he shall recognize the Senator who first rises and addresses the Chair.”"
+  },
+  "4.0": {
+   "pages": [
+    [
+     918,
+     919
+    ],
+    [
+     940,
+     940
+    ]
+   ],
+   "note": "Riddick cites pp. 918 and 940; p. 919 is added. Mr. McGovern’s motion and Mr. Dirksen’s point of order are on p. 918, but the question the next sentence quotes (footnote 5, “Ibid.”) runs onto the top of p. 919: “the Chair submits to the Senate the question: Shall the point of order made by the Senator from Illinois be sustained? That question is debatable.” On p. 940 the point of order “is sustained.”"
+  },
+  "8.0": {
+   "dates": [
+    [
+     1982,
+     8,
+     20
+    ]
+   ],
+   "note": "Riddick dates this August 19, 1982, but p. 22544 is in the Senate’s proceedings of the next day, Friday, August 20, 1982 (pp. 22537–22673); the Senate pages of August 19 (pp. 22326–22502) hold no such ruling. The page is right. On it, when Mr. Hatfield says “I move the adoption of the conference report,” the Acting President pro tempore answers: “There is no such motion to move to adopt the conference report until the end. Then the question will be put. When the Senators have ceased to debate, then the question on the conference report will be put.”"
+  },
+  "11.0": {
+   "pages": [
+    [
+     15358,
+     15358
+    ]
+   ],
+   "note": "Riddick prints p. 15258, but that page belongs to the day before, September 17, 1914, and holds a debate on yielding the floor, not this ruling. The ruling is on September 18, 1914, the date Riddick gives, p. 15358, shown here: when Mr. Swanson tries to move to lay Mr. Burton’s motion to recommit on the table while Mr. Burton holds the floor, the Presiding Officer rules that “the Senator from Virginia can not take the Senator from Ohio from the floor without his consent” and that “it is not in order for one Senator when another has the floor to make a motion of the character indicated by the Senator from Virginia.”"
+  }
+ },
+ "extra_notes": {
+  "2.0": "Mr. Ellender’s motion to take up the bill and refer it to committee is at the foot of p. 14503; the ruling is on p. 14504, where Mr. Hickenlooper asks whether one motion may both consider the measure and, “as an integral part of it, to refer the measure to a committee,” and the Vice President answers that “under the precedents it is not.”",
+  "3.0": "Mr. Scott moves that the vote be taken at 2 p.m. on Tuesday, December 29; the Chair rules: “The motion of the Senator from Pennsylvania is not in order at this time.” Mr. Scott then withdraws it.",
+  "6.0": "This is a statement by Mr. Byrd confirmed by the Chair rather than a ruling on a point of order: “There is no such motion,” and the Chair: “The Senator is correct. That is not part of the rules of the Senate.” Mr. Byrd adds that the Senate “does not move the previous question.”",
+  "7.0": "Mr. Byrd’s parliamentary inquiry uses almost the words of Riddick’s sentence; the Chair (Mr. Weicker) answers that “there is no such rule.”",
+  "9.0": "Mr. Hale offers a motion while Mr. Spencer holds the floor; Mr. Walsh makes the point of order that Mr. Hale “has no right to address the Chair,” and the Chair holds it “well taken.”",
+  "9.1": "This Journal page is headed “May 16” because the Senate was still in the legislative day of Thursday, May 16, 1929, which ran on by recesses. On it, when Mr. Sackett, who had the floor, refused to yield for Mr. Black’s motion to adjourn, the Presiding Officer (Mr. McNary) ruled: “A motion to adjourn is in order when the Senator making the motion has possession of the floor, but one Senator can not take the Senator who has the floor off the floor for the purpose of moving an adjournment unless the Senator having the floor voluntarily yields.”",
+  "9.2": "The same ruling as on the Journal page: one Senator “can not take the Senator who has the floor off the floor for the purpose of moving an adjournment unless the Senator having the floor voluntarily yields.”",
+  "9.3": "Mr. Long moves to take up a conference report while Mr. Hartke holds the floor; the Chair: “The Senator from Indiana has the floor now, and he cannot be taken off the floor.”",
+  "9.4": "The Chair states the rule: before a motion can be made, the Senator must be recognized by the Chair.",
+  "10.0": "The Chair rules a motion to waive “too late” because it must be made before the Chair’s ruling, and says it “did not observe the Senator from Ohio on his feet addressing the Chair in a timely manner.” (On p. 24908 Mr. Metzenbaum gets unanimous consent to offer the motion.)",
+  "12.0": "Mr. Blair: “That motion can not be made while I am on the floor, I submit.” The President pro tempore: “The Senator from New Hampshire has a right to the floor.”",
+  "13.0": "This answers Mr. Russell’s parliamentary inquiry: “If anyone asks that a motion be reduced to writing, then it must be done.”",
+  "13.1": "The matter is on p. 38902, where Mr. Long asks that Mr. Allen’s motion be made in writing and the Presiding Officer asks Mr. Allen to submit it in writing; p. 38903 has only the end of the vote.",
+  "14.0": "Mr. Evans says the motion just made “must be placed in writing,” and the Chair answers: “The Senator is correct. The motion must be submitted in writing.”",
+  "15.0": "On this Journal page “the foregoing motion of Mr. Lenroot” is resumed, “the same having been reduced to writing, upon the motion of Mr. Jones of Washington.”",
+  "15.1": "On p. 7286 the Chair first holds that the motion “was taken down by the reporters, and it has been reduced to writing”; on p. 7290 it reverses itself, says it was in error, and holds that “any Senator can now demand or insist that the motion shall be reduced to writing,” after Rule XXI is read. This is the ruling of footnote 16 (“Ibid.”). The pages between, 7287–7289, carry the rest of the debate.",
+  "15.2": "This Journal page is headed “February 19” because the Senate was still in the legislative day of Friday, February 19, 1915, which ran on by recesses. On it, “Mr. Fletcher requested that the motion be reduced to writing,” and Mr. Smith of Georgia then “submitted the following motion in writing.”",
+  "15.3": "Mr. Smith of Georgia makes his motion to reconsider orally on p. 4812; on p. 4813 Mr. Fletcher asks that it be put in writing and the Vice President rules that if this is insisted upon “it must be reduced to writing”; the written motion is read on p. 4814.",
+  "15.4": "“Has the motion to lay on the table been submitted in writing?” The Presiding Officer: “The motion has not been submitted in writing. If the Senator from California wishes to insist upon that, I am sure that the Senator from Texas will oblige.”"
+ }
+}

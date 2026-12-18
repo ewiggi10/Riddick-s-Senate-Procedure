@@ -1,0 +1,18 @@
+{
+ "4.0": {
+  "file": "jrn/62-2_p79.pdf",
+  "size": 1118400,
+  "raw": 1118400,
+  "volume": "SERIALSET-06118_00_00-001-0000-0000",
+  "volume_label": "Senate Journal, 62d Congress, 2d session",
+  "pdf": "https://www.govinfo.gov/content/pkg/SERIALSET-06118_00_00-001-0000-0000/pdf/SERIALSET-06118_00_00-001-0000-0000.pdf",
+  "pages": [
+   {
+    "printed": 79,
+    "idx": 78,
+    "header_ok": "eye",
+    "date_ok": null
+   }
+  ]
+ }
+}

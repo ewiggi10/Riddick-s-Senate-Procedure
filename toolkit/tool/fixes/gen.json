@@ -1,0 +1,46 @@
+{
+ "config": {
+  "running_head": [
+   "SENATE PROCEDURE",
+   "GENTLEMEN'S AGREEMENT"
+  ],
+  "part": 65,
+  "title": "Gentlemen's Agreement",
+  "kw_main": "agreement",
+  "keywords": [
+   [
+    "agreement",
+    "[Aa]greement|AGREEMENT|[Uu]nderstanding"
+   ]
+  ],
+  "page_start": {
+   "853": 255
+  },
+  "page_cut": {
+   "853": [
+    [
+     630,
+     657
+    ]
+   ]
+  },
+  "word_fixes": {
+   "853": [
+    [
+     "ing.I",
+     "ing.1",
+     null
+    ]
+   ]
+  }
+ },
+ "tokens": {},
+ "seqs": [],
+ "cite_fixes": {},
+ "markers": {},
+ "extra_notes": {
+  "1.0": "This Journal page is headed “February 24” because the Senate was then in the legislative day of Monday, February 24, 1936, which ran on by recesses; the proceedings of calendar day Thursday, April 23, 1936, begin on p. 235. On p. 238, in the right-hand column, Mr. Neely asks in a parliamentary inquiry whether “either the Chair or the Senate” has “any power to enforce any private agreement between Senators concerning debate in this body.” The Presiding Officer: “the Chair has no such power. * * * There is nothing in the record about the agreement, and therefore it is just a ‘gentlemen’s agreement’ between Senators, and they can repudiate it, stick by it, or modify it.”",
+  "1.1": "November 20, 1942, the anti-poll-tax bill. On p. 9023 Mr. Connally proposes, for the bill’s opponents, to withdraw their objections to taking it up on the understanding that the majority leader file for cloture and that the Senate vote on cloture the next Monday at 1 o’clock. On the following pages Mr. Barkley calls it “an informal agreement” he is willing to have made part of the Record, and Senators debate whether it needs unanimous consent; on p. 9025 the Presiding Officer “understands that it is a gentleman’s agreement,” and Mr. Barkley says it is not a matter for which unanimous consent is required. The exchanges over the so-called gentlemen’s agreement go on to p. 9029."
+ },
+ "page_notes": {}
+}

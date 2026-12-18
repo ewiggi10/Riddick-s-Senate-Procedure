@@ -1,0 +1,49 @@
+{
+ "config": {
+  "running_head": [
+   "SENATE PROCEDURE",
+   "LEGISLATIVE PROPOSALS—CONSIDERATION OF AND DEBATE OF"
+  ],
+  "part": 79,
+  "title": "Legislative Reorganization Act",
+  "kw_main": "rule",
+  "keywords": [
+   [
+    "rule",
+    "[Rr]ule|RULE|[Rr]eorganization|[Rr]esolution"
+   ]
+  ],
+  "page_start": {
+   "906": 270
+  },
+  "word_fixes": {
+   "906": [
+    [
+     "l",
+     "1",
+     null,
+     341.624228
+    ]
+   ]
+  },
+  "text_links": [
+   [
+    "Legislative Reorganization Act of 1946",
+    [
+     "stat-60-814"
+    ]
+   ]
+  ]
+ },
+ "tokens": {
+  "1949,81-1,": "1949, 81-1,",
+  "pp.1327-28.": "pp. 1327-28."
+ },
+ "seqs": [],
+ "cite_fixes": {},
+ "markers": {},
+ "extra_notes": {
+  "1.0": "February 17, 1949. At the foot of p. 1327’s middle column Mr. Hayden, from the Committee on Rules and Administration, asks immediate consideration of a Senate resolution giving the Committee on the Judiciary additional professional staff and clerical assistants, beyond the number fixed by the Legislative Reorganization Act of 1946. In the right column Mr. Saltonstall asks whether the resolution does not “amend the Legislative Reorganization Act”; Mr. Hayden: “It would require a joint resolution to amend the law”; Mr. Taft: “I do not think we should let stand the statement that an amendment of a rule of the Senate requires a joint resolution. The act, on its face, clearly states that rules relating to the Senate may be changed as other rules are changed in the Senate, by action of the Senate alone.” Mr. Hayden explains that the proposal began as a joint resolution and was changed to a simple Senate resolution, and Mr. Taft reads section 101 of the Act. At the top of p. 1328 he concludes: “So that those rules can be changed so far as they relate to Senate committees by a simple Senate resolution, and do not require a joint resolution”; Mr. Hayden: “That is a correct statement.” The resolution is then considered and agreed to."
+ },
+ "page_notes": {}
+}

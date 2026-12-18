@@ -1,0 +1,80 @@
+{
+ "config": {
+  "running_head": [
+   "SENATE PROCEDURE",
+   "LENGTH OF DAILY SESSIONS"
+  ],
+  "part": 80,
+  "title": "Legislative Sessions",
+  "kw_main": "executive",
+  "keywords": [
+   [
+    "executive",
+    "[Ee]xecutive|EXECUTIVE|[Ll]egislative|[Nn]omination|[Tt]reaty"
+   ]
+  ],
+  "force": {
+   "See \"Daily Sessions,\" p. 712.": "see"
+  }
+ },
+ "tokens": {
+  "to'": "to"
+ },
+ "seqs": [
+  [
+   [
+    "Session-Out"
+   ],
+   [
+    "Session—Out"
+   ]
+  ]
+ ],
+ "cite_fixes": {
+  "10.2": {
+   "dates": [
+    [
+     1925,
+     1,
+     24
+    ],
+    [
+     1925,
+     1,
+     26
+    ]
+   ],
+   "note": "Footnote 10 gives pp. 2403–04 and 2443 all under January 24, 1925, but p. 2443 is in the Record of Monday, January 26, 1925, the next day the Senate sat. Pp. 2403–04 are January 24: Mr. Heflin answers a New York World article on his opposition to Mr. Stone’s nomination, Mr. Curtis makes the point of order that the matter belongs in executive session, and the President pro tempore sustains it. On p. 2443 (January 26), under “Reversal of Ruling on Point of Order,” the President pro tempore says he “misinterpreted” the rule and “the point of order should have been overruled instead of sustained.” Both days are shown."
+  }
+ },
+ "markers": {},
+ "extra_notes": {
+  "1.0": "September 16, 1919, during the Versailles treaty in executive session. At the foot of p. 5511 Mr. Smoot moves “that the Senate proceed to the consideration of legislative business,” and Mr. Hitchcock objects to leaving the treaty. On p. 5512 the President pro tempore asks whether the motion is debatable; Mr. Smoot: “this is simply a motion to return to legislative session”; the Chair holds that the motion “is not a debatable motion.”",
+  "1.1": "June 4, 1946. Mr. Maybank moves “that the Senate resume the consideration of legislative business”; later on the page, under “Resumption of Legislative Session,” Mr. Barkley makes the same motion, and when Mr. Maybank suggests the absence of a quorum the Presiding Officer answers: “The motion is not debatable.”",
+  "2.0": "March 13, 1890. Mr. Call’s resolution “That the consideration of the nominations of Charles Swayne … and Joseph N. Stripling” be had in open session is read; Mr. Chandler’s question of order is that it “is not in order in open session, but relates wholly to a matter of executive session,” and the Presiding Officer sustains it. Mr. Call appeals, then lets the matter go over.",
+  "2.1": "Senate Journal, March 17, 1890. Under “Proposed Amendments to Rules,” Mr. Call asks the reading of his resolution to allow the Swayne and Stripling nominations to be considered in open executive session, and “the President pro tempore declined to entertain” it. This page ends the day’s Journal and begins that of Tuesday, March 18.",
+  "2.2": "March 17, 1890. Under “Proposed Change of Rule,” Mr. Call presents his notice again; the President pro tempore “holds that any motion to consider executive business must be made in executive session, and he can not now, therefore, entertain the motion of the Senator from Florida.”",
+  "3.0": "Senate Journal, January 21, 1884. Mr. Van Wyck submits a resolution that the reciprocity treaty with Mexico be considered in open session; Mr. Anthony objects to its reception as business for executive session, and the Presiding Officer (Mr. Harris) decides that the resolution is not in order. Mr. Van Wyck appeals, and the doors are closed on Mr. Edmunds’s motion.",
+  "3.1": "January 21, 1884. The same: Mr. Edmunds, “It is not in order here; it is executive business”; the Presiding Officer: “The Chair would hold that the resolution is not in order in legislative session.”",
+  "4.0": "June 18, 1935. Near the foot of the page, under “John Monroe Johnson,” Mr. Copeland, “As in executive session,” reports the nomination of John Monroe Johnson to be Assistant Secretary of Commerce; Mr. Vandenberg: “I object to receiving the report at this time,” and the report is not received.",
+  "5.0": "May 21, 1929. Mr. Black asks unanimous consent that the roll-call vote in executive session on the nomination of Judge Lenroot be printed in the Record; Mr. Bingham makes the point that the request “should properly be made in executive session and not in legislative session.” When Mr. Black then moves it, the Vice President: “The Chair will hold that such a motion can only be made in executive session.”",
+  "6.0": "Senate Journal, January 27, 1925 (calendar day January 28). Mr. Sterling reads certain documents relating to a nomination pending before the Senate (Harlan F. Stone’s, to the Supreme Court), and Mr. McKellar raises the question of order that the matter was one for executive session and contrary to the rules of the Senate.",
+  "6.1": "January 27, 1925. The debate on Mr. Sterling’s reading of papers from the Judiciary Committee’s files on Mr. Stone’s nomination; on p. 2515 the Presiding Officer (Mr. Willis) rules on the point of order.",
+  "7.0": "Senate Journal, May 24, 1928, a sitting that ran past midnight (the page marks “Calendar day, Friday, May 25, 1928”). During Mr. Tydings’s speech Mr. Norris raises a question of order that he is discussing what took place in executive session.",
+  "7.1": "The Senate’s sitting of May 24 ran past midnight, so the Record files this page under May 25 (the Journal page of footnote 7 marks the calendar day). Mr. Tydings speaks of the Senate’s rejection of Commissioner Esch; Mr. Norris: “The Senator from Maryland is discussing what took place in an executive session of the Senate, and I call him to order,” and “is not in order in discussing executive business.”",
+  "8.0": "February 28, 1903. Mr. Rawlins discusses the Panama canal treaty in legislative session; Mr. Hoar says he would move to proceed to legislative business with closed doors, and Mr. Cullom makes “the point of order that the Senator from Utah is out of order in discussing in legislative session” the treaty pending in executive session.",
+  "9.0": "February 6, 1888. On Mr. Riddleberger’s remarks about the treaty with Great Britain, the President pro tempore rules: “The proceedings and transactions in executive session being separately recorded and journalized are not the subject of discussion in legislative session. It is a violation of the rules of the Senate to refer in legislative session to any matter upon the Executive Calendar until the injunction of secrecy is removed.”",
+  "10.0": "Senate Journal, legislative day of May 16, 1929 (the page is headed May 16; this sitting is the calendar day May 21). Mr. Blaine reads an article in the Washington News of that day purporting to give the roll call in executive session on Irvine L. Lenroot’s nomination; Mr. Reed’s question of order that this violated Rule XXXVIII is overruled by the Vice President.",
+  "10.1": "Senate Journal, June 9, 1919. Mr. Borah, while reading a purported copy of the treaty of peace with Germany, is met by Mr. Swanson’s question of order that it violated Rule XXXVI to publish the treaty before the injunction of secrecy was removed; the Presiding Officer (Mr. Walsh of Massachusetts) overrules it.",
+  "11.0": "July 15, 1914. Mr. Borah reads newspaper accounts of Thomas D. Jones’s testimony on his nomination to the Federal Reserve Board; Mr. Lee of Maryland makes the point of order that he is reading proceedings in executive session; the Presiding Officer (Mr. Pittman): “The Senator from Idaho is reading what purports to be from a newspaper, and is commenting on it. The point of order … is overruled.”",
+  "12.0": "March 17, 1890. Mr. Cockrell presents a memorial remonstrating against the ratification of the extradition treaty with Russia; the President pro tempore thinks it had better be presented in executive session; after debate he puts the question “Shall the petition be received in legislative session?”",
+  "13.0": "January 19, 1903, in executive session. Mr. Bate asks whether a motion to go back into legislative session is needed; the President pro tempore: “A motion must be made in executive session, providing the Senate wishes to come out from executive session at 2 o’clock and take up the bill” (the statehood bill, the unfinished business); Mr. Cockrell: “Or at any other time.”"
+ },
+ "page_notes": {},
+ "joins": [
+  [
+   "664-",
+   "669"
+  ]
+ ]
+}

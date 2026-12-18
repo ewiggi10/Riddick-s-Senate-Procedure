@@ -1,0 +1,524 @@
+{
+ "config": {
+  "running_head": [
+   "CONSIDERATION, QUESTION OF",
+   "SENATE PROCEDURE"
+  ],
+  "part": 36,
+  "kw_main": "consider",
+  "keywords": [
+   [
+    "consider",
+    "\\b[Cc]onsider"
+   ],
+   [
+    "proceed",
+    "\\b[Pp]roceed"
+   ],
+   [
+    "motion",
+    "\\b[Mm]otion"
+   ]
+  ],
+  "toc_opening": [
+   "Rule "
+  ],
+  "force": {
+   "[Reported Bills and Certain Motions Lie Over One": "label",
+   "Legislative Day and Reports Lie Over Two Days]": "label",
+   "of:": "topic"
+  },
+  "word_fixes": {
+   "668": [
+    [
+     "matter.so",
+     "matter. @80"
+    ]
+   ]
+  },
+  "law_targets": {
+   "96": [
+    "cba-904"
+   ]
+  }
+ },
+ "markers": {
+  "10": {
+   "page": 659,
+   "replace": "lo"
+  },
+  "80": {
+   "page": 668,
+   "replace": "@80"
+  },
+  "85": {
+   "page": 668,
+   "replace": "ss"
+  }
+ },
+ "footnote_pages": {
+  "679": [
+   [
+    146,
+    "See Mar. 12, 1884, 48-1, Record, p. 1795."
+   ],
+   [
+    147,
+    "Feb. 12, 1885, 48-2, Record, p. 1549."
+   ],
+   [
+    148,
+    "Nov. 16, 1937, 75-2, Record, p. 39; Nov. 23, 1937, 75-2, Record, p. 266."
+   ],
+   [
+    149,
+    "Feb. 12, 1885, 48-2, Record, p. 1549; July 12, 1932, 72-1, Record, p. 15096; see Mar. 12, 1884, 48-1, Record, p. 1795."
+   ],
+   [
+    150,
+    "Mar. 27, 1936, 74-2, Record, p. 4491."
+   ]
+  ],
+  "680": [
+   [
+    151,
+    "Feb. 23, 1887, 49-2, Record, p. 2122; Jan. 22, 1891, 51-2, Record, p. 1664; Feb. 15, 1875, 43-2, Journal, pp. 270-71, Jan. 29, 1915, 63-3, Record, pp. 2584-85; see Jan. 23, 1963, 88-1, Record, p. 856."
+   ],
+   [
+    152,
+    "Dec. 2, 1982, 97-2, Record, p. 28443."
+   ],
+   [
+    153,
+    "See Feb. 7 and July 21, 1980, 96-2, Record, pp. 2455, 18710."
+   ]
+  ]
+ },
+ "seqs": [
+  [
+   [
+    "V",
+    "ote"
+   ],
+   [
+    "Vote"
+   ]
+  ],
+  [
+   [
+    "To",
+    "Consider-When",
+    "in"
+   ],
+   [
+    "To",
+    "Consider—When",
+    "in"
+   ]
+  ],
+  [
+   [
+    "This",
+    "paragraph-"
+   ],
+   [
+    "This",
+    "paragraph—"
+   ]
+  ],
+  [
+   [
+    "apply",
+    "to-"
+   ],
+   [
+    "apply",
+    "to—"
+   ]
+  ],
+  [
+   [
+    "the",
+    "I-day",
+    "requirement"
+   ],
+   [
+    "the",
+    "1-day",
+    "requirement"
+   ]
+  ],
+  [
+   [
+    "Committees-Bills",
+    "Before,"
+   ],
+   [
+    "Committees—Bills",
+    "Before,"
+   ]
+  ],
+  [
+   [
+    "pp.",
+    "832-",
+    "842."
+   ],
+   [
+    "pp.",
+    "832-842."
+   ]
+  ],
+  [
+   [
+    "Business,\"",
+    "pp",
+    "..",
+    "664-669;"
+   ],
+   [
+    "Business,\"",
+    "pp.",
+    "664-669;"
+   ]
+  ],
+  [
+   [
+    "Ordered",
+    "To-Consideration",
+    "of:"
+   ],
+   [
+    "Ordered",
+    "To—Consideration",
+    "of:"
+   ]
+  ],
+  [
+   [
+    "pp.",
+    "957",
+    "-967;"
+   ],
+   [
+    "pp.",
+    "957-967;"
+   ]
+  ],
+  [
+   [
+    "Motion-Consider",
+    "Not"
+   ],
+   [
+    "Motion—Consider",
+    "Not"
+   ]
+  ],
+  [
+   [
+    "pp.",
+    "902-",
+    "904."
+   ],
+   [
+    "pp.",
+    "902-904."
+   ]
+  ],
+  [
+   [
+    "Motion-Table,",
+    "Postpone,"
+   ],
+   [
+    "Motion—Table,",
+    "Postpone,"
+   ]
+  ],
+  [
+   [
+    "Recess-Effect",
+    "on"
+   ],
+   [
+    "Recess—Effect",
+    "on"
+   ]
+  ],
+  [
+   [
+    "p.",
+    "67l."
+   ],
+   [
+    "p.",
+    "671."
+   ]
+  ],
+  [
+   [
+    "pp.",
+    "1034-",
+    "1037."
+   ],
+   [
+    "pp.",
+    "1034-1037."
+   ]
+  ],
+  [
+   [
+    "bill",
+    "con",
+    "tin",
+    "ues",
+    "to"
+   ],
+   [
+    "bill",
+    "continues",
+    "to"
+   ]
+  ]
+ ],
+ "tokens": {
+  "Treaties~": "Treaties,",
+  "legisla~ive": "legislative",
+  "anyone": "any one",
+  "pp.l091-1105.": "pp. 1091-1105.",
+  "tion,see": "tion, see"
+ },
+ "para_join": [
+  "tion of a national emergency,"
+ ],
+ "fn_replace": {
+  "2": [
+   [
+    "Record,\\ p\\.\\ 13213;\\ 11ar\\.\\ 19,\\ 1928",
+    "Record, p. 13213; Mar. 19, 1928"
+   ]
+  ],
+  "9": [
+   [
+    "Mar\\.\\ 17,\\ 1925,\\ 69·SpeciaJ\\ Session,\\ Record,\\ p\\.\\ 310\\.",
+    "Mar. 17, 1925, 69-Special Session, Record, p. 310."
+   ]
+  ],
+  "77": [
+   [
+    "July\\ 5,\\ 1921,\\ 67\\-1,\\ ,\\ Journal,\\ p\\.\\ 181",
+    "July 5, 1921, 67-1, Journal, p. 181"
+   ]
+  ],
+  "86": [
+   [
+    "Feb\\.\\ 7,\\ 1925,\\ 68\\-2,\\ Jou\\ rnal,\\ p\\.\\ 165",
+    "Feb. 7, 1925, 68-2, Journal, p. 165"
+   ]
+  ],
+  "120": [
+   [
+    "See\\ JuJy\\ 18,\\ 1945,\\ 79\\-1,\\ Record,\\ p\\.\\ 7674\\.",
+    "See July 18, 1945, 79-1, Record, p. 7674."
+   ]
+  ],
+  "127": [
+   [
+    "Aug\\.n,\\ 1937,\\ 75\\-1,\\ Record",
+    "Aug. 11, 1937, 75-1, Record"
+   ]
+  ],
+  "129": [
+   [
+    "68\\-1,\\ Record,\\ p\\.UI51\\.",
+    "68-1, Record, p. 11151."
+   ]
+  ],
+  "156": [
+   [
+    "75\\-2,\\ Record,\\ pp\\.\\ 22S\\-29;\\ Apr\\.\\ 2S,\\ 1942",
+    "75-2, Record, pp. 228-29; Apr. 28, 1942"
+   ],
+   [
+    "3745;\\ June\\ 5,\\ 1950,\\ Sl\\-2,\\ Record,\\ p\\.\\ SOlO\\.",
+    "3745; June 5, 1950, 81-2, Record, p. 8010."
+   ]
+  ],
+  "157": [
+   [
+    "Sl\\-2,\\ Record,\\ p\\.\\ SOlO;\\ Sept\\.\\ 19,\\ 1966,\\ S9\\-2",
+    "81-2, Record, p. 8010; Sept. 19, 1966, 89-2"
+   ]
+  ],
+  "158": [
+   [
+    "June\\ 5,\\ 1950,\\ 81\\-2,\\ Record,\\ p\\.\\ SOlO\\.",
+    "June 5, 1950, 81-2, Record, p. 8010."
+   ]
+  ]
+ },
+ "day_cites": {
+  "23": [
+   {
+    "span": "Record, p. 7974",
+    "kind": "record",
+    "dates": "Apr. 22, 1926",
+    "sess": "69-1",
+    "pages": "p. 7974"
+   }
+  ],
+  "134": [
+   "February 27, 1986"
+  ]
+ },
+ "cite_fixes": {
+  "1.3": {
+   "dates": [
+    [
+     1904,
+     12,
+     16
+    ],
+    [
+     1905,
+     1,
+     4
+    ]
+   ],
+   "note": "Riddick’s cites two days here, “Dec. 16, 1904, and Jan. 4, 1905, 58-3, Record, pp. 363, 442”: p. 363 is in the proceedings of December 16, 1904, and p. 442 in those of January 4, 1905. Both pages are shown."
+  },
+  "134.0": {
+   "pages": [
+    [
+     3156,
+     3157
+    ]
+   ],
+   "sess": "99-2",
+   "note": "Riddick’s names S. Res. 28 only by the day it was adopted, February 27, 1986, with no page. These are the Record pages of that day where the Senate adopted it (rollcall vote No. 24, 67 yeas to 21 nays): the resolution authorizing television and radio coverage of the Senate’s proceedings, which also changed Rule XVII, paragraph 5, from three calendar days to two."
+  },
+  "25.0": {
+   "note": "Riddick’s dates this citation December 12, 1928. Journal p. 53 holds the proceedings of December 20, 1928: on Mr. Hale’s motion to proceed to the cruiser bill (H.R. 11526), Mr. Moses’s point of order, and the Chair’s ruling that the motion was not debatable, sustained on appeal; footnote 62 cites the same page with the date December 20. The page is shown as printed."
+  },
+  "102.0": {
+   "nofile": true,
+   "check": "No page fits the citation as printed.",
+   "note": "Riddick’s prints “Aug. 2, 1958, 75-2, Record, p. 17747.” The date and the session do not agree (75-2 is the special session of November–December 1937; August 2, 1958 was a Saturday in the 85th Congress, 2d session, with no Senate sitting), and p. 17747 of the 1958 volume is in the proceedings of August 15, 1958, a farm bill, with nothing on the point. No ruling that a motion to proceed is not subject to objection was found in the Senate’s proceedings of 1937, early 1938 or July–August 1958, other than August 22, 1958, p. 19162 (“The objection is not in order”), which footnote 52 cites and may be the page meant. No page can be shown."
+  },
+  "1.0": {
+   "nofile": true,
+   "check": "govinfo.gov’s scan of the 1942 bound volume (vol. 88, part 7) skips pp. 8837–8868.",
+   "note": "Riddick’s cites pp. 8848 and 8861–64 of November 13 and 16, 1942. govinfo.gov’s scan of that bound volume (vol. 88, part 7) skips pp. 8837–8868: after p. 8836 it repeats earlier House and Senate pages and then goes on with p. 8869, so these pages cannot be shown. The Library of Congress and libraries holding the bound Congressional Record have them."
+  },
+  "2.9": {
+   "pages": [
+    [
+     5219,
+     5219
+    ],
+    [
+     5222,
+     5222
+    ]
+   ],
+   "note": "Riddick’s cites p. 5219 of March 21, 1914. The ruling that a motion to proceed to one bill cannot be amended by substituting another is on p. 5222 of the same day, a few pages on; both pages are shown."
+  },
+  "30.6": {
+   "pages": [
+    [
+     5885,
+     5885
+    ],
+    [
+     5918,
+     5919
+    ]
+   ],
+   "note": "Riddick’s cites pp. 5885 and 5919 of March 4, 1927. The ruling is on p. 5918, the page footnote 38 cites for the same incident; pp. 5918–5919 are shown with p. 5885."
+  },
+  "47.28": {
+   "dates": [
+    [
+     1890,
+     12,
+     2
+    ]
+   ],
+   "note": "Riddick’s prints “Dec. 2, 1896, 51-2, Record, p. 18.” There was no Senate sitting on December 2, 1896, and p. 18 of that year’s volume is a House page of December 8. The 51st Congress, 2d session (the “51-2” printed) met on December 2, 1890, and p. 18 of that volume holds the Senate’s proceedings on the elections bill, which fit the text: the year is a misprint for 1890, and that page is shown."
+  },
+  "109.0": {
+   "pages": [
+    [
+     1334,
+     1334
+    ]
+   ],
+   "note": "Riddick’s cites p. 1224 of January 18, 1922. That page is a House page of January 16. On January 18, 1922, p. 1334, the Chair held that a motion to make S. 384 the unfinished business was not in order, which is what the text describes: the printed 1224 is probably a misprint for 1334 (two digits swapped). P. 1334 is shown."
+  },
+  "98.0": {
+   "dates": [
+    [
+     1969,
+     11,
+     6
+    ],
+    [
+     1969,
+     11,
+     10
+    ]
+   ],
+   "pages": [
+    [
+     33396,
+     33401
+    ],
+    [
+     33579,
+     33579
+    ],
+    [
+     33584,
+     33584
+    ]
+   ],
+   "note": "Riddick’s cites pp. 33397, 33579 and 33584 under November 6, 1969. Only p. 33397 is in that day’s proceedings: the episode on H.J. Res. 934 runs on pp. 33396–33401, all shown. Pp. 33579 and 33584 are in the proceedings of November 10, 1969 and were not found to bear on the point; they are shown as printed."
+  },
+  "47.31": {
+   "note": "Of the four pages Riddick’s cites, pp. 604 (August 22), 878 (August 25) and 1102 (August 31, 1893) fit the text. P. 992 is in the proceedings of August 28, 1893, a debate on bank circulation, and nothing there bears on the point; no right page was found for it. It is shown as printed."
+  },
+  "138.1": {
+   "note": "P. 25348 is in the Senate’s proceedings of August 10, 1978 (not August 11) and holds an amendment on nuclear spent-fuel storage, with nothing on the rule that reports lie over before consideration. No ruling of the Chair on the point was found on August 10 or 11, 1978; on August 11, pp. 25617–25619, the leaders discuss the three-day rule. The page is shown as printed."
+  }
+ },
+ "daily_phrases": {
+  "40.0": {
+   "S": "motion to proceed"
+  },
+  "53.0": {
+   "S": "unfinished business"
+  },
+  "85.0": {
+   "S": "motion to proceed to S"
+  }
+ },
+ "daily_pick": {
+  "40.0.S": 23815,
+  "53.0.S": 23959,
+  "85.0.S": 25300
+ },
+ "extra_notes": {
+  "1.4": "The Chair’s ruling is at the top of the next page, p. 2448, which continues the day’s proceedings.",
+  "6.1": "The motion starts on p. 6722; the ruling against it is at the top of the next page, p. 6723.",
+  "15.0": "The statement the text relies on is on the next page, p. 11100; footnote 2 cites the same matter as pp. 11099–100.",
+  "113.0": "Mr. Blackburn’s motion to proceed is on p. 1887; the Chair’s ruling runs over to the next page, p. 1888.",
+  "39.0": "The proceedings ran past midnight into November 23, 1985, but are printed in the issue dated November 22.",
+  "61.0": "Mr. Lucas presented the cloture motion on July 10, 1950 (p. 9773); the cited pages, of July 12, are where it was taken up.",
+  "42.0": "P. 2107 (March 13, 1945) holds the statement that a motion to take up the Aubrey Williams nomination would displace the treaty as unfinished business. On March 19, the date printed, Mr. Bankhead’s motion to lay the treaty aside and proceed to the nomination was agreed to, on pp. 2390–2398.",
+  "45.1": "P. 2107 (March 13, 1945) holds the statement that a motion to take up the Aubrey Williams nomination would displace the treaty as unfinished business. On March 19, the date printed, Mr. Bankhead’s motion to lay the treaty aside and proceed to the nomination was agreed to, on pp. 2390–2398.",
+  "54.0": "P. 2107 (March 13, 1945) holds the statement that a motion to take up the Aubrey Williams nomination would displace the treaty as unfinished business. On March 19, the date printed, Mr. Bankhead’s motion to lay the treaty aside and proceed to the nomination was agreed to, on pp. 2390–2398.",
+  "88.0": "P. 2107 (March 13, 1945) holds the statement that a motion to take up the Aubrey Williams nomination would displace the treaty as unfinished business. On March 19, the date printed, Mr. Bankhead’s motion to lay the treaty aside and proceed to the nomination was agreed to, on pp. 2390–2398.",
+  "113.3": "P. 2107 (March 13, 1945) holds the statement that a motion to take up the Aubrey Williams nomination would displace the treaty as unfinished business. On March 19, the date printed, Mr. Bankhead’s motion to lay the treaty aside and proceed to the nomination was agreed to, on pp. 2390–2398."
+ }
+}

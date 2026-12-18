@@ -1,0 +1,56 @@
+0 title/major: <p.270> CENSURE
+1 p/intro: The Senate since 1789 has censured only a very few of its members. Such action is taken by the use of an order or Senate resolution after the consideration of evidence by a committee of the Senate.
+2 head/topic: Cases of Censure:
+3 p/body: The cases of censure of Senators include: Timothy Pickering, of Massachusetts; [1] Benjamin Tappan, of Ohio; [2] conflict between Senators Benjamin R. Tillman, of South Carolina, and John L. McLaurin of that State in 1902; [3] Hiram Bingham of Connecticut, 1929; [4] Joseph R. McCarthy, of Wisconsin, in 1954; [5] Thomas Dodd, of Connecticut, in 1967; [6] Herman Talmadge of Georgia, in 1979; [7] and David Durenberger of Minnesota, in 1990. [8]
+4 p/body: In 1982, during the consideration of a resolution to expel him from the Senate, Senator Harrison A. Williams, Jr., of New Jersey, submitted his letter of resignation from the Senate. [9]
+5 head/topic: <p.271> Consideration of:
+6 p/body: On one occasion, a resolution to condemn a Senator was submitted, a motion to proceed to its consideration was debated, [10] and that motion adopted on the following day. [11] Thereafter, the resolution was debated at length, [12] during which time a motion was adopted to refer the resolution to a select committee. [13]
+7 p/body: On an earlier occasion, after a resolution to condemn a Senator was submitted, its sponsor asserted that it was privileged, and the President pro tempore concurred in that characterization. However, it was held over with the consent of the sponsor, [14] and on the second day of session thereafter, the resolution was laid before the Senate by the Presiding Officer. [15]
+8 head/topic: Debate by Senators Censured:
+9 p/body: In the Bingham, McCarthy, and Dodd cases, all three Senators, against whom the resolutions of censure were directed, addressed the Senate without permission being asked or given. [16] In the Talmadge case, he did not seek recognition until the resolution had been adopted. [17] In the Durenberger case, he was recognized at the outset of the consideration of the resolution to indicate that he would not contest the resolution and would seek recognition after its adoption. [18] In the Tillman-McLaurin case the Senators involved were prohibited from speaking until after permission had been granted by the Senate. [19]
+10 head/topic: Reference to Committees:
+11 p/body: It has been the practice of the Senate, since and including the episode between Senators Thomas H. Benton, of Missouri, and Henry S. Foote, of Mississippi, in 1850, to <p.272> refer all censure resolutions, in which the charges were specified, to a committee for hearing evidence. [20]
+12 p/body: During the consideration of a resolution to condemn a Senator (which had been submitted and proceeded to by debatable motion), a motion was made to refer the resolution to a select committee of three Republicans and three Democrats, to be named by the Vice President, with instructions that the committee report to the Senate "as expeditiously as equity and justice will permit." [21] The motion to refer was amended to authorize the committee to hold hearings, take testimony, issue subpoenas and report its findings before the end of that Congress, and as so amended was adopted that day. [22]
+13 head/topic: Reported by Committees:
+14 p/body: The censure resolution against Senator Thomas J. Dodd, of Connecticut, was reported by the Select Committee on Standards and Conduct, [23] the resolution against Herman E. Talmadge, of Georgia, was reported by the Select Committee on Ethics, [24] and the resolution for the expulsion of Harrison A. Williams, Jr., of New Jersey, was an original resolution reported by the Select Committee on Ethics. [25] The resolution to denounce Senator David Durenberger, of Minnesota, was an original resolution reported from the Select Committee on Ethics. [26]
+15 p/body: The censure resolution against Senator Joseph R. McCarthy, of Wisconsin, which had been considered and then referred to a select committee [27] was reported therefrom with amendments. [28]
+16 head/topic: Vote Denied:
+17 p/body: The names of the two Senators, in the Tillman-McLaurin case, by direction of the President pro tempore, not having been called on a yea and nay vote, the question <p.273> was raised that they were thus deprived of their constitutional rights, as was also the State of South Carolina, but it was not decided by the Senate. [29]
+18 head/major: CERTIFICATE OF ELECTIONS
+19 see: See "Credentials and Oath of Office," pp. 695-710.
+20 head/major: CHAIR
+21 see: See "President Pro Tempore," pp. 1019-1024; "Presiding Officer," pp. 1025-1033; "Vice President," pp. 1390-1396.
+22 head/topic: Presiding Officer Takes Initiative To Enforce Rules
+23 see: See "Chair Takes Initiative," pp. 49-50, 286-287; "Amendments Agreed to Not Amendable," p. 31; "Cloture, Dilatory Procedure," pp. 310-319.
+24 head/major: CHAIRMEN OF COMMITTEES
+25 see: See "Committee Memberships and Their Selections," pp. 395-398.
+
+fn 1 (p.270): The Senator from Massachusetts (Mr. Pickering) was censured for reading from confidential documents in the Senate in open session before the injunction of secrecy had been removed. (Dec. 31, 1810, 11-3, Journal, p. 535; Jan. 2, 1811, 11-3, Journal, p. 536.)
+fn 2 (p.270): On May 10, 1844, the Senate adopted the following resolution by a vote of 35-7: RESOLVED, That Benjamin Tappan, a Senator from the State of Ohio, in furnishing for publication in a newspaper documents directed by an order of the Senate to be printed in confidence for its use, has been guilty of a flagrant violation of the rules of the Senate and disregard of its authority. Then, by a vote of 39-3, they adopted a further resolution that in consideration of the acknowledgment and apology tendered by the said Benjamin Tappan for his said offense, no further censure be inflicted on him. See May 10, 1844, 28-1, Journal, p. 442. The episode between Senators Thomas H. Benton, of Missouri, and Harry S. Foote, of Mississippi, in 1850, should be noted in a study of the censure cases. This occurred on April 17, 1850, 31st Congress, first session and is found on pages 290 and 490 of the Journal for that year.
+fn 3 (p.270): Feb. 22, 24, 27, and 28, 1902, 57-1, Journal, pp. 179-81, 185, Record, pp. 2081-90, 2103, 2124-30, 2195, 2203-07.
+fn 4 (p.270): Sept. 30, 1929, 71-1, Journal, p. 149; Nov. 1 and 4, 1929, 71-1, Record, pp. 5063, 5113.
+fn 5 (p.270): July 30, 1954, 83-2, Journal, p. 582, Record, pp. 12729-42; Aug. 2, 1954, 83-2, Journal, p. 593; Nov. 8-Dec. 2, 1954, 83-2, Record, pp. 15845-16392; see also proceedings for Apr. 8, 1952, 82-2, Record, pp. 3701-08.
+fn 6 (p.270): June 23, 1967, 90-1, Journal, p. 464.
+fn 7 (p.270): Oct. 3 and 14, 1979, 96-1, Journal, p. 599, 615.
+fn 8 (p.270): July 25, 1990, 101-2, Record, pp. S 10557-74.
+fn 9 (p.270): Mar. 11, 1982, 97-2, Journal, p. 109.
+fn 10 (p.271): See July 30, 1954, 83-2, Record, pp. 12729-42.
+fn 11 (p.271): July 31, 1954, 83-2, Record, p. 12893.
+fn 12 (p.271): See July 31, and Aug. 2, 1954, 83-2, Record, pp. 12893-927, 12938-89.
+fn 13 (p.271): Aug. 2, 1954, 83-2, Record, p. 12943.
+fn 14 (p.271): See Nov. 1, 1929, 71-1, Record, p. 5063.
+fn 15 (p.271): See Nov. 4, 1929, 71-1, Record, p. 5113.
+fn 16 (p.271): Nov. 1 and 4, 1929, 71-1, Record, pp. 5063, 5113; Nov. 8-Dec. 2, 1954, 83-2, Record, pp. 15845-16392.
+fn 17 (p.271): See proceedings on resolution during its consideration on Oct. 11, 1979.
+fn 18 (p.271): July 25, 1990, 101-2, Record, pp. S 10557, 10574-75.
+fn 19 (p.271): Feb. 22, 1902, 57-1, Journal, pp. 179-180, Record, pp. 2081-90.
+fn 20 (p.272): Apr. 17, 1850, 31-1, Journal, p. 290; Feb. 24, 1902, 57-1, Journal, p. 181, Record, p. 2103; Feb. 28, 1902, 57-1, Journal, p. 185, Record, pp. 2203-07; Sept. 30, 1929, 71-1, Journal, p. 149; Aug. 2, 1954, 83-2, Journal, p. 593.
+fn 21 (p.272): Aug. 2, 1954, 83-2, Record, p. 12943.
+fn 22 (p.272): Aug. 2, 1954, 83-2, Record, pp. 12943-89.
+fn 23 (p.272): Apr. 27, 1967, 90-1, Record, p. 10977.
+fn 24 (p.272): See S. Res. 249 of the 96th Congress, Senate Report No. 96-337, filed with the Senate on Oct. 3, 1979. See Oct. 3 and 11, 1979, 96-1, Journal, pp. 598 and 615.
+fn 25 (p.272): Sept. 3, 1981, 97-1, Journal, p. 435.
+fn 26 (p.272): S. Res. 311, July 20, 1990, 101-2, Record, p. S 10252.
+fn 27 (p.272): Aug. 2, 1954, 83-2, Record, pp. 12943-89.
+fn 28 (p.272): Nov. 9, 1954, 83-2, Journal, pp. 792-93.
+fn 29 (p.273): Feb. 24, 1902, 57-1, Journal, p. 179, Record, pp. 2124-30; Feb. 27, 1902, 57-1, Record, p. 2195.

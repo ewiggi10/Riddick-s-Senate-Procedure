@@ -1,0 +1,1278 @@
+{
+ "config": {
+  "running_head": "AMENDMENTS",
+  "toc_opening": [
+   "Rule "
+  ],
+  "kw_main": "amend",
+  "keywords": [
+   [
+    "amend",
+    "amend"
+   ],
+   [
+    "substitute",
+    "substitut"
+   ],
+   [
+    "strike",
+    "strik"
+   ]
+  ],
+  "subhead_h": [
+   9.3,
+   10.0
+  ],
+  "subhead_kinds": [
+   "small",
+   "body"
+  ],
+  "restyle": {
+   "25": {
+    "fn": "intro"
+   }
+  },
+  "force": {
+   "Rule V, Suspension and Amendment of Rules": "major",
+   "[Bills and Resolutions-Amendment and": "label",
+   "Commitment of]": "label",
+   ".8<::r: \"Cornrnittee Arr:endments, Off~ring and Disposition of,\" pp.": "see"
+  },
+  "figures": {
+   "74": {
+    "y": [
+     162,
+     735
+    ],
+    "id": "chart-1",
+    "src": "fig/chart-1.png",
+    "caption": "Chart 1: Amendment to insert",
+    "alt": "Chart 1, Amendment to insert. At the top is the text of the bill or resolution. A line runs down from it for amendment A, an amendment to the text in the first degree, voted on third. Two lines branch off A for second-degree amendments: B, a substitute amendment, voted on second, and C, a perfecting amendment, voted on first. Key: A through C is the order of offering; 1 through 3 is the order of voting."
+   },
+   "75": {
+    "y": [
+     162,
+     735
+    ],
+    "id": "chart-2",
+    "src": "fig/chart-2.png",
+    "caption": "Chart 2: Amendment to strike",
+    "alt": "Chart 2, Amendment to strike. At the top is the text proposed to be stricken. Under it on the left is D, a first-degree perfecting amendment, voted on second, with E below it, a second-degree substitute or perfecting amendment, voted on first. On the right is A, a first-degree substitute amendment, voted on fifth, with two second-degree amendments to it: B, a substitute amendment, voted on fourth, and C, a perfecting amendment, voted on third. Key: A through E is the order of offering to get all of these amendments before the Senate; 1 through 5 is the order of voting."
+   },
+   "84": {
+    "y": [
+     162,
+     555
+    ],
+    "id": "chart-3",
+    "src": "fig/chart-3.png",
+    "caption": "Chart 3: Amendment to strike and insert (substitute for section of a bill)",
+    "alt": "Chart 3, Amendment to strike and insert (substitute for section of a bill). At the top is a box split in two: on the left the text proposed to be stricken, on the right the text proposed to be inserted (first degree). Under the left side is C, a first-degree perfecting amendment, voted on second, with D below it, a second-degree substitute or perfecting amendment, voted on first. Under the right side are A, a second-degree substitute amendment, voted on fourth, and B, a second-degree perfecting amendment, voted on third. Key: A through D is the order of offering to get all of these amendments before the Senate; 1 through 4 is the order of voting."
+   },
+   "89": {
+    "y": [
+     159,
+     735
+    ],
+    "id": "chart-4",
+    "src": "fig/chart-4.png",
+    "caption": "Chart 4: Amendment to strike and insert (substitute for bill)",
+    "alt": "Chart 4, Amendment to strike and insert (substitute for bill). At the top is a box split in two: on the left, shaded, the text of the bill proposed to be stricken (the original question for purposes of amendment); on the right the text of the substitute to be inserted (the original question for purposes of amendments), voted on 7th (11th). Under the left side is E (circled I), a first-degree perfecting amendment, voted on 2nd, with F (circled J) below it, a second-degree perfecting or substitute amendment, voted on 1st. Under the right side is A, a first-degree substitute amendment, voted on 6th (10th), with B below it, a second-degree perfecting or substitute amendment, voted on 5th (9th). Also under the substitute's text is C, a first-degree perfecting amendment, voted on 4th (8th), with D below it, a second-degree perfecting or substitute amendment, voted on 3rd. An oval reading “ONLY when C is a simple motion to strike” leads from C to a lower box, the text of the section of the substitute proposed to be stricken. Under that box are circled G, a first-degree perfecting amendment (4th), with circled H below it, a second-degree perfecting or substitute amendment (3rd); and circled D, a first-degree substitute amendment (7th), with circled E, a second-degree substitute (6th), and circled F, a second-degree perfecting amendment (5th). Key: A through J is the order of offering to have all amendments pending at the same time; 1 through 11 is the order of voting; circled and parenthetical material apply only when C is a motion to strike."
+   }
+  },
+  "rid_eye_checked": [
+   208,
+   605
+  ],
+  "law_targets": {
+   "317": [
+    "cba-305",
+    "cba-310"
+   ],
+   "790": [
+    "cba-904"
+   ]
+  }
+ },
+ "footnote_pages": {
+  "28": [
+   [
+    1,
+    "June 22, 1964, 83-2, Record, p. 14614; Mar. 4, 1922, 67-2, Record, pp. 3376, 3378; Mar. 19 and 20, 1935, 74-1, Journal, p. 206, Record, pp. 3970, 4052; June 1, 1938, 75-3, Record, p. 7875; June 16, 1954, 83-2, Record, p. 8347; June 27, 1973, 93-1, Record, p. 21614; see also July 27, 1971, 92-1, Record, p. 27518; June 25, 1952, 82-2, Record, p. 7974; see Jan. 8, 1925, 68-2, Record, pp. 1454-55 for any amendment intended to be proposed to such an amendment should be offered prior to concurrence of the Senate therein."
+   ],
+   [
+    2,
+    "Apr. 17, 1940, 76-3, Record, p. 4627; May 30, 1940, 76-3, Record, p. 7168; June 14, 1943, 78-1, Record, pp. 5824-25; May 25, 1954, 83-2, Record, p. 7075; June 15, 1953, 83-1, Record, p. 6475; June 3, 1952, 82-2, Record, p. 6426; Sept. 14, 1940, 76-3, Record, p. 12183; see also June 2, 1953, 83-1, Record, p. 5892; Oct. 19, 1951, 82-1, Record, p. 13520."
+   ],
+   [
+    3,
+    "Mar. 25, 1947, 80-1, Record, p. 2521; see also June 19, 1952, 82-2, Record, p. 7600; Dec. 2, 1954, 83-2, Record, p. 16381; Mar. 16, 1965, 89-1, Record, p. 5213."
+   ],
+   [
+    4,
+    "Aug. 24, 1951, 82-1, Record, pp. 19650-51."
+   ],
+   [
+    5,
+    "June 24, 1949, 81-1, Record, p. 8305; May 9, 1946, 79-2, Record, p. 4739; see also June 1, 1938, 75-3, Record, p. 7877; Apr. 24, 1959, 86-1, Record, p. 6645; Apr. 21, 1959, 86-1, Record, p. 6426; June 26, 1943, 78-1, Record, p. 6559; May 13, 1943, 78-1, Record, p. 4353; Jan. 10, 1942, 77-2, Record, p. 226; Dec. 3, 1943, 78-1, Record, p. 10282; Apr. 5, 1946, 79-2, Record, p. 4739; June 17, 1948, 80-2, Record, p. 8586; Sept. 24, 1964, 88-2, Record, pp. 22566-67."
+   ],
+   [
+    6,
+    "July 20, 1968, 90-2, Record, p. 22459; see Feb. 9, 1950, 81-2, Record, p. 1721; Aug. 10, 1960, 86-2, Record, p. 16148; Aug. 27, 1959, 86-1, Record, pp. 17133-34; June 7, 1965, 89-1, Record, p. 12720; May 21, 1970, 91-2, Record, p. 16546; Mar. 3, 1967, 90-1, Record, pp. 5358-59; July 27, 1971, 92-1, Record, p. 27518."
+   ],
+   [
+    7,
+    "June 24, 1884, 48-1, Record, p. 5528; Mar. 19, 1935, 74-1, Journal, p. 206, Record, pp. 3970, 4052; Aug. 24, 1951, 82-1, Record, pp. 10650-51; May 12, 1939, 76-1, Record, pp. 5490, 5500; see also June 19, 1922, 67-2, Record, p. 8940; May 31, 1938, 75-3, Record, p. 7722; Mar. 4, 1930, 71-2, Record, p. 4688."
+   ],
+   [
+    8,
+    "Nov. 13, 1975, 94-1, Record, p. 36529; Mar. 18, 1940, 76-3, Record, p. 2969; Apr. 21, 1952, 82-2, Record, p. 4158; Mar. 2, 1967, 90-1, Record, pp. 5259-60; Sept. 14, 1967, 90-1, Record, pp. 25540, 25550; July 20, 1968, 90-2, Record, pp. 22459, 22465."
+   ]
+  ],
+  "47": [
+   [
+    164,
+    "Feb. 7, 1905, 58-3, Record, pp. 2003-04; Dec. 19, 1910, 61-3, Record, p. 479; July 12, 1946, 79-2. Record, pp. 8753, 8757-58; May 16, 1974, 93-2, Record, pp. 15062-68; see also June 4, 1952, 82-2, Record, p. 6527; Aug. 6, 1969, 91-1, Record, pp. 22467-68."
+   ],
+   [
+    165,
+    "See Mar. 7, 1951, 82-1, Record, p. 2055."
+   ],
+   [
+    166,
+    "June 24, 1926, 66-1, Journal, p. 525."
+   ],
+   [
+    167,
+    "Dec. 18, 1947, 80-1, Record, pp. 11579-80; Feb. 8, 1944, 78-1, Record, pp. 1399-1400, 1402-03."
+   ],
+   [
+    168,
+    "See June 10, 1952, 82-2, Record, p. 6908."
+   ],
+   [
+    169,
+    "Mar. 20, 1930, 71-2, Record, p. 5790."
+   ],
+   [
+    170,
+    "June 3, 1910, 61-2, Record, p. 7358; June 24, 1926, 69-1. Journal, p. 525, Record, pp. 11872-73."
+   ],
+   [
+    171,
+    "Mar. 20, 1930, 71-2, Record, p. 5790."
+   ],
+   [
+    172,
+    "See May 9, 1974, 93-2, Record, pp. 14114-15."
+   ],
+   [
+    173,
+    "See June 10, 1975, 94-1, Record, p. 18196."
+   ],
+   [
+    174,
+    "May 19, 1928, 70-1, Record, p. 9177."
+   ],
+   [
+    175,
+    "Aug. 17, 1959, 86-1, Record, pp. 16018-19."
+   ],
+   [
+    176,
+    "July 2, 1959, 86-1, Record, p. 12956."
+   ]
+  ],
+  "72": [
+   [
+    369,
+    "May 9, 1917, 65-1, Record, pp. 2013-15; see Sept. 27, 1966, 89-2, Record, pp. 23931-32."
+   ],
+   [
+    370,
+    "Oct. 12, 1978, 95-2, Record, p. 36069."
+   ],
+   [
+    371,
+    "Jan. 19, 1950, 81-2, Record, p. 624; see also Sept. 24, 1977, 95-1, Record, p. 30749; Aug. 15, 1978, 95-2, Record, pp. 26068-79; Mar. 25, 1947, 80-1, Record, p. 2520; Mar. 26, 1947, 80-1, Record, p. 2610; Mar. 8, 1956, 84-2, Record, p. 4327; June 8, 1964, 88-2, Record, p. 12957; Apr. 23, 1959, 86-1, Record, p. 6538; see Apr. 19, 1967, 90-1, Record, pp. 10207-08; May 1, 1964, 88-2, Record, pp. 9816-17; Apr. 19, 1969, 90-1, Record, pp. 10207-08."
+   ],
+   [
+    372,
+    "Aug. 15, 1978, 95-2, Record, pp. 26068-79."
+   ],
+   [
+    373,
+    "July 1, 1980, 96-2, Record, p. 18155; See July 7, 1969, 91-1, Record, pp. 18482-84; Oct. 3, 1972, 92-2, Record, pp. 33457-58; Feb. 17, 1970, 91-2, Record, pp. 3587-89."
+   ],
+   [
+    374,
+    "See Apr. 30, 1965, 89-1, Record, p. 9075; May 28, 1962, 87-2, Record, pp. 9390-91."
+   ],
+   [
+    375,
+    "Aug. 10, 1972, 92-2, Record, p. 27796."
+   ],
+   [
+    376,
+    "Feb. 17, 1970, 91-2, Record, pp. 3587-89."
+   ],
+   [
+    377,
+    "See May 1, 1964, 88-2, Record, pp. 9816, 9817; Feb. 17, 1970, 91-2, Record, pp. 3587-89."
+   ]
+  ],
+  "119": [
+   [
+    711,
+    "June 8, 1914, 63-2, Record, p. 9993; Apr. 23, 1959, 86-1, Record, p. 6532; June 6, 1958, 85-2, Record, p. 10446; July 20, 1965, 89-1, Record, p. 17441; see also June 28, 1951, 82-1, Record, p. 7351; June 27, 1962, 87-2, Record, p. 11898; Aug. 4, 1971, 92-1, Record, p. 29296; Mar. 3, 1978, 95-2, Record, p. 5460."
+   ],
+   [
+    712,
+    "Apr. 14, 1950, 81-2, Record, p. 5217."
+   ],
+   [
+    713,
+    "See July 30, 1942, 77-2, Record, p. 6685."
+   ],
+   [
+    714,
+    "July 20, 1966, 89-2, Record, p. 16462."
+   ],
+   [
+    715,
+    "Nov. 8, 1979, 96-1, Record, p. 31589."
+   ],
+   [
+    716,
+    "Mar. 2, 1988, 100-2, Record, p. S 1717."
+   ],
+   [
+    717,
+    "Oct. 2, 1984, 98-2, Record, p. 28339."
+   ]
+  ]
+ },
+ "markers": {
+  "1": {
+   "page": 28,
+   "after": "the floor,!"
+  },
+  "50": {
+   "page": 34,
+   "replace": "50"
+  },
+  "100": {
+   "page": 40,
+   "after": "disposed of,loO"
+  },
+  "110": {
+   "page": 41,
+   "replace": [
+    "11",
+    "a"
+   ]
+  },
+  "127": {
+   "page": 43,
+   "replace": "187"
+  },
+  "128": {
+   "page": 43,
+   "replace": "128"
+  },
+  "160": {
+   "page": 46,
+   "replace": [
+    "16",
+    "a"
+   ]
+  },
+  "261": {
+   "page": 58,
+   "after": "to amendment"
+  },
+  "562": {
+   "page": 98,
+   "replace": "56"
+  },
+  "708": {
+   "page": 118,
+   "after": "House bill.708"
+  }
+ },
+ "tokens": {
+  "floor,!": "floor,",
+  "of,loO": "of,",
+  "261_": "—",
+  "2-that": "—that",
+  "bill.708": "bill.",
+  "vvere": "were",
+  "amend·": "amend-",
+  "amend··": "amend-",
+  "~tricken": "stricken",
+  "Adopted~\"": "Adopted,\"",
+  "bil1.": "bill.",
+  "retUrns": "returns",
+  "aLso": "also",
+  "3l.": "31.",
+  "ordeL": "order,",
+  "l'eiectlon": "rejection",
+  "bin": "bill",
+  "B.ppearing": "appearing",
+  "Flom·": "Floor",
+  "TwomThirds": "Two-Thirds",
+  "10st.": "lost.",
+  "con~": "con-",
+  "othel'wise": "otherwise",
+  "~nother": "another",
+  "posaL": "posal.",
+  "substit'ute": "substitute",
+  "befor~": "before",
+  "any·": "any",
+  "·for": "for",
+  "fQr": "for",
+  "bilL": "bill.",
+  "BilD,\"": "Bill),\"",
+  "on~": "on,",
+  "59-6l.": "59-61.",
+  "hereon,\"": "Thereon,\"",
+  "tUrns": "turns"
+ },
+ "seqs": [
+  [
+   [
+    "/\";,.",
+    "having",
+    "floor",
+    ":",
+    "8",
+    "entitled",
+    "tu"
+   ],
+   [
+    "A",
+    "Senator",
+    "having",
+    "the",
+    "floor",
+    "is",
+    "entitled",
+    "to"
+   ]
+  ],
+  [
+   [
+    "pending",
+    "bill",
+    "immediate"
+   ],
+   [
+    "pending",
+    "bill",
+    "for",
+    "immediate"
+   ]
+  ],
+  [
+   [
+    "its",
+    "r€cHEng",
+    "is"
+   ],
+   [
+    "its",
+    "reading",
+    "is"
+   ]
+  ],
+  [
+   [
+    "offering",
+    "thereof"
+   ],
+   [
+    "offering",
+    "thereof."
+   ]
+  ],
+  [
+   [
+    "dispensed",
+    "with",
+    "by",
+    "unanimous",
+    "con-",
+    "sent"
+   ],
+   [
+    "dispensed",
+    "with",
+    "by",
+    "unanimous",
+    "con-",
+    "sent."
+   ]
+  ],
+  [
+   [
+    "~:;!!c",
+    "::-f'l)poses"
+   ],
+   [
+    "ment",
+    "proposes"
+   ]
+  ],
+  [
+   [
+    "Hill",
+    "or",
+    "Measure"
+   ],
+   [
+    "Bill",
+    "or",
+    "Measure"
+   ]
+  ],
+  [
+   [
+    "prec",
+    "1",
+    "ude"
+   ],
+   [
+    "preclude"
+   ]
+  ],
+  [
+   [
+    "strike-",
+    "out-and-insert"
+   ],
+   [
+    "strike-out-and-insert"
+   ]
+  ],
+  [
+   [
+    "remlL\"2S"
+   ],
+   [
+    "It",
+    "requires"
+   ]
+  ],
+  [
+   [
+    ".8<::r:",
+    "\"Cornrnittee",
+    "Arr:endments,",
+    "Off~ring"
+   ],
+   [
+    "See",
+    "\"Committee",
+    "Amendments,",
+    "Offering"
+   ]
+  ],
+  [
+   [
+    "of,\"",
+    "pp.",
+    "\"Floor",
+    "Amendments,'",
+    "p.",
+    "',H.i."
+   ],
+   [
+    "of,\"",
+    "pp.",
+    "35-39;",
+    "\"Floor",
+    "Amendments,\"",
+    "p.",
+    "40."
+   ]
+  ],
+  [
+   [
+    "Thereon,\"",
+    "pp.",
+    "76-77:",
+    "\"Third"
+   ],
+   [
+    "Thereon,\"",
+    "pp.",
+    "76-77;",
+    "\"Third"
+   ]
+  ],
+  [
+   [
+    "is",
+    "not",
+    "open",
+    "to",
+    "amend-",
+    "ment,"
+   ],
+   [
+    "is",
+    "not",
+    "open",
+    "to",
+    "amend-",
+    "ment."
+   ]
+  ],
+  [
+   [
+    "Time,\"",
+    "pp,72-96."
+   ],
+   [
+    "Time,\"",
+    "pp.",
+    "72-96."
+   ]
+  ],
+  [
+   [
+    "An",
+    "vamendment"
+   ],
+   [
+    "An",
+    "amendment"
+   ]
+  ],
+  [
+   [
+    "would",
+    "he",
+    "open"
+   ],
+   [
+    "would",
+    "be",
+    "open"
+   ]
+  ],
+  [
+   [
+    "shall",
+    "he",
+    "read"
+   ],
+   [
+    "shall",
+    "be",
+    "read"
+   ]
+  ],
+  [
+   [
+    "may",
+    "not",
+    "he",
+    "reoffered"
+   ],
+   [
+    "may",
+    "not",
+    "be",
+    "reoffered"
+   ]
+  ],
+  [
+   [
+    "to",
+    "he",
+    "stricken"
+   ],
+   [
+    "to",
+    "be",
+    "stricken"
+   ]
+  ],
+  [
+   [
+    "will",
+    "he",
+    "open"
+   ],
+   [
+    "will",
+    "be",
+    "open"
+   ]
+  ],
+  [
+   [
+    "ment",
+    "amendrr~ent;"
+   ],
+   [
+    "ment",
+    "to",
+    "his",
+    "amendment;"
+   ]
+  ],
+  [
+   [
+    "general-",
+    "lyon"
+   ],
+   [
+    "general-",
+    "ly",
+    "on"
+   ]
+  ],
+  [
+   [
+    "Iflanguage"
+   ],
+   [
+    "If",
+    "language"
+   ]
+  ],
+  [
+   [
+    "itselfto"
+   ],
+   [
+    "itself",
+    "to"
+   ]
+  ],
+  [
+   [
+    "oftwo"
+   ],
+   [
+    "of",
+    "two"
+   ]
+  ],
+  [
+   [
+    "p.lll."
+   ],
+   [
+    "p.",
+    "111."
+   ]
+  ],
+  [
+   [
+    "95,104-105."
+   ],
+   [
+    "95,",
+    "104-105."
+   ]
+  ],
+  [
+   [
+    "nee-",
+    "essary."
+   ],
+   [
+    "ne-",
+    "cessary."
+   ]
+  ],
+  [
+   [
+    "pp.",
+    "111:",
+    ".",
+    ".",
+    "119."
+   ],
+   [
+    "pp.",
+    "111-119."
+   ]
+  ],
+  [
+   [
+    "See:",
+    "Senator",
+    "Cannot"
+   ],
+   [
+    "See",
+    "\"Senator",
+    "Cannot"
+   ]
+  ],
+  [
+   [
+    "Adoption,",
+    "\"",
+    "pp."
+   ],
+   [
+    "Adoption,\"",
+    "pp."
+   ]
+  ],
+  [
+   [
+    "Order,",
+    "\"",
+    "pp."
+   ],
+   [
+    "Order,\"",
+    "pp."
+   ]
+  ],
+  [
+   [
+    "also\"",
+    "Amendments,"
+   ],
+   [
+    "also",
+    "\"Amendments,"
+   ]
+  ],
+  [
+   [
+    "See\"",
+    "Another"
+   ],
+   [
+    "See",
+    "\"Another"
+   ]
+  ]
+ ],
+ "joins": [
+  [
+   "des",
+   "k"
+  ],
+  [
+   "J",
+   "oint"
+  ],
+  [
+   "cons",
+   "en"
+  ],
+  [
+   "consen",
+   "t"
+  ],
+  [
+   "V",
+   "oting"
+  ],
+  [
+   "V",
+   "ote"
+  ]
+ ],
+ "fn_replace": {
+  "63": [
+   [
+    "^63Mar\\.28,",
+    "Mar. 28,"
+   ]
+  ],
+  "102": [
+   [
+    "^102\\.0ct\\.",
+    "Oct."
+   ]
+  ],
+  "53": [
+   [
+    "Feb\\.-21",
+    "Feb. 21"
+   ]
+  ],
+  "99": [
+   [
+    "Aug\\. 8; 1966",
+    "Aug. 8, 1966"
+   ]
+  ],
+  "100": [
+   [
+    "pp\\.lOOlO-11",
+    "pp. 10010-11"
+   ]
+  ],
+  "115": [
+   [
+    "HJ80",
+    "1980"
+   ]
+  ],
+  "144": [
+   [
+    "offormally",
+    "of formally"
+   ]
+  ],
+  "206": [
+   [
+    "Dec\\. Ii,",
+    "Dec. 17,"
+   ]
+  ],
+  "291": [
+   [
+    "62, -3,",
+    "62-3,"
+   ]
+  ],
+  "390": [
+   [
+    "72-1; Record",
+    "72-1, Record"
+   ]
+  ],
+  "426": [
+   [
+    "1966; 89-2",
+    "1966, 89-2"
+   ]
+  ],
+  "552": [
+   [
+    "June 181984",
+    "June 18, 1984"
+   ]
+  ],
+  "145": [
+   [
+    "pp\\. 361\\.5-16",
+    "pp. 3615-16"
+   ]
+  ],
+  "235": [
+   [
+    "pp\\. 831'1-5;.*?May 16",
+    "pp. 8314-5; see also May 16"
+   ]
+  ],
+  "494": [
+   [
+    "p\\. 2\\{\\)38",
+    "p. 2038"
+   ]
+  ],
+  "596": [
+   [
+    "p\\. 4\\.603",
+    "p. 4603"
+   ]
+  ]
+ },
+ "cite_fixes": {
+  "4.0": {
+   "pages": [
+    [
+     10650,
+     10651
+    ]
+   ],
+   "note": "The book prints pp. 19650–51, but the 1951 Record has no such pages in August: the Senate's proceedings for August 24, 1951 run from p. 10588 to p. 10661. On pp. 10650–51 of that day, a committee amendment is amended and agreed to, as the text describes, so those pages are shown."
+  },
+  "5.9": {
+   "dates": [
+    [
+     1946,
+     5,
+     9
+    ]
+   ],
+   "note": "The book dates this April 5, 1946, but p. 4739 is in the Senate's proceedings for May 9, 1946, the date this footnote gives for the same page earlier. So that page is shown."
+  },
+  "33.2": {
+   "pages": [
+    [
+     4264,
+     4265
+    ]
+   ],
+   "note": "The book prints “pp. 4269–65,” which can't be right (the second number is lower). On pp. 4264–65 of March 3, 1960, the Chair explains how amendments may be submitted once a cloture petition has been filed, as the text describes, so those pages are shown."
+  },
+  "33.3": {
+   "dates": [
+    [
+     1960,
+     3,
+     4
+    ]
+   ],
+   "note": "The book prints “May 4, 1960,” but pp. 4484–85 are in the Senate's proceedings for March 4, 1960, the day after the footnote's previous citation."
+  },
+  "47.0": {
+   "pages": [
+    [
+     5223,
+     5223
+    ]
+   ],
+   "note": "The book cites p. 6799, which is not among the Senate's pages for April 11, 1938 (pp. 5184–5227); in the 1938 volume it is a House page on another bill. On p. 5223 of April 11, 1938, Senator O'Mahoney moves to strike out all after the enacting clause of H.R. 1531 and insert the text of S. 3022, one bill offered as a substitute for another, as the text describes. So p. 5223 is shown."
+  },
+  "50.0": {
+   "dates": [
+    [
+     1985,
+     6,
+     24
+    ],
+    [
+     1985,
+     7,
+     9
+    ]
+   ],
+   "note": "The book gives one date, July 9, 1985, for all these pages, but p. 16983 is in the Senate's proceedings for June 24, 1985. Both days' pages are shown, as printed."
+  },
+  "105.2": {
+   "dates": [
+    [
+     1950,
+     8,
+     3
+    ]
+   ],
+   "note": "The book prints the year as 1959, but its session (81-2) is 1950, and p. 11711 is in the Senate's proceedings for August 3, 1950."
+  },
+  "118.0": {
+   "dates": [
+    [
+     1983,
+     4,
+     18
+    ]
+   ],
+   "note": "The book dates this March 17, 1983, but p. 8813 is in the Senate's proceedings for April 18, 1983, where a Senator calls for the regular order and the first committee amendment becomes the question, as the text describes. So that page is shown."
+  },
+  "161.0": {
+   "dates": [
+    [
+     1978,
+     8,
+     15
+    ]
+   ],
+   "note": "The book prints the year as 1975, but its session (95-2) is 1978, and p. 26109 is in the Senate's proceedings for August 15, 1978."
+  },
+  "214.0": {
+   "dates": [
+    [
+     1924,
+     1,
+     16
+    ]
+   ],
+   "note": "The book prints the date as June 16, 1924, when the Senate was not sitting (the session had ended on June 7). Journal p. 101 and Record pp. 1025–27, cited with it, are January 16, 1924, so that is the day shown."
+  },
+  "214.1": {
+   "dates": [
+    [
+     1924,
+     1,
+     16
+    ]
+   ],
+   "note": "The book prints the date as June 16, 1924, when the Senate was not sitting (the session had ended on June 7). Record pp. 1025–27 are in the Senate's proceedings for January 16, 1924, so that is the day shown."
+  },
+  "280.0": {
+   "pages": [
+    [
+     29859,
+     29860
+    ],
+    [
+     29867,
+     29867
+    ]
+   ],
+   "note": "The book prints “pp. 2985–60, 29867.” Page 2985 of the 1970 Record is in February, so this is most likely pp. 29859–60: on p. 29859 of August 24, 1970, committee amendments are agreed to en bloc with one excepted, as the text describes. Those pages and p. 29867 are shown."
+  },
+  "311.2": {
+   "dates": [
+    [
+     1971,
+     9,
+     29
+    ]
+   ],
+   "note": "The book dates this September 7, 1971, but the Record has no proceedings for that day, and p. 34024 is in the Senate's proceedings for September 29, 1971, where the Chair lays an amendment before the Senate under a unanimous consent agreement. So that page is shown."
+  },
+  "354.1": {
+   "dates": [
+    [
+     1951,
+     9,
+     26
+    ]
+   ],
+   "note": "The book prints the year as 1941, but its session (82-1) is 1951, and p. 12161 is in the Senate's proceedings for September 26, 1951."
+  },
+  "449.0": {
+   "dates": [
+    [
+     1969,
+     12,
+     2
+    ]
+   ],
+   "note": "The book prints the year as 1963, but its session (91-1) is 1969, and p. 36435 is in the Senate's proceedings for December 2, 1969 (footnote 354 cites pp. 36433–34 of the same day)."
+  },
+  "516.1": {
+   "dates": [
+    [
+     1946,
+     3,
+     27
+    ]
+   ],
+   "note": "The book dates this March 9, 1946, but the Record has no proceedings for that day, and p. 2661 is in the Senate's proceedings for March 27, 1946, where Senators argue over whether an amendment is in the third degree. So that page is shown."
+  },
+  "539.0": {
+   "dates": [
+    [
+     1939,
+     2,
+     9
+    ]
+   ],
+   "note": "The book dates this January 4, 1939, the day two resolutions on a new committee (S. Res. 6 and S. Res. 9) were submitted. Page 1274 is in the Senate's proceedings for February 9, 1939, where the Committee on Rules reports on those two resolutions and reports an original resolution (S. Res. 74), as the text describes. So that page is shown."
+  },
+  "599.0": {
+   "dates": [
+    [
+     1939,
+     7,
+     28
+    ]
+   ],
+   "note": "The book prints the date as June 28, 1939, but p. 10348 is in the Senate's proceedings for July 28, 1939 (footnote 390 cites the same page under that date)."
+  },
+  "395.0": {
+   "note": "About this footnote's last words, “See chart on p. 55”: page 55 of this edition has no chart (it is in the topic “Divisible Questions”). The chapter's four charts are on pages 74, 75, 84 and 89. The reference may be left over from an earlier edition, so it is left as printed."
+  },
+  "238.0": {
+   "pages": [
+    [
+     12043,
+     12046
+    ]
+   ],
+   "note": "The book prints pp. 12403–46, but in the 1985 volume those pages hold the Extensions of Remarks for May 16 and the Senate's proceedings for May 17. The Senate's proceedings for May 15, 1985 run from p. 12012 to p. 12191, and on pp. 12043–46 of that day Senator Bingaman's amendment No. 120 is met with a point of order that it strikes the bill in more than one place, and the Chair rules that it may be divided, as the text describes: the first two digits of the page number are transposed. So pp. 12043–46 are shown."
+  },
+  "234.1": {
+   "pages": [
+    [
+     8314,
+     8315
+    ]
+   ],
+   "note": "The book prints pp. 8314–45, but the Senate's proceedings for May 29, 1936 end on p. 8317; pp. 8318–45 are the House's. On pp. 8314–15 Senator Hale asks under Rule XVIII that the amendment be divided so that a separate vote may be had on each of its two parts, and the Chair rules that he is entitled to the division, as the text describes. So pp. 8314–15 are shown."
+  },
+  "371.10": {
+   "dates": [
+    [
+     1967,
+     4,
+     19
+    ]
+   ],
+   "note": "The book prints the year as 1969, but its session (90-1) is 1967, and this footnote cites the same pages earlier as April 19, 1967, 90-1, pp. 10207–08. In the 1969 volume pp. 10207–08 are in the Extensions of Remarks for April 23. So the Senate's pages for April 19, 1967 are shown."
+  },
+  "638.0": {
+   "pages": [
+    [
+     5912,
+     5912
+    ]
+   ],
+   "note": "The book prints p. 5612, but in the 1914 volume that page is in the proceedings for March 27, not March 31. The Senate's proceedings for March 31, 1914 are on pp. 5902–22, and on p. 5912 of that day the Vice President rules that once a motion to recommit has been made, further amendments “can not be offered except by unanimous consent,” as the text says. So p. 5912 is shown."
+  },
+  "270.2": {
+   "pages": [
+    [
+     5492,
+     5492
+    ]
+   ],
+   "note": "The book prints p. 5942, but in the 1951 volume that page is in the Senate's proceedings for May 29, where it holds a Member's statement about subversive organizations. The Senate's proceedings for May 21, 1951 run from p. 5486 to p. 5520, and on p. 5492 of that day Senator George asks unanimous consent “for approval of all the committee amendments en bloc,” and no one objects, as the text describes: the middle two digits of the page number are transposed. So p. 5492 is shown."
+  },
+  "89.4": {
+   "pages": [
+    [
+     12316,
+     12316
+    ]
+   ],
+   "note": "The book cites p. 12541, but that page is not among the Senate's pages for August 26, 1949 (pp. 12295–12340); in the 1949 volume it is in the proceedings for August 31, on the minimum wage. On p. 12316 of August 26, 1949, Senator Flanders moves to strike out a section of the committee's version of the bill, and the Vice President tells him that “a negative vote on the committee amendment … would accomplish the same result,” as the text describes. So p. 12316 is shown."
+  },
+  "63.3": {
+   "pages": [
+    [
+     16469,
+     16469
+    ],
+    [
+     16486,
+     16486
+    ]
+   ],
+   "note": "The book cites p. 16164, but that page is not among the Senate's pages for July 12, 1965 (pp. 16421–16522); in the 1965 volume it is a table of federal employment figures in the proceedings for July 9. On July 12, 1965 the Chair twice tells a Senator that his amendment must wait until the committee amendments have been acted on: on p. 16469 (the legislative branch appropriations bill) and on p. 16486 (the independent offices appropriations bill), as the text describes. Both pages are shown."
+  },
+  "68.15": {
+   "pages": [
+    [
+     13995,
+     13995
+    ]
+   ],
+   "note": "The book prints p. 13935, but that page holds newspaper columns about the U-2 incident. On p. 13995 of the same day, June 23, 1960, Senator Allott asks to propose an amendment and the Presiding Officer rules that “the committee amendments must be disposed of before further amendments can be considered,” as the text describes: one digit of the page number is misprinted. So p. 13995 is shown."
+  },
+  "697.0": {
+   "dates": [
+    [
+     1978,
+     10,
+     13
+    ]
+   ],
+   "pages": [
+    [
+     36715,
+     36716
+    ]
+   ],
+   "note": "The book cites p. 37493, but that page is in the Senate's proceedings for October 14, 1978, in the debate on the highway conference report. On October 13, 1978, as the Senate takes up the full employment bill (H.R. 50), Senators ask for assurance that no one will try to put the House-passed text back in place of the Senate's substitute, and on p. 36716 the Vice President observes that “amending the substitute of the House text would entirely be out of order,” as the text describes. So pp. 36715–16 are shown."
+  },
+  "392.3": {
+   "sess": "74-1",
+   "note": "The book prints the session as “74-4,” but the 74th Congress had no fourth session: March 14, 1935 fell in its 1st session, which this footnote gives for the Journal page of the day before. Page 192 of that session's Journal is the cited page."
+  }
+ },
+ "daily_phrases": {
+  "12.0": {
+   "S": "amendment adding to the"
+  },
+  "13.0": {
+   "S": "adds at the end of the language"
+  },
+  "51.0": {
+   "S": "NO\\. 1635"
+  },
+  "103.0": {
+   "S": "be offered from the floor"
+  },
+  "124.0": {
+   "S": [
+    "set aside for now the request",
+    "temporarily set aside for the",
+    "temporarily set aside for the",
+    "laid aside and that it be in order",
+    "would bring back the Simon"
+   ]
+  },
+  "233.0": {
+   "S": "debate on the division II"
+  },
+  "240.0": {
+   "S": "Division 1 has been adopted"
+  },
+  "266.0": {
+   "S": [
+    "offered by the Senator from Alaska",
+    "two parts to the pending"
+   ]
+  },
+  "307.0": {
+   "S": "1270, to accept the pending"
+  },
+  "327.0": {
+   "S": "right to modify the"
+  },
+  "333.0": {
+   "S": [
+    "take unanimous consent to modify",
+    "our list is current"
+   ]
+  },
+  "367.0": {
+   "S": "send a modification to the committee"
+  },
+  "368.0": {
+   "S": "Rules Committee, author"
+  },
+  "420.0": {
+   "S": [
+    "vote up on that motion to strike",
+    "proposes an amendment numbered 442"
+   ]
+  },
+  "490.0": {
+   "S": "1582"
+  },
+  "716.0": {
+   "S": "has a right to withdraw the amendment"
+  },
+  "734.0": {
+   "S": "have not been ordered on the underlying"
+  },
+  "735.0": {
+   "S": "need not have unanimous consent"
+  },
+  "736.0": {
+   "S": [
+    "3581",
+    "3607 was rejected"
+   ]
+  },
+  "738.0": {
+   "S": "does not have authority to withdraw"
+  },
+  "750.0": {
+   "S": "ask to withdraw the amendment"
+  },
+  "162.0": {
+   "S": "be offered from the floor"
+  }
+ },
+ "daily_pick": {
+  "51.0.S": 3906,
+  "490.0.S": 9364,
+  "736.0.S.0": 29305,
+  "736.0.S.1": 29316,
+  "124.0.S.1": 25321,
+  "124.0.S.2": 25321
+ },
+ "daily_confidence": {
+  "734.0.S": "probable"
+ },
+ "extra_notes": {
+  "734.0": "The Senate's proceedings for October 6, 1987 hold three cases of a Senator withdrawing an amendment that had a second-degree amendment pending: on pp. 26445, 26486 and 26488 of the permanent edition. The daily edition's page numbers for this day cannot be matched to the permanent edition's, so the pages shown are pp. 26486-88, where a Senator withdraws his amendment because the yeas and nays had not been ordered on it (the footnote's condition that no Senate action had occurred) and then a second Senator withdraws his. The case on p. 26445 can be read through the link to the whole day.",
+  "176.0": "On p. 12956 the Senate is reminded that a similar amendment, offered by Senator Johnston of South Carolina, “was before the Senate on Thursday of last week,” that is, on July 2, 1959, the date Riddick's gives. The Chair's ruling that the point of order against the new amendment is not well taken is on this page.",
+  "212.0": "These pages are in the House's proceedings for May 23, 1934, not the Senate's (the Senate's that day are pp. 9311–9370). On p. 9394 the Chairman of the House's Committee of the Whole declines to say what the effect of adopting an amendment inconsistent with an earlier one would be: “That is a question for the Committee.” The book cites them with “See,” as a House precedent on the same point."
+ },
+ "page_notes": {
+  "1867": "Page 1867 is where the Senate's proceedings for January 16, 1933 end and the House's begin, so its running head reads “Congressional Record — House.” The House precedent this footnote cites is on the next page.",
+  "1868": "Page 1868 is in the House's proceedings for January 16, 1933: it has the Speaker's ruling that the Senate's amendment on tax refunds is not a revenue-raising measure, the House precedent this footnote cites, so its running head reads “Congressional Record — House.”",
+  "9394": "Page 9394 is in the House's proceedings for May 23, 1934, as is p. 9393, so its running head reads “Congressional Record — House.”"
+ }
+}

@@ -1,0 +1,106 @@
+{
+ "config": {
+  "running_head": [
+   "SENATE PROCEDURE",
+   "ELECTORAL VOTE"
+  ],
+  "part": 53,
+  "kw_main": "electoral",
+  "keywords": [
+   [
+    "electoral",
+    "[Ee]lectoral|[Ee]lectors|[Tt]ellers"
+   ]
+  ],
+  "page_start": {
+   "812": 452
+  },
+  "page_cut": {
+   "812": [
+    [
+     620,
+     662.3
+    ]
+   ],
+   "814": [
+    [
+     345,
+     625
+    ],
+    [
+     647.8,
+     700
+    ]
+   ]
+  },
+  "text_links": [
+   [
+    "the Constitution",
+    [
+     "doc-const-amdt12"
+    ]
+   ],
+   [
+    "title 3 of the Code, sections 15-18",
+    [
+     "usc-3-15_18"
+    ]
+   ],
+   [
+    "title 3, section 15",
+    [
+     "usc-3-15_18"
+    ]
+   ],
+   [
+    "Electoral Act of 1887",
+    [
+     "stat-24-373"
+    ]
+   ]
+  ]
+ },
+ "tokens": {
+  "oftellers": "of tellers",
+  "statement-that": "statement—that"
+ },
+ "seqs": [],
+ "cite_fixes": {
+  "2.0": {
+   "pages": [
+    [
+     1532,
+     1533
+    ]
+   ],
+   "note": "Riddick’s cites p. 1532, where the joint convention of February 11, 1885, opens in the Hall of the House and the count begins (the Record prints the joint convention in the House’s proceedings, so these pages are headed “House”). The President pro tempore’s declaration is on the next page, p. 1533, after the tellers’ report: “And the President of the Senate makes this declaration only as a public statement in the presence of the two Houses of Congress of the contents of the papers opened and read on this occasion, and not as possessing any authority in law to declare any legal conclusion whatever.” Both pages are shown. (The same words are read again in the Senate the same day, in the tellers’ report on p. 1514, where several Senators dissent from the declaration.)"
+  }
+ },
+ "markers": {},
+ "extra_notes": {
+  "2.0": "On p. 1532 the President of the Senate takes his seat as presiding officer of the joint convention, “the Speaker pro tempore … occupying the chair on the left,” and says the two Houses have met “pursuant to the Constitution and the laws.”",
+  "3.0": "February 3, 1897. The House’s concurrent resolution for counting the electoral vote on February 10 is read and agreed to, and on Mr. Hoar’s motion the Senate’s tellers are to be appointed by the Vice President.",
+  "3.1": "In the debate on the House’s concurrent resolution, Senator Turpie says he concurs in it “with the exception of the declaration of the election of President. The Constitution provides in express terms that the person receiving a majority shall be the President”; the Senate then votes.",
+  "4.0": "January 22, 1901. Mr. Chandler, from the Committee on Privileges and Elections, reports without amendment his resolution for counting the electoral vote on February 13, 1901; the Senate agrees to it and asks the House to concur.",
+  "4.1": "On p. 1736 the House adopts, from the Committee on Rules, a substitute for the Senate’s concurrent resolution, providing that “two tellers shall be previously appointed on the part of the Senate and two on the part of the House.” On p. 1765 the President pro tempore lays the House amendment before the Senate, which concurs in it.",
+  "5.0": "The same pages as footnote 1: the objection to North Carolina’s votes, the Senate’s separate debate and its vote.",
+  "1.1": "The Senate’s proceedings of January 6, 1969. On p. 198, before the joint session, the President pro tempore gives an advisory opinion on how objections may be made under the law. On pp. 209–212, after the two Houses separate, the objection to North Carolina’s vote for George C. Wallace and Curtis E. LeMay is read and the Senate agrees by unanimous consent to the time for debate; the debate runs on through pp. 223–224, and on pp. 245–246 the Senate votes on the objection, which is rejected."
+ },
+ "page_notes": {
+  "1532": "Headed “House”: the Record prints the joint convention of the two Houses, held in the Hall of the House of Representatives, in the House’s proceedings.",
+  "1533": "Headed “House”: the end of the joint convention, printed in the House’s proceedings.",
+  "1736": "Headed “House”: the House’s proceedings of January 31, 1901, where it amends the Senate’s concurrent resolution on the count."
+ },
+ "day_cites": {
+  "1": [
+   {
+    "span": "Jan. 6, 1969, 91-1, Record, pp. 197-98; 209-12, 223-24, 245-46",
+    "kind": "record",
+    "dates": "Jan. 6, 1969",
+    "sess": "91-1",
+    "pages": "pp. 197-98, 209-12, 223-24, 245-46",
+    "over": true
+   }
+  ]
+ }
+}

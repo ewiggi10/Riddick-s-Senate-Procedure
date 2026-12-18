@@ -1,0 +1,58 @@
+{
+ "config": {
+  "running_head": [
+   "COMMITTEE ON INDIAN AFFAIRS"
+  ],
+  "part": 25,
+  "kw_main": "indian",
+  "keywords": [
+   [
+    "indian",
+    "[Ii]ndian"
+   ]
+  ],
+  "force": {
+   "Senate Resolution 4, 95th Congress, as": "major",
+   "Amended": "major",
+   "Jurisdiction:": "topic",
+   "Work of Committee:": "topic"
+  },
+  "text_links": [
+   [
+    "Senate Resolution 4, 95th Congress, as Amended",
+    [
+     "sman-79.17"
+    ]
+   ]
+  ],
+  "word_fixes": {
+   "359": [
+    [
+     "(a)(l)",
+     "(a)(1)",
+     null,
+     402.0
+    ]
+   ],
+   "360": [
+    [
+     "(c)(l)",
+     "(c)(1)",
+     null,
+     225.6
+    ],
+    [
+     "committ3e",
+     "committee",
+     null,
+     385.0
+    ]
+   ]
+  },
+  "word_map": {
+   "fiftyfive": "fifty-five"
+  }
+ },
+ "tokens": {},
+ "seqs": []
+}

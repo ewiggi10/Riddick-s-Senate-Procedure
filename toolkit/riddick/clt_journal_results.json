@@ -1,0 +1,557 @@
+{
+ "2.2": {
+  "file": "jrn/69-2_p248.pdf",
+  "size": 1728541,
+  "raw": 1728541,
+  "volume": "SERIALSET-08683_00_00-001-0000-0000",
+  "volume_label": "Senate Journal, 69th Congress, 2d session",
+  "pdf": "https://www.govinfo.gov/content/pkg/SERIALSET-08683_00_00-001-0000-0000/pdf/SERIALSET-08683_00_00-001-0000-0000.pdf",
+  "pages": [
+   {
+    "printed": 248,
+    "idx": 247,
+    "header_ok": "printed",
+    "date_ok": true
+   }
+  ]
+ },
+ "3.0": {
+  "file": "jrn/69-2_p248.pdf",
+  "size": 1728541,
+  "raw": 1728541,
+  "volume": "SERIALSET-08683_00_00-001-0000-0000",
+  "volume_label": "Senate Journal, 69th Congress, 2d session",
+  "pdf": "https://www.govinfo.gov/content/pkg/SERIALSET-08683_00_00-001-0000-0000/pdf/SERIALSET-08683_00_00-001-0000-0000.pdf",
+  "pages": [
+   {
+    "printed": 248,
+    "idx": 247,
+    "header_ok": "printed",
+    "date_ok": true
+   }
+  ]
+ },
+ "4.0": {
+  "file": "jrn/72-2_p114.pdf",
+  "size": 1167048,
+  "raw": 1167048,
+  "volume": "SERIALSET-09645_00_00-001-0000-0000",
+  "volume_label": "Senate Journal, 72d Congress, 2d session",
+  "pdf": "https://www.govinfo.gov/content/pkg/SERIALSET-09645_00_00-001-0000-0000/pdf/SERIALSET-09645_00_00-001-0000-0000.pdf",
+  "pages": [
+   {
+    "printed": 114,
+    "idx": 113,
+    "header_ok": "printed",
+    "date_ok": true
+   }
+  ]
+ },
+ "4.9": {
+  "file": "jrn/75-3_p165.pdf",
+  "size": 915469,
+  "raw": 915469,
+  "volume": "SERIALSET-10227_00_00-001-0000-0000",
+  "volume_label": "Senate Journal, 75th Congress, 2d and 3d sessions",
+  "pdf": "https://www.govinfo.gov/content/pkg/SERIALSET-10227_00_00-001-0000-0000/pdf/SERIALSET-10227_00_00-001-0000-0000.pdf",
+  "pages": [
+   {
+    "printed": 165,
+    "idx": 164,
+    "header_ok": "printed",
+    "date_ok": true
+   }
+  ]
+ },
+ "30.3": {
+  "file": "jrn/75-1_p439.pdf",
+  "size": 1020271,
+  "raw": 1020271,
+  "volume": "SERIALSET-10074_00_00-001-0000-0000",
+  "volume_label": "Senate Journal, 75th Congress, 1st session",
+  "pdf": "https://www.govinfo.gov/content/pkg/SERIALSET-10074_00_00-001-0000-0000/pdf/SERIALSET-10074_00_00-001-0000-0000.pdf",
+  "pages": [
+   {
+    "printed": 439,
+    "idx": 438,
+    "header_ok": "printed",
+    "date_ok": true
+   }
+  ]
+ },
+ "133.0": {
+  "file": "jrn/69-2_p237_238.pdf",
+  "size": 3366080,
+  "raw": 3366080,
+  "volume": "SERIALSET-08683_00_00-001-0000-0000",
+  "volume_label": "Senate Journal, 69th Congress, 2d session",
+  "pdf": "https://www.govinfo.gov/content/pkg/SERIALSET-08683_00_00-001-0000-0000/pdf/SERIALSET-08683_00_00-001-0000-0000.pdf",
+  "pages": [
+   {
+    "printed": 237,
+    "idx": 236,
+    "header_ok": "neighbors",
+    "date_ok": true
+   },
+   {
+    "printed": 238,
+    "idx": 237,
+    "header_ok": "printed",
+    "date_ok": true
+   }
+  ]
+ },
+ "133.2": {
+  "file": "jrn/69-2_p247.pdf",
+  "size": 1566244,
+  "raw": 1566244,
+  "volume": "SERIALSET-08683_00_00-001-0000-0000",
+  "volume_label": "Senate Journal, 69th Congress, 2d session",
+  "pdf": "https://www.govinfo.gov/content/pkg/SERIALSET-08683_00_00-001-0000-0000/pdf/SERIALSET-08683_00_00-001-0000-0000.pdf",
+  "pages": [
+   {
+    "printed": 247,
+    "idx": 246,
+    "header_ok": "printed",
+    "date_ok": true
+   }
+  ]
+ },
+ "148.0": {
+  "error": "no Journal volume found for 81-1"
+ },
+ "282.0": {
+  "file": "jrn/69-2_p246.pdf",
+  "size": 1637791,
+  "raw": 1637791,
+  "volume": "SERIALSET-08683_00_00-001-0000-0000",
+  "volume_label": "Senate Journal, 69th Congress, 2d session",
+  "pdf": "https://www.govinfo.gov/content/pkg/SERIALSET-08683_00_00-001-0000-0000/pdf/SERIALSET-08683_00_00-001-0000-0000.pdf",
+  "pages": [
+   {
+    "printed": 246,
+    "idx": 245,
+    "header_ok": "printed",
+    "date_ok": true
+   }
+  ]
+ },
+ "300.0": {
+  "file": "jrn/69-2_p215.pdf",
+  "size": 1535772,
+  "raw": 1535772,
+  "volume": "SERIALSET-08683_00_00-001-0000-0000",
+  "volume_label": "Senate Journal, 69th Congress, 2d session",
+  "pdf": "https://www.govinfo.gov/content/pkg/SERIALSET-08683_00_00-001-0000-0000/pdf/SERIALSET-08683_00_00-001-0000-0000.pdf",
+  "pages": [
+   {
+    "printed": 215,
+    "idx": 214,
+    "header_ok": "printed",
+    "date_ok": true
+   }
+  ]
+ },
+ "300.3": {
+  "file": "jrn/69-2_p216.pdf",
+  "size": 1629320,
+  "raw": 1629320,
+  "volume": "SERIALSET-08683_00_00-001-0000-0000",
+  "volume_label": "Senate Journal, 69th Congress, 2d session",
+  "pdf": "https://www.govinfo.gov/content/pkg/SERIALSET-08683_00_00-001-0000-0000/pdf/SERIALSET-08683_00_00-001-0000-0000.pdf",
+  "pages": [
+   {
+    "printed": 216,
+    "idx": 215,
+    "header_ok": "printed",
+    "date_ok": true
+   }
+  ]
+ },
+ "301.0": {
+  "file": "jrn/69-2_p215_216.pdf",
+  "size": 3164787,
+  "raw": 3164787,
+  "volume": "SERIALSET-08683_00_00-001-0000-0000",
+  "volume_label": "Senate Journal, 69th Congress, 2d session",
+  "pdf": "https://www.govinfo.gov/content/pkg/SERIALSET-08683_00_00-001-0000-0000/pdf/SERIALSET-08683_00_00-001-0000-0000.pdf",
+  "pages": [
+   {
+    "printed": 215,
+    "idx": 214,
+    "header_ok": "printed",
+    "date_ok": true
+   },
+   {
+    "printed": 216,
+    "idx": 215,
+    "header_ok": "printed",
+    "date_ok": true
+   }
+  ]
+ },
+ "302.0": {
+  "file": "jrn/69-2_p215.pdf",
+  "size": 1535772,
+  "raw": 1535772,
+  "volume": "SERIALSET-08683_00_00-001-0000-0000",
+  "volume_label": "Senate Journal, 69th Congress, 2d session",
+  "pdf": "https://www.govinfo.gov/content/pkg/SERIALSET-08683_00_00-001-0000-0000/pdf/SERIALSET-08683_00_00-001-0000-0000.pdf",
+  "pages": [
+   {
+    "printed": 215,
+    "idx": 214,
+    "header_ok": "printed",
+    "date_ok": true
+   }
+  ]
+ },
+ "302.2": {
+  "file": "jrn/69-2_p216.pdf",
+  "size": 1629320,
+  "raw": 1629320,
+  "volume": "SERIALSET-08683_00_00-001-0000-0000",
+  "volume_label": "Senate Journal, 69th Congress, 2d session",
+  "pdf": "https://www.govinfo.gov/content/pkg/SERIALSET-08683_00_00-001-0000-0000/pdf/SERIALSET-08683_00_00-001-0000-0000.pdf",
+  "pages": [
+   {
+    "printed": 216,
+    "idx": 215,
+    "header_ok": "printed",
+    "date_ok": true
+   }
+  ]
+ },
+ "307.0": {
+  "file": "jrn/69-2_p253.pdf",
+  "size": 1687623,
+  "raw": 1687623,
+  "volume": "SERIALSET-08683_00_00-001-0000-0000",
+  "volume_label": "Senate Journal, 69th Congress, 2d session",
+  "pdf": "https://www.govinfo.gov/content/pkg/SERIALSET-08683_00_00-001-0000-0000/pdf/SERIALSET-08683_00_00-001-0000-0000.pdf",
+  "pages": [
+   {
+    "printed": 253,
+    "idx": 252,
+    "header_ok": "printed",
+    "date_ok": true
+   }
+  ]
+ },
+ "333.0": {
+  "file": "jrn/67-2_p335.pdf",
+  "size": 1097774,
+  "raw": 1097774,
+  "volume": "SERIALSET-07948_00_00-001-0000-0000",
+  "volume_label": "Senate Journal, 67th Congress, 2d session",
+  "pdf": "https://www.govinfo.gov/content/pkg/SERIALSET-07948_00_00-001-0000-0000/pdf/SERIALSET-07948_00_00-001-0000-0000.pdf",
+  "pages": [
+   {
+    "printed": 335,
+    "idx": 334,
+    "header_ok": "printed",
+    "date_ok": true
+   }
+  ]
+ },
+ "343.1": {
+  "file": "jrn/69-2_p216.pdf",
+  "size": 1629320,
+  "raw": 1629320,
+  "volume": "SERIALSET-08683_00_00-001-0000-0000",
+  "volume_label": "Senate Journal, 69th Congress, 2d session",
+  "pdf": "https://www.govinfo.gov/content/pkg/SERIALSET-08683_00_00-001-0000-0000/pdf/SERIALSET-08683_00_00-001-0000-0000.pdf",
+  "pages": [
+   {
+    "printed": 216,
+    "idx": 215,
+    "header_ok": "printed",
+    "date_ok": true
+   }
+  ]
+ },
+ "358.0": {
+  "file": "jrn/69-2_p237_238.pdf",
+  "size": 3366080,
+  "raw": 3366080,
+  "volume": "SERIALSET-08683_00_00-001-0000-0000",
+  "volume_label": "Senate Journal, 69th Congress, 2d session",
+  "pdf": "https://www.govinfo.gov/content/pkg/SERIALSET-08683_00_00-001-0000-0000/pdf/SERIALSET-08683_00_00-001-0000-0000.pdf",
+  "pages": [
+   {
+    "printed": 237,
+    "idx": 236,
+    "header_ok": "neighbors",
+    "date_ok": true
+   },
+   {
+    "printed": 238,
+    "idx": 237,
+    "header_ok": "printed",
+    "date_ok": true
+   }
+  ]
+ },
+ "358.2": {
+  "file": "jrn/69-2_p247.pdf",
+  "size": 1566244,
+  "raw": 1566244,
+  "volume": "SERIALSET-08683_00_00-001-0000-0000",
+  "volume_label": "Senate Journal, 69th Congress, 2d session",
+  "pdf": "https://www.govinfo.gov/content/pkg/SERIALSET-08683_00_00-001-0000-0000/pdf/SERIALSET-08683_00_00-001-0000-0000.pdf",
+  "pages": [
+   {
+    "printed": 247,
+    "idx": 246,
+    "header_ok": "printed",
+    "date_ok": true
+   }
+  ]
+ },
+ "365.0": {
+  "file": "jrn/69-2_p170.pdf",
+  "size": 1530999,
+  "raw": 1530999,
+  "volume": "SERIALSET-08683_00_00-001-0000-0000",
+  "volume_label": "Senate Journal, 69th Congress, 2d session",
+  "pdf": "https://www.govinfo.gov/content/pkg/SERIALSET-08683_00_00-001-0000-0000/pdf/SERIALSET-08683_00_00-001-0000-0000.pdf",
+  "pages": [
+   {
+    "printed": 170,
+    "idx": 169,
+    "header_ok": "printed",
+    "date_ok": true
+   }
+  ]
+ },
+ "367.0": {
+  "file": "jrn/70-2_p254.pdf",
+  "size": 1211857,
+  "raw": 1211857,
+  "volume": "SERIALSET-08975_00_00-001-0000-0000",
+  "volume_label": "Senate Journal, 70th Congress, 2d session",
+  "pdf": "https://www.govinfo.gov/content/pkg/SERIALSET-08975_00_00-001-0000-0000/pdf/SERIALSET-08975_00_00-001-0000-0000.pdf",
+  "pages": [
+   {
+    "printed": 254,
+    "idx": 255,
+    "header_ok": "printed",
+    "date_ok": true
+   }
+  ]
+ },
+ "372.2": {
+  "file": "jrn/70-2_p254.pdf",
+  "size": 1211857,
+  "raw": 1211857,
+  "volume": "SERIALSET-08975_00_00-001-0000-0000",
+  "volume_label": "Senate Journal, 70th Congress, 2d session",
+  "pdf": "https://www.govinfo.gov/content/pkg/SERIALSET-08975_00_00-001-0000-0000/pdf/SERIALSET-08975_00_00-001-0000-0000.pdf",
+  "pages": [
+   {
+    "printed": 254,
+    "idx": 255,
+    "header_ok": "printed",
+    "date_ok": true
+   }
+  ]
+ },
+ "372.3": {
+  "file": "jrn/70-2_p256.pdf",
+  "size": 1256506,
+  "raw": 1256506,
+  "volume": "SERIALSET-08975_00_00-001-0000-0000",
+  "volume_label": "Senate Journal, 70th Congress, 2d session",
+  "pdf": "https://www.govinfo.gov/content/pkg/SERIALSET-08975_00_00-001-0000-0000/pdf/SERIALSET-08975_00_00-001-0000-0000.pdf",
+  "pages": [
+   {
+    "printed": 256,
+    "idx": 257,
+    "header_ok": "printed",
+    "date_ok": true
+   }
+  ]
+ },
+ "376.0": {
+  "file": "jrn/69-2_p170.pdf",
+  "size": 1530999,
+  "raw": 1530999,
+  "volume": "SERIALSET-08683_00_00-001-0000-0000",
+  "volume_label": "Senate Journal, 69th Congress, 2d session",
+  "pdf": "https://www.govinfo.gov/content/pkg/SERIALSET-08683_00_00-001-0000-0000/pdf/SERIALSET-08683_00_00-001-0000-0000.pdf",
+  "pages": [
+   {
+    "printed": 170,
+    "idx": 169,
+    "header_ok": "printed",
+    "date_ok": true
+   }
+  ]
+ },
+ "377.0": {
+  "file": "jrn/70-2_p254.pdf",
+  "size": 1211857,
+  "raw": 1211857,
+  "volume": "SERIALSET-08975_00_00-001-0000-0000",
+  "volume_label": "Senate Journal, 70th Congress, 2d session",
+  "pdf": "https://www.govinfo.gov/content/pkg/SERIALSET-08975_00_00-001-0000-0000/pdf/SERIALSET-08975_00_00-001-0000-0000.pdf",
+  "pages": [
+   {
+    "printed": 254,
+    "idx": 255,
+    "header_ok": "printed",
+    "date_ok": true
+   }
+  ]
+ },
+ "378.1": {
+  "file": "jrn/69-2_p247.pdf",
+  "size": 1566244,
+  "raw": 1566244,
+  "volume": "SERIALSET-08683_00_00-001-0000-0000",
+  "volume_label": "Senate Journal, 69th Congress, 2d session",
+  "pdf": "https://www.govinfo.gov/content/pkg/SERIALSET-08683_00_00-001-0000-0000/pdf/SERIALSET-08683_00_00-001-0000-0000.pdf",
+  "pages": [
+   {
+    "printed": 247,
+    "idx": 246,
+    "header_ok": "printed",
+    "date_ok": true
+   }
+  ]
+ },
+ "379.0": {
+  "file": "jrn/69-2_p246.pdf",
+  "size": 1637791,
+  "raw": 1637791,
+  "volume": "SERIALSET-08683_00_00-001-0000-0000",
+  "volume_label": "Senate Journal, 69th Congress, 2d session",
+  "pdf": "https://www.govinfo.gov/content/pkg/SERIALSET-08683_00_00-001-0000-0000/pdf/SERIALSET-08683_00_00-001-0000-0000.pdf",
+  "pages": [
+   {
+    "printed": 246,
+    "idx": 245,
+    "header_ok": "printed",
+    "date_ok": true
+   }
+  ]
+ },
+ "379.1": {
+  "file": "jrn/69-2_p232.pdf",
+  "size": 1663573,
+  "raw": 1663573,
+  "volume": "SERIALSET-08683_00_00-001-0000-0000",
+  "volume_label": "Senate Journal, 69th Congress, 2d session",
+  "pdf": "https://www.govinfo.gov/content/pkg/SERIALSET-08683_00_00-001-0000-0000/pdf/SERIALSET-08683_00_00-001-0000-0000.pdf",
+  "pages": [
+   {
+    "printed": 232,
+    "idx": 231,
+    "header_ok": "eye",
+    "date_ok": null
+   }
+  ]
+ },
+ "392.0": {
+  "file": "jrn/65-1_p233.pdf",
+  "size": 1089450,
+  "raw": 1089450,
+  "volume": "SERIALSET-07247_00_00-001-0000-0000",
+  "volume_label": "Senate Journal, 65th Congress, 1st session",
+  "pdf": "https://www.govinfo.gov/content/pkg/SERIALSET-07247_00_00-001-0000-0000/pdf/SERIALSET-07247_00_00-001-0000-0000.pdf",
+  "pages": [
+   {
+    "printed": 233,
+    "idx": 232,
+    "header_ok": "neighbors",
+    "date_ok": true
+   }
+  ]
+ },
+ "392.3": {
+  "file": "jrn/72-2_p206.pdf",
+  "size": 1072935,
+  "raw": 1072935,
+  "volume": "SERIALSET-09645_00_00-001-0000-0000",
+  "volume_label": "Senate Journal, 72d Congress, 2d session",
+  "pdf": "https://www.govinfo.gov/content/pkg/SERIALSET-09645_00_00-001-0000-0000/pdf/SERIALSET-09645_00_00-001-0000-0000.pdf",
+  "pages": [
+   {
+    "printed": 206,
+    "idx": 205,
+    "header_ok": "printed",
+    "date_ok": true
+   }
+  ]
+ },
+ "392.4": {
+  "file": "jrn/71-2_p504.pdf",
+  "size": 1097129,
+  "raw": 1097129,
+  "volume": "SERIALSET-09183_00_00-001-0000-0000",
+  "volume_label": "Senate Journal, 71st Congress, 2d session, Senate Journal, 71st Congress, Special session, July 1930 [bound together with 2d Session Senate Journal]",
+  "pdf": "https://www.govinfo.gov/content/pkg/SERIALSET-09183_00_00-001-0000-0000/pdf/SERIALSET-09183_00_00-001-0000-0000.pdf",
+  "pages": [
+   {
+    "printed": 504,
+    "idx": 503,
+    "header_ok": "neighbors",
+    "date_ok": true
+   }
+  ]
+ },
+ "392.6": {
+  "file": "jrn/65-1_p184.pdf",
+  "size": 1192509,
+  "raw": 1192509,
+  "volume": "SERIALSET-07247_00_00-001-0000-0000",
+  "volume_label": "Senate Journal, 65th Congress, 1st session",
+  "pdf": "https://www.govinfo.gov/content/pkg/SERIALSET-07247_00_00-001-0000-0000/pdf/SERIALSET-07247_00_00-001-0000-0000.pdf",
+  "pages": [
+   {
+    "printed": 184,
+    "idx": 183,
+    "header_ok": "printed",
+    "date_ok": true
+   }
+  ]
+ },
+ "393.1": {
+  "file": "jrn/70-2_p254_256.pdf",
+  "size": 2468058,
+  "raw": 2468058,
+  "volume": "SERIALSET-08975_00_00-001-0000-0000",
+  "volume_label": "Senate Journal, 70th Congress, 2d session",
+  "pdf": "https://www.govinfo.gov/content/pkg/SERIALSET-08975_00_00-001-0000-0000/pdf/SERIALSET-08975_00_00-001-0000-0000.pdf",
+  "pages": [
+   {
+    "printed": 254,
+    "idx": 255,
+    "header_ok": "printed",
+    "date_ok": true
+   },
+   {
+    "printed": 256,
+    "idx": 257,
+    "header_ok": "printed",
+    "date_ok": true
+   }
+  ]
+ },
+ "393.3": {
+  "file": "jrn/79-1_p292.pdf",
+  "size": 1211680,
+  "raw": 1211680,
+  "volume": "SERIALSET-10923_00_00-001-0000-0000",
+  "volume_label": "Senate Journal, 79th Congress, 1st session",
+  "pdf": "https://www.govinfo.gov/content/pkg/SERIALSET-10923_00_00-001-0000-0000/pdf/SERIALSET-10923_00_00-001-0000-0000.pdf",
+  "pages": [
+   {
+    "printed": 292,
+    "idx": 291,
+    "header_ok": "printed",
+    "date_ok": true
+   }
+  ]
+ }
+}

@@ -1,0 +1,285 @@
+{
+ "config": {
+  "running_head": [
+   "AMENDMENTS BETWEEN HOUSES",
+   "AMENDMENTS IN DISAGREEMENT"
+  ],
+  "kw_main": "amend",
+  "keywords": [
+   [
+    "amend",
+    "amend"
+   ],
+   [
+    "concur",
+    "concur"
+   ],
+   [
+    "conference",
+    "conferen"
+   ]
+  ],
+  "splice": {
+   "pages": [
+    131
+   ],
+   "word_fixes": {
+    "131": {
+     "order.3®": "order.39",
+     "conferees.4°": "conferees.40",
+     "agreed.4!": "agreed.41"
+    }
+   }
+  },
+  "force": {
+   "Amendments in Conference:": "topic",
+   "Amendments Reported in Disagreement by": "topic",
+   "Conferees:": "topic"
+  },
+  "subhead_h": [
+   9.5,
+   9.9
+  ],
+  "subhead_kinds": [
+   "small",
+   "body"
+  ],
+  "word_fixes": {
+   "126": [
+    [
+     ",",
+     "",
+     null
+    ],
+    [
+     "~",
+     "",
+     null
+    ],
+    [
+     "unt~l",
+     "until"
+    ],
+    [
+     "in$'",
+     "ing"
+    ],
+    [
+     "oth",
+     "by both",
+     181.6
+    ],
+    [
+     "b",
+     "between"
+    ],
+    [
+     "ween",
+     ""
+    ],
+    [
+     "ouse",
+     "House",
+     181.6
+    ]
+   ]
+  },
+  "toc_opening": [
+   "Rule "
+  ],
+  "text_note": "Page 131 is taken from the Serial Set copy of the same book on govinfo.gov (Serial No. 13963), because govinfo's scan of this chapter is missing it: it prints page 141 twice, once where page 131 belongs.",
+  "pb_titles": {
+   "131": "This page is taken from the Serial Set copy of the book on govinfo.gov: the chapter's own scan prints page 141 in its place"
+  },
+  "rid_eye_checked": [
+   208,
+   257
+  ]
+ },
+ "cite_fixes": {
+  "63.0": {
+   "nofile": true,
+   "source": "Congressional Globe",
+   "note": "In 1861 the Senate's debates were printed in the Congressional Globe; the Congressional Record, which Riddick's names here, began in 1873. govinfo.gov has the Record but not the Globe, so page 1049 cannot be shown here. The Library of Congress has the Globe online, in “A Century of Lawmaking for a New Nation.”",
+   "check": "The Congressional Globe (1833–1873) is not on govinfo.gov.",
+   "copy": "Cong. Globe, 36th Cong., 2d Sess. 1049 (1861)"
+  },
+  "70.0": {
+   "pages": [
+    [
+     21125,
+     21125
+    ]
+   ],
+   "note": "Riddick's prints p. 2112, but the Senate's pages for July 26, 1984 run from 21094 to 21227, so the printed number has lost a digit. The page shown is p. 21125, where, at Senator Baker's request, the Presiding Officer lays before the Senate the House's amendments to the Senate bill S. 268 (the Hoover Power Plant Act): the kind of action the footnote describes. It is the only page of that day numbered 2112– that has one."
+  },
+  "121.1": {
+   "note": "Riddick's cites pp. 1295–96 and 1331. Pages 1295–1296 hold the Senate's debate on Senator McClellan's motion to put off until the next day the matter pending on the House amendments to S. 1285 (the soldiers' vote bill), which the Chair calls a motion to postpone to a day certain; the debate continues on pp. 1297–1298. Page 1331, though, is in the House's proceedings for the day, in the House conferees' statement on the revenue bill, and says nothing about postponing; the Senate's pages that day end at p. 1304. All three pages are shown as printed."
+  },
+  "113.3": {
+   "same_as": "97.3",
+   "cited": "Congressional Record, April 22, 1904, p. 417",
+   "note": "Riddick's prints “Record, p. 417” for April 22, 1904, but that day's pages of the Record run from 5290 to 5407. Page 417 is that day's page of the Senate Journal, which footnote 97 cites (“Journal, p. 417”), so the link shows the Journal's page 417. On it, messages from the House announce that the House has disagreed to the Senate's amendments to several House bills, among them the sundry civil appropriation bill (H. R. 14416), and asks for conferences. The Record reports the same messages on its p. 5303."
+  },
+  "146.2": {
+   "why": "govinfo.gov's U.S. Serial Set lists this session's Senate Journal under Serial No. 3724, but that volume's scan is the House Journal for the session"
+  }
+ },
+ "page_notes": {
+  "3174": "Page 3174 is in the House's proceedings for February 6, 1925: there Representative Snyder asks unanimous consent that the Clerk tell the Senate the House cannot act on the Senate's amendment to a part of S. 876 that both Houses had already passed, so its running head reads “Congressional Record — House.”",
+  "8769": "Page 8769 is in the House's proceedings for June 10, 1938: after the conference report is agreed to, the Speaker overrules a point of order that an amendment offered to a Senate amendment still in disagreement goes beyond the conference committee's jurisdiction, so its running head reads “Congressional Record — House.”",
+  "4289": "Page 4289 is in the House's proceedings for February 28, 1907: the conferees on the Army appropriation bill report that they could not agree on Senate amendment No. 25, and a motion is proposed that the House adhere to its disagreement, so its running head reads “Congressional Record — House.”",
+  "1331": "Page 1331 is in the House's proceedings for February 7, 1944, so its running head reads “Congressional Record — House.”",
+  "2522": "Page 2522 is in the House's proceedings for March 9, 1939 (the Senate's that day are pp. 2514–2519), so its running head reads “Congressional Record — House.”",
+  "2523": "Page 2523 is in the House's proceedings for March 9, 1939, as is p. 2522, so its running head reads “Congressional Record — House.”",
+  "7634": "Page 7634 is in the House's proceedings for September 11, 1944 (that day's Record has no Senate proceedings): there Representative Pace asks unanimous consent that the House recede from its amendments to Senate amendments Nos. 1 and 3 to H. R. 4278 and agree to the Senate's receding from its amendments, so its running head reads “Congressional Record — House.”",
+  "7136": "Page 7136 is where the Senate's proceedings for July 3, 1894 end (the tariff bill passes, and the Senate insists on its amendments and asks for a conference) and the House's for Thursday, July 5 begin, so its running head reads “Congressional Record — House” and carries the date July 5.",
+  "4316": "Page 4316 is where the Senate's proceedings for July 8, 1909 end (on passing the tariff bill, the Senate insists on its amendments and asks for a conference, over Senator Bailey's objection) and the House's begin, so its running head reads “Congressional Record — House.”"
+ },
+ "extra_notes": {
+  "134.0": "These pages are in the House's proceedings for March 9, 1939, on the conference report on the independent offices appropriation bill. On p. 2522, Representative Case of South Dakota, urging the House to insist on its disagreement to Senate amendment No. 17, reads from Hinds' Precedents (vol. 4, § 3906) that “the House proposing legislation on a general appropriation bill should recede if the other House persist in its objection,” and calls it a well-established principle. On these pages the statement is a Member's, not the Chair's.",
+  "37.0": "Page 3178 holds the end of the House's proceedings for February 6, 1925 and the start of the Senate's for Saturday, February 7: there the Senate receives the House's message that it “can not now act” on the Senate's amendment to the part of S. 876 that both Houses had already agreed to, and Senator Ashurst calls the question a novel one. govinfo.gov files the page with February 6."
+ },
+ "markers": {
+  "100": {
+   "page": 138,
+   "replace": "loo"
+  }
+ },
+ "seqs": [
+  [
+   [
+    "may",
+    "he",
+    "sent"
+   ],
+   [
+    "may",
+    "be",
+    "sent"
+   ]
+  ],
+  [
+   [
+    "consent",
+    "IS",
+    "not"
+   ],
+   [
+    "consent",
+    "is",
+    "not"
+   ]
+  ],
+  [
+   [
+    "Cal",
+    "en-",
+    "dar."
+   ],
+   [
+    "Calendar."
+   ]
+  ]
+ ],
+ "tokens": {
+  "inpluding": "including",
+  "moti?h": "motion",
+  "bil1.": "bill.",
+  "130-13L": "130-131"
+ },
+ "fn_replace": {
+  "12": [
+   [
+    "voL V",
+    "vol. V"
+   ]
+  ],
+  "26": [
+   [
+    "Mar\\.3, 1887",
+    "Mar. 3, 1887"
+   ]
+  ],
+  "125": [
+   [
+    "~pr\\.25, 1934",
+    "Apr. 25, 1934"
+   ]
+  ],
+  "127": [
+   [
+    "^&eJuly 16",
+    "See July 16"
+   ]
+  ],
+  "144": [
+   [
+    "31\\. 1927",
+    "31, 1927"
+   ]
+  ]
+ },
+ "daily_phrases": {
+  "52.0": {
+   "S": "which are the technical"
+  },
+  "115.0": {
+   "S": "no House language"
+  },
+  "131.0": {
+   "S": "no House language"
+  }
+ },
+ "jrn_search": {
+  "146.2": {
+   "pieces": [
+    {
+     "day": "1899-01-06",
+     "S": "Senate\\s+request\\s+a\\s+conference",
+     "span": [
+      439,
+      440
+     ]
+    },
+    {
+     "day": "1899-01-13",
+     "S": "Senate\\s+request\\s+a\\s+conference",
+     "span": [
+      654,
+      654
+     ]
+    },
+    {
+     "day": "1899-02-25",
+     "S": "ask\\s+for\\s+a\\s+committee",
+     "pick": 2362,
+     "span": [
+      2362,
+      2363
+     ]
+    },
+    {
+     "day": "1899-02-25",
+     "S": "re\\S{2,4}st\\s+a\\s+conference",
+     "pick": 2365,
+     "span": [
+      2365,
+      2365
+     ]
+    },
+    {
+     "day": "1899-02-25",
+     "S": "request\\s+a\\s+conferenc",
+     "pick": 2386,
+     "span": [
+      2386,
+      2387
+     ]
+    }
+   ],
+   "note": "On each of these days the Senate passes a House bill with amendments and, on a motion made at once, asks a conference with the House on the bill and its amendments. January 6: the bill to extend the Fish Commission's powers to game and other wild birds (H.R. 3589), pp. 439–440. January 13: the bill for additional circuit judges (H.R. 421), p. 654. February 25: five House bills, H.R. 11629 and H.R. 3589 (again, after the Senate reconsidered its vote) on p. 2362, H.R. 11597 on p. 2363, H.R. 631 on p. 2365 and H.R. 3293 on pp. 2386–2387. Which of February 25's five the Journal's p. 154 records cannot be told without the Journal, so all are shown.",
+   "columns": 2
+  }
+ }
+}

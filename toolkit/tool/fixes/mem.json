@@ -1,0 +1,298 @@
+{
+ "config": {
+  "running_head": [
+   "MEMORIAL SERVICES",
+   "SENATE PROCEDURE"
+  ],
+  "part": 83,
+  "title": "Memorial Services",
+  "kw_main": "death",
+  "keywords": [
+   [
+    "death",
+    "[Dd]eath|[Dd]eceased|[Ff]uneral|[Mm]emorial|DEATH|DECEASED|FUNERAL|MEMORIAL"
+   ]
+  ],
+  "page_cut": {
+   "916": [
+    [
+     355,
+     535
+    ],
+    [
+     614,
+     670
+    ]
+   ]
+  },
+  "force": {
+   "Forms Used:": "subhead",
+   "Time of Announcement and Action on Resolution:": "subhead"
+  },
+  "head_break": [
+   "Forms Used:"
+  ],
+  "text_links": [
+   [
+    "Section 723 of Title 44 of the United States Code",
+    [
+     "usc-44-723"
+    ]
+   ],
+   [
+    "S\\. Res\\.\\s298\\) adopted on March 22, 1974",
+    [
+     "doc-rec-1974-03-22-p7944"
+    ]
+   ]
+  ]
+ },
+ "tokens": {},
+ "seqs": [
+  [
+   [
+    "of",
+    "Honorable",
+    "_",
+    "_",
+    "_",
+    "_",
+    "late"
+   ],
+   [
+    "of",
+    "Honorable",
+    "________",
+    "late"
+   ]
+  ],
+  [
+   [
+    "State",
+    "of",
+    "from",
+    "________",
+    "until",
+    ",",
+    "and"
+   ],
+   [
+    "State",
+    "of",
+    "________",
+    "from",
+    "________",
+    "until",
+    "________,",
+    "and"
+   ]
+  ],
+  [
+   [
+    "Honorable",
+    ",",
+    "late"
+   ],
+   [
+    "Honorable",
+    "________,",
+    "late"
+   ]
+  ],
+  [
+   [
+    "Honorable",
+    "------>",
+    "late"
+   ],
+   [
+    "Honorable",
+    "________,",
+    "late"
+   ]
+  ],
+  [
+   [
+    "State",
+    "of",
+    "."
+   ],
+   [
+    "State",
+    "of",
+    "________",
+    "."
+   ]
+  ],
+  [
+   [
+    "on",
+    "__",
+    ",",
+    "the",
+    "__",
+    "day",
+    "of",
+    ",",
+    "__",
+    "at",
+    "__",
+    "0'",
+    "clock"
+   ],
+   [
+    "on",
+    "________,",
+    "the",
+    "________",
+    "day",
+    "of",
+    "________,",
+    "________",
+    "at",
+    "________",
+    "o'clock"
+   ]
+  ],
+  [
+   [
+    "leave",
+    "for",
+    "legislative"
+   ],
+   [
+    "leave",
+    "for",
+    "________",
+    "legislative"
+   ]
+  ]
+ ],
+ "cite_fixes": {
+  "2.0": {
+   "note": "Riddick’s prints “S. Res. 212, of 84th Cong.” S. Res. 212 of the 84th Congress was a different resolution: “To investigate the relative cost of postage paid by the Fargo Forum” (Congressional Record index of 1956, History of Bills and Resolutions, vol. 102). The form this footnote supports, with a committee appointed by the President of the Senate “who shall be a member of said committee,” is S. Res. 221 of the 84th Congress, on the death of Senator Harley M. Kilgore of West Virginia, agreed to on February 28, 1956: the same digits in another order. Its pages are shown here: on p. 3440 the clerk reads the resolution (S. Res. 221) word for word as Riddick’s first form, with Senator Kilgore’s name, and it is agreed to; p. 3441 lists it among the day’s resolutions."
+  },
+  "8.0": {
+   "nofile": true,
+   "check": "Not found in the bound (permanent) Record on govinfo.gov.",
+   "note": "Riddick’s cites the daily edition of the Record for November 5, 1969, where, it says, Senator Percy asked unanimous consent to rescind the order of October 29, 1969, to publish the memorial addresses to Senator Everett Dirksen as a Senate document. The daily edition of 1969 is not on govinfo.gov. The bound Record of that day (Senate, pp. 33008–33113) was searched for Senator Percy’s request, the words “Dirksen,” “document,” “rescind,” “memorial” and “section 723,” and the request was not found there; the 1969 Record index lists no such entry under Senator Percy or Senator Dirksen. So no page is shown for this citation.",
+   "sess": "91-1",
+   "source": "Congressional Record (daily edition)",
+   "copy": "115 Cong. Rec. (daily ed. Nov. 5, 1969)"
+  },
+  "8.1": {
+   "nofile": true,
+   "check": "govinfo.gov has the Senate Journal only up to 1946 (and a few later volumes, not that of 1969), so the Journal page cannot be shown. The Record of November 5, 1969 was searched for the same proceedings and they were not found there.",
+   "note": "The same proceedings could not be found in that day’s bound Record either (see the citation before this one), so no page is shown for this citation."
+  },
+  "9.0": {
+   "note": "The page shows a different time from Riddick’s text. Riddick’s says the Senate “recessed from 12:00 to 12:30 p.m.” on September 15, 1971. On this page Mr. Mansfield suggests a recess “until 2:30 p.m. today as a further mark of respect to our late departed colleague, Senator Winston L. Prouty of Vermont,” Mr. Sparkman so moves, and “at 2:03 p.m.—the Senate took a recess until 2:30 p.m.” (The day before, September 14, the Senate adjourned at 12:32 p.m. “as a further mark of respect to the memory of the late Senator Winston L. Prouty,” after Mr. Byrd of West Virginia announced that on the 15th the Senate would “stand in recess for a brief period while the funeral services are being conducted in Vermont,” pp. 31749–31750. Those pages are not cited by Riddick’s and are not shown.)"
+  }
+ },
+ "markers": {},
+ "extra_notes": {
+  "3.0": "S. Res. 176 of the 85th Congress, found through the Record’s index of 1957 (History of Bills and Resolutions: “Relative to the death of former Senator Walter F. George, of Georgia … considered and agreed to, 13538”), since Riddick’s gives only its number. On this page, August 5, 1957, the clerk reads it: “Resolved, That the Senate has heard with profound sorrow and deep regret the announcement of the death of Hon. Walter F. George, a Senator from the State of Georgia from November 22, 1922, until January 2, 1957, and a former President of the Senate pro tempore. Resolved, That the Secretary communicate these resolutions to the family of the deceased. Resolved, That, as a further mark of respect to the memory of the deceased, the Senate, at the conclusion of its business today, take a recess until 11 o’clock a. m. tomorrow.” Riddick’s second form is this resolution with the name and dates left blank.",
+  "4.0": "S. Res. 211 of the 84th Congress, found through the Record’s index of 1956 (History of Bills and Resolutions: “Relative to the death of Representative Chauncey W. Reed, of Illinois. Mr. Douglas; considered and agreed to, 2485, 2508”), since Riddick’s gives only its number. Page 2485 lists it among the day’s resolutions, February 10, 1956. On page 2508 the House’s resolutions on Representative Reed’s death are read, then Mr. Douglas’s S. Res. 211, the words of Riddick’s third form (“Resolved, That the Senate has heard with profound sorrow the announcement of the death of Hon. Chauncey W. Reed, late a Representative from the State of Illinois. Resolved, That a committee of two Senators be appointed by the Presiding Officer …”), except that the Record says “transmit a copy thereof” where Riddick’s says “an enrolled copy.” It is agreed to, and Mr. Clements then moves, “as a further mark of respect and honor to the memory of the deceased Representative, … that the Senate now adjourn until 12 o’clock noon on Tuesday next”: in the Record that last step is a motion, not a part of the resolution.",
+  "5.0": "S. Res. 182 of the 85th Congress, found through the Record’s index of 1957 (History of Bills and Resolutions: “Providing for memorial addresses on the life, character, and public service of the late Senator Walter F. George, of Georgia. Mr. Johnson of Texas; considered and agreed to, 14359”), since Riddick’s gives only its number. Page 14359, August 12, 1957, notes it as submitted and agreed to and says it is “printed in full … hereafter in Senate proceedings of today”; page 14407 prints it: “Resolved, That the legislative business of the Senate be now suspended for the purpose of permitting the delivery of memorial addresses on the life, character, and public service of Hon. Walter F. George, late a Senator from the State of Georgia …,” the words of Riddick’s form.",
+  "6.0": "S. Res. 212 of the 80th Congress, found through the Record’s index of 1948 (History of Bills and Resolutions: “For memorial services for deceased Senators on April 21, 1948. Mr. Taft; … Reported with amendments, considered, amended, and agreed to, 3940”), since Riddick’s gives only its number. On this page, April 1, 1948, under the heading “Memorial Services for Deceased Senators,” the resolution is reported, amended and agreed to, and printed as agreed to: “Resolved, That on Wednesday, the 21st day of April 1948, at 4 o’clock postmeridian, the legislative business of the Senate be suspended for the purpose of holding memorial services for deceased Senators …,” through the payment of the expenses “out of the contingent fund of the Senate upon vouchers approved by the chairman of the Committee on Rules and Administration”: Riddick’s second memorial form, with the date and hour left blank.",
+  "2.0": "Found through the Record’s index of 1956 (History of Bills and Resolutions), which lists S. Res. 221: “Relative to the death of Senator Harley M. Kilgore, of West Virginia. Mr. Neely; considered and agreed to, 3441.” On page 3440, February 28, 1956, the clerk reads it: “Resolved, That the Senate has heard with profound sorrow and deep regret the announcement of the death of Honorable Harley M. Kilgore, late a Senator from the State of West Virginia. Resolved, That a committee be appointed by the President of the Senate, who shall be a member of said committee, …” and it closes, “the Senate, at the conclusion of its business today, do adjourn.”",
+  "7.0": "June 15, 1935. On page 9368 the House’s resolutions on the death of Representative Cap R. Carden of Kentucky, adopted June 13, are laid before the Senate: a committee of the House “with such Members of the Senate as may be joined” is to attend the funeral. On page 9369 Mr. Barkley explains: “ordinarily this resolution would carry with it the request for appointment of a committee from the Senate; but inasmuch as the resolution of the House was not messaged to the Senate until this morning, and the funeral of the Representative who died has already been held, the appointment of a Senate committee is not, of course, necessary; and that part of the resolution has been eliminated,” and he moves, as a further mark of respect, that the Senate take a recess.",
+  "10.0": "December 12, 1914. Under the heading “Order of Business,” Mr. Smith of South Carolina says he had risen “for the purpose of moving that the Senate resume the consideration of the unfinished business,” and asks whether those in charge of “the memorial services assigned for to-day” wish to go on now; Mr. Kenyon answers that the eulogies will be short and can come first, and the memorial addresses on the late Representative Irvin S. Pepper follow. The unfinished business keeps its place, to be resumed after the memorial services: the page shows the practice; the rule in Riddick’s sentence is its summary."
+ },
+ "page_notes": {},
+ "blanks": true,
+ "fn_replace": {
+  "2": [
+   [
+    "Congo$",
+    "Cong."
+   ]
+  ],
+  "3": [
+   [
+    "Congo$",
+    "Cong."
+   ]
+  ],
+  "4": [
+   [
+    "Congo$",
+    "Cong."
+   ]
+  ],
+  "5": [
+   [
+    "Congo$",
+    "Cong."
+   ]
+  ],
+  "6": [
+   [
+    "Congo$",
+    "Cong."
+   ]
+  ]
+ },
+ "day_cites": {
+  "2": [
+   {
+    "span": "S. Res. 212, of 84th Cong.",
+    "kind": "record",
+    "dates": "Feb. 28, 1956",
+    "sess": "84-2",
+    "pages": "pp. 3440-41"
+   }
+  ],
+  "3": [
+   {
+    "span": "S. Res. 176, of 85th Cong.",
+    "kind": "record",
+    "dates": "Aug. 5, 1957",
+    "sess": "85-1",
+    "pages": "p. 13538"
+   }
+  ],
+  "4": [
+   {
+    "span": "S. Res. 211, of 84th Cong.",
+    "kind": "record",
+    "dates": "Feb. 10, 1956",
+    "sess": "84-2",
+    "pages": "pp. 2485, 2508"
+   }
+  ],
+  "5": [
+   {
+    "span": "S. Res. 182, of 85th Cong.",
+    "kind": "record",
+    "dates": "Aug. 12, 1957",
+    "sess": "85-1",
+    "pages": "pp. 14359, 14407"
+   }
+  ],
+  "6": [
+   {
+    "span": "S. Res. 212, of 80th Cong.",
+    "kind": "record",
+    "dates": "Apr. 1, 1948",
+    "sess": "80-2",
+    "pages": "p. 3940"
+   }
+  ],
+  "8": [
+   "Nov. 5, 1969",
+   {
+    "span": "Journal for Nov. 5, 1969, p. 606",
+    "kind": "journal",
+    "dates": "Nov. 5, 1969",
+    "sess": "91-1",
+    "pages": "p. 606"
+   },
+   {
+    "span": "Section 723 of Title 44 of the United States Code",
+    "kind": "law",
+    "id": "usc-44-723"
+   }
+  ]
+ }
+}

@@ -1,0 +1,58 @@
+{
+ "config": {
+  "running_head": [
+   "SENATE PROCEDURE",
+   "FOOD IN SENATE CHAMBER"
+  ],
+  "part": 63,
+  "title": "Foreign Memorials and Petitions",
+  "kw_main": "petition",
+  "keywords": [
+   [
+    "petition",
+    "[Pp]etition|PETITION|[Mm]emorial|MEMORIAL"
+   ]
+  ],
+  "toc_opening": [
+   "Rule "
+  ],
+  "page_start": {
+   "849": 375
+  },
+  "page_cut": {
+   "849": [
+    [
+     625,
+     652
+    ]
+   ],
+   "850": [
+    [
+     370,
+     645
+    ]
+   ]
+  },
+  "word_fixes": {
+   "849": [
+    [
+     "States,l",
+     "States,1",
+     null
+    ]
+   ]
+  }
+ },
+ "tokens": {},
+ "seqs": [],
+ "cite_fixes": {},
+ "markers": {},
+ "extra_notes": {
+  "1.0": "March 31, 1888. In the right-hand column, under “Petitions and Memorials,” Mr. Hoar presents the petition of the Icelandic Educational Society, of Winnipeg, Dominion of Canada; the President pro tempore: “The Chair thinks the petition can not be received under the rule, it being from citizens or subjects of a foreign power.” The Chief Clerk reads the fourth clause of Rule VII (“But no petition or memorial or other paper signed by citizens or subjects of a foreign power shall be received, unless the same be transmitted to the Senate by the President”), and Mr. Hoar: “I had forgotten that rule for the moment.”",
+  "1.1": "March 10, 1926. In the left-hand column, Mr. King presents a memorandum by Perceval Thoby, a citizen of Haiti, on the American military occupation of that country; Mr. Wadsworth makes the point of order that receiving it is “in contravention of paragraph 5 of Rule VII” (the paragraph’s number in the rules of that day), which forbids receiving any paper signed by citizens or subjects of a foreign power unless the President transmits it, and the Presiding Officer sustains it. Mr. Reed of Missouri appeals; after a quorum call he withdraws the appeal, and by unanimous consent the decision of the Chair is rescinded, the point of order withdrawn, and the memorandum referred to the Committee on Foreign Relations, all on this page.",
+  "2.0": "September 27, 1919. In the right-hand column of p. 6017, under “Conditions in India,” Mr. McCumber explains that under the rules any communication from foreign citizens must come through the Executive, and asks to have printed a statement by an Indian citizen, Mr. Rustomjee, “not addressed to the Senate or a petition to the Senate”; the Vice President reads the rule. The exchange runs on to p. 6018, where the Vice President asks whether there is “any difference between the presentation of a paper and the reading of it in extenso in the remarks of a Senator,” and Mr. McCumber withdraws the request, saying he will read the paper later in the day in his own remarks.",
+  "3.0": "January 13, 1886. In the right-hand column, under “Petitions of Foreign Subjects,” Mr. Plumb, who had presented that morning the petition of Maurice Gandy, of Liverpool, England, “praying the passage of a law permitting him to renew his application for a patent,” asks unanimous consent to withdraw it, because Mr. Gandy “is a British subject, and consequently not entitled under the rules of the Senate to present a petition”; there is no objection, and the Chief Clerk reads the rule from Rule VII.",
+  "4.0": "October 13, 1919. In the left-hand column, under “Shortage of Sugar,” the Vice President reads the last paragraph of Rule VII on papers from citizens or subjects of a foreign power, says he has a communication that has nothing to do with foreign relations, and asks unanimous consent “that the rule may be suspended” so that he may lay it before the Senate; there is no objection, and a telegram from the president of the Cuban sugar planters’ association is read and printed."
+ },
+ "page_notes": {}
+}

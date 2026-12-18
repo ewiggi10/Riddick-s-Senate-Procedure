@@ -1,0 +1,304 @@
+{
+ "config": {
+  "running_head": [
+   "DILATORY MOTIONS",
+   "DISAGREE TO HOUSE AMENDMENTS"
+  ],
+  "part": 49,
+  "kw_main": "dilatory",
+  "keywords": [
+   [
+    "dilatory",
+    "[Dd]ilatory|[Qq]uorum"
+   ]
+  ],
+  "word_fixes": {
+   "801": [
+    [
+     "DtsAGREE",
+     "DISAGREE",
+     null,
+     null
+    ],
+    [
+     "1'0",
+     "TO",
+     null,
+     null
+    ],
+    [
+     "order.s",
+     "order. @8",
+     null,
+     null
+    ]
+   ],
+   "800": [
+    [
+     ",",
+     ",",
+     null,
+     617.0879,
+     7.0
+    ],
+    [
+     "May",
+     "May",
+     null,
+     617.0879,
+     7.0
+    ],
+    [
+     "29,",
+     "29,",
+     null,
+     617.0879,
+     7.0
+    ],
+    [
+     "1928,",
+     "1928,",
+     null,
+     617.0879,
+     7.0
+    ],
+    [
+     "10-1.",
+     "10-1.",
+     null,
+     617.0879,
+     7.0
+    ],
+    [
+     "p.",
+     "p.",
+     null,
+     617.2928,
+     7.0
+    ],
+    [
+     "5&.",
+     "5&.",
+     null,
+     617.0879,
+     7.0
+    ],
+    [
+     "il«ord.",
+     "il«ord.",
+     null,
+     631.9506,
+     7.0
+    ],
+    [
+     "pp.830-/.-OO.",
+     "pp.830-/.-OO.",
+     null,
+     632.1728,
+     7.0
+    ],
+    [
+     "2~,",
+     "2~,",
+     null,
+     646.07,
+     7.0
+    ],
+    [
+     "May",
+     "May",
+     null,
+     654.0479,
+     7.0
+    ],
+    [
+     "25,",
+     "25,",
+     null,
+     654.0479,
+     7.0
+    ],
+    [
+     "1928,",
+     "1928,",
+     null,
+     654.0479,
+     7.0
+    ],
+    [
+     "p.",
+     "p.",
+     null,
+     654.3211,
+     7.0
+    ],
+    [
+     "537.",
+     "537.",
+     null,
+     654.0479,
+     7.0
+    ],
+    [
+     "dilatory,l",
+     "dilatory, @1",
+     null,
+     null
+    ]
+   ]
+  },
+  "force": {
+   "permit at least two or three quorum calls before a call can": "text"
+  }
+ },
+ "tokens": {
+  "hill,": "bill,",
+  "ftlibuster": "filibuster"
+ },
+ "seqs": [
+  [
+   [
+    "transacti",
+    "on"
+   ],
+   [
+    "transaction"
+   ]
+  ],
+  [
+   [
+    "quorum",
+    ","
+   ],
+   [
+    "quorum,"
+   ]
+  ],
+  [
+   [
+    "a",
+    "nd",
+    "Confe",
+    "rence"
+   ],
+   [
+    "and",
+    "Conference"
+   ]
+  ],
+  [
+   [
+    "126-",
+    "143;"
+   ],
+   [
+    "126-143;"
+   ]
+  ],
+  [
+   [
+    "449-",
+    "493."
+   ],
+   [
+    "449-493."
+   ]
+  ],
+  [
+   [
+    "\"",
+    "Amendments"
+   ],
+   [
+    "\"Amendments"
+   ]
+  ]
+ ],
+ "cite_fixes": {
+  "5.1": {
+   "note": "This page (calendar day Friday, May 25, 1928) holds no point of order against a motion to recess that had been voted down. What it holds is the ruling footnote 6 cites: at the top of the right-hand column Mr. Norris’s point of order “that no business had been transacted since the point of no quorum was last made, and that the suggestion was dilatory,” sustained. (Lower in the left-hand column, Mr. Norris also makes a point of order against Mr. Tydings’s suggesting the absence of a quorum and moving to recess at the same time.) The two 1927 points of order the sentence describes are both on Feb. 22, 1927, p. 206."
+  }
+ },
+ "markers": {
+  "1": {
+   "page": 800,
+   "replace": "@1"
+  },
+  "5": {
+   "page": 800,
+   "replace": "IS"
+  },
+  "8": {
+   "page": 801,
+   "replace": "@8"
+  }
+ },
+ "extra_notes": {
+  "1.0": "In the middle of this page (calendar day Tuesday, May 29, 1928), on Senator Ashurst’s motion to proceed to S. 1762, a San Francisco Bay bridge bill, “Mr. Johnson raised a question of order, viz, that the motion was not in order and dilatory. The Presiding Officer (Mr. La Follette in the chair) overruled the point of order.”",
+  "2.0": "On this page the Chair says that “a considerable period of time has elapsed since the last quorum call, and the precedents permit at least two or three quorum calls before a call can be held to be dilatory,” the words Riddick’s quotes.",
+  "3.0": "On p. 8305 Senator Allen makes the point of order that a further motion to adjourn or quorum call “is a dilatory tactic”; the Presiding Officer (Mr. Stafford): “there is nothing in the rules about dilatory motions except in connection with matters of cloture. The Chair overrules the point of order.”",
+  "5.0": "Both points of order are on this page (Feb. 22, 1927): Mr. Norris’s point of order that Mr. Bruce’s motion to recess was dilatory, held well taken, and later, on Mr. Bruce’s motion to recess pursuant to the Senate’s order, his point of order “that the motion was dilatory, as no business had been transacted since the vote on the previous motion,” sustained.",
+  "6.0": "At the top of the right-hand column (calendar day Friday, May 25, 1928): “Mr. Blease raised a question as to the presence of a quorum; Mr. Norris raised a question of order, viz, that no business had been transacted since the point of no quorum was last made, and that the suggestion was dilatory. The Presiding Officer (Mr. Dale in the chair) sustained the point of order.”",
+  "7.0": "Mr. Curtis’s point of order “that the motion was dilatory, and that no business had been transacted since the last call for a quorum was made” is sustained; Mr. Harrison’s appeal is laid on the table, 32 to 14.",
+  "7.1": "On p. 5067 the same proceedings as in the Journal: Mr. Curtis’s point of order that the suggestion of the absence of a quorum is dilatory is sustained, and the appeal is laid on the table.",
+  "8.0": "On p. 2995 Senator Byrd makes the point of order “that a quorum call that delays a vote on this new motion to approve the Journal when a quorum has been established” is out of order, such quorum calls being dilatory; the Senate votes and the Vice President announces “The point of order is well taken”; on p. 2996 the Journal is approved, yeas 53, nays 39.",
+  "9.0": "On p. 12252 Senator Byrd’s point of order that Senator Symms’s request to be excused from voting “is for the purpose of delaying”; the Senate’s votes on the appeal follow, and on p. 12256 the Chair rules that a Senator “may not decline to vote on the motion to approve the Journal when it is done for the purpose of delaying the announcement of that vote.”"
+ },
+ "footnote_pages": {
+  "800": [
+   [
+    1,
+    "May 29, 1928, 70-1, Journal, p. 565."
+   ],
+   [
+    2,
+    "Nov. 13, 1942, 77-2, Record, p. 8828."
+   ],
+   [
+    3,
+    "Mar. 14, 1972, 92-2, Record, pp. 8304-05."
+   ],
+   [
+    4,
+    "See \"Quorum,\" \"Dilatory,\" pp. 1053-1054."
+   ],
+   [
+    5,
+    "Feb. 22, 1927, 69-2, Journal, p. 206; May 25, 1928, 70-1, Journal, p. 537."
+   ],
+   [
+    6,
+    "May 25, 1928, 70-1, Journal, p. 537."
+   ]
+  ],
+  "801": [
+   [
+    7,
+    "Apr. 5, 1922, 67-2, Journal, p. 172, Record, pp. 5066-67."
+   ],
+   [
+    8,
+    "Feb. 5, 1987, 100-1, Record, pp. S 1835-37."
+   ],
+   [
+    9,
+    "May 13, 1987, 100-1, Record, pp. S 6346-50."
+   ]
+  ]
+ },
+ "daily_phrases": {
+  "8.0": {
+   "S": "quorum call that delays"
+  },
+  "9.0": {
+   "S": "REQUEST OF SENATOR SYMMS"
+  }
+ },
+ "daily_pick": {
+  "8.0.S": 2995,
+  "9.0.S": 12252
+ },
+ "page_notes": {
+  "5067": "This page carries the running head “Congressional Record—House” by a printer’s error: it continues the Senate’s proceedings of April 5, 1922 from p. 5066 (Senators Harrison, Curtis, Moses and Lenroot; “The PRESIDING OFFICER”), and p. 5068 goes on with them."
+ }
+}

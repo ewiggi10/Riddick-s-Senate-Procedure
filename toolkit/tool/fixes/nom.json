@@ -1,0 +1,528 @@
+{
+ "config": {
+  "running_head": [
+   "NOMINATIONS",
+   "SENATE PROCEDURE",
+   "NONPRIVILEGED BUSINESS"
+  ],
+  "part": 88,
+  "title": "Nominations",
+  "kw_main": "nomination",
+  "keywords": [
+   [
+    "nomination",
+    "[Nn]ominat|NOMINAT"
+   ]
+  ],
+  "page_cut": {
+   "953": [
+    [
+     525,
+     600
+    ]
+   ]
+  },
+  "force": {
+   "[Procedure for Considering and Confirming": "label",
+   "Nominations]": "label",
+   "Law on Salaries to Certain Recess Appointees": "major",
+   "(5 U.S.C., Sec. 5503)": "label"
+  },
+  "word_fixes": {
+   "944": [
+    [
+     "3o",
+     "",
+     null,
+     null
+    ]
+   ],
+   "948": [
+    [
+     "ti6",
+     "@56",
+     null,
+     null
+    ]
+   ],
+   "951": [
+    [
+     "1932.75",
+     "1932. @75",
+     null,
+     null
+    ]
+   ]
+  },
+  "text_links": [
+   [
+    "Constitution, Article II, Section 2",
+    [
+     "doc-const-art2-s2c2"
+    ]
+   ],
+   [
+    "5 U\\.S\\.C\\., Sec\\. 5503",
+    [
+     "usc-5-5503"
+    ]
+   ]
+  ],
+  "law_targets": {
+   "130": {
+    "XXXVI": [],
+    "XL": []
+   }
+  }
+ },
+ "markers": {
+  "30": {
+   "page": 944,
+   "after": "specified time."
+  },
+  "56": {
+   "page": 948,
+   "replace": "@56"
+  },
+  "75": {
+   "page": 951,
+   "replace": "@75"
+  }
+ },
+ "tokens": {
+  "Carri~r": "Carrier",
+  "ifto": "if to",
+  "0n": "on",
+  "proceeciings": "proceedings"
+ },
+ "seqs": [
+  [
+   [
+    "consen",
+    "t"
+   ],
+   [
+    "consent"
+   ]
+  ],
+  [
+   [
+    ".",
+    "and",
+    "he",
+    "shall"
+   ],
+   [
+    ". . .",
+    "and",
+    "he",
+    "shall"
+   ]
+  ]
+ ],
+ "fn_replace": {
+  "26": [
+   [
+    "Jour· nal",
+    "Journal"
+   ],
+   [
+    "Jour· nal",
+    "Journal"
+   ]
+  ],
+  "32": [
+   [
+    "193C",
+    "1935"
+   ]
+  ],
+  "45": [
+   [
+    "p\\. 020",
+    "p. 620"
+   ],
+   [
+    "p\\. G20",
+    "p. 620"
+   ]
+  ],
+  "47": [
+   [
+    "81-~",
+    "81-1"
+   ],
+   [
+    "<July",
+    "July"
+   ],
+   [
+    "&lt;July",
+    "July"
+   ]
+  ],
+  "90": [
+   [
+    "81-·2",
+    "81-2"
+   ]
+  ],
+  "94": [
+   [
+    "1953Mar\\.27",
+    "1953 Mar. 27"
+   ],
+   [
+    "1953Mar\\. ?27",
+    "1953 Mar. 27"
+   ],
+   [
+    "dates;",
+    "dates:"
+   ]
+  ],
+  "43": [
+   [
+    "proceeciings",
+    "proceedings"
+   ],
+   [
+    "suspended;",
+    "suspended:"
+   ],
+   [
+    "nominations;",
+    "nominations:"
+   ]
+  ]
+ },
+ "day_cites": {
+  "40": [
+   {
+    "span": "Oct. 28, 1987, 100-1, p. S 15337",
+    "kind": "record",
+    "dates": "Oct. 28, 1987",
+    "sess": "100-1",
+    "pages": "p. S 15337"
+   }
+  ],
+  "43": [
+   {
+    "span": "Aug. 21, 1937",
+    "kind": "record",
+    "dates": "Aug. 21, 1937",
+    "sess": "75-1",
+    "pages": "p. 9595"
+   },
+   "Dec. 13, 1937",
+   "Dec. 30, 1941",
+   "Dec. 21, 1943"
+  ],
+  "57": [
+   "Dec. 20, 1930",
+   {
+    "span": "Supreme Court decision",
+    "kind": "law",
+    "id": "doc-usrep-286-6"
+   },
+   "July 12 and 13, 1939"
+  ],
+  "77": [
+   {
+    "span": "Jan. 4 to Apr. 26, 1934",
+    "kind": "record",
+    "dates": "Apr. 26, 1934",
+    "sess": "73-2",
+    "pages": "p. 7382"
+   }
+  ],
+  "94": [
+   "Feb. 4, 1953",
+   "Feb. 6, 1953",
+   "Feb. 10, 1953",
+   "Mar. 6, 1953",
+   "Mar. 20, 1953",
+   "Mar. 27, 1953",
+   "June 29, 1953",
+   "July 2, 1953",
+   "July 6, 1953",
+   "July 24, 1953"
+  ],
+  "26": [
+   {
+    "span": "June 7, 1934, 73-2, Executive Journal, p. 730",
+    "kind": "record",
+    "dates": "June 7, 1934",
+    "sess": "73-2",
+    "pages": "p. 10706"
+   },
+   {
+    "span": "June 8, 1934, 73-2, Executive Journal, pp. 737-38",
+    "kind": "record",
+    "dates": "June 8, 1934",
+    "sess": "73-2",
+    "pages": "pp. 10816, 10836"
+   },
+   {
+    "span": "June 13 and 14, 1934, 73-2, Executive Journal, p. 783",
+    "kind": "record",
+    "dates": "June 13 and 14, 1934",
+    "sess": "73-2",
+    "pages": "pp. 11334, 11462"
+   }
+  ]
+ },
+ "daily_phrases": {
+  "9.0": {
+   "S": "first nomination"
+  },
+  "10.0": {
+   "S": "happenstance"
+  },
+  "39.0": {
+   "S": "PHERSON NOMINATION|Peter McPherson"
+  },
+  "40.0": {
+   "S": "Noyes Viets"
+  }
+ },
+ "daily_pick": {
+  "9.0.S": 4729,
+  "10.0.S": 15747,
+  "39.0.S": 21957,
+  "40.0.S": 29631
+ },
+ "daily_span": {
+  "9.0.S": [
+   4729,
+   4732
+  ],
+  "10.0.S": [
+   15747,
+   15748
+  ],
+  "39.0.S": [
+   21957,
+   21957
+  ],
+  "40.0.S": [
+   29631,
+   29631
+  ]
+ },
+ "cite_fixes": {
+  "16.0": {
+   "sess": "76-1",
+   "note": "Riddick’s prints the session as “78-1,” but January 16, 1939 fell in the first session of the 76th Congress (76-1); the 78th Congress met in 1943. The date and page are right: on p. 351 of the 1939 Record, the nominations of Frank Murphy to be Attorney General and Felix Frankfurter to be an Associate Justice are reported, and the Vice President says they “will go to the calendar, and on tomorrow, as the Chair understands, under the rule, they may be considered.”"
+  },
+  "18.0": {
+   "pages": [
+    [
+     9514,
+     9522
+    ]
+   ],
+   "note": "Riddick’s prints pp. 9514–45, a run of 32 pages. The proceedings on the nomination of William Clark to the Circuit Court of Appeals take up only pp. 9514–22: on p. 9514 the Vice President rules that, a nomination being on the calendar, a Senator “is privileged” to move to proceed to its consideration, and on p. 9522 the nomination is confirmed and the Senate returns to legislative business, which fills pp. 9523–45. Only pp. 9514–22 are shown; the printed “45” is probably a slip for “15” (the ruling and the debate on it are on pp. 9514–15)."
+  },
+  "26.1": {
+   "note": "Riddick’s cites the Senate’s Executive Journal for June 7, 1934, p. 730. The Executive Journal is not on govinfo.gov, so this shows the same day’s Congressional Record instead, p. 10706: Senator Robinson of Arkansas moves that the Committee on Agriculture and Forestry be discharged from the nomination of Rexford G. Tugwell to be Under Secretary of Agriculture; on objection the Presiding Officer says the motion “will go over, under the rule.” (Footnote 27 cites this page.)"
+  },
+  "26.2": {
+   "note": "Riddick’s cites the Senate’s Executive Journal for June 8, 1934, pp. 737–38. The Executive Journal is not on govinfo.gov, so this shows the same day’s Congressional Record instead: p. 10816, where the Senate takes up Senator Robinson’s motion to discharge the Committee on Agriculture and Forestry from the Tugwell nomination, and p. 10836, where the motion is referred to that committee with instructions to report by noon Tuesday next, and that is agreed to. The debate between (pp. 10817–10835) is not shown."
+  },
+  "26.3": {
+   "note": "Riddick’s cites the Senate’s Executive Journal for June 13 and 14, 1934, p. 783. The Executive Journal is not on govinfo.gov, so this shows the same days’ Congressional Record instead: p. 11334 (June 13), where, the committee having reported, “The Chief Clerk read the nomination of Rexford Guy Tugwell, of New York, to be Under Secretary of Agriculture” and the debate begins; and p. 11462 (June 14), where the roll call ends, yeas 53, nays 24, “So, the nomination of Rexford G. Tugwell was confirmed.” The debate between (pp. 11335–11461) is not shown."
+  },
+  "43.11": {
+   "pages": [
+    [
+     9595,
+     9595
+    ]
+   ],
+   "note": "Riddick’s gives only the day, August 21, 1937, with no page. Later in the same footnote he cites that day’s p. 9595, where the order is entered “That paragraph 6 of Rule” XXXVIII be suspended and “all nominations on the executive calendar” pending before the committees “shall remain in statu quo” until the next session. That page is shown here."
+  },
+  "43.12": {
+   "pages": [
+    [
+     1383,
+     1383
+    ]
+   ],
+   "note": "Riddick’s gives only the day, December 13, 1937 (75th Congress, 2d session), with no page. That day’s order is on p. 1383, under the heading “Suspension of rule regarding” nominations: on motion of Mr. Barkley, by unanimous consent, “Ordered, That paragraph 6 of Rule” XXXVIII be suspended and that all nominations pending before the standing committees “remain in statu quo” until the convening of the next session. That page is shown."
+  },
+  "43.13": {
+   "pages": [
+    [
+     10127,
+     10127
+    ]
+   ],
+   "note": "Riddick’s gives only the day, December 30, 1941 (77th Congress, 1st session), with no page. That day’s order is on p. 10127: “As in executive session, Ordered, That paragraph 6 of rule 38 of the standing rules of the Senate, relating to proceedings on nominations, be, and it is hereby, suspended with respect to nominations unacted upon” at the end of the session. That page is shown."
+  },
+  "43.14": {
+   "pages": [
+    [
+     10956,
+     10956
+    ]
+   ],
+   "note": "Riddick’s gives only the day, December 21, 1943 (78th Congress, 1st session), with no page. That day’s order is on p. 10956, under the heading “Status of nominations unacted upon during the current session”: Mr. Barkley submits the order “That paragraph 6 of rule 38 of the standing Rules of the Senate, relating to proceedings on nominations, be, and it is hereby, suspended with respect to nominations unacted upon during the present session, and their status quo shall not be affected by the final adjournment of the session.” That page is shown."
+  },
+  "57.0": {
+   "pages": [
+    [
+     1251,
+     1251
+    ],
+    [
+     1261,
+     1261
+    ]
+   ],
+   "note": "Riddick’s gives only the day, December 20, 1930 (71st Congress, 3d session), “for proceedings on nomination of George Otis Smith,” with no page. That day the Senate considered the nominations to the Federal Power Commission in open executive session. Shown are p. 1251, where “the nomination for membership on the Power Commission of George Otis Smith” is taken up and “The Chief Clerk read the nomination of George Otis Smith, of Maine, to be a member of the Federal Power Commission,” and p. 1261, where the roll call ends “yeas 38, nays 22” and “The Senate advises and consents to the nomination, and the President will be notified.” The debate between (pp. 1252–1260) is not shown."
+  },
+  "57.2": {
+   "pages": [
+    [
+     8919,
+     8919
+    ],
+    [
+     8932,
+     8933
+    ],
+    [
+     9032,
+     9032
+    ]
+   ],
+   "note": "Riddick’s gives only the days, July 12 and 13, 1939, with no page, for the case of Elmer D. Davies. Footnote 56 cites the pages of those days, which are shown here too: p. 8919 (July 12), where Mr. McKellar asks unanimous consent, as in executive session, that the Davies nomination be considered; pp. 8932–33 (July 12), where Mr. Barbour, who was out of the Chamber when the nomination was confirmed, moves to reconsider the vote by which it was confirmed; and p. 9032 (July 13), the President’s message: “I regret that I cannot accede to this request as before its receipt I had signed and sent out a commission appointing Judge Davies.”"
+  },
+  "65.3": {
+   "note": "Riddick’s dates this February 7, 1953, a Saturday when the Senate did not sit. Page 976 is in the Senate’s proceedings of the next day it met, Monday, February 9, 1953, under “Executive communications, etc., received during adjournment”: “Under authority of the order of the Senate of February 6, 1953, the Secretary of the Senate received a message from the President of the United States on February 7, 1953,” submitting a nomination, which was referred. The page is right; February 7 is the day the message was received. (Part of the page is the end of the House’s proceedings of February 6.)"
+  },
+  "70.1": {
+   "note": "Riddick’s lists p. 22507 under October 10, 1962, but it is in the Senate’s proceedings of October 5, 1962 (pp. 22457–22564 hold that day). It belongs to the same matter: on it, in executive session, the nomination of John G. Green to be collector of customs at Superior–Duluth, which “has not yet been reported,” is raised, with the resolution introduced to discharge the Committee on Finance from it. The page is shown as cited; pp. 22954–56 are from October 10."
+  },
+  "74.3": {
+   "pages": [
+    [
+     2784,
+     2816
+    ]
+   ],
+   "note": "Riddick’s prints pp. 2784–2823, but the Senate’s proceedings of March 26, 1886 end on p. 2816, where the Senate adjourns at 9:32 p.m. after the day’s debate on the resolutions on relations between the Senate and the executive departments (begun on p. 2784). Pages 2817–2823 are the House’s proceedings of that day, about other matters; they are not shown. Pages 2784–2816 are shown."
+  },
+  "76.0": {
+   "dates": [
+    [
+     1932,
+     6,
+     20
+    ]
+   ],
+   "note": "Riddick’s dates this June 15, 1932, but pp. 13485–87 are in the Senate’s proceedings of June 20, 1932; the pages of June 15 (pp. 12941–13012) do not mention Mr. Burguieres. The pages are right. On them Mr. Long, opposing the nomination of Ernest A. Burguieres, asks unanimous consent, as in executive session, to move that the nomination be recommitted: “I have undertaken to-day to secure unanimous consent, as in executive session, so that I might present to the Senate a motion to recommit this nomination.”"
+  },
+  "77.0": {
+   "note": "Riddick’s points to the Senate’s proceedings from January 4 to April 26, 1934, without a page: nearly four months of the Record. Shown is a page from the last day of that span, April 26, 1934, p. 7382, where “Mr. Barkley, from the Committee on Finance, reported favorably the nomination of Daniel D. Moore, of New Orleans, La., to be collector of internal revenue for the district of Louisiana.” The next day, April 27 (p. 7550), when the nomination was reached on the calendar, Mr. Long said, “I object, and ask over”; that page is outside the span Riddick’s gives and is not shown."
+  },
+  "92.0": {
+   "sess": "98-2",
+   "note": "Riddick’s prints the session as “96-2,” but September 6, 1984 fell in the second session of the 98th Congress (98-2); the 96th Congress met in 1979–80. The date and page are right: p. 24409 of the 1984 Record lists, under “Withdrawal,” a “Nomination withdrawn from the Senate, September 6, 1984.”"
+  },
+  "94.1": {
+   "pages": [
+    [
+     877,
+     877
+    ]
+   ],
+   "note": "Riddick’s gives only the day, February 4, 1953, with no page. Each day’s nominations withdrawn by the President are listed at the end of that day’s Senate proceedings; for February 4, 1953 the list is on p. 877: “Executive nominations withdrawn from the Senate February 4, 1953,” the first being Earl Dallam Johnson, of Connecticut, to be Under Secretary of the Army. (The page is the last of February 4 and the first of February 6.) That page is shown. Riddick’s does not say which of the nominations withdrawn on the days he lists were President Truman’s."
+  },
+  "94.2": {
+   "pages": [
+    [
+     936,
+     936
+    ]
+   ],
+   "note": "Riddick’s gives only the day, February 6, 1953, with no page. Each day’s nominations withdrawn by the President are listed at the end of that day’s Senate proceedings; for February 6, 1953 the list is on p. 936: “Executive nominations withdrawn from the Senate February 6, 1953,” the first being Vernon D. Northrop, of Pennsylvania, to be Under Secretary of the Interior. That page is shown. Riddick’s does not say which of the nominations withdrawn on the days he lists were President Truman’s."
+  },
+  "94.3": {
+   "pages": [
+    [
+     1011,
+     1011
+    ]
+   ],
+   "note": "Riddick’s gives only the day, February 10, 1953, with no page. Each day’s nominations withdrawn by the President are listed at the end of that day’s Senate proceedings; for February 10, 1953 the list is on p. 1011: “Executive nominations withdrawn from the Senate February 10, 1953,” beginning with judges of the circuit courts of the Territory of Hawaii. That page is shown. Riddick’s does not say which of the nominations withdrawn on the days he lists were President Truman’s."
+  },
+  "94.4": {
+   "pages": [
+    [
+     1717,
+     1717
+    ]
+   ],
+   "note": "Riddick’s gives only the day, March 6, 1953, with no page. Each day’s nominations withdrawn by the President are listed at the end of that day’s Senate proceedings; for March 6, 1953 the list is on p. 1717: “Executive nominations withdrawn from the Senate March 6, 1953,” the first being Walter J. Cummings, Jr., of Illinois, to be Solicitor General. That page is shown. Riddick’s does not say which of the nominations withdrawn on the days he lists were President Truman’s."
+  },
+  "94.5": {
+   "pages": [
+    [
+     2178,
+     2178
+    ]
+   ],
+   "note": "Riddick’s gives only the day, March 20, 1953, with no page. Each day’s nominations withdrawn by the President are listed at the end of that day’s Senate proceedings; for March 20, 1953 the list is on p. 2178: “Executive nomination withdrawn from the Senate March 20, 1953”: Eugene H. Merrill, of Utah, to be a member of the Federal Communications Commission. (The Senate did not sit again until March 23, whose date the page’s running head gives.) That page is shown. Riddick’s does not say which of the nominations withdrawn on the days he lists were President Truman’s."
+  },
+  "94.6": {
+   "pages": [
+    [
+     2405,
+     2405
+    ]
+   ],
+   "note": "Riddick’s gives only the day, March 27, 1953, with no page. Each day’s nominations withdrawn by the President are listed at the end of that day’s Senate proceedings; for March 27, 1953 the list is on p. 2405: “Executive nomination withdrawn from the Senate March 27, 1953”: Wilson L. Townsend, of Maryland, to be a member of the Board of Directors of the Export-Import Bank of Washington. That page is shown. Riddick’s does not say which of the nominations withdrawn on the days he lists were President Truman’s."
+  },
+  "94.7": {
+   "pages": [
+    [
+     7574,
+     7574
+    ]
+   ],
+   "note": "Riddick’s gives only the day, June 29, 1953, with no page. Each day’s nominations withdrawn by the President are listed at the end of that day’s Senate proceedings; for June 29, 1953 the list is on p. 7574: “Executive nomination withdrawn from the Senate June 29 (legislative day of June 27), 1953,” a nomination to the Municipal Court for the District of Columbia. That page is shown. Riddick’s does not say which of the nominations withdrawn on the days he lists were President Truman’s."
+  },
+  "94.8": {
+   "pages": [
+    [
+     7932,
+     7932
+    ]
+   ],
+   "note": "Riddick’s gives only the day, July 2, 1953, with no page. Each day’s nominations withdrawn by the President are listed at the end of that day’s Senate proceedings; for July 2, 1953 the list is on p. 7932: “Executive nomination withdrawn from the Senate July 2 (legislative day of June 27), 1953”: Joseph H. Freehill, Director of the Office of Price Stabilization. That page is shown. Riddick’s does not say which of the nominations withdrawn on the days he lists were President Truman’s."
+  },
+  "94.9": {
+   "pages": [
+    [
+     8036,
+     8036
+    ]
+   ],
+   "note": "Riddick’s gives only the day, July 6, 1953, with no page. Each day’s nominations withdrawn by the President are listed at the end of that day’s Senate proceedings; for July 6, 1953 the list is on p. 8036: “Executive nomination withdrawn from the Senate July 6, 1953”: Elmer F. Kelm, collector of customs. That page is shown. Riddick’s does not say which of the nominations withdrawn on the days he lists were President Truman’s."
+  },
+  "94.10": {
+   "pages": [
+    [
+     9794,
+     9794
+    ]
+   ],
+   "note": "Riddick’s gives only the day, July 24, 1953, with no page. Each day’s nominations withdrawn by the President are listed at the end of that day’s Senate proceedings; for July 24, 1953 the list is on p. 9794: “Executive nomination withdrawn from the Senate July 24 (legislative day of July 6), 1953”: Monroe Mark Friedman, to be a United States district judge. That page is shown. Riddick’s does not say which of the nominations withdrawn on the days he lists were President Truman’s."
+  }
+ },
+ "extra_notes": {
+  "45.2": "The Journal’s running head on this page reads “August 21” because the Senate was still in its legislative day of August 21; the entries on it are for calendar day August 23, 1916, the date Riddick’s gives: “The Vice President laid before the Senate a communication of the chairman of the Federal Trade Commission, transmitting, in response to a resolution of the Senate of this day (calendar day, August 21, 1916), a statement relative to the appointment and service of George Rublee.”"
+ }
+}

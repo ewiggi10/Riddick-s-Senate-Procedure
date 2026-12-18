@@ -1,0 +1,36 @@
+{
+ "config": {
+  "running_head": [
+   "SENATE PROCEDURE",
+   "PENDING QUESTION",
+   "PERSONAL PRIVILEGE"
+  ],
+  "part": 99,
+  "title": "Pending Question",
+  "kw_main": "pending question",
+  "keywords": [
+   [
+    "pending question",
+    "[Pp]ending\\s+question|PENDING QUESTION|[Pp]ending\\s+(business|amendment|bill|measure|motion)|state the question|question is on"
+   ]
+  ],
+  "page_cut": {
+   "984": [
+    [
+     355,
+     636
+    ],
+    [
+     644,
+     700
+    ]
+   ]
+  }
+ },
+ "tokens": {},
+ "seqs": [],
+ "cite_fixes": {},
+ "extra_notes": {
+  "1.0": "September 22, 1950: the Senate is acting on the amendments still in disagreement on the supplemental appropriation bill for 1951 (H. R. 9526; the conference report is taken up on p. 15489), and is debating the House amendment to Senate amendment No. 120, with Mr. Wherry’s substitute for it. When Mr. Cordon seeks recognition, the Vice President first states: “The question is on agreeing to the House amendment to Senate amendment No. 120. The Senator from Oregon.” Mr. Cordon says he has difficulty in getting recognized, and the Vice President answers: “The Chair feels it his duty, when he is acting as Presiding Officer, to present the pending question to the Senate. All the Chair was doing was presenting the question before he recognized the Senator from Oregon.” The passage is in the left column."
+ }
+}

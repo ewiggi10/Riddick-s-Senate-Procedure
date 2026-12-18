@@ -1,0 +1,89 @@
+{
+ "config": {
+  "running_head": [
+   "SENATE PROCEDURE",
+   "FOOD IN SENATE CHAMBER"
+  ],
+  "part": 62,
+  "title": "Flowers in Senate Chamber",
+  "kw_main": "flower",
+  "keywords": [
+   [
+    "flower",
+    "[Ff]lower|FLOWER"
+   ]
+  ],
+  "page_start": {
+   "848": 435
+  },
+  "page_cut": {
+   "848": [
+    [
+     600,
+     652
+    ]
+   ],
+   "849": [
+    [
+     375,
+     630
+    ],
+    [
+     651.5,
+     700
+    ]
+   ]
+  },
+  "force": {
+   "Resolution Adopted by Senate in 1905": "label"
+  },
+  "word_fixes": {
+   "848": [
+    [
+     "ber.l",
+     "ber.1",
+     null
+    ]
+   ]
+  }
+ },
+ "tokens": {},
+ "seqs": [],
+ "cite_fixes": {},
+ "markers": {},
+ "extra_notes": {
+  "1.0": "February 24, 1905. In the right-hand column, a resolution “considered by unanimous consent and agreed to”: “Resolved, That until further orders the Sergeant-at-Arms is instructed not to permit flowers to be brought into the Senate Chamber.” The same words as Riddick’s quotes.",
+  "3.0": "January 19, 1923. In the right-hand column, under “Bringing of Flowers into the Senate Chamber”: on motion by Mr. Harris, and by unanimous consent, “Ordered, That the order of the Senate of February 24, 1905, prohibiting the bringing of flowers into the Senate Chamber, be suspended for the day of Sunday, January 21, 1923, on the occasion of memorial services for Hon. Thomas E. Watson, late a Senator from the State of Georgia.”",
+  "3.1": "The last page of the Senate’s proceedings for January 19, 1923 (the House’s begin on it, so it carries the House running head). In the left-hand column, under “Memorial Services for the Late Senator Watson of Georgia,” Mr. Harris asks unanimous consent that the order of February 24, 1905 prohibiting the bringing of flowers into the Senate Chamber be suspended for Sunday, January 21, the day of the memorial services for his late colleague, Senator Thomas E. Watson, whose widow “has requested me to have flowers placed on his former desk”; the Vice President: “The Chair hears no objection, and leave is granted.”",
+  "4.0": "September 13, 1983. Under “Authority for Flowers in the Chamber,” Mr. Byrd notes “a prohibition against flowers being brought into the Senate Chamber” and asks unanimous consent “that that prohibition be waived and that flowers be permitted in the Senate Chamber tomorrow during the eulogies” for the late Senator Henry Jackson; Mr. Baker agrees and urges that the arrangement be formalized, and the request is granted without objection. (S. Res. 221, two days later, is the formal rule: footnote 2.)",
+  "5.0": "On April 19, 1990, at the end of the majority leader’s tribute to Senator Matsunaga (p. 7457): “Mr. President, I ask unanimous consent that it be in order for flowers to be placed on the desk occupied by Senator MATSUNAGA during today’s session of the Senate. The PRESIDING OFFICER. Without objection, it is so ordered.” It is the only such request that day, so this is the passage Riddick’s cites, though its daily page number (S 4462) cannot be checked against this edition."
+ },
+ "day_cites": {
+  "1": [
+   {
+    "span": "Senate Manual, p. 103",
+    "kind": "law",
+    "id": "doc-sman-64-flowers"
+   }
+  ]
+ },
+ "daily_phrases": {
+  "5.0": {
+   "S": "order for flowers"
+  }
+ },
+ "jrn_search": {
+  "2.0": {
+   "S": "FLOWER DISPLAYS",
+   "pick": 24488,
+   "span": [
+    24488,
+    24488
+   ],
+   "note": "On September 15, 1983, under “Flower Displays in the Chamber for Deceased Senators,” Mr. Baker recalls that the standing orders had been waived by unanimous consent to permit a floral arrangement on the death of Senator Jackson, and sends to the desk for himself and the minority leader S. Res. 221, which is read: “Resolved, That notwithstanding the resolution of the Senate of February 24, 1905, upon the death of a sitting Senator, the Majority Leader and the Minority Leader may permit a display of flowers to be placed upon the desk of the deceased Senator on the day set aside for eulogies.” The Senate takes it up at once and agrees to it (Record, p. 24488), the resolution Riddick’s quotes."
+  }
+ },
+ "page_notes": {
+  "2012": "This page carries the House running head because the House’s proceedings of January 19, 1923 begin on it, but its left-hand column ends the Senate’s proceedings of that day, where the cited request stands."
+ }
+}

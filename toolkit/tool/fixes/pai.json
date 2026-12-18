@@ -1,0 +1,71 @@
+{
+ "config": {
+  "running_head": [
+   "PAIRS",
+   "SENATE PROCEDURE"
+  ],
+  "part": 94,
+  "title": "Pairs",
+  "kw_main": "pair",
+  "keywords": [
+   [
+    "pair",
+    "[Pp]air|PAIR"
+   ]
+  ]
+ },
+ "tokens": {
+  "rol!": "roll",
+  "Quorum-Pairs": "Quorum—Pairs",
+  "Reconsideration-Senators": "Reconsideration—Senators",
+  "Nay-Senator": "Nay—Senator"
+ },
+ "fn_replace": {
+  "2": [
+   [
+    "^&edebate",
+    "See debate"
+   ]
+  ],
+  "11": [
+   [
+    "basis; Aug",
+    "basis: Aug"
+   ]
+  ]
+ },
+ "page_notes": {
+  "2261": "This page carries the House running head: the Senate’s proceedings of February 23, 1904 end at the top of its left-hand column (the Panama Canal treaty votes, with the pairs announced), and the House’s proceedings of that day begin below them.",
+  "1978": "This page carries the House running head: the Senate’s proceedings of March 12, 1947 end at the top of its left-hand column, with the rest of the pairs announced on House Joint Resolution 27, and the House’s proceedings follow."
+ },
+ "extra_notes": {
+  "1.0": "On February 15, 1911, before a two-thirds vote, Mr. Lodge reminds Senators that on such a vote pairs must be two for to one against; Mr. Brown answers that pairs are not recognized at all under the law and will be objected to. Mr. Lodge replies that pairs are voluntary, that it is a matter for each Senator to decide, and that “There is no rule about it.”",
+  "1.1": "On February 2, 1933, on a motion to suspend the rule (a two-thirds vote), Mr. King asks whether the rule on pairs for treaties applies. The Vice President: “There is no rule on the question of pairs at all. It is for Senators to determine for themselves whether they will observe a pair or whether they will not observe a pair or whether they will transfer it.” Mr. Moses adds that pairs are not recognized in the Senate in any official sense.",
+  "1.2": "On May 21, 1934, on a joint resolution proposing an amendment to the Constitution, Mr. Fess and Mr. McNary ask whether pairs count on a two-thirds question. The Vice President: “There is no rule of the Senate concerning the matter”; pairs are a matter of conscience for each Senator.",
+  "1.3": "On February 16, 1920, during the peace treaty, Mr. Lodge asks the whips to arrange pairs for Senators absent through illness, and says he has no right to ask unanimous consent because “Pairs are wholly outside the rules … Pairing is a matter between individual Senators.”",
+  "2.0": "The same debate as footnote 1: Mr. Lodge says pairs are voluntary and no objection can stop the arrangement of pairs; it is a matter for all Senators to decide for themselves.",
+  "3.0": "Mr. Lodge, February 16, 1920: “Pairing is a matter between individual Senators” (the same page as footnote 1’s last citation).",
+  "4.0": "On May 11, 1911, in the balloting for President pro tempore, Mr. Root objects to excusing Mr. Borah from voting because of his pair, and asks that Rule XII be enforced. The Presiding Officer holds that a pair is a reason for not voting under the rule, so the question of excusing the Senator goes to the Senate after the roll call; Mr. Bailey and others argue that by the long practice of the Senate a pair excuses a Senator from voting.",
+  "5.0": "On July 25, 1939, Mr. Lucas asks whether his colleague, Mr. Slattery, is paired; the Presiding Officer answers that “there is no information at the desk on that question.”",
+  "6.0": "On April 23, 1894, a Senator asks whether pairs may properly be announced on the question before the Senate. The Vice-President answers that it is a subject over which the Chair has no jurisdiction, a question for each Senator to decide for himself.",
+  "6.1": "On July 31, 1912, on a vote needing two-thirds, Mr. Lodge says Senators voting in the negative are entitled to double pairs; Mr. Cummins answers that the Senate has nothing to do with pairs and that no rule governs them. The President pro tempore: “The Chair certainly has nothing to do with the matter” (top of p. 9938). On the roll call that follows, several Senators transfer their general pairs to other Senators and vote.",
+  "7.0": "On May 27, 1909, Mr. Owen makes a parliamentary inquiry about recording pairs not announced on the floor. The Presiding Officer says the Chair has no knowledge regarding pairs: it is a matter entirely personal among Senators, and not one in which the Chair can interfere.",
+  "7.1": "On July 5, 1909, on the joint resolution proposing the income tax amendment, Mr. Heyburn asks whether pairs should count on a vote requiring two-thirds. The Vice-President: “The question of pairs is not for the Chair to determine.”",
+  "8.0": "On May 14, 1940, on the concurrent resolution disapproving Reorganization Plan No. IV, Mr. Thomas of Utah transfers his pair with Mr. Bridges to Mr. Neely and votes (p. 6068). Mr. McCarran asks for a ruling whether he may do so. The President pro tempore: “It has been the custom of the Senate, as long as the present occupant of the Chair has been here, that a Senator may transfer his pair to another Senator, on the theory that the Senator to whom he transfers the pair would vote the same way his pair would vote. That, of course, is a matter for the Senator who transfers his pair” (p. 6069, left-hand column).",
+  "8.1": "The roll call of July 31, 1912 (see footnote 6): Senators transfer their general pairs to other Senators and then vote (p. 9938).",
+  "9.0": "The override of a veto on August 26, 1980: Mr. Stennis has a live pair with two absent Senators, Mr. Magnuson and Mr. McGovern, and is listed as “Present and giving a live pair.” The bill passed 85–0, “the objections of the President of the United States notwithstanding.”",
+  "9.1": "On August 4, 1939, on Mr. McCarran’s motion to suspend paragraph 4 of Rule XVI (a two-thirds vote), Senators announce and transfer pairs (p. 11015); on a later roll call, Mr. Shipstead and Mr. Frazier are paired together with Mr. Glass, and Mr. Stewart and Mr. Tobey each with two Senators (p. 11027).",
+  "9.2": "The two-to-one practice stated by Mr. Lodge on February 15, 1911 (footnote 1).",
+  "10.0": "The same veto override as footnote 9: one Senator paired with two.",
+  "10.1": "On July 3, 1884, on President Arthur’s veto of the Fitz-John Porter bill, Mr. Logan says that a pair with one person is not the character of pair that should be recognized, and that his colleague ought to be paired with two.",
+  "11.0": "The Panama Canal treaty, February 23, 1904 (top of the left-hand column). On a proposed amendment, decided by majority, the pairs announced were one to one; on the resolution of ratification (yeas 66, nays 14), two in the affirmative to one in the negative, e.g. Messrs. Quay and Clark of Montana with Mr. Overman.",
+  "11.1": "The Journal’s appendix (proceedings on a treaty made public): on the resolution of ratification of August 21, 1888, which failed for want of two-thirds, the pairs announced were one to one, except Mr. Voorhees and Mr. Kenna with Mr. Morrill.",
+  "12.0": "House Joint Resolution 27 (the amendment limiting the President’s terms), March 12, 1947: two Senators for are paired with one against, e.g. Mr. Cain and Mr. Hatch with Mr. Barkley (p. 1977), and Mr. Robertson and Mr. Malone with Mr. Wagner (pp. 1977–78).",
+  "13.0": "The cloture motion on the busing bill, October 10, 1972 (laid before the Senate on p. 34503; the vote on p. 34504). Mr. Robert C. Byrd announces a pair with Mr. Long and Mr. Mansfield (two against cloture to one for), and Mr. Mansfield withdraws his vote.",
+  "14.0": "August 11, 1911: Mr. Curtis states that in voting the day before he inadvertently overlooked his general pair with Mr. Hitchcock, and is permitted, by unanimous consent, to withdraw his vote.",
+  "14.1": "October 28, 1893: Mr. Pasco says he had arranged to be paired but forgot it, and asks unanimous consent to withdraw his vote; the Vice-President hears no objection.",
+  "14.2": "April 30, 1900: told that the Senator with whom he is paired has not voted, Mr. Pritchard says “I desire to withdraw my vote, then.”",
+  "14.3": "February 7, 1905: Mr. Bacon says he voted inadvertently, being paired with Mr. Wetmore, and asks leave to withdraw his vote; the President pro tempore asks whether there is objection.",
+  "15.0": "June 20, 1860: Mr. Crittenden makes a point of order that Mr. Bingham, who declined to vote when his name was called because he had “paired off” on the question with an absent Senator, should be required to vote. The Journal shows that the Vice-President did not decide the point himself: he “submitted the question to the decision of the Senate: Shall the senator, for the reason stated, be excused from voting? and It was determined in the affirmative.” So the ruling the text gives to the Chair was made by the Senate’s vote, on the Chair’s putting of the question."
+ }
+}

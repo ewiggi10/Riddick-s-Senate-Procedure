@@ -1,0 +1,1233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Riddick's: Bills</title>
+<meta name="claude:search" content="A reading edition of the Bills chapter of Riddick's Senate Procedure (1992). It opens on a contents page of the chapter's 63 topics; picking one starts the text there, and it runs on from topic to topic. Clicking any sentence shows what its footnote cites (Congressional Record and Senate Journal pages, Senate rules, the Statutes at Large) as PDF pages beside the text. It also has a chapter search, a citation index and copy-ready citations.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121418);--ink:light-dark(#17191e,#e8e8e5);--mute:light-dark(#5c616a,#a4a9b0);--line:light-dark(#e4e6ea,#2a2e35);--line2:light-dark(#cdd1d8,#3b4049);--panel:light-dark(#f5f6f8,#1a1d22);--acc:light-dark(#1e44c0,#9cb1ff);--accink:light-dark(#ffffff,#0c1230);--hov:light-dark(#f1f4fc,#1c2234);--sel:light-dark(#e0e8fc,#283359);--warn:light-dark(#9a3412,#fdba74);--warnbg:light-dark(#fdf1e7,#2c1f15);--infobg:light-dark(#eef2fc,#1a2033);--ok:light-dark(#166534,#86efac);--flash:light-dark(#fff0a3,#5a4a00);--serif:"Source Serif 4",Georgia,"Times New Roman",serif;--sans:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;--gut:max(2.2vw,16px)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html{scroll-padding-top:68px;-webkit-text-size-adjust:100%}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 var(--sans);overflow-x:clip}
+button,input{font:inherit;color:inherit}
+a{color:var(--acc)}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+h1{font:600 clamp(34px,5.2vw,52px)/1.05 var(--serif);letter-spacing:-.012em;margin:0 0 20px;text-wrap:balance}
+.src{font:500 15px/1.4 var(--sans);color:var(--mute);margin:0 0 12px}
+.nw{white-space:nowrap}
+.lead{font:17px/1.6 var(--sans);color:var(--mute);max-width:62ch;margin:0 0 28px}
+.lead b{color:var(--ink);font-weight:600}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:8px 20px;border-radius:10px;border:1px solid var(--line2);background:var(--bg);color:var(--ink);font:500 16px/1.25 var(--sans);text-decoration:none;cursor:pointer;text-align:left}
+.btn:hover{background:var(--hov)}
+.btn.primary{background:var(--acc);border-color:var(--acc);color:var(--accink)}
+.btn.primary:hover{filter:brightness(1.1)}
+
+/* top bar */
+.bar{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
+.bar .in{max-width:1480px;margin:0 auto;padding:0 var(--gut);min-height:58px;display:flex;align-items:center;gap:16px}
+.bt{flex:1;display:flex;flex-direction:column;line-height:1.25;overflow:hidden}
+.bt span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#bk{font:500 13px var(--sans);color:var(--mute)}
+#tp{font:600 16px var(--serif)}
+.tabs{display:flex;gap:4px;flex:none}
+.tabs button{position:relative;min-height:44px;padding:0 14px;border:0;border-radius:8px;background:none;color:var(--mute);font:500 15px var(--sans);cursor:pointer;white-space:nowrap}
+.tabs button:hover{color:var(--ink);background:var(--hov)}
+.tabs button[aria-current=true]{color:var(--ink);font-weight:600}
+.tabs button[aria-current=true]::after{content:"";position:absolute;left:12px;right:12px;bottom:-7px;height:2px;border-radius:2px;background:var(--acc)}
+.tabs .sm{display:none}
+.homebtn{flex:none;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 12px 0 10px;margin-left:-10px;border-radius:8px;color:var(--ink);text-decoration:none;font:500 15px var(--sans);white-space:nowrap}
+.homebtn:hover{background:var(--hov)}
+.homebtn svg{width:20px;height:20px;flex:none}
+.homebtn + .bt{border-left:1px solid var(--line);padding-left:16px}
+@media(max-width:639px){.bt{display:none}.tabs{flex:1}.tabs button{flex:1;padding:0 6px}.tabs .lg{display:none}.tabs .sm{display:inline}}
+@media(max-width:639px){.bar .in{gap:6px}.homebtn{padding:0 12px;margin-left:-6px}.homebtn .hl{display:none}}
+
+/* views */
+body[data-view=home] .layout{display:none}
+body:not([data-view=home]) #home{display:none}
+body[data-view=index] #read{display:none}
+body[data-view=read] #ixview{display:none}
+body:not([data-view=read]) #back{display:none}
+
+/* contents page */
+#home{max-width:1000px;margin:0 auto;padding:clamp(32px,6vw,72px) var(--gut) 8px}
+.ctas{display:flex;flex-wrap:wrap;gap:10px;align-items:stretch}
+#cont{flex-direction:column;align-items:flex-start;max-width:100%}
+#cont .k{font-weight:600}
+#cont .v{font-size:14px;font-weight:400;opacity:.9;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#loadstate{font-size:14px;color:var(--mute);margin:12px 0 0}
+.stats{display:flex;flex-wrap:wrap;gap:8px 28px;list-style:none;margin:28px 0 0;padding:20px 0 0;border-top:1px solid var(--line);color:var(--mute);font-size:15px}
+.stats b{font:600 21px var(--serif);color:var(--ink);margin-right:6px}
+.find{margin:44px 0 0}
+.find label{display:block;font:600 16px var(--sans);margin:0 0 8px}
+.qwrap{position:relative}
+.qwrap svg{position:absolute;left:16px;top:50%;width:20px;height:20px;margin-top:-10px;color:var(--mute);pointer-events:none}
+#q{width:100%;min-height:52px;padding:10px 16px 10px 48px;font-size:17px;border:1px solid var(--line2);border-radius:12px;background:var(--bg)}
+#q:focus{border-color:var(--acc)}
+.lh{font:600 clamp(24px,2.6vw,28px)/1.2 var(--serif);margin:48px 0 0;padding:0 0 12px;border-bottom:1px solid var(--ink)}
+#nomatch{color:var(--mute);margin:14px 0 0}
+.az{columns:2 360px;column-gap:56px}
+.grp{break-inside:avoid;padding-top:20px}
+.grp.opening{padding-top:12px}
+.grp h3{font:600 24px/1 var(--serif);margin:0 0 6px;padding:0 0 8px;border-bottom:1px solid var(--line)}
+.tl{list-style:none;margin:0;padding:0}
+.tl a{display:flex;align-items:baseline;gap:16px;min-height:44px;padding:10px;margin:0 -10px;border-radius:8px;text-decoration:none;color:var(--ink)}
+.tl a:hover{background:var(--hov)}
+.tl .t{flex:1;font:17px/1.35 var(--serif)}
+.tl .pg{flex:none;font:500 14px var(--sans);color:var(--mute);font-variant-numeric:tabular-nums}
+.tl a[aria-current=true]{background:var(--sel)}
+.tl a[aria-current=true] .t{font-weight:600}
+.hd .tl li.mj{border-bottom:1px solid var(--line);margin:0 0 6px}
+.hd .tl li.mj .t{font:600 22px/1.25 var(--serif)}
+.tl li.sh a{padding-left:34px}
+.tl li.sh .t{font-size:16px}
+#results{margin:0 0 8px}
+#results .rc{font-size:15px;color:var(--mute);margin:12px 0 4px}
+#results ol{list-style:none;margin:0;padding:0}
+#results li button{display:block;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);padding:12px 8px;cursor:pointer;font:16px/1.5 var(--serif);color:var(--ink)}
+#results li button:hover{background:var(--hov)}
+#results .w{display:block;font:600 13px/1.4 var(--sans);color:var(--mute);margin-bottom:3px}
+mark{background:var(--flash);color:inherit;border-radius:2px;padding:0 1px}
+
+/* reading page and citation index */
+.layout{max-width:1480px;margin:0 auto;padding:0 var(--gut) 56px;display:grid;grid-template-columns:minmax(0,1fr);gap:clamp(28px,4vw,64px);align-items:start}
+@media(min-width:900px){.layout{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}#viewer{position:sticky;top:74px;max-height:calc(100vh - 90px);overflow:auto;margin-top:clamp(24px,4vw,48px)}}
+.chead{padding:clamp(24px,4vw,48px) 0 0;max-width:34em;font-size:18px}
+.chead h1{margin-bottom:32px}
+#text{max-width:34em;font-size:18px}
+#text section.sec+section.sec{margin-top:52px;padding-top:40px;border-top:1px solid var(--line)}
+#text h2{font:600 clamp(23px,2.1vw,27px)/1.2 var(--serif);margin:0 0 .8em;text-wrap:balance}
+#text p{font:1em/1.72 var(--serif);margin:0 0 1em;text-indent:1.5em}
+#text h2+p{text-indent:0}
+#text p.item{text-indent:-1em;padding-left:2.5em;margin-bottom:.5em}
+#text p.see{text-indent:0;font-size:.92em;font-style:italic;color:var(--mute)}
+p.cont{font-style:italic;color:var(--mute);margin:0 0 1em}p.cont a{color:var(--acc)}
+#text p.form{text-indent:0;padding-left:1.2em;border-left:2px solid var(--line2);font-size:.95em}
+#text p.form.ctr{text-align:center;padding-left:0;border-left:0;font-style:italic;color:var(--mute)}
+#text p.lab{text-indent:0;text-align:center;font-style:italic;color:var(--mute);margin:1.4em 0 .7em}
+#text p.lab.date{text-align:left;font-style:normal;font-weight:600;color:var(--ink);margin:1.3em 0 .5em}
+#text h2.major{font-size:clamp(27px,2.6vw,33px)}
+#text h2.sh{font-size:clamp(20px,1.8vw,22px)}
+#text section.sec+section.lv3{margin-top:2.4em;padding-top:0;border-top:0}
+#text section.gh+section.sec{margin-top:0;padding-top:0;border-top:0}
+#text figure.chart{margin:2em 0 2.2em;text-align:center}
+#text figure.chart img{display:block;width:100%;max-width:520px;height:auto;margin:0 auto;background:#fff;border-radius:6px;box-shadow:0 1px 2px rgba(0,0,0,.08),0 4px 16px rgba(0,0,0,.08)}
+#text figure.chart figcaption{font:500 15px/1.4 var(--sans);color:var(--mute);margin:12px 0 0}
+#text figure.chart .fp{white-space:nowrap}
+hr.formrule{border:0;border-top:1px solid var(--line);margin:1.5em 30%}
+@media(max-width:600px){#text,.chead{font-size:17px}#text p{line-height:1.68}}
+.cl{cursor:pointer;border-radius:3px;padding:1px 0;box-decoration-break:clone;-webkit-box-decoration-break:clone;transition:background-color .12s}
+.cl:hover{background:var(--hov)}
+.cl[aria-pressed=true]{background:var(--sel);box-shadow:0 2px 0 var(--acc)}
+.cl sup{font:500 13px var(--sans);color:var(--mute);padding-left:2px;vertical-align:super;line-height:0}
+.pb{display:inline-block;font:500 13px/1 var(--sans);font-style:normal;color:var(--mute);border:1px solid var(--line2);border-radius:4px;padding:2px 5px;margin:0 4px;vertical-align:2px;text-indent:0}
+h2 .pb{margin:0 10px 0 0;vertical-align:4px}
+.law,.xref{font:inherit;color:var(--acc);background:none;border:0;padding:0;margin:0;cursor:pointer;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px;text-indent:0}
+.law[aria-pressed=true],.xref[aria-pressed=true]{background:var(--sel);color:var(--ink);text-decoration:none;border-radius:3px}
+#text h2 .law{color:inherit;text-decoration-color:var(--acc);text-decoration-thickness:2px;text-underline-offset:6px}
+#text h2 .law:hover{color:var(--acc)}
+a.xref{font-style:normal}
+.flash{animation:fl 2.2s ease-out}
+@keyframes fl{0%,40%{background:var(--flash)}100%{background:transparent}}
+
+/* sources panel */
+#viewer{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px 22px 24px}
+.vtop{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+.quote{font:italic 16px/1.5 var(--serif);margin:0 0 12px;color:var(--mute)}
+.close{flex:none;min-height:44px;padding:0 16px;border-radius:10px;border:1px solid var(--line2);background:var(--bg);font-weight:500;cursor:pointer}
+.fnlabel{font:600 14px var(--sans);color:var(--mute);margin:0 0 6px}
+.mq{font:italic 16px/1.5 var(--serif);margin:0 0 8px}
+.fntext{font:17px/1.85 var(--serif);margin:0 0 18px;padding-bottom:18px;border-bottom:1px solid var(--line2)}
+.ref{font:inherit;color:var(--acc);background:none;border:0;padding:3px 2px;margin:0;cursor:pointer;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px;text-align:left}
+.ref[aria-pressed=true]{color:var(--ink);background:var(--sel);border-radius:3px;text-decoration:none;box-shadow:0 2px 0 var(--acc)}
+.ibid{color:var(--mute)}
+#viewer h2{font:600 24px/1.2 var(--serif);margin:0 0 4px}
+.sub{color:var(--mute);margin:0 0 14px;font-size:15px}
+.flagnote,.infonote{font-size:15px;line-height:1.5;border-radius:8px;padding:10px 14px;margin:0 0 10px}
+.flagnote{color:var(--warn);background:var(--warnbg)}
+.infonote{background:var(--infobg)}
+.acts{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 8px}
+.acts a,.acts button{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:10px;font:500 15px var(--sans);text-decoration:none;border:1px solid var(--line2);color:var(--ink);background:var(--bg);cursor:pointer}
+.acts a:hover,.acts button:hover{background:var(--hov)}
+.acts .primary,.acts .primary:hover{background:var(--acc);border-color:var(--acc);color:var(--accink)}
+.said{font-size:14px;color:var(--mute);margin:0 0 8px;min-height:1.2em;overflow-wrap:anywhere}
+.said .sel{user-select:all;color:var(--ink);background:var(--bg);padding:2px 4px;border-radius:4px}
+.pstate{font-size:14px;color:var(--mute);margin:6px 0}
+.pages{display:grid;gap:16px}
+.pages figure{margin:0;overflow:auto;background:#fff;border-radius:6px;box-shadow:0 1px 2px rgba(0,0,0,.08),0 4px 16px rgba(0,0,0,.08)}
+.sheet{background:#fff;aspect-ratio:8.5/11;width:100%}
+.zoom .sheet{width:220%}
+.sheet canvas{display:block;width:100%;height:100%}
+.pages figcaption{font-size:13px;color:#5b5f66;padding:7px 12px;background:#fff;border-top:1px solid #e6e7ea;position:sticky;left:0}
+details{margin-top:16px;font-size:15px}
+summary{cursor:pointer;min-height:44px;display:flex;align-items:center;color:var(--mute);font-weight:500}
+ul.checks{list-style:none;padding:0;margin:4px 0 0}
+.checks li{padding:3px 0 3px 26px;position:relative}
+.checks li::before{position:absolute;left:0;font-weight:700}
+.checks .y::before{content:"✓";color:var(--ok)}
+.checks .n::before{content:"!";color:var(--warn);left:6px}
+.flaghint{color:var(--mute);margin:10px 0 0}
+.empty{color:var(--mute);margin:0}
+.scrim{display:none}
+@media(max-width:899px){
+ #viewer{position:fixed;left:0;right:0;bottom:0;height:88vh;height:88dvh;overflow:auto;z-index:30;border:0;border-radius:18px 18px 0 0;padding:12px 18px 28px;box-shadow:0 -12px 32px rgba(0,0,0,.25);transform:translateY(105%);transition:transform .25s ease;visibility:hidden}
+ #viewer.open{transform:none;visibility:visible}
+ #viewer::before{content:"";display:block;width:40px;height:4px;border-radius:2px;background:var(--line2);margin:0 auto 12px}
+}
+.scrim.open{display:block;position:fixed;inset:0;background:rgba(0,0,0,.35);z-index:29}
+@media(min-width:900px){.close,.quote{display:none}}
+
+/* back button */
+#back{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);z-index:25;min-height:46px;padding:0 20px;border-radius:23px;border:0;background:var(--ink);color:var(--bg);font:500 15px var(--sans);box-shadow:0 8px 24px rgba(0,0,0,.25);cursor:pointer;max-width:calc(100vw - 32px);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+
+/* citation index */
+#ixview{padding-top:clamp(24px,4vw,48px)}
+#ixview h2{font:600 clamp(32px,4vw,44px)/1.05 var(--serif);margin:0 0 14px}
+.ixfind{display:block;max-width:520px;margin:0 0 16px}
+.ixfind span{display:block;font:600 15px var(--sans);margin:0 0 6px}
+#ixq{width:100%;min-height:48px;font-size:16px;padding:8px 14px;border-radius:10px;border:1px solid var(--line2);background:var(--bg)}
+#ixq:focus{border-color:var(--acc)}
+.ixnav{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 8px;padding:0;list-style:none}
+.ixnav a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:1px solid var(--line2);border-radius:22px;text-decoration:none;color:var(--ink);font-size:15px}
+.ixnav a:hover{background:var(--hov)}
+#ixview h3{font:600 23px/1.2 var(--serif);margin:36px 0 8px;scroll-margin-top:72px}
+#ixview h3 span{color:var(--mute);font:500 14px var(--sans);margin-left:8px}
+table.ix{border-collapse:collapse;width:100%;font-size:15px}
+.ix th{text-align:left;font-size:13px;color:var(--mute);font-weight:600;border-bottom:1px solid var(--ink);padding:8px}
+.ix td{border-bottom:1px solid var(--line);padding:4px 8px;vertical-align:top}
+.ix td.d{white-space:nowrap;color:var(--mute);font-variant-numeric:tabular-nums;padding-top:10px}
+.ix .ixc{font:inherit;color:var(--acc);background:none;border:0;padding:6px 0;text-align:left;cursor:pointer;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px;min-height:36px}
+.ix .ixc[aria-pressed=true]{color:var(--ink);background:var(--sel);text-decoration:none}
+.ix .by a{display:inline-block;padding:6px 3px;min-width:24px}
+.ix tr[hidden]{display:none}
+@media(max-width:600px){.ix td.d{white-space:normal}table.ix{font-size:14px}}
+
+footer{max-width:1480px;margin:48px auto 0;padding:28px var(--gut) 72px;border-top:1px solid var(--line);color:var(--mute);font-size:14px;line-height:1.6}
+body[data-view=home] footer{max-width:1000px}
+footer p{margin:0 0 10px;max-width:90ch}
+footer a{color:inherit}
+.src a{color:inherit;text-decoration-color:var(--line2);text-underline-offset:3px}
+.src a:hover{color:var(--acc);text-decoration-color:currentColor}
+.endnav{max-width:34em;margin:64px 0 0;padding:28px 0 0;border-top:1px solid var(--line)}
+.endnav p{margin:0 0 16px;font:18px/1.5 var(--serif);color:var(--mute)}
+.endnav p b{color:var(--ink);font-weight:600}
+@media(prefers-reduced-motion:reduce){#viewer,.cl{transition:none}.flash{animation:none;outline:3px solid var(--acc)}}
+</style>
+</head>
+<body data-view="home">
+<header class="bar"><div class="in">
+ <a class="homebtn" href="https://claude.ai/artifact/87hiW6ARzYdRLaLfUNR2H1" aria-label="All chapters" title="All chapters of Riddick's Senate Procedure"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5.5 9v11h4.5v-6h4v6h4.5V9"/></svg><span class="hl">All chapters</span></a>
+ <div class="bt"><span id="bk">Riddick's Senate Procedure (1992)</span><span id="tp">Bills</span></div>
+ <nav class="tabs" aria-label="Views"><button id="tab-home" aria-current="true">Contents</button><button id="tab-read" aria-current="false">Read</button><button id="tab-index" aria-current="false"><span class="lg">Citation index</span><span class="sm">Index</span></button></nav>
+</div></header>
+
+<section id="home" aria-label="Contents">
+ <p class="src"><a href="https://claude.ai/artifact/87hiW6ARzYdRLaLfUNR2H1">Riddick's Senate Procedure (1992)</a> · <span class="nw">pages 225–251</span></p>
+ <h1>Bills</h1>
+ <p class="lead">Pick a topic to start reading there. The chapter runs on from one topic to the next, so you can keep scrolling. <b>Click any sentence</b> to see what its footnote cites, shown as the original printed pages beside the text.</p>
+ <div class="ctas"><button id="cont" class="btn primary" hidden><span class="k">Continue reading</span><span class="v" id="contv"></span></button><button id="start" class="btn primary">Start reading</button></div>
+ <p id="loadstate" role="status">Loading citations…</p>
+ <ul class="stats"><li><b>63</b>topics</li><li><b>143</b>footnotes</li><li><b>289</b>citations</li><li><b>241</b>source PDFs</li></ul>
+ <div class="find">
+  <label for="q">Search the chapter</label>
+  <div class="qwrap"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg><input id="q" type="search" placeholder="Words in the text or the footnotes" autocomplete="off" spellcheck="false"></div>
+ </div>
+ <h2 class="lh">Topics</h2>
+ <p id="nomatch" hidden>No topic titles match.</p>
+ <div id="toclist">
+<div class="az">
+<section class="grp opening" aria-label="Introduction"><ol class="tl"><li><a href="#introduction" data-id="introduction" data-full="Introduction"><span class="t">Introduction</span><span class="pg">225</span></a></li><li><a href="#u-s-code-on-printing-of-bills-and-laws" data-id="u-s-code-on-printing-of-bills-and-laws" data-full="U.S. Code on Printing of Bills and Laws"><span class="t">U.S. Code on Printing of Bills and Laws</span><span class="pg">226</span></a></li><li><a href="#rule-vii-paragraphs-1-3-and-6" data-id="rule-vii-paragraphs-1-3-and-6" data-full="Rule VII, Paragraphs 1, 3, and 6"><span class="t">Rule VII, Paragraphs 1, 3, and 6</span><span class="pg">228</span></a></li><li><a href="#rule-xiv" data-id="rule-xiv" data-full="Rule XIV"><span class="t">Rule XIV</span><span class="pg">229</span></a></li></ol></section>
+<section class="grp"><h3>A</h3><ol class="tl"><li><a href="#amendments-to" data-id="amendments-to" data-full="Amendments to"><span class="t">Amendments to</span><span class="pg">230</span></a></li></ol></section>
+<section class="grp"><h3>B</h3><ol class="tl"><li><a href="#bills-on-calendar" data-id="bills-on-calendar" data-full="Bills on Calendar"><span class="t">Bills on Calendar</span><span class="pg">230</span></a></li><li><a href="#bills-approved-by-both-houses-not-open-to-amendment" data-id="bills-approved-by-both-houses-not-open-to-amendment" data-full="Bills Approved by Both Houses Not Open to Amendment"><span class="t">Bills Approved by Both Houses Not Open to Amendment</span><span class="pg">251</span></a></li></ol></section>
+<section class="grp"><h3>C</h3><ol class="tl"><li><a href="#consideration-of" data-id="consideration-of" data-full="Consideration of"><span class="t">Consideration of</span><span class="pg">230</span></a></li><li><a href="#consideration-of-and-passage-by-unanimous-consent" data-id="consideration-of-and-passage-by-unanimous-consent" data-full="Consideration of and Passage by Unanimous Consent"><span class="t">Consideration of and Passage by Unanimous Consent</span><span class="pg">230</span></a></li><li><a href="#consideration-of-and-vote-on-required-by-statute" data-id="consideration-of-and-vote-on-required-by-statute" data-full="Consideration of and Vote on Required by Statute"><span class="t">Consideration of and Vote on Required by Statute</span><span class="pg">231</span></a></li><li><a href="#constitutionality-of-a-bill" data-id="constitutionality-of-a-bill" data-full="Constitutionality of a Bill"><span class="t">Constitutionality of a Bill</span><span class="pg">231</span></a></li><li><a href="#co-sponsors" data-id="co-sponsors" data-full="Co—Sponsors"><span class="t">Co—Sponsors</span><span class="pg">231</span></a></li></ol></section>
+<section class="grp"><h3>D</h3><ol class="tl"><li><a href="#debate-of" data-id="debate-of" data-full="Debate of"><span class="t">Debate of</span><span class="pg">232</span></a></li><li><a href="#desk-copy-of-bill" data-id="desk-copy-of-bill" data-full="Desk Copy of Bill"><span class="t">Desk Copy of Bill</span><span class="pg">232</span></a></li><li><a href="#division-of-questions-on-passage" data-id="division-of-questions-on-passage" data-full="Division of Questions on Passage"><span class="t">Division of Questions on Passage</span><span class="pg">232</span></a></li></ol></section>
+<section class="grp"><h3>E</h3><ol class="tl"><li><a href="#enacting-or-resolving-words-after-first-section" data-id="enacting-or-resolving-words-after-first-section" data-full="Enacting or Resolving Words After First Section"><span class="t">Enacting or Resolving Words After First Section</span><span class="pg">232</span></a></li><li><a href="#enrollment-not-on-parchment-paper" data-id="enrollment-not-on-parchment-paper" data-full="Enrollment Not on Parchment Paper"><span class="t">Enrollment Not on Parchment Paper</span><span class="pg">233</span></a></li></ol></section>
+<section class="grp"><h3>F</h3><ol class="tl"><li><a href="#form-of-bills-and-resolutions-changed" data-id="form-of-bills-and-resolutions-changed" data-full="Form of Bills and Resolutions Changed"><span class="t">Form of Bills and Resolutions Changed</span><span class="pg">233</span></a></li></ol></section>
+<section class="grp"><h3>H</h3><ol class="tl"><li><a href="#held-at-desk-by-unanimous-consent" data-id="held-at-desk-by-unanimous-consent" data-full="Held at Desk by Unanimous Consent"><span class="t">Held at Desk by Unanimous Consent</span><span class="pg">234</span></a></li><li><a href="#house-language-in-bill-not-subject-to-a-point-of-order" data-id="house-language-in-bill-not-subject-to-a-point-of-order" data-full="House Language in Bill Not Subject to a Point of Order"><span class="t">House Language in Bill Not Subject to a Point of Order</span><span class="pg">235</span></a></li><li><a href="#house-passed-bills-lay-before-senate" data-id="house-passed-bills-lay-before-senate" data-full="House—Passed Bills—Lay Before Senate"><span class="t">House—Passed Bills—Lay Before Senate</span><span class="pg">235</span></a></li><li><a href="#house-passed-bills-reference-of" data-id="house-passed-bills-reference-of" data-full="House—Passed Bills, Reference of"><span class="t">House—Passed Bills, Reference of</span><span class="pg">235</span></a></li></ol></section>
+<section class="grp"><h3>I</h3><ol class="tl"><li><a href="#interpretation-of-bills" data-id="interpretation-of-bills" data-full="Interpretation of Bills"><span class="t">Interpretation of Bills</span><span class="pg">235</span></a></li><li><a href="#introduction-2" data-id="introduction-2" data-full="Introduction"><span class="t">Introduction</span><span class="pg">235</span></a></li><li><a href="#introduction-by-general-order" data-id="introduction-by-general-order" data-full="Introduction by General Order"><span class="t">Introduction by General Order</span><span class="pg">237</span></a></li></ol></section>
+<section class="grp"><h3>L</h3><ol class="tl"><li><a href="#lie-on-table" data-id="lie-on-table" data-full="Lie on Table"><span class="t">Lie on Table</span><span class="pg">238</span></a></li><li><a href="#lie-over-one-day" data-id="lie-over-one-day" data-full="Lie Over One Day"><span class="t">Lie Over One Day</span><span class="pg">238</span></a></li><li><a href="#lost-in-processing-and-duplicates-furnished" data-id="lost-in-processing-and-duplicates-furnished" data-full="Lost in Processing and Duplicates Furnished"><span class="t">Lost in Processing and Duplicates Furnished</span><span class="pg">238</span></a></li></ol></section>
+<section class="grp"><h3>M</h3><ol class="tl"><li><a href="#managers-of-a-bill" data-id="managers-of-a-bill" data-full="Managers of a Bill"><span class="t">Managers of a Bill</span><span class="pg">238</span></a></li><li><a href="#morning-business" data-id="morning-business" data-full="Morning Business"><span class="t">Morning Business</span><span class="pg">239</span></a></li></ol></section>
+<section class="grp"><h3>N</h3><ol class="tl"><li><a href="#numbering-of-bills" data-id="numbering-of-bills" data-full="Numbering of Bills"><span class="t">Numbering of Bills</span><span class="pg">239</span></a></li></ol></section>
+<section class="grp"><h3>O</h3><ol class="tl"><li><a href="#original-bills-reported-by-committee" data-id="original-bills-reported-by-committee" data-full="Original Bills Reported by Committee"><span class="t">Original Bills Reported by Committee</span><span class="pg">239</span></a></li><li><a href="#original-papers-lost" data-id="original-papers-lost" data-full="Original Papers Lost"><span class="t">Original Papers Lost</span><span class="pg">239</span></a></li></ol></section>
+<section class="grp"><h3>P</h3><ol class="tl"><li><a href="#passage-of-bill-question-not-divisible" data-id="passage-of-bill-question-not-divisible" data-full="Passage of Bill—Question Not Divisible"><span class="t">Passage of Bill—Question Not Divisible</span><span class="pg">239</span></a></li><li><a href="#passage-of-bill-vacated" data-id="passage-of-bill-vacated" data-full="Passage of Bill Vacated"><span class="t">Passage of Bill Vacated</span><span class="pg">239</span></a></li><li><a href="#passage-question-on" data-id="passage-question-on" data-full="Passage—Question on"><span class="t">Passage—Question on</span><span class="pg">239</span></a></li><li><a href="#placed-on-calendar" data-id="placed-on-calendar" data-full="Placed on Calendar"><span class="t">Placed on Calendar</span><span class="pg">239</span></a></li><li><a href="#postponement-of" data-id="postponement-of" data-full="Postponement of"><span class="t">Postponement of</span><span class="pg">240</span></a></li><li><a href="#preambles" data-id="preambles" data-full="Preambles"><span class="t">Preambles</span><span class="pg">240</span></a></li><li><a href="#presidents-signature" data-id="presidents-signature" data-full="President’s Signature"><span class="t">President’s Signature</span><span class="pg">240</span></a></li><li><a href="#private-bills" data-id="private-bills" data-full="Private Bills"><span class="t">Private Bills</span><span class="pg">240</span></a></li></ol></section>
+<section class="grp"><h3>R</h3><ol class="tl"><li><a href="#reading-of-bill" data-id="reading-of-bill" data-full="Reading of Bill"><span class="t">Reading of Bill</span><span class="pg">240</span></a></li><li class="sh"><a href="#bills-read-three-times-before-passage" data-id="bills-read-three-times-before-passage" data-full="Reading of Bill — Bills Read Three Times Before Passage"><span class="t">Bills Read Three Times Before Passage</span><span class="pg">240</span></a></li><li class="sh"><a href="#first-and-second-reading-before-reference" data-id="first-and-second-reading-before-reference" data-full="Reading of Bill — First and Second Reading Before Reference"><span class="t">First and Second Reading Before Reference</span><span class="pg">241</span></a></li><li class="sh"><a href="#house-bills-read-before-reference" data-id="house-bills-read-before-reference" data-full="Reading of Bill — House Bills Read Before Reference"><span class="t">House Bills Read Before Reference</span><span class="pg">243</span></a></li><li class="sh"><a href="#placed-on-calendar-objection-heard-to-consideration-after" data-id="placed-on-calendar-objection-heard-to-consideration-after" data-full="Reading of Bill — Placed on Calendar—Objection Heard to Consideration After Second Reading"><span class="t">Placed on Calendar—Objection Heard to Consideration After Second Reading</span><span class="pg">243</span></a></li><li class="sh"><a href="#placed-on-calendar-versus-referred-to-committee" data-id="placed-on-calendar-versus-referred-to-committee" data-full="Reading of Bill — Placed on Calendar Versus Referred to Committee"><span class="t">Placed on Calendar Versus Referred to Committee</span><span class="pg">244</span></a></li><li class="sh"><a href="#third-reading" data-id="third-reading" data-full="Reading of Bill — Third Reading"><span class="t">Third Reading</span><span class="pg">245</span></a></li><li class="sh"><a href="#third-reading-and-engrossment" data-id="third-reading-and-engrossment" data-full="Reading of Bill — Third Reading and Engrossment"><span class="t">Third Reading and Engrossment</span><span class="pg">247</span></a></li><li class="sh"><a href="#title-only-read-on-motion-to-consider" data-id="title-only-read-on-motion-to-consider" data-full="Reading of Bill — Title Only, Read on Motion To Consider"><span class="t">Title Only, Read on Motion To Consider</span><span class="pg">247</span></a></li><li class="sh"><a href="#various-practices-under-the-rule" data-id="various-practices-under-the-rule" data-full="Reading of Bill — Various Practices Under the Rule"><span class="t">Various Practices Under the Rule</span><span class="pg">247</span></a></li><li><a href="#reading-of-bill-introduced-during-recess-under-order-waived" data-id="reading-of-bill-introduced-during-recess-under-order-waived" data-full="Reading of Bill Introduced During Recess Under Order Waived"><span class="t">Reading of Bill Introduced During Recess Under Order Waived</span><span class="pg">248</span></a></li><li><a href="#recommit" data-id="recommit" data-full="Recommit"><span class="t">Recommit</span><span class="pg">248</span></a></li><li><a href="#recommit-on-point-of-order" data-id="recommit-on-point-of-order" data-full="Recommit on Point of Order"><span class="t">Recommit on Point of Order</span><span class="pg">248</span></a></li><li><a href="#reconsider" data-id="reconsider" data-full="Reconsider"><span class="t">Reconsider</span><span class="pg">248</span></a></li><li><a href="#reference" data-id="reference" data-full="Reference"><span class="t">Reference</span><span class="pg">249</span></a></li><li><a href="#reports" data-id="reports" data-full="Reports"><span class="t">Reports</span><span class="pg">249</span></a></li><li><a href="#resolutions-introduction-of" data-id="resolutions-introduction-of" data-full="Resolutions, Introduction of"><span class="t">Resolutions, Introduction of</span><span class="pg">249</span></a></li><li><a href="#resolutions-reading-of" data-id="resolutions-reading-of" data-full="Resolutions, Reading of"><span class="t">Resolutions, Reading of</span><span class="pg">249</span></a></li></ol></section>
+<section class="grp"><h3>T</h3><ol class="tl"><li><a href="#third-reading-2" data-id="third-reading-2" data-full="Third Reading"><span class="t">Third Reading</span><span class="pg">249</span></a></li><li><a href="#titles-of-bills-and-resolutions" data-id="titles-of-bills-and-resolutions" data-full="Titles of Bills and Resolutions"><span class="t">Titles of Bills and Resolutions</span><span class="pg">249</span></a></li><li><a href="#typographical-errors" data-id="typographical-errors" data-full="Typographical Errors"><span class="t">Typographical Errors</span><span class="pg">249</span></a></li></ol></section>
+<section class="grp"><h3>W</h3><ol class="tl"><li><a href="#withdrawn" data-id="withdrawn" data-full="Withdrawn"><span class="t">Withdrawn</span><span class="pg">250</span></a></li></ol></section>
+</div>
+ </div>
+ <div id="results" hidden></div>
+</section>
+
+<div class="layout">
+<div id="read">
+ <header class="chead"><p class="src"><a href="https://claude.ai/artifact/87hiW6ARzYdRLaLfUNR2H1">Riddick's Senate Procedure (1992)</a> · <span class="nw">pages 225–251</span></p><h1>Bills</h1></header>
+ <article id="text">
+<section class="sec" id="introduction" aria-label="Introduction">
+<p class="intro"><span class="pb" title="Page 225 of Riddick's begins here">225</span>The procedures in the Senate for the consideration of bills and joint resolutions are the same for all practical purposes, and they can be contrasted to those procedures for the consideration of concurrent and simple resolutions. When operating under <button class="law" data-x="t1">Rule VII</button>, during the transaction of routine morning business, the Chair calls for the introduction of bills and joint resolutions as a single class. Likewise, under <button class="law" data-x="t2">Rule XIV</button>, both bills and joint resolutions are treated as a class. For example, “whenever a bill or joint resolution is offered, its introduction shall, if objected to, be postponed for one day.” The rule also requires that bills and joint resolutions be read three times on separate “legislative days” before passage. They are required to be read twice before reference to a committee or before amendments thereto are in order. This is not required in the case of concurrent and simple resolutions.</p>
+<p class="intro">Bills and joint resolutions, whether House or Senate, except joint resolutions proposing amendments to the Constitution, are submitted to the President for his signature. Concurrent and simple resolutions are not sent to the President for signature.</p>
+<p class="intro">In modern usage, the contents of bills and joint resolutions often become indistinguishable. It is not uncommon to find that a proposed piece of legislation (in identical language) is introduced in the Senate as a Senate bill and introduced in the House as a joint resolution, or vice versa. While at one time there might have been definite distinctions between the two types of proposed legislation, they have for all practical purposes been lost.</p>
+<p class="intro">Until 1944, when bills became law they were printed in the Statutes at Large as public or private laws, while joint resolutions were printed up as public or private resolutions. That is no longer the case. Since 1944, they are all printed in the Statutes as public or private laws.</p>
+<p class="intro">Under the law, the enacting clause of all Acts of Congress shall be in the following form: “Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled.” The resolving clause of all joint resolutions shall be in the following form: “Resolved by the Senate and House of Representatives of the United States of America in Congress assembled.”</p>
+<p class="intro">Bills and resolutions can only be introduced in the Senate by Senators; and unless otherwise ordered or the rule is waived, all bills and resolutions are referred to the appropriate committee except when referral to committee is obviated under either paragraph 4 or 6 of <button class="law" data-x="t3">Rule XIV</button>.</p>
+<p class="intro">If the committee to which a bill or resolution has been referred reports it, it is placed on the Calendar in the section entitled “General Orders,” in the chronological order in which it was reported. Once reported, it stays there for the duration of a Congress or until it is disposed of on a “Call of the Calendar,” brought up on motion by a majority vote or by consent of the <span class="pb" title="Page 226 of Riddick's begins here">226</span> Senate, considered by unanimous consent, or otherwise removed from the Calendar by order of the Senate.</p>
+<p class="intro">When a bill or joint resolution is before the Senate for consideration, it is open to debate and to amendment, and as long as any Senator seeks recognition to debate the measure or to offer an amendment thereto (assuming debate and amendments are not precluded by unanimous consent or cloture), the Senate cannot proceed to the third reading or passage of the measure.</p>
+<p class="intro">After the passage of a bill or joint resolution, if it is a Senate measure, it is engrossed before it is messaged to the House; if it is a House measure, the Senate amendment or amendments, if any, are engrossed before the measure as so amended is messaged back to the House.</p>
+<p class="intro">If there are differences between the two Houses on any measure which cannot be resolved by amendments between the Houses, the measure is generally sent to conference to resolve such differences. The report of the conference committee must be approved by both Houses in identical form before the measure is enrolled (printed on parchment) and made available for the signatures of the Presiding Officers of the two Houses. At this point, the enrolled measure is by custom signed first by the Speaker of the House and then by the Presiding Officer of the Senate, before being presented to the President for his signature.</p>
+</section>
+<section class="sec" id="u-s-code-on-printing-of-bills-and-laws">
+<h2>U.S. Code on Printing of Bills and Laws</h2>
+<p class="body">Title 1 of the United States Code (sections 101-107) embodies the following provisions of the laws regarding the style and forms in which acts are to be passed and, of course, bills and resolutions are drawn in the same fashion for printing:</p>
+<p class="lab">[Enacting Clause]</p>
+<p class="form">The enacting clause of all Acts of Congress shall be in the following form: “Be it enacted by the Senate and House of Representatives of the United States of America in Congress assembled.” (July 30, 1947, ch. 388, <button class="law" data-x="t4">61 Stat. 634</button>.)</p>
+<p class="lab">[Resolving Clause]</p>
+<p class="form">The resolving clause of all joint resolutions shall be in the following form: “Resolved by the Senate and House of Representatives of the United States of America in Congress assembled.” (July 30, 1947, ch. 388, <button class="law" data-x="t5">61 Stat. 634</button>.)</p>
+<p class="lab date">[Enacting or Resolving Words After First Section]</p>
+<p class="form">No enacting or resolving words shall be used in any section of an Act or resolution of Congress except in the first. (July 30, 1947, ch. 388, <button class="law" data-x="t6">61 Stat. 634</button>.)</p>
+<p class="lab date"><span class="pb" title="Page 227 of Riddick's begins here">227</span> [Numbering of Sections, Single Proposition]</p>
+<p class="form">Each section shall be numbered, and shall contain, as nearly as may be, a single proposition of enactment. (July 30, 1947, ch. 388, <button class="law" data-x="t7">61 Stat. 634</button>.)</p>
+<p class="lab">[Title of Appropriation Acts]</p>
+<p class="form">The style and title of all Acts making appropriations for the support of Government shall be as follows: “An Act making appropriations (here insert the object) for the year ending September 30, (here insert the calendar year).” (July 30, 1947, ch. 388, <button class="law" data-x="t8">61 Stat. 634</button>; July 12, 1974, Pub. L. 93-344, Title V, sec. 506(a), <button class="law" data-x="t9">88 Stat. 322</button>.)</p>
+<p class="lab">[Printing Bills and Joint Resolutions]</p>
+<p class="form">Every bill or joint resolution in each House of Congress shall, when such bill or resolution passes either House, be printed, and such printed copy shall be called the engrossed bill or resolution as the case may be. Said engrossed bill or resolution shall be signed by the Clerk of the House or the Secretary of the Senate, and shall be sent to the other House, and in that form shall be dealt with by that House and its officers, and, if passed, returned signed by said Clerk or Secretary. When such bill, or joint resolution shall have passed both Houses, it shall be printed and shall then be called the enrolled bill, or joint resolution, as the case may be, and shall be signed by the presiding officers of both Houses and sent to the President of the United States. During the last six days of a session such engrossing and enrolling of bills and joint resolutions may be done otherwise than as above prescribed, upon the order of Congress by concurrent resolution. (July 30, 1947, ch. 388, <button class="law" data-x="t10">61 Stat. 634</button>.)</p>
+<p class="lab">[Promulgation of Laws]</p>
+<p class="form">Whenever a bill, order, resolution, or vote of the Senate and House of Representatives, having been approved by the President, or not having been returned by him with his objections, becomes a law or takes effect, it shall forthwith be received by the Archivist of the United States from the President; and whenever a bill, order, resolution, or vote is returned by the President with his objections, and, on being reconsidered, is agreed to be passed, and is approved by two-thirds of both Houses of Congress, and thereby becomes a law or takes effect, it shall be received by the Archivist of the United States from the President of the Senate, or Speaker of the House of Representatives in whichsoever House it shall last have been so approved, and he shall carefully preserve the originals. (Added Oct. 31, 1951, ch. 655, § 2(b), <button class="law" data-x="t11">65 Stat. 710</button>.)</p>
+<p class="lab">[Amendments to Constitution]</p>
+<p class="form">Whenever official notice is received at the National Archives and Records Administration that any amendment proposed to the Constitution of the United States has been adopted, according to the provisions of the Constitution, the Archivist of the United States shall forthwith cause the amendment to be published, with his certificate, <span class="pb" title="Page 228 of Riddick's begins here">228</span> specifying the States by which the same may have been adopted, and that the same has become valid, to all intents and purposes, as a part of the Constitution of the United States. (Added Oct. 31, 1951, ch. 655, § 2(b), <button class="law" data-x="t12">65 Stat. 710</button>.)</p>
+<p class="lab date">[Parchment or Paper for Printing Enrolled Bills or Resolutions]</p>
+<p class="form">Enrolled bills and resolutions of either House of Congress shall be printed on parchment or paper of suitable quality as shall be determined by the Joint Committee on Printing. (July 30, 1947, ch. 388 <button class="law" data-x="t13">61 Stat. 635</button>.)</p>
+</section>
+<section class="sec" id="rule-vii-paragraphs-1-3-and-6">
+<h2 class="major"><button class="law" data-x="t14">Rule VII</button>, Paragraphs 1, 3, and 6</h2>
+<p class="lab">[Introduction of Bills]</p>
+<p class="form">1. On each legislative day after the Journal is read, the Presiding Officer on demand of any Senator shall lay before the Senate messages from the President, reports and communications from the heads of Departments, and other communications addressed to the Senate, and such bills, joint resolutions, and other messages from the House of Representatives as may remain upon his table from any previous day’s session undisposed of. The Presiding Officer on demand of any Senator shall then call for, in the following order:</p>
+<p class="form">The presentation of petitions and memorials.</p>
+<p class="form">Reports of committees.</p>
+<p class="form">The introduction of bills and joint resolutions.</p>
+<p class="form">The submission of other resolutions.</p>
+<p class="form">All of which shall be received and disposed of in such order, unless unanimous consent shall be otherwise given, with newly offered resolutions being called for before resolutions coming over from a previous legislative day are laid before the Senate.</p>
+<p class="form">3. The Presiding Officer may at any time lay, and it shall be in order at any time for a Senator to move to lay, before the Senate, any bill or other matter sent to the Senate by the President or the House of Representatives for appropriate action allowed under the rules and any question pending at that time shall be suspended for this purpose. Any motion so made shall be determined without debate.</p>
+<p class="form">6. Senators having petitions, memorials, bills, or resolutions to present after the morning hour may deliver them in the absence of objection to the Presiding Officer’s desk, endorsing upon them their names, and with the approval of the Presiding Officer, they shall be entered on the Journal with the names of the Senators presenting them and in the absence of objection shall be considered as having been read twice and referred to the appropriate committees, and a transcript of such entries shall be furnished to the official reporter of debates for publication in the Congressional Record, under the direction of the Secretary of the Senate.</p>
+</section>
+<section class="sec" id="rule-xiv">
+<h2 class="major"><span class="pb" title="Page 229 of Riddick's begins here">229</span><button class="law" data-x="t15">Rule XIV</button></h2>
+<p class="lab date">[Bills, Joint Resolutions, Resolutions, and Preambles Thereto]</p>
+<p class="form">1. Whenever a bill or joint resolution shall be offered, its introduction shall, if objected to, be postponed for one day.</p>
+<p class="form">2. Every bill and joint resolution shall receive three readings previous to its passage which readings on demand of any Senator shall be on three different legislative days, and the Presiding Officer shall give notice at each reading whether it be the first, second, or third: Provided, That each reading may be by title only, unless the Senate in any case shall otherwise order.</p>
+<p class="form">3. No bill or joint resolution shall be committed or amended until it shall have been twice read, after which it may be referred to a committee; bills and joint resolutions introduced on leave, and bills and joint resolutions from the House of Representatives, shall be read once, and may be read twice, if not objected to, on the same day for reference, but shall not be considered on that day nor debated, except for reference, unless by unanimous consent.</p>
+<p class="form">4. Every bill and joint resolution reported from a committee, not having previously been read, shall be read once, and twice, if not objected to, on the same day, and placed on the Calendar in the order in which the same may be reported; and every bill and joint resolution introduced on leave, and every bill and joint resolution of the House of Representatives which shall have received a first and second reading without being referred to a committee, shall, if objection be made to further proceeding thereon, be placed on the Calendar.</p>
+<p class="form">5. All bills, amendments, and joint resolutions shall be examined under the supervision of the Secretary of the Senate before they go out of the possession of the Senate, and all bills and joint resolutions which shall have passed both Houses shall be examined under the supervision of the Secretary of the Senate, to see that the same are correctly enrolled, and, when signed by the Speaker of the House and the President of the Senate, the Secretary of the Senate shall forthwith present the same, when they shall have originated in the Senate, to the President of the United States and report the fact and date of such presentation to the Senate.</p>
+<p class="form">6. All other resolutions shall lie over one day for consideration, if not referred, unless by unanimous consent the Senate shall otherwise direct. When objection is heard to the immediate consideration of a resolution or motion when it is submitted, it shall be placed on the Calendar under the heading of “Resolutions and Motions over, under the Rule,” to be laid before the Senate on the next legislative day when there is no further morning business but before the close of morning business and before the termination of the morning hour.</p>
+<p class="form">7. When a bill or joint resolution shall have been ordered to be read a third time, it shall not be in order to propose amendments, unless by unanimous consent, but it shall be in order at any time before the passage of any bill or resolution to move its commitment; and when the bill or resolution shall again be reported from the committee it shall be placed on the Calendar.</p>
+<p class="form"><span class="pb" title="Page 230 of Riddick's begins here">230</span> 8. When a bill or resolution is accompanied by a preamble, the question shall first be put on the bill or resolution and then on the preamble, which may be withdrawn by a mover before an amendment of the same, or ordering of the yeas and nays; or it may be laid on the table without prejudice to the bill or resolution, and shall be a final disposition of such preamble.</p>
+<p class="form">9. Whenever a private bill, except a bill for a pension, is under consideration, it shall be in order to move the adoption of a resolution to refer the bill to the Chief Commissioner of the Court of Claims for a report in conformity with section 2509 of title 28, United States Code.</p>
+<p class="form">10. No private bill or resolution (including so-called omnibus claims or pension bills), and no amendment to any bill or resolution, authorizing or directing (1) the payment of money for property damages, personal injuries, or death, for which a claim may be filed under chapter 171 of title 28, United States Code, or for a pension (other than to carry out a provision of law or treaty stipulation); (2) the construction of a bridge across a navigable stream; or (3) the correction of a military or naval record, shall be received or considered.</p>
+</section>
+<section class="sec" id="amendments-to">
+<h2>Amendments to</h2>
+<p class="see">See “Amendments,” pp. 24-125; “When Not in Order,” pp. 111-119; “Call Up for Senate Consideration,” pp. 33-49.</p>
+</section>
+<section class="sec" id="bills-on-calendar">
+<h2>Bills on Calendar</h2>
+<p class="see">See “Calendar,” pp. 253-267; <a class="xref" href="#placed-on-calendar-objection-heard-to-consideration-after" data-back="1">“Placed on Calendar—Objection Heard to Consideration After Second Reading,” pp. 243-244</a>.</p>
+</section>
+<section class="sec" id="consideration-of">
+<h2>Consideration of</h2>
+<p class="see">See “Consideration, Question of,” pp. 655-682; “Business Pending Before Committee, p. 661.</p>
+</section>
+<section class="sec" id="consideration-of-and-passage-by-unanimous-consent">
+<h2>Consideration of and Passage by Unanimous Consent</h2>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="1" data-i="0">The Senate has by unanimous consent provided in advance that upon receipt of a House bill in the Senate the following actions be deemed to have occurred: The bill be considered, all after its enacting clause be stricken and the text of a Senate bill as amended be inserted in its place, the bill be read a third time and passed, the Senate insist on its amendment, and the Chair appoint conferees.<sup>1</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="2" data-i="1">On another occasion, unanimous consent was obtained for the Senate to receive a House bill during an adjournment <span class="pb" title="Page 231 of Riddick's begins here">231</span> of the Senate and for the bill upon its receipt to be considered and agreed to.<sup>2</sup></span></p>
+</section>
+<section class="sec" id="consideration-of-and-vote-on-required-by-statute">
+<h2>Consideration of and Vote on Required by Statute</h2>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="3" data-i="2">On one occasion, the Chair on its own initiative put the question on the passage of a measure the vote on passage of which was required by statute to occur by the end of a certain calendar day, immediately after announcing the result of a roll call vote which began before midnight on that day, and which concluded at approximately 12:10 a.m. the following day.<sup>3</sup></span></p>
+</section>
+<section class="sec" id="constitutionality-of-a-bill">
+<h2>Constitutionality of a Bill</h2>
+<p class="see">See “Constitutionality of Amendments,” pp. 52-54, 685.</p>
+</section>
+<section class="sec" id="co-sponsors">
+<h2>Co—Sponsors</h2>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="4" data-i="3">A Senator may introduce a bill or resolution for himself and as many other Senators as may see fit to join him;<sup>4</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="5" data-i="4">in one case all 96 Senators joined each other on the same bill.<sup>5</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="6" data-i="5">Unanimous consent is required for any Senator to add his name to a bill or resolution which has been introduced or submitted,<sup>6</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="7" data-i="6">or to add the names of additional Senators as co-sponsors of a bill when the bill is next printed or reported.<sup>7</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="8" data-i="7">The Joint Committee on Printing, as authorized by law, has adopted a resolution providing that the Public Printer shall not reprint any bill or joint resolution or amendment for the purpose of adding the names of additional sponsors,<sup>8</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="9" data-i="8">and unanimous consent given by the Senate to reprint a measure for the purpose of adding additional names will not be honored by the Government Printing Office.<sup>9</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="10" data-i="9">There is no rule authorizing a bill introduced by one Senator for himself and a number of other Senators to be designated by a specific name as to authors.<sup>10</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="11" data-i="10"><span class="pb" title="Page 232 of Riddick's begins here">232</span> On June 10, 1937, by unanimous consent, the name of a Senator was added as a co-sponsor of a resolution after its passage.<sup>11</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="12" data-i="11">In 1913, a ruling was made that a resolution should be introduced by one Senator only, and not by one Senator for himself and another jointly.<sup>12</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="13" data-i="12">Bills cannot be held at the desk for more than the day introduced for adding additional co-sponsors, except by unanimous consent.<sup>13</sup></span></p>
+</section>
+<section class="sec" id="debate-of">
+<h2>Debate of</h2>
+<p class="see">See “Debate,” pp. 716-797.</p>
+</section>
+<section class="sec" id="desk-copy-of-bill">
+<h2>Desk Copy of Bill</h2>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="14" data-i="13">When a bill under consideration by the Senate is ordered reprinted showing the amendments adopted by the Senate, the original official desk copy will continue to be used at the desk in the consideration of further amendments to be proposed thereto.<sup>14</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="15" data-i="14">On one occasion the Senate used as the desk copy of a measure a committee print thereof in the absence of the printed version of the measure;<sup>15</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="16" data-i="15">on another occasion by unanimous consent the Senate used as the desk copy of a measure a committee print of a House bill after granting unanimous consent that the provisions of the Senate companion measure for that bill be included as Senate amendments thereto.<sup>16</sup></span></p>
+</section>
+<section class="sec" id="division-of-questions-on-passage">
+<h2>Division of Questions on Passage</h2>
+<p class="see">See “Division of Pending Question,” pp. 807-812.</p>
+</section>
+<section class="sec" id="enacting-or-resolving-words-after-first-section">
+<h2>Enacting or Resolving Words After First Section</h2>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="17" data-i="16">It is not in order for an amendment to contain either a preamble or a resolving clause.<sup>17</sup></span></p>
+</section>
+<section class="sec" id="enrollment-not-on-parchment-paper">
+<h2><span class="pb" title="Page 233 of Riddick's begins here">233</span>Enrollment Not on Parchment Paper</h2>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="18" data-i="17">The Congress on one occasion passed, and the President signed, a joint resolution waiving the requirement contained in sections 106 and 107 of Title I, U.S. Code, that enrolled bills be printed on parchment paper, for the enrollment of a specific measure, and providing that such enrollment be in such form as may be certified by the Committee on House Administration.<sup>18</sup></span></p>
+</section>
+<section class="sec" id="form-of-bills-and-resolutions-changed">
+<h2>Form of Bills and Resolutions Changed</h2>
+<p class="see">See also “Constitutional Amendments,” pp. 683-686.</p>
+<p class="body">The form of legislative proposals, by unanimous consent, or without objection, has been changed after their introduction.</p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="19" data-i="18">In 1838, the House changed a Senate joint resolution to a bill, and the Senate on the same day agreed to the House amendment.<sup>19</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="20" data-i="19">In 1921, a Senate joint resolution, which requested the President to negotiate a treaty, was changed to a Senate resolution.<sup>20</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="21" data-i="20">Senate joint resolutions on different occasions have been changed to Senate concurrent resolutions;<sup>21</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="22" data-i="21">and in 1884, a joint resolution was changed in form to a Senate bill and passed as such.<sup>22</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="23" data-i="22">As a courtesy to the House of Representatives in 1912, a House joint resolution was changed by amendment in the Senate to a House concurrent resolution, instead of adopting an original Senate concurrent resolution in lieu of the joint resolution and the latter was indefinitely postponed.<sup>23</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="24" data-i="23">In 1940, when a joint resolution was reached on the call of the Calendar, a Senate resolution was submitted in lieu thereof and passed, by unanimous consent, and the joint resolution was indefinitely postponed.<sup>24</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="25" data-i="24">During the consideration of a Senate concurrent resolution a motion to change it to a joint resolution is not in order,<sup>25</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="26" data-i="25">but in 1888 a motion was agreed to which changed a House concurrent resolution to that of a joint <span class="pb" title="Page 234 of Riddick's begins here">234</span> resolution,<sup>26</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="27" data-i="26">and a similar action was taken in 1896.<sup>27</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="28" data-i="27">In 1906, a concurrent resolution which contained a legislative provision was changed by unanimous consent to that of a joint resolution and passed,<sup>28</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="29" data-i="28">and under a ruling of the Chair in 1951, such action can be taken by unanimous consent only.<sup>29</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="30" data-i="29">In 1920, the House changed a Senate joint resolution to a concurrent resolution, in which amendments the Senate concurred; subsequently, in order to permit a proper parliamentary record of the proceedings to be made, the House passed a concurrent resolution embracing the same language; the Senate then reconsidered its vote agreeing to the House amendments to the joint resolution, and ordered it returned to the House, pursuant to its request, and agreed to the House concurrent resolution.<sup>30</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="31" data-i="30">Concurrent resolutions have been changed to simple resolutions<sup>31</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="32" data-i="31">and in 1892, when this was done on one occasion, it was held on appeal to be in the nature of a new resolution and would have to lie over 1 day on an objection.<sup>32</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="33" data-i="32">On March 25, 1938, by unanimous consent the form of a Senate resolution, under consideration, was changed to that of a joint resolution and passed,<sup>33</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="34" data-i="33">and on April 2, 1951, the Chair ruled that during the consideration of a Senate resolution, a motion to change its character to that of a joint resolution is not in order.<sup>34</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="35" data-i="34">Senate simple resolutions by unanimous consent have been changed to concurrent resolutions.<sup>35</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="36" data-i="35">In 1951, by unanimous consent, a concurrent resolution not before the Senate for consideration was modified by its author.<sup>36</sup></span></p>
+</section>
+<section class="sec" id="held-at-desk-by-unanimous-consent">
+<h2>Held at Desk by Unanimous Consent</h2>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="37" data-i="36">When a bill is ordered held at the desk by unanimous consent it takes unanimous consent to take it from the <span class="pb" title="Page 235 of Riddick's begins here">235</span> desk to allow any other proceeding to occur thereon,<sup>37</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="38" data-i="37">or to proceed to its consideration.<sup>38</sup></span></p>
+</section>
+<section class="sec" id="house-language-in-bill-not-subject-to-a-point-of-order">
+<h2>House Language in Bill Not Subject to a Point of Order</h2>
+<p class="see">See “House Language,” pp. 171, 174, 610-611.</p>
+</section>
+<section class="sec" id="house-passed-bills-lay-before-senate">
+<h2>House—Passed Bills—Lay Before Senate</h2>
+<p class="body">Under <button class="law" data-x="t16">Rule VII, paragraph 3</button>, the Presiding Officer may, at any time, lay before the Senate any bill or other matter sent to the Senate by the President or the House of Representatives. For disposition of such matters, see “Calendar,” pp. 253-267, and “References to Committees,” pp. 1150-1169.</p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="39" data-i="38">A bill that may be received from the House of Representatives while the Senate is in executive session will be held at the desk until the Senate returns to legislative session;<sup>39</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="40" data-i="39">it is not in order to lay such a message before the Senate while that body is in executive session.<sup>40</sup></span></p>
+</section>
+<section class="sec" id="house-passed-bills-reference-of">
+<h2>House—Passed Bills, Reference of</h2>
+<p class="see">See “References to Committees,” pp. 1150-1169.</p>
+</section>
+<section class="sec" id="interpretation-of-bills">
+<h2>Interpretation of Bills</h2>
+<p class="see">See also “Interpretation of Amendments,” p. 64.</p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="41" data-i="40">It is not in order for the Chair, on the question of final passage of a bill, to attempt to analyze such bill or describe its provisions.<sup>41</sup></span></p>
+</section>
+<section class="sec" id="introduction-2">
+<h2>Introduction</h2>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="42" data-i="41">Under </span><button class="law" data-x="t17">Rule VII</button><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="42" data-i="41">, the introduction of bills and joint resolutions is in order on a new legislative day during the transaction of morning business, following the submission of reports of committees and before the submission (or consideration) of other resolutions.<sup>42</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="43" data-i="42">After this period <span class="pb" title="Page 236 of Riddick's begins here">236</span> has expired or during the consideration of unfinished business Senators may introduce bills in the absence of objections by presenting them to the Presiding Officer’s desk, which, with the approval of the Presiding Officer, shall be referred and entered on the Journal, “with the names of the Senators presenting them” and the Secretary of the Senate shall furnish a transcript of such entries to the official reporter of debates for publication in the Record.<sup>43</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="44" data-i="43">Unanimous consent is required for the introduction of public bills and resolutions while the unfinished business is pending or at any time during a legislative day, except during the period prescribed by </span><button class="law" data-x="t18">Rule VII</button><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="44" data-i="43"><sup>44</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="45" data-i="44">for the morning business; for example, the introduction of public bills and resolutions is not in order except by unanimous consent: during the correction of the Journal,<sup>45</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="46" data-i="45">during consideration of a resolution opposing the seating of a Senator-elect;<sup>46</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="47" data-i="46">during the consideration of a conference report under a unanimous consent agreement for a vote thereon at a specified hour;<sup>47</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="48" data-i="47">or during a recess.<sup>48</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="49" data-i="48">It is not in order, under the rule, for a Senator to interrupt a Senator having the floor for the purpose of introducing a bill or making a report,<sup>49</sup></span> even during the Morning Hour.</p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="50" data-i="49">Under the recent practices of the Senate, a Senator, in the course of a speech, frequently allows himself to be interrupted by another for the introduction of a bill or other matter, but if he yields over an objection or in the face of a notice that a point of order will be made, or if a point of order is made, the yielding would terminate his right to the floor,<sup>50</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="51" data-i="50">unless unanimous consent is given for that purpose.<sup>51</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="52" data-i="51"><span class="pb" title="Page 237 of Riddick's begins here">237</span> Under a unanimous consent order to consider unobjected to bills on the Calendar only and transact no other business, the introduction of a joint resolution is not in order upon objection.<sup>52</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="53" data-i="52">A Senator may object to the introduction of a bill,<sup>53</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="54" data-i="53">in which case it may be introduced on the next legislative day as a matter of right.<sup>54</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="55" data-i="54">Under </span><button class="law" data-x="t19">Rule XIV, paragraph 1</button><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="55" data-i="54">, whenever objection is made to the introduction of a bill, its introduction must be postponed for 1 legislative day, under the rule,<sup>55</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="56" data-i="55">but the bill may be introduced as a matter of right during morning business on the next legislative day.<sup>56</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="57" data-i="56">When a bill is sent to the desk and unanimous consent is requested for its immediate consideration, until that request is granted the bill is not considered to be introduced, is not numbered, has no official status, and the Chair cannot interpret its contents.<sup>57</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="58" data-i="57">It is customary at the beginning of a session of Congress to await the delivery of the President’s State of the Union message before the introduction of bills.<sup>58</sup></span> In recent years this practice has been modified somewhat.</p>
+<p class="body">Debate during the introduction of bills is out of order. See “Morning Business,” pp. 918-926, and “Debate,” pp. 716-797.</p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="59" data-i="58">It is not in order during the introduction of bills and joint resolutions to read a speech into the Record over an objection.<sup>59</sup></span></p>
+</section>
+<section class="sec" id="introduction-by-general-order">
+<h2>Introduction by General Order</h2>
+<p class="body">The following excerpt from the Record, is the form of a general order to introduce bills and submit resolutions and amendments during the remainder of that Congress by presenting them at the desk of the Presiding Officer, obtained on March 7, 1974, by unanimous consent:</p>
+<p class="form"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="60" data-i="59"><span class="pb" title="Page 238 of Riddick's begins here">238</span> Mr. Robert C. Byrd. Mr. President, I ask unanimous consent that during the remainder of this Congress it be in order for the proper members of the staff to receive bills, resolutions, and amendments at the desk when signed and presented by a Senator at any time during the day of a session of the Senate when no question is raised thereon, and that in accordance with the rules, it be in order to refer them to the appropriate committee or to refer the amendments, or order them printed and to lie on the table, as requested by the said Senator.<sup>60</sup></span></p>
+</section>
+<section class="sec" id="lie-on-table">
+<h2>Lie on Table</h2>
+<p class="see">See “Lie on Table,” pp. 910-911.</p>
+</section>
+<section class="sec" id="lie-over-one-day">
+<h2>Lie Over One Day</h2>
+<p class="body">On objection, introduction of a bill must be postponed 1 day. See “Introduction,” pp. 235-237; see also “Over Under the Rule,” pp. 957-967.</p>
+</section>
+<section class="sec" id="lost-in-processing-and-duplicates-furnished">
+<h2>Lost in Processing and Duplicates Furnished</h2>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="61" data-i="60">Bills have been lost or mislaid during the period of processing them. The Senate has furnished the House of Representatives, in compliance with its request, copies of engrossed bills that had been lost.<sup>61</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="62" data-i="61">The House of Representatives has furnished the Senate, in compliance with its request, copies of certain engrossed House bills that had been lost or mislaid.<sup>62</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="63" data-i="62">Likewise, duplicate enrolled bills pursuant to a request of the President, have been supplied him to take the place of original bills which were lost after they were presented to him.<sup>63</sup></span></p>
+</section>
+<section class="sec" id="managers-of-a-bill">
+<h2>Managers of a Bill</h2>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="64" data-i="63">In the absence of an official designation, the Senator who occupies the seat of the Majority Leader is assumed to be manager of the measure as the designee of such leader, and the Senator who occupies the seat of the Minority <span class="pb" title="Page 239 of Riddick's begins here">239</span> Leader is assumed to be the minority manager as the designee of that leader.<sup>64</sup></span></p>
+</section>
+<section class="sec" id="morning-business">
+<h2>Morning Business</h2>
+<p class="body">Introduction of bills is a portion of morning business. See also “Morning Business,” pp. 918-926.</p>
+</section>
+<section class="sec" id="numbering-of-bills">
+<h2>Numbering of Bills</h2>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="65" data-i="64">By unanimous consent in 1973, a bill was held at the desk for printing until a particular number was reached.<sup>65</sup></span></p>
+</section>
+<section class="sec" id="original-bills-reported-by-committee">
+<h2>Original Bills Reported by Committee</h2>
+<p class="see">See “Original Bills Reported by,” p. 408.</p>
+</section>
+<section class="sec" id="original-papers-lost">
+<h2>Original Papers Lost</h2>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="66" data-i="65">The original papers having been lost, after the passage of a bill by both Houses and a request for a conference having been granted, the Senate adopted a concurrent resolution to authorize the preparation of official duplicates.<sup>66</sup></span></p>
+</section>
+<section class="sec" id="passage-of-bill-question-not-divisible">
+<h2>Passage of Bill—Question Not Divisible</h2>
+<p class="see">See “Division of Pending Question,” pp. 807-812.</p>
+</section>
+<section class="sec" id="passage-of-bill-vacated">
+<h2>Passage of Bill Vacated</h2>
+<p class="see">See “Concurrent Resolutions,” pp. 442-448.</p>
+</section>
+<section class="sec" id="passage-question-on">
+<h2>Passage—Question on</h2>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="67" data-i="66">When a House bill has been amended by the Senate, the question, after the third reading of the bill, is on the passage of the bill as amended.<sup>67</sup></span></p>
+</section>
+<section class="sec" id="placed-on-calendar">
+<h2>Placed on Calendar</h2>
+<p class="see">See <a class="xref" href="#placed-on-calendar-objection-heard-to-consideration-after" data-back="1">“Placed on Calendar—Objection Heard to Consideration After Second Reading,” pp. 243-244</a>.</p>
+</section>
+<section class="sec" id="postponement-of">
+<h2><span class="pb" title="Page 240 of Riddick's begins here">240</span>Postponement of</h2>
+<p class="see">See “Postpone, Motion To,” pp. 997-1003.</p>
+</section>
+<section class="sec" id="preambles">
+<h2>Preambles</h2>
+<p class="see">See “Preambles,” pp. 1005-1007.</p>
+</section>
+<section class="sec" id="presidents-signature">
+<h2>President’s Signature</h2>
+<p class="see">See “President of the United States,” pp. 1008-1018.</p>
+</section>
+<section class="sec" id="private-bills">
+<h2>Private Bills</h2>
+<p class="see">See “Private Bills,” pp. 1033-1034.</p>
+</section>
+<section class="sec" id="reading-of-bill">
+<h2>Reading of Bill</h2>
+<p class="see">See also <a class="xref" href="#introduction-2" data-back="1">“Introduction,” pp. 235-237</a>; “Reading,” pp. 43-45, 1079; “Reading on Motion . . .,” pp. 974-975; “Reading of Resolution,” p. 1208.</p>
+</section>
+<section class="sec lv3" id="bills-read-three-times-before-passage">
+<h2 class="sh">Bills Read Three Times Before Passage</h2>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="68" data-i="67">Every bill and joint resolution shall receive three readings previous to its passage, which readings on demand of any Senator shall be on three different legislative days, except by unanimous consent, “and the Presiding Officer shall give notice at each reading whether it be the first, second, or third: Provided, That each reading may be by title only, unless the Senate in any case shall otherwise order.”<sup>68</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="69" data-i="68">Upon the timely demand of any Senator the three readings of a bill must occur on separate legislative days.<sup>69</sup></span></p>
+<p class="body"><button class="law" data-x="t20">Rule XIV</button><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="70" data-i="69">, paragraphs 2 and 3, provides that each of the three readings may be by title only unless the Senate in any case shall order otherwise. This order can be either by motion or by unanimous consent. If it is by motion and debate is permitted during the period of morning business, then the motion itself may be debated within the confines of that permitted debate.<sup>70</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="71" data-i="70"><span class="pb" title="Page 241 of Riddick's begins here">241</span> A Senator may move that one of the three required readings of a bill be a reading in full.<sup>71</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="72" data-i="71">The Chair has stated in response to an inquiry that a pro forma session does not count as a legislative day for the purpose of advancing legislation under </span><button class="law" data-x="t21">Rule XIV</button><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="72" data-i="71">.<sup>72</sup></span></p>
+</section>
+<section class="sec lv3" id="first-and-second-reading-before-reference">
+<h2 class="sh">First and Second Reading Before Reference</h2>
+<p class="see">See also “Bills and Resolutions, Reference to Committees,” pp. 1154-1158.</p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="73" data-i="72">A bill that has been introduced may be read for the first time as a matter of right.<sup>73</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="74" data-i="73">If a bill is introduced and read a first time, objection to a second reading will put that matter over one legislative day.<sup>74</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="75" data-i="74">Bills and joint resolutions when introduced are read twice before their reference to the appropriate committees,<sup>75</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="76" data-i="75">and a motion to place a bill on the Calendar or to refer it to a committee is not in order until it had its second reading.<sup>76</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="77" data-i="76">A bill which has received its first reading on a previous legislative day will, when read the second time on the next legislative day, be referred to committee if no objection to further proceeding thereon is heard.<sup>77</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="78" data-i="77">If an objection to further proceeding thereon is heard at that point, the bill or joint resolution will be placed on the calendar.<sup>78</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="79" data-i="78">A bill must be read twice on separate legislative days before it can be referred, except by unanimous consent.<sup>79</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="80" data-i="79">Under an agreement for the transaction of morning business, a bill introduced may be read the first time by title under the rule, and a second time by unanimous consent.<sup>80</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="81" data-i="80">If objection is heard to the introduction of a public bill or joint resolution, that measure may be read the first time on the next legislative day,<sup>81</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="82" data-i="81">and the second reading, <span class="pb" title="Page 242 of Riddick's begins here">242</span> when objected to at the time of the first reading, must be postponed for 1 day,<sup>82</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="83" data-i="82">since a bill or resolution may not be read a second time on the same day of its first reading upon objection being made.<sup>83</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="84" data-i="83">If an objection is made to the second reading at time of introduction, it should be laid before the Senate for a second reading on the next day when the order of introduction of bills and joint resolutions is reached.<sup>84</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="85" data-i="84">The second reading of a bill having been objected to on the day of its introduction, a motion made on a subsequent day, after the close of the morning business, that it be read a second time was held to be in order.<sup>85</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="86" data-i="85">In one case in 1885, when the second reading at length was asked for and objected to, the Presiding Officer put the question to the Senate for decision.<sup>86</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="87" data-i="86">The requirement of the second paragraph of </span><button class="law" data-x="t22">Rule XIV</button><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="87" data-i="86">, relating to reading of bills, will be satisfied by the reading of the bills the first and second times by title only, as determined by decision of the Chair on June 6 and 10, 1913, and as </span><button class="law" data-x="t23">Rule XIV</button><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="87" data-i="86"> was amended on June 14, 1914.<sup>87</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="88" data-i="87">If objection is made to the second reading of a House bill on the day of its first reading, it will go over a legislative day, when it will be read a second time.<sup>88</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="89" data-i="88">A bill accompanying a report of a special joint committee may be read the first time by title, but, upon objection, its second reading must be postponed for 1 day; following its second reading, a motion to refer such bill to a standing committee is in order.<sup>89</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="90" data-i="89">A committee, under the rule, is authorized to report an original bill or joint resolution, which, after its second reading, shall be placed upon the Calendar in the order in which it was reported,<sup>90</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="91" data-i="90">in lieu of a bill previously referred <span class="pb" title="Page 243 of Riddick's begins here">243</span> to it.<sup>91</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="92" data-i="91">Such a bill or joint resolution when reported shall be read once only upon objection being made to a second reading, which then goes over for 1 day.<sup>92</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="93" data-i="92">The first and second readings of an original bill reported under an order of the Senate, during a recess of the Senate, were subsequently regarded as having been had.<sup>93</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="94" data-i="93">A motion that the second reading of a bill be by title only and that such bill be printed in full in the Record is in order and not debatable, but under the rule, it would be subject to division on demand.<sup>94</sup></span></p>
+</section>
+<section class="sec lv3" id="house-bills-read-before-reference">
+<h2 class="sh">House Bills Read Before Reference</h2>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="95" data-i="94">A bill received from the House may be read for the first time while the Senate is considering another bill, but no bill may be read more than once on the same legislative day without unanimous consent.<sup>95</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="96" data-i="95">A bill received from the House may be read for the first time while the Senate is considering a matter under cloture.<sup>96</sup></span></p>
+</section>
+<section class="sec lv3" id="placed-on-calendar-objection-heard-to-consideration-after">
+<h2 class="sh">Placed on Calendar—Objection Heard to Consideration After Second Reading</h2>
+<p class="see">See also “Bills and Resolutions, Reference to Committees,” pp. 1154-1158; “Calendar of Business,” pp. 256-258.</p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="97" data-i="96">After a bill or joint resolution has been read a second time, if objection is heard to its further consideration at that time, under </span><button class="law" data-x="t24">Rule XIV, paragraph 4</button><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="97" data-i="96">, the bill will be placed on the Calendar by order of the Chair.<sup>97</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="98" data-i="97">Under </span><button class="law" data-x="t25">Rule XIV, paragraph 4</button><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="98" data-i="97">, a joint resolution which has had its first reading on one legislative day, and then received its second reading on the next legislative day, was placed on the calendar upon objection to further consideration thereon.<sup>98</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="99" data-i="98"><span class="pb" title="Page 244 of Riddick's begins here">244</span> A bill which had its first reading on a given legislative day was read a second time on the next legislative day during the standing order of the Majority Leader, and when objection was heard to further proceedings thereon was placed on the calendar under </span><button class="law" data-x="t26">Rule XIV</button><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="99" data-i="98">.<sup>99</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="100" data-i="99">A bill which has had its first reading and has remained at the desk pending its second reading on the next legislative day will be read the second time on that next legislative day during<sup>100</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="101" data-i="100">or at the end<sup>101</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="102" data-i="101">of the Morning Business, and upon objection to further consideration thereon will be placed on the calendar.<sup>102</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="103" data-i="102">When a bill is laid before the Senate which came over from the House, it will be read a first time, and if an objection to its second reading is heard, the second reading will go over until the next legislative day. After the second reading, if objection is heard to its further consideration at that time, the bill will be ordered placed on the Calendar. This technique is used to get a House-passed bill on the Senate Calendar without reference to a committee.<sup>103</sup></span></p>
+</section>
+<section class="sec lv3" id="placed-on-calendar-versus-referred-to-committee">
+<h2 class="sh">Placed on Calendar Versus Referred to Committee</h2>
+<p class="body">The precedents in the previous subsection reflect the current practice of the Senate. However, earlier precedents have provided that bills and joint resolutions could not be placed on the Calendar after second reading, but had to be referred to committee.</p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="104" data-i="103">In 1919, the Vice President ruled that a joint resolution which had been read for the second time must be referred to a committee, despite the contention of a Senator that </span><button class="law" data-x="t27">Rule XIV, paragraph 4</button><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="104" data-i="103"> required that it be placed on the Calendar. The Senator had argued that his objection to the referral of the bill to committee constituted the kind of objection to “further proceeding thereon” which would result in the measure being placed on the Calendar.<sup>104</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="105" data-i="104">At times, however a Senate bill upon introduction or House bill which had been messaged to the Senate, would be placed on the Calendar instead of being referred, upon <span class="pb" title="Page 245 of Riddick's begins here">245</span> objection to further proceedings thereon after second reading, under rule XIV, paragraph 4.<sup>105</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="106" data-i="105">In 1948, the Senate took the same position as the Vice President had in 1919 when it declined to sustain a point of order submitted to it by the President pro tempore which claimed that a House bill which had been read the second time should be placed on the Calendar, if objection were made to further proceedings thereon.<sup>106</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="107" data-i="106">The Senate reversed these earlier precedents in 1957, when it overruled a point of order submitted to it by the Vice President. The point of order argued that </span><button class="law" data-x="t28">Rule XXV</button><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="107" data-i="106"> by using the language “shall be referred to committee” with respect to every committee, required referral of measures to committee, notwithstanding the language of </span><button class="law" data-x="t29">Rule XIV</button><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="107" data-i="106"> providing for the placement of measures on the Calendar.<sup>107</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="108" data-i="107">The issue was again joined in 1964 when the Chair overruled a point of order that claimed that </span><button class="law" data-x="t30">Rule XXV</button><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="108" data-i="107"> mandated the referral of a House bill that had been read twice, after a Senator objected to further proceedings thereon and asked that the bill be placed on the Calendar. An appeal from that ruling was taken, and laid on the table.<sup>108</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="109" data-i="108">In 1972, in response to parliamentary inquiries whether a bill that had been read twice could be referred to committee, the Chair stated that if objection were heard “there is no way in which that can be done at this time.”<sup>109</sup></span></p>
+</section>
+<section class="sec lv3" id="third-reading">
+<h2 class="sh">Third Reading</h2>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="110" data-i="109">In the consideration of a bill or joint resolution, when the stage is reached that no amendment is pending and no one is seeking recognition, the measure is ordered engrossed (or the Senate amendments to a House measure) and read a third time.<sup>110</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="111" data-i="110">The Presiding Officer is required to order the third reading of a bill if no amendments are pending and no Senator is seeking recognition.<sup>111</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="112" data-i="111">The bill can be advanced to third reading in the <span class="pb" title="Page 246 of Riddick's begins here">246</span> absence of any question being raised, or upon demand, it can be determined by a roll call vote, it being a definite action on the bill on the part of the Senate.<sup>112</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="113" data-i="112">It is appropriate to request the yeas and nays on a third reading of a measure.<sup>113</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="114" data-i="113">After a bill or joint resolution has been read a third time,<sup>114</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="115" data-i="114">or has been engrossed and read a third time,<sup>115</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="116" data-i="115">or a substitute amendment for a bill has been adopted and the bill read a third time,<sup>116</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="117" data-i="116">an amendment is not in order except by unanimous consent,<sup>117</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="118" data-i="117">unless its previous action is reconsidered;<sup>118</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="119" data-i="118">likewise, should a vote rejecting a joint resolution be reconsidered, an amendment thereto is not in order unless the votes ordering the engrossment and third reading of the bill have been reconsidered.<sup>119</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="120" data-i="119">By unanimous consent, an amendment may be added to a bill after it has passed, as was done on one occasion in 1888, when an order was adopted changing the Journal to show that the bill was amended prior to its third reading and passage.<sup>120</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="121" data-i="120">In the case of the third reading, further amendments will be in order if a Senator was trying to get recognition at the time the third reading was had.<sup>121</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="122" data-i="121">Amendments are not in order after third readings of a measure, but debate remains in order after a third reading just as it was before a third reading;<sup>122</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="123" data-i="122">therefore, a Senator may still be recognized after the third reading of a measure has been requested.<sup>123</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="124" data-i="123"><span class="pb" title="Page 247 of Riddick's begins here">247</span> After the third reading of a bill, a motion to reconsider the vote agreeing to an amendment is not in order until the vote ordering the engrossment and third reading has first been reconsidered.<sup>124</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="125" data-i="124">The Senate on one occasion having refused to order the third reading of a bill reconsidered that vote subsequently, and then recommitted the bill.<sup>125</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="126" data-i="125">A demand for the reading of an engrossed bill prior to the usual reading of the bill by title on its third reading would defer action on its passage until the bill had been engrossed and the copy received from the printer.<sup>126</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="127" data-i="126">After a bill or joint resolution has been read the third time, and the question stated to be on its passage, a demand that it have its third reading on another day is not in order.<sup>127</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="128" data-i="127">Likewise, the reading of the text of a bill is not in order after the amendments have been engrossed and the bill has been read the third time.<sup>128</sup></span></p>
+</section>
+<section class="sec lv3" id="third-reading-and-engrossment">
+<h2 class="sh">Third Reading and Engrossment</h2>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="129" data-i="128">In 1938, on one occasion, the Senate refused to order the engrossment and third reading of a bill.<sup>129</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="130" data-i="129">After a bill has been read the third time, a demand for the reading of the engrossed bill is not in order.<sup>130</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="131" data-i="130">In 1960, a motion was made to reconsider the vote by which a bill was read the third time, and that motion was laid on the table.<sup>131</sup></span></p>
+</section>
+<section class="sec lv3" id="title-only-read-on-motion-to-consider">
+<h2 class="sh">Title Only, Read on Motion To Consider</h2>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="132" data-i="131">A Senator who makes a motion to proceed to the consideration of a bill is entitled to have the title, but not the body of the bill, read.<sup>132</sup></span></p>
+</section>
+<section class="sec lv3" id="various-practices-under-the-rule">
+<h2 class="sh">Various Practices Under the Rule</h2>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="133" data-i="132">While a bill is being read for information, debate is not in order.<sup>133</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="134" data-i="133"><span class="pb" title="Page 248 of Riddick's begins here">248</span> The reading of a bill for the information of the Senate is not in order on a motion to proceed to its consideration.<sup>134</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="135" data-i="134">A motion to proceed to the consideration of a bill having been agreed to, debate is in order prior to the reading of the bill.<sup>135</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="136" data-i="135">An appropriation bill, previously read twice and referred under the rule, when subsequently taken up for consideration may be read at length upon demand, under the custom of the Senate; a demand, however, that it be again read for the consideration of amendments is not in order, but the amendments are subject to consideration without a further reading.<sup>136</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="137" data-i="136">Under such circumstances, it is only necessary to read the amendments.<sup>137</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="138" data-i="137">When the formal reading of a bill has been demanded, the original text of the bill, and not a committee substitute reported therefor, should be read.<sup>138</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="139" data-i="138">A rollcall vote on a motion to proceed to the consideration of a bill, after a response has been made, cannot be interrupted by a demand for the reading of the bill; after such bill has been taken up, it would be in order to demand its reading.<sup>139</sup></span></p>
+</section>
+<section class="sec" id="reading-of-bill-introduced-during-recess-under-order-waived">
+<h2>Reading of Bill Introduced During Recess Under Order Waived</h2>
+<p class="see">See <a class="xref" href="#first-and-second-reading-before-reference" data-back="1">“First and Second Reading Before Reference,” pp. 241-242</a>.</p>
+</section>
+<section class="sec" id="recommit">
+<h2>Recommit</h2>
+<p class="see">See “Recommit,” pp. 1106-1123.</p>
+</section>
+<section class="sec" id="recommit-on-point-of-order">
+<h2>Recommit on Point of Order</h2>
+<p class="see">See “Point of Order—Resolution Recommitted,” p. 1119.</p>
+</section>
+<section class="sec" id="reconsider">
+<h2>Reconsider</h2>
+<p class="see">See “Reconsideration,” pp. 1124-1149.</p>
+</section>
+<section class="sec" id="reference">
+<h2><span class="pb" title="Page 249 of Riddick's begins here">249</span>Reference</h2>
+<p class="see">See “References to Committees,” pp. 1150-1169.</p>
+</section>
+<section class="sec" id="reports">
+<h2>Reports</h2>
+<p class="see">See “Reports,” pp. 1176-1201.</p>
+</section>
+<section class="sec" id="resolutions-introduction-of">
+<h2>Resolutions, Introduction of</h2>
+<p class="see">See “Submittal of Resolutions,” pp. 1210-1211.</p>
+</section>
+<section class="sec" id="resolutions-reading-of">
+<h2>Resolutions, Reading of</h2>
+<p class="see">See also “Reading of Resolution,” p. 1208.</p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="140" data-i="139">Concurrent and simple resolutions are not required to be read twice before reference and a third time before passage, as is the case for bills and joint resolutions as provided for under </span><button class="law" data-x="t31">Rule XIV</button><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="140" data-i="139">; however, if a resolution is submitted and immediate consideration thereof is requested, an objection under </span><button class="law" data-x="t32">Rule XIV, paragraph 6</button><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="140" data-i="139">, requires the resolution to go over a day.<sup>140</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="141" data-i="140">Concurrent resolutions do not require the approval of the President, nor do they require three readings.<sup>141</sup></span></p>
+</section>
+<section class="sec" id="third-reading-2">
+<h2>Third Reading</h2>
+<p class="see">See <a class="xref" href="#third-reading" data-back="1">“Third Reading,” pp. 245-247</a>.</p>
+</section>
+<section class="sec" id="titles-of-bills-and-resolutions">
+<h2>Titles of Bills and Resolutions</h2>
+<p class="see">See also “Titles of Bills and Resolutions,” p. 1293.</p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="142" data-i="141">The Senate has invoked cloture on two titles of a bill en bloc pursuant to the provisions of a unanimous consent agreement.<sup>142</sup></span></p>
+</section>
+<section class="sec" id="typographical-errors">
+<h2>Typographical Errors</h2>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="143" data-i="142">Typographical errors in a printed Senate bill, as compared with the bill introduced, can be corrected without motion being made therefor.<sup>143</sup></span></p>
+</section>
+<section class="sec" id="withdrawn">
+<h2><span class="pb" title="Page 250 of Riddick's begins here">250</span>Withdrawn</h2>
+<p class="see">See “Postpone, Motion To,” pp. 997-1003.</p>
+</section>
+<section class="sec" id="bills-approved-by-both-houses-not-open-to-amendment">
+<h2 class="major"><span class="pb" title="Page 251 of Riddick's begins here">251</span>Bills Approved by Both Houses Not Open to Amendment</h2>
+<p class="see">See “Amendments Between Houses,” pp. 126-143.</p>
+</section>
+ </article>
+ <nav class="endnav" aria-label="End of the chapter"><p>This is the end of the chapter <b>Bills</b>.</p><div class="ctas"><a class="btn" href="#contents">Back to the contents</a><a class="btn" href="https://claude.ai/artifact/87hiW6ARzYdRLaLfUNR2H1">All chapters</a></div></nav>
+</div>
+
+<section id="ixview" aria-label="Citation index"></section>
+
+<aside id="viewer" aria-live="polite" aria-label="Sources"><p class="empty">Click any sentence in the text to see what its footnote cites. The cited pages appear here.</p></aside>
+</div>
+<div class="scrim" id="scrim"></div>
+<button id="back" hidden></button>
+
+<footer>
+<p>Text of Riddick's Senate Procedure, S. Doc. 101-28 (1992), from the scan on <a href="https://www.govinfo.gov/app/details/GPO-RIDDICK-1992" rel="noopener">govinfo.gov</a>, with scanning errors corrected. Boxed numbers mark where each of the book's pages begins; small raised numbers are its footnote numbers.</p>
+<p>Congressional Record and Senate Journal pages are cut from the U.S. Government Publishing Office's scans on govinfo.gov (Congressional Record, permanent edition; U.S. Serial Set). The cut-out PDFs are plain copies; the signed originals are behind each “on govinfo.gov” link. Citations to the daily edition of the Record, which is not online for those years, open the same proceedings in the permanent edition, found by matching the passage's words. The Senate Journals on govinfo.gov stop with 1946; for a later Journal citation the link shows the Record's pages for the same day, and says so.</p>
+<p>Senate rules from the 1995 Senate Manual and statutes from the Statutes at Large: the closest editions on govinfo.gov to the 1992 book. Where Riddick's misprints a date, page or session, the citation's panel says so in orange and explains which pages the link opens.</p>
+<p>Spot a wrong link? Leave a comment on this page that names the footnote.</p>
+</footer>
+
+<script src="lib/pdf.min.js"></script>
+<script id="blobs" type="application/json">{"jrn/19-2_50-1.pdf":"/_blob/ff622fab77cc263305241aabac751957","jrn/52-1_59-1.pdf":"/_blob/46c18c99003fd9e98e74e3c0d3b72fdb","jrn/61-2_63-3.pdf":"/_blob/6533ebdebf1c374e5c98ae2d903ce1a4","jrn/66-1_66-3.pdf":"/_blob/42ed96dd2a76767ff693163ad0f1f4a4","jrn/67-1_70-2.pdf":"/_blob/29efb6454f9ae18c2c5ac80046dfdf35","jrn/71-3_75-1.pdf":"/_blob/5f3ad3bf7ff92f4ceba975746cf9f7d9","jrn/75-3_79-2.pdf":"/_blob/3a5cbf71523a4d20de526a9edf3afc91","rec/1884-02-15.pdf":"/_blob/7ab0423932aa9610d08d88b4f4d0a58b","rec/1884-03-12.pdf":"/_blob/bc3a00d7561608bcbe9134b9dd0852aa","rec/1884-06-30.pdf":"/_blob/0f21f4d868246c92ebfbd494a4cdda46","rec/1885-02-28.pdf":"/_blob/a6dcc3a334823225608d70f9ccc013c8","rec/1886-07-19.pdf":"/_blob/773319e0d9fea6fba055b74ac9dd5856","rec/1887-01-10.pdf":"/_blob/34c69a64230f3cc0f6846469e1acde86","rec/1887-02-07.pdf":"/_blob/244fca56363685a9ddc42d2a5dd750d3","rec/1888-04-04.pdf":"/_blob/e905ac926f8a40a7952c364f15d4f576","rec/1888-07-05.pdf":"/_blob/e4c1bd9716bd753ba9d3a7aeda951194","rec/1888-09-06.pdf":"/_blob/b747573daf8b48aade8b5e50ef993768","rec/1892-08-05.pdf":"/_blob/6e8411c042187e7240a8a1dc0e4c3b22","rec/1894-05-11.pdf":"/_blob/649a5fa5a18a1ed12ad62c6ef9dde08a","rec/1894-05-15.pdf":"/_blob/1ee1aad1d7091a05ecc38fd7869bedd9","rec/1895-01-31.pdf":"/_blob/70a868010e692283ea86d692b051cd17","rec/1895-02-20.pdf":"/_blob/101d37ae05da84da264479706090ccb1","rec/1896-01-23.pdf":"/_blob/d75c5fb31cc49db8bc1a0dcdae8d428b","rec/1896-05-28.pdf":"/_blob/dd44603a7a818b37e65aee29c654dae8","rec/1900-06-04.pdf":"/_blob/3d82499ae3788c517dd7762460cfe9c6","rec/1903-02-02.pdf":"/_blob/6228df2e55818a9173ad04512d355b12","rec/1906-01-30.pdf":"/_blob/74529e3fac2e99c5a10ab72bbd8c07ba","rec/1906-06-28.pdf":"/_blob/97eec8fc7d2032673b2b172f128f7223","rec/1907-01-10.pdf":"/_blob/15456234d849136328cfe8749f0c9037","rec/1910-05-04.pdf":"/_blob/580adcfcffee252f21991b8f7afac04d","rec/1911-03-02.pdf":"/_blob/138c048f8fce197a427d4dd74eefce1f","rec/1911-08-14.pdf":"/_blob/3206d2e5ee1bab8ddf0a54af4db64028","rec/1912-04-13.pdf":"/_blob/9ef3d83821cb488f2262a7d4a9c48e11","rec/1913-05-09.pdf":"/_blob/243f6149a66136222d480c3967f6e4c0","rec/1913-06-05.pdf":"/_blob/a785c149a62f1e6361bd2459588bf5ef","rec/1913-06-06.pdf":"/_blob/49f2cc8d429a0d41d6b13681254cb5b0","rec/1913-06-10.pdf":"/_blob/1664b886e38cae6f0a1084c2070d6c93","rec/1913-06-26.pdf":"/_blob/ee0eaa9d3bda861b722decbcbc6d0bbe","rec/1913-10-27.pdf":"/_blob/47b75759b3ca6a423c450383872e157f","rec/1913-12-23.pdf":"/_blob/116662c1eb4c122478e33a5fe62802b9","rec/1914-04-22.pdf":"/_blob/f84dbd5115950607f059b84a09fa14da","rec/1914-07-25.pdf":"/_blob/2b4310b7242585f47ed682c1059f11d3","rec/1914-08-15.pdf":"/_blob/840cefdc06ffe0c3849723586d8cf0e7","rec/1914-08-18.pdf":"/_blob/d981aec540dc2b6c94be33f2af2fa2b8","rec/1914-12-09.pdf":"/_blob/483e66dfff86c2ead3eeb5a918b04370","rec/1915-01-27.pdf":"/_blob/5cfbd32b59b50a59bef4ff6f8a20c4dd","rec/1917-08-02.pdf":"/_blob/faf2fc67348e1410d672960994e9591c","rec/1919-02-10.pdf":"/_blob/334837c95405ee782818b15ebb2c2177","rec/1919-03-03.pdf":"/_blob/c9688106241c1c44a5e602876c833290","rec/1919-05-23.pdf":"/_blob/13033256367497347fb2fb636835f4d0","rec/1919-10-30.pdf":"/_blob/e2f187ee40e454ed6eabf7af089d6d6b","rec/1920-01-13.pdf":"/_blob/3507bd00a5d4a03541f07d2d4197858c","rec/1920-12-07.pdf":"/_blob/51bf97b98a59588eeb96e112d0a05004","rec/1921-01-14.pdf":"/_blob/cf37b84d8f184b066bea902254c8b495","rec/1921-04-18.pdf":"/_blob/a28edc289f263ca659fc788a46426913","rec/1921-06-06.pdf":"/_blob/e8d820e736c53eb0f8b1987b781af770","rec/1921-07-05.pdf":"/_blob/5e2771376e2761097fcac830830da3aa","rec/1921-11-18.pdf":"/_blob/139513bb77da5e4308974ffdd63ffeee","rec/1922-08-31.pdf":"/_blob/4f0d17f57e32e889e9be45d1419b9fab","rec/1924-02-26.pdf":"/_blob/bb0fec87db8d366d1c81ba9b9afee1e3","rec/1924-06-07.pdf":"/_blob/a3fa682f6c515e901ef4262c4e517328","rec/1925-02-28.pdf":"/_blob/c61595f99341e48b8ab0b26975429b85","rec/1926-04-02.pdf":"/_blob/ae458b4475ce159800725fbff19b185e","rec/1926-04-26.pdf":"/_blob/6b900de903564f5e79fb348cabba9598","rec/1926-05-19.pdf":"/_blob/81b4347e8e770a8c34fc7dbaa7202852","rec/1927-12-06.pdf":"/_blob/fde639fa989aa74e6e8d898bd700a72e","rec/1932-06-22.pdf":"/_blob/ec7332ba40ef8a18ddc83ab5401bf8d1","rec/1934-03-19.pdf":"/_blob/56b4c32758c9c67ea4dd63c421872d72","rec/1934-05-22.pdf":"/_blob/cd5b485640bf26efda075309eec1656f","rec/1935-05-15.pdf":"/_blob/0b6ae860b5347ae926f657f8ac013522","rec/1935-06-10.pdf":"/_blob/85f8d758174b56280a9024386ed71ff2","rec/1936-04-02.pdf":"/_blob/b95ab030d31519e7a94ee67e5b5fa496","rec/1937-04-02.pdf":"/_blob/ed50ad44d6e4b6900957dcb889b5d34e","rec/1937-06-10.pdf":"/_blob/7dfd1089d1bf2b95f39eb6fb800a24ac","rec/1937-07-10.pdf":"/_blob/3e88c0aaff7ac0d42d735014c4c94548","rec/1938-01-19.pdf":"/_blob/8bc94726e00d1bf6b7c6421cdc8a994d","rec/1938-03-25.pdf":"/_blob/3aa43bd03b674837b2a0b01afb211b60","rec/1938-03-28.pdf":"/_blob/db74fda3cfb3c3813477a0697968f741","rec/1938-04-14.pdf":"/_blob/62f874670d01505a4b050270a9b6367c","rec/1938-05-27.pdf":"/_blob/67ca5937dd80283678b2df37669aa46a","rec/1938-06-16.pdf":"/_blob/cb66ec2bbffa310ea82012da69609b60","rec/1939-03-21.pdf":"/_blob/bf0304c6d19c3b65265c84f5d4b5784c","rec/1939-03-31.pdf":"/_blob/8bb4b305c26d60aca32ea0dd3d8a0390","rec/1939-05-10.pdf":"/_blob/de708504f99a1b66e0639e25b6e55c42","rec/1940-02-01.pdf":"/_blob/d0163e0db239c1c49e2b7653c3723c74","rec/1940-02-08.pdf":"/_blob/bb59fbd85169a25e922e7c67dce1ca46","rec/1940-03-12.pdf":"/_blob/f6204ffe77d45389a27b2b41af426424","rec/1940-05-27.pdf":"/_blob/6f6b3f86b24ecd5c39f5f5430060f65b","rec/1941-01-03.pdf":"/_blob/dfd177e380e10e82c75a2ba1348653fc","rec/1941-03-08.pdf":"/_blob/cf70cdaa70816c54e3a3f177eb9cbda1","rec/1942-09-10.pdf":"/_blob/ef19827dcd52b25b12fdc487b4233148","rec/1943-04-08.pdf":"/_blob/9e4f6896bdcb8aec1eb4f3b69ef4d090","rec/1943-06-14.pdf":"/_blob/54e525f7eab266402cbe8e13a65bc6ec","rec/1944-02-07.pdf":"/_blob/236d06b974cc37d59ebe4d8f63764410","rec/1945-02-01.pdf":"/_blob/c987ffaf26b0d72623fefbb1bb779fe7","rec/1945-04-10.pdf":"/_blob/a3802ff611dc68fde96f84b40ccf7778","rec/1945-06-28.pdf":"/_blob/b4288f7ecf2435bcb9cc47b1ababb82e","rec/1945-12-18.pdf":"/_blob/91867c02cd1661861ff7b1ef091b59fc","rec/1945-12-21.pdf":"/_blob/3735d7aa189f6cc1ab1f1e6729e4fd5b","rec/1946-01-30.pdf":"/_blob/cd7ec3d73e920f07733d723a49a50409","rec/1946-06-29.pdf":"/_blob/4a3233b32ecd10ddaa58f3de3d35c6d8","rec/1946-07-01.pdf":"/_blob/670e99cf0f5bd48cbcf57b6fe535fee0","rec/1946-07-02.pdf":"/_blob/3a7a094b8d9286e3344e9b72e0b2436a","rec/1946-07-03.pdf":"/_blob/a9e05f43452a33ed886ceb98703ecc82","rec/1947-12-19.pdf":"/_blob/39f9a806bc8b0f9da2ec3eafa57d3dcf","rec/1948-05-03.pdf":"/_blob/367161f29f0f2a0fdf5db299c7971f25","rec/1948-06-10.pdf":"/_blob/995093300e4ae1781173eff8a2f5c577","rec/1949-10-11.pdf":"/_blob/ef73f4b35b5eea495318de892888adbb","rec/1949-10-19.pdf":"/_blob/9bbcdf4b2e7eb7d17971c29af60d932e","rec/1951-03-21.pdf":"/_blob/942efd82baed32912ce65fecbbfe231f","rec/1951-04-02.pdf":"/_blob/3f70c85d1fdbd0252cff4bcc1daa8b90","rec/1951-04-13.pdf":"/_blob/c0f3be5fb10b32f6ba4693165c8a8be0","rec/1952-03-12.pdf":"/_blob/e63c0dc4fdd1312720c08386b5f859ee","rec/1952-04-02.pdf":"/_blob/525d2fc0f9e1810c0f2c7367cffa461f","rec/1952-05-05.pdf":"/_blob/8027fd249af9c12507d83ce048b9257f","rec/1952-07-05.pdf":"/_blob/b9bd893f7c0459171ddce41a879cadd3","rec/1953-01-13.pdf":"/_blob/0ccd99ea3f55b8ac177f242707930dbe","rec/1953-05-19.pdf":"/_blob/872bc7003830776858be23438e30c464","rec/1953-07-23.pdf":"/_blob/58acc6ac990c9df56a21535d97bf95ea","rec/1954-02-05.pdf":"/_blob/3392f9a19208756db4ddb5f79b815d36","rec/1954-06-14.pdf":"/_blob/a4ce1a001df6cfeb41139f1c64a6a61f","rec/1955-01-11.pdf":"/_blob/4439e29d96d41c404f603d6735eed19d","rec/1955-06-28.pdf":"/_blob/c67e8094d03e1e1df8ee5467cf941ffb","rec/1955-07-27.pdf":"/_blob/4bd72dca924e458b75f470d82bd45ef7","rec/1955-08-01.pdf":"/_blob/3ba498a4eb52802347a2134dd1c8dcaa","rec/1956-05-29.pdf":"/_blob/0fc48ce61cf086b86862e5997f60b1bd","rec/1957-06-14.pdf":"/_blob/24b8bd1d88de70e6552149c5172138b9","rec/1957-06-18.pdf":"/_blob/5ac89a06fd979f76341a49f8d7db53f4","rec/1957-06-19.pdf":"/_blob/76dc3232241c064043827de8dbfb7a29","rec/1957-06-20-part1.pdf":"/_blob/3298f047fc2245d2d4a1d0cee1e57890","rec/1957-06-20-part2.pdf":"/_blob/bccd4f12cd763608a21edc15711a08c3","rec/1957-06-20-part3.pdf":"/_blob/9a800fcd5c6507a5d67933ebce5822f4","rec/1958-01-30.pdf":"/_blob/bf514cf6c70b50aa4fd7e6acb7915ea5","rec/1958-08-22.pdf":"/_blob/9958f0861edc3082a6b279fac7d33e90","rec/1959-09-05.pdf":"/_blob/60ca92a186ab12cabef2d4685db92815","rec/1959-09-10.pdf":"/_blob/bfe415b7a23d2a84a8dca3ba242bc17e","rec/1960-04-07.pdf":"/_blob/c81ccfe19bd656b3665d9f709a905f8d","rec/1960-08-09.pdf":"/_blob/368391554d48d837fb71cbcf3bf0861c","rec/1960-08-19.pdf":"/_blob/310944a5368619596a43bce3c6d5feb6","rec/1960-08-20.pdf":"/_blob/19c2cee370ffd1bce8d51a6cc6d9cc5d","rec/1961-01-23.pdf":"/_blob/7ab4b2c77c35a6011bd55045b4208e40","rec/1961-02-20.pdf":"/_blob/debfd4996ac7dba3fa876de4b00df5a8","rec/1962-08-10.pdf":"/_blob/d683ebb5b0599ff4d3ede3b257730cc5","rec/1964-02-26.pdf":"/_blob/d7660358cf00ab316eb436fac8594b5a","rec/1967-02-16.pdf":"/_blob/61558d04defab12e5078fc8464b73a58","rec/1969-12-12.pdf":"/_blob/c94ab0758bed2eba0ea0ef63e826c5bb","rec/1971-04-29.pdf":"/_blob/6656ba4467f604cb2e35861b6a5d52ab","rec/1971-04-30.pdf":"/_blob/815f7e8aa3d23b735109d044023f89c4","rec/1971-08-05.pdf":"/_blob/5518f27e703a6a25635d54e870680804","rec/1971-08-06.pdf":"/_blob/4995941aa6d67d46d9446fb49c3a5351","rec/1971-09-08.pdf":"/_blob/db9ab30598d4eab2467cd60295797a7f","rec/1972-03-14.pdf":"/_blob/ae2fbd991d2c6a54ece70f8a8259d505","rec/1972-08-04.pdf":"/_blob/22adfc1d65262b329da4bc50609de4a0","rec/1972-08-10.pdf":"/_blob/92462861e3c752d24153c11c262c0e72","rec/1972-09-05.pdf":"/_blob/65818d331bf9fb48ac263bab6ee41135","rec/1972-09-06.pdf":"/_blob/a481e86cd4f3fa070bac93e0d71fd9a5","rec/1973-05-17.pdf":"/_blob/e34b15023f875da2a5a2251300b12773","rec/1973-09-12.pdf":"/_blob/468885d578c921e0b0c254c01068b1c1","rec/1973-10-09.pdf":"/_blob/30b211a17f72952503559febd685985a","rec/1973-11-20.pdf":"/_blob/52291703a18a88eb3be1f7d607e4fc5e","rec/1974-03-07.pdf":"/_blob/dfcc1567bc42d9b6747a1758d24f2aaf","rec/1975-01-27.pdf":"/_blob/388a46d46e56a341eec849f7a89bdb0a","rec/1977-09-13.pdf":"/_blob/dacd9e1e98ac1b9f688fcbfbc94294f7","rec/1977-09-29.pdf":"/_blob/6f75a1867b4b7141cec3fa3683e091aa","rec/1977-10-17.pdf":"/_blob/e732a5e031870e4f71db9e1431f81a65","rec/1978-03-06.pdf":"/_blob/32ee34d4b38a13f1d1aca349dc2bda49","rec/1978-05-22.pdf":"/_blob/76df190bbd305db96c6d77f9a89c2b69","rec/1978-08-16.pdf":"/_blob/39bf8aac07341c4e729fb88607b8ece9","rec/1978-10-12.pdf":"/_blob/81b87af9b6c2651b8451ee11b6316ef3","rec/1979-01-15.pdf":"/_blob/4572c874a2cf4a725eec0c8c1544879a","rec/1979-04-09.pdf":"/_blob/05e1bce4311e6f926e4a1677aa311889","rec/1980-11-20.pdf":"/_blob/f096afd0086bff1b283501ff93b2a76a","rec/1981-10-15.pdf":"/_blob/7698cbb5cca5fa3db35e7f5e8f904a05","rec/1982-05-25.pdf":"/_blob/cd9b9f0851e0e634ffca6d741fc19e06","rec/1982-08-03.pdf":"/_blob/9f79d518b2091a2e5751ddfd047eebff","rec/1982-08-12.pdf":"/_blob/214b20cfd6e961a3e04be27e99d9cb66","rec/1982-08-16.pdf":"/_blob/548d674a8a7a65f15836e39244a702d8","rec/1982-08-17.pdf":"/_blob/84fc1ff8d0846a7935ebe143cc13f3af","rec/1982-09-14.pdf":"/_blob/bca05ea2d2bd1e897d313b4dd8d629d1","rec/1982-09-30.pdf":"/_blob/b5b551cf16f23c040d06a1f31d1b7ef7","rec/1982-11-29.pdf":"/_blob/fa21001787a9fefe699f1a63435caa29","rec/1982-12-10.pdf":"/_blob/d2b143d2c865728bf872981451c6b954","rec/1982-12-16.pdf":"/_blob/eb971f3d9a9eb6fde385a5738951a207","rec/1982-12-18.pdf":"/_blob/601a3cf1b919cb0385fbadb56f686892","rec/1982-12-20.pdf":"/_blob/97b237e15f96d321d3daed1ce425c543","rec/1982-12-21.pdf":"/_blob/7dbcc19ecb6570005c82bf767e25b166","rec/1983-08-02.pdf":"/_blob/28b5626afdf416713bbd19fbe11734d8","rec/1983-08-03.pdf":"/_blob/9f979c3b2564be36304502658e6912bd","rec/1984-06-18.pdf":"/_blob/976f798fe993d4d69ae9a81ddb4092f7","rec/1984-06-26.pdf":"/_blob/207bd7cccd84bcc0aa27d72c0c6667a9","rec/1984-07-23.pdf":"/_blob/87dda527c049083822a13d3f0b059512","rec/1985-07-11.pdf":"/_blob/a82a0a93abec5b19d6f065cd7b23387d","rec/1985-11-13.pdf":"/_blob/c54107229e664128667ac0eb54da1b3a","rec/1985-12-10.pdf":"/_blob/a9778f7cf5eb09081e16ffc69da9901e","rec/1986-03-05.pdf":"/_blob/41150e710642ef819d1c7a7119a7668d","rec/1986-03-10.pdf":"/_blob/7596a0380ae708b05ebe588887b686d3","rec/1986-08-13.pdf":"/_blob/8017ccc98e553a6853c79df1537023c3","rec/1986-09-19.pdf":"/_blob/b8b8e2d0a9758667bb2f021f890443e7","rec/1987-02-26.pdf":"/_blob/1c9ababa64e19002503e17410cd22db0","rec/1987-03-11.pdf":"/_blob/2a704bb8344d904479ce592b3bcb9a47","rec/1987-04-23.pdf":"/_blob/1c54e70f925005c4eb467b58ce47ae0c","rec/1987-05-01.pdf":"/_blob/1b74aa13a993ce74b8c468e08d3d4844","rec/1988-10-04.pdf":"/_blob/efe5ddf225aab4f0384431e990a31d49"}</script>
+<script>
+{
+// PDFs kept as the artifact's stored files (assets) when the chapter is too big for its own files: path -> /_blob/ url
+const BLOB = (() => { try { return JSON.parse(document.getElementById('blobs').textContent || '{}'); } catch (e) { return {}; } })();
+const $ = (s, el = document) => el.querySelector(s);
+const $$ = (s, el = document) => [...el.querySelectorAll(s)];
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const V = $('#viewer'), S = $('#scrim'), TXT = $('#text'), BACK = $('#back'), IX = $('#ixview'), BK = $('#bk'), TP = $('#tp');
+const wide = () => matchMedia('(min-width: 900px)').matches;
+const LS = "riddick-bil-last-section";
+const CH = "Bills";
+const kb = n => n < 1024 * 1024 ? Math.max(1, Math.round(n / 1024)) + ' KB' : (n / 1048576).toFixed(1) + ' MB';
+const secTitle = Object.create(null);
+for (const a of $$('#toclist a[data-id]')) secTitle[a.dataset.id] = a.dataset.full || a.querySelector('.t').textContent;
+const secEls = $$('section.sec', TXT);
+let D = null, pending = null, cur = null, zoom = false, downloads = null, view = null, backEl = null, curSec = null;
+let rtoken = 0, io = null;
+let scan = recall('riddick-scan') === '1';     /* true: show the original scans, not the retyped copies of Record pages */
+if (window.pdfjsLib) pdfjsLib.GlobalWorkerOptions.workerSrc = 'lib/pdf.worker.min.js';
+
+function store(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+function recall(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
+
+async function readAll(r, onProg) {
+  const total = +r.headers.get('Content-Length') || 0;
+  if (!r.body || !r.body.getReader) return new Uint8Array(await r.arrayBuffer());
+  const rd = r.body.getReader(), chunks = [];
+  let got = 0;
+  for (;;) {
+    const { done, value } = await rd.read();
+    if (done) break;
+    chunks.push(value); got += value.length;
+    if (onProg) onProg(got, total);
+  }
+  return new Uint8Array(await new Blob(chunks).arrayBuffer());
+}
+
+/* ---------- data ---------- */
+const LABEL = {};
+async function loadData() {
+  const st = $('#loadstate');
+  try {
+    const r = await fetch('data.json');
+    if (!r.ok) throw new Error(r.status);
+    const bytes = await readAll(r, got => { st.textContent = `Loading citations… ${kb(got)}`; });
+    const arr = JSON.parse(new TextDecoder().decode(bytes));
+    D = { fns: new Map(), ctx: new Map(), cites: new Map() };
+    for (const x of arr) {
+      if (x.type === 'fn') D.fns.set(x.n, x);
+      else if (x.type === 'ctx') D.ctx.set(x.id, x);
+      else if (x.type === 'cite') D.cites.set(x.id, x);
+    }
+    for (const x of [...D.fns.values(), ...D.ctx.values()])
+      for (const p of x.parts) if (p.c && !LABEL[p.c]) LABEL[p.c] = p.t;
+    st.hidden = true;
+    if (pending) { const f = pending; pending = null; f(); }
+    else if (wide() && !cur && view === 'read') autoSelect();
+    if (view === 'index') renderIndex();
+    if ($('#q').value.trim()) runSearch();
+  } catch (e) {
+    st.textContent = 'The citations could not be loaded. Reload the page to try again.';
+    if (pending) { pending = null; V.innerHTML = '<p class="empty">The citations could not be loaded. Reload the page to try again.</p>'; }
+  }
+}
+
+/* ---------- viewer ---------- */
+function ctxRec(c) { return !c ? null : c.type === 'fn' ? D.fns.get(c.n) : D.ctx.get(c.id); }
+function firstCite(parts) { for (const p of parts) { if (p.c) return p.c; if (p.cs && p.cs.length) return p.cs[0]; } return null; }
+function quoteOf(el) {
+  if (!el) return '';
+  let t;
+  if (el.classList.contains('cl')) t = $$(`.cl[data-i="${el.dataset.i}"]`, TXT).map(textOf).join(' ');
+  else t = el.textContent;
+  t = t.replace(/\s+/g, ' ').trim();
+  const w = t.split(' ');
+  return w.length <= 22 ? t : w.slice(0, 9).join(' ') + ' … ' + w.slice(-9).join(' ');
+}
+function textOf(el) {
+  let s = '';
+  const tw = document.createTreeWalker(el, NodeFilter.SHOW_TEXT, { acceptNode: n => n.parentElement.closest('sup, .pb') ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT });
+  while (tw.nextNode()) s += tw.currentNode.nodeValue;
+  return s;
+}
+
+function openCtx(ctx, citeId, el) {
+  if (!D) {
+    pending = () => openCtx(ctx, citeId, el);
+    V.innerHTML = '<p class="empty">Loading citations…</p>';
+    showSheet(); return;
+  }
+  const x = ctxRec(ctx);
+  cur = { ctx, c: citeId || (x ? firstCite(x.parts) : null), el };
+  draw(true);
+  showSheet();
+}
+function partHtml(p) {
+  if (p.c) return `<button class="ref" data-c="${esc(p.c)}" aria-pressed="${p.c === cur.c}">${esc(p.t)}</button>`;
+  if (p.url) return `<a class="ref" href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.t)}</a>`;   // the chapter's other part (a chapter in two halves)
+  if (p.sec) return `<a class="ref" href="#${esc(p.sec)}" data-jump="1">${esc(p.t)}</a>`;
+  if (p.ibid) return `${esc(p.t)} <span class="ibid">(the same source as footnote ${esc(p.ibid)}: ${p.cs.map(c => `<button class="ref" data-c="${esc(c)}" aria-pressed="${c === cur.c}">${esc(LABEL[c] || c)}</button>`).join('; ')})</span>`;
+  if (p.fns) return `${esc(p.t)} <span class="ibid">(${p.fns.length > 1 ? `footnotes ${esc(p.fns[0])}–${esc(p.fns[p.fns.length - 1])} cite` : `footnote ${esc(p.fns[0])} cites`}: ${p.cs.map(c => `<button class="ref" data-c="${esc(c)}" aria-pressed="${c === cur.c}">${esc(LABEL[c] || c)}</button>`).join('; ')})</span>`;
+  return esc(p.t);
+}
+function draw(top) {
+  const x = ctxRec(cur.ctx), c = cur.c ? D.cites.get(cur.c) : null;
+  const quote = cur.el && !wide() ? quoteOf(cur.el) : '';
+  let head = '';
+  if (x && cur.ctx.type === 'fn') head = `<p class="fnlabel">Riddick's footnote ${esc(x.n)} · page ${esc(x.page)}</p><p class="fntext">${x.parts.map(partHtml).join('')}</p>`;
+  else if (x) head = `<p class="fnlabel">${esc(x.label)}</p>${x.quote ? `<p class="mq">“${esc(x.quote)}”</p>` : ''}<p class="fntext">${x.parts.map(partHtml).join('')}</p>`;
+  const only = !c && x && x.parts.some(p => p.sec) ? '<p class="infonote">This footnote points to another part of this chapter. Click the link to go there; a Back button will bring you back.</p>' : '';
+  V.innerHTML = `<div class="vtop">${quote ? `<p class="quote">“${esc(quote)}”</p>` : '<span></span>'}<button class="close" id="close">Close</button></div>${head}${c ? citeHtml(c) : only}`;
+  V.classList.toggle('zoom', zoom);
+  if (c && c.file) renderPdf(c);
+  else { ++rtoken; if (io) { io.disconnect(); io = null; } }      /* stop a PDF still loading for the last citation */
+  if (top) V.scrollTop = 0;
+}
+function citeHtml(c) {
+  const rt = hasRt(c), all = rt && c.rt.every(Boolean), many = c.cap.length > 1;
+  const rtnote = rt && !scan ? `<p class="infonote">${all ? (many ? 'These pages are' : 'This page is') : 'The pages marked “retyped” are'} retyped for easier reading: typed afresh from the scan, line for line, and checked word for word against it. The scan is the official copy: “Show original scan” switches to it${all ? '' : '. The other pages are shown as scanned'}.</p>` : '';
+  return `<h2>${esc(c.h)}</h2><p class="sub">${esc(c.sub)}</p>
+  ${c.notes.map(n => `<p class="${n.w ? 'flagnote' : 'infonote'}">${esc(n.t)}</p>`).join('')}${rtnote}
+  <div class="acts">${c.file ? '<button id="save" class="primary" hidden>Save PDF</button>' : ''}<button id="copy">Copy citation</button>
+  ${c.links.filter(l => /^https:\/\//.test(l.href)).map(l => `<a href="${esc(l.href)}" target="_blank" rel="noopener">${esc(l.t)}</a>`).join('')}
+  ${rt ? `<button id="rtmode">${scan ? (c.rt.filter(Boolean).length > 1 ? 'Show retyped pages' : 'Show retyped page') : 'Show original scan'}</button>` : ''}
+  ${c.file ? `<button id="zoom" aria-pressed="${zoom}">${zoom ? 'Fit to width' : 'Enlarge'}</button>` : ''}</div>
+  <p class="said" id="said" role="status"></p>
+  ${c.file ? '<p class="pstate" id="pstate" role="status">Loading the PDF…</p><div class="pages" id="pages"></div>' : ''}
+  <details><summary>How this link was checked</summary><ul class="checks">${c.checks.map(k => `<li class="${k.ok ? 'y' : 'n'}">${esc(k.t)}</li>`).join('')}${rt ? `<li class="y">${all && !many ? 'The retyped page' : 'Each retyped page'}: every line read three ways (by eye, and by two reading programs); wherever the eye reading and govinfo’s text did not agree exactly, and for any number all three did not agree on, the word looked at again in the enlarged scan; the new page then checked by machine for any word left out, and its text checked word for word against that reading.</li>` : ''}</ul>
+  <p class="flaghint">Spot a wrong link? Leave a comment on this page that names the footnote.</p></details>`;
+}
+
+/* ---------- PDF pages ---------- */
+/* A Record page that has been retyped has a clean new copy: "rt" lists, beside the captions, [file, page] of each
+   page's retyped copy (or null). The retyped copies are shown unless the reader chose the original scans. */
+function hasRt(c) { return !!(c.file && c.rt && c.rt.some(Boolean)); }
+function shown(c) {
+  if (c.fp) return c.fp.map(([file, p]) => ({ file, p, rt: false }));   // a citation too long for one file (pack.py)
+  const idx = c.pg || c.cap.map((_, i) => i);
+  return idx.map((p, i) => !scan && c.rt && c.rt[i] ? { file: c.rt[i][0], p: c.rt[i][1], rt: true } : { file: c.file, p, rt: false });
+}
+function capOf(c, i, s) {
+  const base = c.cap[i] || `Page ${i + 1} of ${c.cap.length}`;
+  if (scan || !hasRt(c)) return base;
+  return base + (s.rt ? ' · retyped from the scan' : ' · original scan (not retyped yet)');
+}
+const pdfCache = new Map();
+function loadPdf(file, onProg) {
+  if (pdfCache.has(file)) { const p = pdfCache.get(file); pdfCache.delete(file); pdfCache.set(file, p); return p; }
+  const p = (async () => {
+    const r = await fetch(BLOB[file] || file);
+    if (!r.ok) throw new Error('HTTP ' + r.status);
+    const bytes = await readAll(r, onProg);
+    const doc = await pdfjsLib.getDocument({ data: bytes.slice(), isEvalSupported: false }).promise;
+    return { bytes, doc };
+  })();
+  pdfCache.set(file, p);
+  p.catch(() => pdfCache.delete(file));
+  while (pdfCache.size > 6) {
+    const k = pdfCache.keys().next().value, old = pdfCache.get(k);
+    pdfCache.delete(k);
+    old.then(o => o.doc.destroy()).catch(() => {});
+  }
+  return p;
+}
+async function renderPdf(c) {
+  const tok = ++rtoken, st = $('#pstate'), box = $('#pages');
+  if (io) { io.disconnect(); io = null; }
+  if (!window.pdfjsLib) { st.textContent = 'The page viewer did not load. Reload the page to try again.'; return; }
+  const list = shown(c), files = [...new Set(list.map(s => s.file))], got = {};
+  const prog = () => {
+    if (tok !== rtoken) return;
+    let g = 0, t = 0, whole = true;
+    for (const f of files) { const q = got[f]; g += q ? q[0] : 0; if (q && q[1]) t += q[1]; else whole = false; }
+    st.textContent = `Loading the PDF… ${kb(g)}${whole ? ' of ' + kb(t) : ''}`;
+  };
+  let docs;
+  try {
+    docs = await Promise.all(files.map(f => loadPdf(f, (g, t) => { got[f] = [g, t]; prog(); })));
+  } catch (e) {
+    if (tok === rtoken) st.textContent = 'This PDF could not be loaded. Check the connection, then click the citation again.';
+    return;
+  }
+  if (tok !== rtoken) return;
+  const docOf = new Map(files.map((f, i) => [f, docs[i].doc]));
+  st.hidden = true;
+  const sb = $('#save');
+  if (downloads && sb) sb.hidden = false;
+  if (downloads && (c.pg || list.some(s => s.rt))) pdfLib().catch(() => {});
+  box.innerHTML = list.map((s, i) => `<figure><div class="sheet" data-p="${s.p}"${s.rt ? ' data-rt="1"' : ''}><canvas></canvas></div><figcaption>${esc(capOf(c, i, s))}</figcaption></figure>`).join('');
+  const sheets = $$('.sheet', box);
+  for (const [i, sh] of sheets.entries()) {
+    const pg = await docOf.get(list[i].file).getPage(list[i].p + 1);
+    if (tok !== rtoken) return;
+    const vp = pg.getViewport({ scale: 1 });
+    sh.style.aspectRatio = `${vp.width} / ${vp.height}`;
+    sh._pg = pg;
+  }
+  io = new IntersectionObserver(es => {
+    for (const e of es) if (e.isIntersecting) { io.unobserve(e.target); paint(e.target, tok); }
+  }, { root: V, rootMargin: '800px 0px' });
+  sheets.forEach(sh => io.observe(sh));
+}
+async function paint(sh, tok) {
+  if (tok !== rtoken || !sh._pg) return;
+  const w = sh.clientWidth;
+  if (!w) return;
+  const pg = sh._pg, cv = $('canvas', sh);
+  const dpr = Math.min(window.devicePixelRatio || 1, 2);
+  const vp = pg.getViewport({ scale: w * dpr / pg.getViewport({ scale: 1 }).width });
+  cv.width = Math.round(vp.width); cv.height = Math.round(vp.height);
+  try { await pg.render({ canvasContext: cv.getContext('2d'), viewport: vp }).promise; } catch (e) {}
+}
+
+/* ---------- copy and save ---------- */
+async function copyCite() {
+  const c = D.cites.get(cur.c), out = $('#said');
+  try { await navigator.clipboard.writeText(c.copy); out.textContent = 'Copied: ' + c.copy; }
+  catch (e) {
+    out.innerHTML = `Copy this text: <span class="sel">${esc(c.copy)}</span>`;
+    const r = document.createRange(); r.selectNodeContents($('.sel', out));
+    const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+  }
+}
+/* Several citations can share one PDF file; "pg" lists the pages that are this citation's. */
+let pdfLibP = null;
+function pdfLib() {
+  if (window.PDFLib) return Promise.resolve(window.PDFLib);
+  if (!pdfLibP) pdfLibP = new Promise((res, rej) => {
+    const s = document.createElement('script');
+    s.src = 'lib/pdf-lib.min.js';
+    s.onload = () => (window.PDFLib ? res(window.PDFLib) : rej(new Error('pdf-lib missing')));
+    s.onerror = () => { pdfLibP = null; s.remove(); rej(new Error('pdf-lib did not load')); };
+    document.head.appendChild(s);
+  });
+  return pdfLibP;
+}
+/* Save PDF saves the pages as shown: a citation's own whole file as it is, otherwise its pages (or their retyped
+   copies) cut out with pdf-lib, in order. */
+async function citeBytes(c) {
+  const list = shown(c);
+  if (!c.pg && !c.fp && !list.some(s => s.rt)) return (await loadPdf(c.file)).bytes;
+  const L = await pdfLib();
+  const doc = await L.PDFDocument.create(), copies = new Map();
+  for (const f of new Set(list.map(s => s.file))) {
+    const src = await L.PDFDocument.load((await loadPdf(f)).bytes);
+    copies.set(f, await doc.copyPages(src, list.filter(s => s.file === f).map(s => s.p)));
+  }
+  for (const s of list) doc.addPage(copies.get(s.file).shift());
+  return doc.save();
+}
+function saveName(c) { return shown(c).some(s => s.rt) ? c.save.replace(/\.pdf$/i, '-retyped.pdf') : c.save; }
+async function savePdf() {
+  const c = D.cites.get(cur.c), out = $('#said');
+  if (!downloads) return;
+  let bytes;
+  try { bytes = await citeBytes(c); }
+  catch (e) { out.textContent = 'This PDF could not be prepared for saving. Check the connection, then try again.'; return; }
+  try {
+    const name = saveName(c);
+    const res = await downloads.save({ filename: name, data: new Blob([bytes], { type: 'application/pdf' }) });
+    out.textContent = res && res.status === 'saved' ? 'Saved ' + name : '';
+  } catch (err) {
+    const code = err && err.code;
+    if (code === 'declined') out.textContent = 'Not saved.';
+    else if (code === 'rate_limited') out.textContent = 'A save is already waiting for an answer.';
+    else if (code === 'host_unavailable') { out.textContent = 'This app cannot save files. Open the page in a browser or on a computer to save it.'; }
+    else { out.textContent = 'Saving is not available here.'; }
+    if (['unavailable', 'not_granted', 'capability_disabled', 'capability_removed', 'host_unavailable'].includes(code)) { downloads = null; const b = $('#save'); if (b) b.hidden = true; }
+  }
+}
+(async () => {
+  try {
+    if (window.claude && typeof window.claude.use === 'function') {
+      downloads = await window.claude.use('downloads');
+      const b = $('#save');
+      if (downloads && b && $('#pstate') && $('#pstate').hidden) b.hidden = false;
+    }
+  } catch (e) { downloads = null; }
+})();
+
+/* ---------- sheet and back ---------- */
+function showSheet() { if (!wide()) { V.classList.add('open'); S.classList.add('open'); const b = $('#close'); if (b) b.focus({ preventScroll: true }); } }
+function closeSheet() { V.classList.remove('open'); S.classList.remove('open'); }
+function flash(el) { el.classList.remove('flash'); void el.offsetWidth; el.classList.add('flash'); }
+function setBack(el) {
+  if (!el) return;
+  backEl = el;
+  const fn = el.closest('.cl') ? el.closest('.cl').dataset.fn : null;
+  const sec = el.closest('section.sec');
+  BACK.textContent = '← Back to ' + (fn ? `footnote ${fn}` : sec ? `“${secTitle[sec.id] || 'the text'}”` : 'where you were');
+  BACK.hidden = false;
+}
+function press(el) {
+  for (const x of $$('[aria-pressed="true"]', TXT)) x.setAttribute('aria-pressed', 'false');
+  if (!el) return;
+  if (el.classList.contains('cl')) for (const x of $$(`.cl[data-i="${el.dataset.i}"]`, TXT)) x.setAttribute('aria-pressed', 'true');
+  else el.setAttribute('aria-pressed', 'true');
+}
+function selectClause(el, sheet = true) {
+  press(el);
+  if (sheet) openCtx({ type: 'fn', n: +el.dataset.fn }, null, el);
+  else if (D) { const x = D.fns.get(+el.dataset.fn); cur = { ctx: { type: 'fn', n: x.n }, c: firstCite(x.parts), el }; draw(true); }
+}
+function firstClauseIn(id) { const s = id && document.getElementById(id); return s ? $('.cl', s) : null; }
+function autoSelect() { const el = firstClauseIn(curSec) || $('.cl', TXT); if (el) selectClause(el, false); }
+
+TXT.addEventListener('click', e => {
+  const law = e.target.closest('.law');
+  if (law) { press(law); openCtx({ type: 'ctx', id: law.dataset.x }, null, law); return; }
+  const xr = e.target.closest('.xref');
+  if (xr) {
+    if (xr.dataset.c) { press(xr); openCtx({ type: 'ctx', id: xr.dataset.x }, xr.dataset.c, xr); }
+    else setBack(xr);
+    return;
+  }
+  const cl = e.target.closest('.cl');
+  if (cl) selectClause(cl);
+});
+TXT.addEventListener('keydown', e => {
+  const el = e.target.closest && e.target.closest('.cl');
+  if (el && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); selectClause(el); }
+});
+V.addEventListener('click', e => {
+  const r = e.target.closest('.ref');
+  if (r && r.dataset.c) { cur.c = r.dataset.c; draw(true); return; }
+  if (r && r.dataset.jump) { e.preventDefault(); setBack(cur.el && TXT.contains(cur.el) ? cur.el : null); closeSheet(); goTo(r.getAttribute('href').slice(1)); return; }
+  if (e.target.closest('#zoom')) { zoom = !zoom; draw(false); return; }
+  if (e.target.closest('#rtmode')) {
+    scan = !scan; store('riddick-scan', scan ? '1' : '0'); draw(false);
+    const b = $('#rtmode'); if (b) b.focus({ preventScroll: true });
+    return;
+  }
+  if (e.target.closest('#close')) { closeSheet(); return; }
+  if (e.target.closest('#copy')) { copyCite(); return; }
+  if (e.target.closest('#save')) { savePdf(); return; }
+});
+S.addEventListener('click', closeSheet);
+document.addEventListener('keydown', e => { if (e.key === 'Escape') closeSheet(); });
+BACK.addEventListener('click', () => {
+  const el = backEl;
+  BACK.hidden = true; backEl = null;
+  if (el) goTo(el.closest('section.sec').id, () => { el.scrollIntoView({ block: 'center' }); flash(el); });
+});
+
+/* ---------- views: contents page, reading, citation index ----------
+   #contents (or no hash) is the contents page, #index the citation index,
+   and a topic's id is the reading page, scrolled to that topic. */
+const pos = { home: 0, read: 0, index: 0 };
+let readHash = null, readPos = null, after = null;
+function show(v) {
+  const from = view;
+  if (from === v) return from;
+  if (from) pos[from] = scrollY;
+  if (from === 'read') readPos = { hash: readHash, y: scrollY };
+  view = v;
+  document.body.dataset.view = v;
+  $('#tab-home').setAttribute('aria-current', v === 'home');
+  $('#tab-read').setAttribute('aria-current', v === 'read');
+  $('#tab-index').setAttribute('aria-current', v === 'index');
+  closeSheet();
+  TP.dataset.id = '';
+  if (v === 'home') { BK.textContent = "Riddick's Senate Procedure (1992)"; TP.textContent = CH; }
+  else if (v === 'index') { BK.textContent = CH; TP.textContent = 'Citation index'; }
+  else BK.textContent = CH;
+  return from;
+}
+function toSection(t) { if (t === secEls[0]) scrollTo(0, 0); else t.scrollIntoView(); }
+function route() {
+  const h = decodeURIComponent(location.hash.slice(1));
+  const t = h && document.getElementById(h);
+  if (t && t.classList.contains('sec')) {
+    const from = show('read'), f = after;
+    after = null;
+    readHash = h;
+    if (f) f();
+    else if (from !== 'read' && readPos && readPos.hash === h) scrollTo(0, readPos.y);
+    else toSection(t);
+    trackSection();
+    if (D && wide() && !cur) autoSelect();
+    return;
+  }
+  after = null;
+  if (h === 'index') {
+    if (show('index') !== 'index') { if (D) renderIndex(); scrollTo(0, pos.index); }
+    return;
+  }
+  if (h && h !== 'contents' && view) return;
+  const from = show('home');
+  if (from !== 'home') { refreshHome(); scrollTo(0, pos.home); if (from) keepRowInView(); }
+}
+addEventListener('hashchange', route);
+/* Open the reading page at a topic; fn, if given, does the scrolling instead. */
+function goTo(id, fn) {
+  const t = document.getElementById(id);
+  if (!t) return;
+  after = fn || (() => toSection(t));
+  if (decodeURIComponent(location.hash.slice(1)) === id) route(); else location.hash = id;
+}
+/* Back to the exact spot last read, or the topic remembered from an earlier visit. */
+function resume() {
+  if (view === 'read') return;
+  if (readPos) { location.hash = readPos.hash; return; }
+  const s = recall(LS);
+  goTo(s && secTitle[s] ? s : secEls[0].id);
+}
+function refreshHome() {
+  const id = curSec || recall(LS), ok = !!(id && secTitle[id]);
+  for (const a of $$('#toclist a[aria-current]')) a.removeAttribute('aria-current');
+  if (ok) $(`#toclist a[data-id="${id}"]`).setAttribute('aria-current', 'true');
+  const more = ok && (!!readPos || id !== secEls[0].id), s = $('#start');
+  $('#cont').hidden = !more;
+  if (more) $('#contv').textContent = secTitle[id];
+  s.textContent = more ? 'Start from the beginning' : 'Start reading';
+  s.classList.toggle('primary', !more);
+}
+function keepRowInView() {
+  if ($('#q').value.trim()) return;
+  const a = $('#toclist a[aria-current="true"]');
+  if (!a) return;
+  const r = a.getBoundingClientRect();
+  if (r.top < 80 || r.bottom > innerHeight - 24) a.scrollIntoView({ block: 'center' });
+}
+$('#tab-home').addEventListener('click', () => { if (view === 'home') scrollTo(0, 0); else location.hash = 'contents'; });
+$('#tab-read').addEventListener('click', resume);
+$('#tab-index').addEventListener('click', () => { if (view === 'index') scrollTo(0, 0); else location.hash = 'index'; });
+$('#cont').addEventListener('click', resume);
+$('#start').addEventListener('click', () => goTo(secEls[0].id));
+$('#toclist').addEventListener('click', e => { const a = e.target.closest('a[data-id]'); if (!a) return; e.preventDefault(); goTo(a.dataset.id); });
+
+let ticking = false;
+function trackSection() {
+  ticking = false;
+  if (view !== 'read') return;
+  let id = secEls[0].id;
+  for (const s of secEls) { if (s.getBoundingClientRect().top <= 140) id = s.id; else break; }
+  if (TP.dataset.id !== id) { TP.dataset.id = id; TP.textContent = secTitle[id] || CH; }
+  if (id === curSec) return;
+  curSec = id;
+  store(LS, id);
+}
+addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(trackSection); } }, { passive: true });
+
+/* ---------- search ---------- */
+let paras = null;
+const norm = s => s.toLowerCase().replace(/[­]/g, '').replace(/[’‘]/g, "'").replace(/[“”]/g, '"').replace(/\s+/g, ' ');
+function fnText(f) { return f.parts.map(p => p.t + (p.ibid ? ` (footnote ${p.ibid})` : '')).join(''); }
+function snippet(raw, words) {
+  const low = norm(raw);
+  let i = low.indexOf(words[0]);
+  if (i < 0) i = 0;
+  const a = Math.max(0, i - 70), b = Math.min(raw.length, i + 130);
+  let s = esc((a > 0 ? '…' : '') + raw.slice(a, b) + (b < raw.length ? '…' : ''));
+  for (const w of words) {
+    if (w.length < 2) continue;
+    const re = new RegExp(esc(w).replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'gi');
+    s = s.replace(re, m => `<mark>${m}</mark>`);
+  }
+  return s;
+}
+function runSearch() {
+  const q = $('#q').value, words = norm(q).trim().split(' ').filter(Boolean), res = $('#results');
+  let shown = 0;
+  for (const li of $$('#toclist li')) {
+    const a = $('a', li), t = norm((a && a.dataset.full ? a.dataset.full + ' ' : '') + li.textContent);
+    li.hidden = words.length > 0 && !words.every(w => t.includes(w));
+    if (!li.hidden) shown++;
+  }
+  /* a matching subheading keeps its topic in view, and any match its group's main heading */
+  let topic = null;
+  for (const li of $$('#toclist li')) {
+    if (li.classList.contains('mj')) topic = null;
+    else if (!li.classList.contains('sh')) topic = li;
+    else if (!li.hidden && topic) topic.hidden = false;
+  }
+  for (const g of $$('#toclist .grp')) {
+    const any = $('li:not([hidden])', g), mj = $('li.mj', g);
+    g.hidden = !any;
+    if (mj && any) mj.hidden = false;
+  }
+  $('#nomatch').hidden = shown > 0;
+  if (q.trim().length < 2) { res.hidden = true; res.innerHTML = ''; return; }
+  if (!paras) paras = $$('#text p, #text h2').map(el => { const raw = textOf(el).replace(/\s+/g, ' ').trim(); return { el, raw, t: norm(raw), sec: el.closest('section.sec').id }; });
+  const hits = [];
+  for (const p of paras) if (words.every(w => p.t.includes(w))) hits.push(p);
+  const fh = [];
+  if (D) for (const f of D.fns.values()) { const raw = fnText(f), t = norm(raw); if (words.every(w => t.includes(w))) fh.push({ f, raw }); }
+  const total = hits.length + fh.length, cut = hits.length > 60 || fh.length > 40;
+  const li = [];
+  for (const p of hits.slice(0, 60)) li.push(`<li><button data-p="${paras.indexOf(p)}"><span class="w">${esc(secTitle[p.sec] || '')}</span>${snippet(p.raw, words)}</button></li>`);
+  for (const h of fh.slice(0, 40)) li.push(`<li><button data-f="${h.f.n}"><span class="w">Footnote ${h.f.n} · ${esc(secTitle[h.f.sec] || '')}</span>${snippet(h.raw, words)}</button></li>`);
+  res.innerHTML = `<h2 class="lh">In the text and footnotes</h2><p class="rc">${total ? `${hits.length} in the text, ${fh.length} in footnotes${cut ? ' (the first ones are listed)' : ''}` : 'No matches in the text or footnotes'}${!D ? ' (footnotes still loading)' : ''}</p><ol>${li.join('')}</ol>`;
+  res.hidden = false;
+}
+let st;
+$('#q').addEventListener('input', () => { clearTimeout(st); st = setTimeout(runSearch, 160); });
+$('#results').addEventListener('click', e => {
+  const b = e.target.closest('button');
+  if (!b) return;
+  if (b.dataset.p) { const p = paras[+b.dataset.p]; goTo(p.sec, () => { p.el.scrollIntoView({ block: 'center' }); flash(p.el); }); }
+  else if (b.dataset.f) goFootnote(+b.dataset.f);
+});
+function goFootnote(n) {
+  const el = $(`.cl[data-fn="${n}"]`, TXT);
+  if (!el) return;
+  goTo(el.closest('section.sec').id, () => { el.scrollIntoView({ block: 'center' }); flash(el); selectClause(el); });
+}
+
+/* ---------- citation index ---------- */
+let ixDone = false;
+const GROUPS = [["rec", "Congressional Record"], ["jrn", "Senate Journal"], ["rule", "Senate rules"], ["stat", "Statutes at Large"]];
+function renderIndex() {
+  if (ixDone) return;
+  ixDone = true;
+  const rows = new Map();
+  for (const c of D.cites.values()) {
+    const g = c.ix.g;
+    const key = g + '|' + (c.file ? c.file + '#' + (c.pg ? c.pg.join(',') : '') : c.id);
+    if (!rows.has(key)) rows.set(key, { c, g, by: [] });
+    const r = rows.get(key);
+    for (const b of c.by) if (!r.by.includes(b)) r.by.push(b);
+  }
+  const all = [...rows.values()];
+  const byLink = b => typeof b === 'number' ? `<a href="#" data-fn="${b}">${b}</a>` : `<a href="#" data-x="${esc(b)}">text</a>`;
+  let html = `<h2>Citation index</h2><p class="lead">Every source this chapter cites, oldest first within each kind. Click a citation to see its pages; the numbers on the right are the footnotes that cite it, and jump to the text.</p>
+  <label class="ixfind" for="ixq"><span>Filter the index</span><input id="ixq" type="search" placeholder="A year, a page, a rule…" autocomplete="off"></label>
+  <ul class="ixnav">${GROUPS.map(([g, t]) => `<li><a href="#" data-g="${g}">${esc(t)} (${all.filter(r => r.g === g).length})</a></li>`).join('')}</ul>`;
+  for (const [g, title] of GROUPS) {
+    const rs = all.filter(r => r.g === g).sort((a, b) => a.c.ix.sort < b.c.ix.sort ? -1 : 1);
+    if (!rs.length) continue;
+    const dated = g === 'rec' || g === 'jrn';
+    html += `<h3 id="ix-${g}">${esc(title)}<span>${rs.length}</span></h3><table class="ix"><thead><tr>${dated ? '<th>Date</th>' : ''}<th>Citation</th><th>Footnotes</th></tr></thead><tbody>`;
+    for (const r of rs) html += `<tr>${dated ? `<td class="d">${esc(r.c.ix.date)}</td>` : ''}<td><button class="ixc" data-c="${esc(r.c.id)}">${esc(r.c.ix.c)}</button></td><td class="by">${r.by.map(byLink).join(' ')}</td></tr>`;
+    html += '</tbody></table>';
+  }
+  IX.innerHTML = html;
+  $('#ixq').addEventListener('input', e => {
+    const q = norm(e.target.value).trim().split(' ').filter(Boolean);
+    for (const tr of $$('tbody tr', IX)) { const t = norm(tr.textContent); tr.hidden = q.length > 0 && !q.every(w => t.includes(w)); }
+  });
+}
+IX.addEventListener('click', e => {
+  const g = e.target.closest('[data-g]');
+  if (g) { e.preventDefault(); const h = $('#ix-' + g.dataset.g); if (h) h.scrollIntoView(); return; }
+  const b = e.target.closest('.ixc');
+  if (b) {
+    for (const x of $$('.ixc[aria-pressed="true"]', IX)) x.setAttribute('aria-pressed', 'false');
+    b.setAttribute('aria-pressed', 'true');
+    const c = D.cites.get(b.dataset.c), first = c.by[0];
+    const ctx = typeof first === 'number' ? { type: 'fn', n: first } : first ? { type: 'ctx', id: first } : null;
+    openCtx(ctx, c.id, null);
+    return;
+  }
+  const a = e.target.closest('.by a');
+  if (a) {
+    e.preventDefault();
+    if (a.dataset.fn) goFootnote(+a.dataset.fn);
+    else {
+      const el = $(`[data-x="${a.dataset.x}"]`, TXT);
+      if (el) goTo(el.closest('section.sec').id, () => { el.scrollIntoView({ block: 'center' }); flash(el); press(el); openCtx({ type: 'ctx', id: a.dataset.x }, null, el); });
+    }
+  }
+});
+
+/* ---------- start ---------- */
+route();
+loadData();
+}
+</script>
+</body>
+</html>

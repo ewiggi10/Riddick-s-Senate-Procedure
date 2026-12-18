@@ -1,0 +1,285 @@
+{
+ "config": {
+  "running_head": [
+   "SENATE PROCEDURE",
+   "INVESTIGATIONS AND INQUIRIES",
+   "INTERPRETATION OF LEGISLATION"
+  ],
+  "part": 72,
+  "title": "Investigations and Inquiries",
+  "kw_main": "investigat",
+  "keywords": [
+   [
+    "investigat",
+    "[Ii]nvestigat|INVESTIGAT|[Cc]ontingent|[Ii]nquir"
+   ]
+  ],
+  "page_start": {
+   "881": 550
+  },
+  "page_cut": {
+   "881": [
+    [
+     638,
+     700
+    ]
+   ]
+  },
+  "toc_opening": [
+   "Rule ",
+   "Payments"
+  ],
+  "word_fixes": {
+   "882": [
+    [
+     "l(n)(1)8",
+     "1(n)(1)8",
+     null
+    ]
+   ],
+   "883": [
+    [
+     "materials",
+     "materials.",
+     null
+    ],
+    [
+     "..",
+     "",
+     null
+    ],
+    [
+     "purchase.",
+     "purchase,",
+     null
+    ],
+    [
+     "lease.",
+     "lease,",
+     null
+    ]
+   ],
+   "885": [
+    [
+     "fueD",
+     "fuel)",
+     null
+    ]
+   ],
+   "888": [
+    [
+     "matter,lO",
+     "matter,10",
+     null
+    ]
+   ]
+  },
+  "force": {
+   "[Committee on Rules and Administration Has": "label",
+   "Jurisdiction Over Contingent Fund Expenditures]": "label",
+   "[Committee on Rules and Administration Passes on": "label",
+   "Payments Out of Contingent Funds]": "label",
+   "[Reports by Chairman on Expenditures From": "label",
+   "Contingent Fund]": "label"
+  },
+  "text_links": [
+   [
+    "Title 2 U\\.S\\.C\\. Sec\\. 68-68d",
+    [
+     "usc-2-68_68d"
+    ]
+   ],
+   [
+    "Title 2 U\\.S\\.C\\. Sec\\. 69",
+    [
+     "usc-2-69"
+    ]
+   ]
+  ],
+  "law_infos": {
+   "rule-XXV": "Paragraph 1(n)(1), item 8, which Riddick’s quotes, is on the tenth of these pages (Manual page 33, section 25.1n), in the same words: “Payment of money out of the contingent fund of the Senate or creating a charge upon the same (except that any resolution relating to substantive matter within the jurisdiction of any other standing committee of the Senate shall be first referred to such committee).”",
+   "rule-XIV": "Paragraph 6, which Riddick’s quotes, is on the second page (section 14.6), in the same words: “All other resolutions shall lie over one day for consideration, if not referred, unless by unanimous consent the Senate shall otherwise direct. …”"
+  }
+ },
+ "tokens": {
+  "u.nless": "unless",
+  "u~animous": "unanimous"
+ },
+ "seqs": [
+  [
+   [
+    "Resolution-Reference"
+   ],
+   [
+    "Resolution—Reference"
+   ]
+  ],
+  [
+   [
+    "Committees-Substantive"
+   ],
+   [
+    "Committees—Substantive"
+   ]
+  ],
+  [
+   [
+    ".",
+    ".",
+    ".",
+    "\""
+   ],
+   [
+    ".",
+    ".",
+    ".”"
+   ]
+  ]
+ ],
+ "cite_fixes": {
+  "7.0": {
+   "pages": [
+    [
+     10690,
+     10696
+    ]
+   ],
+   "note": "Riddick’s cites pp. 10690 and 10692–96, leaving out p. 10691. P. 10690 holds other business; the Tydings subcommittee’s report under S. Res. 231 and Mr. Donnell’s motion to recommit it to the Committee on Foreign Relations, with the points of order, begin on p. 10691. All the pages from 10690 to 10696 are shown, so that the passage can be read whole; the appeal from the Chair’s ruling is laid on the table, yeas 45, nays 35, on p. 10696."
+  },
+  "11.8": {
+   "pages": [
+    [
+     3165,
+     3166
+    ]
+   ],
+   "note": "P. 3165 holds Mr. Norris’s request for S. Res. 210 (more money from the contingent fund for the lobby investigation) and the start of the Vice President’s reply; the ruling is at the top of p. 3166, which Riddick’s does not cite: “The Chair is of the opinion that under the law that course will be necessary. … The resolution will be referred to the Committee to Audit and Control the Contingent Expenses of the Senate.” Both pages are shown."
+  },
+  "13.0": {
+   "sess": "50-2",
+   "pages": [
+    [
+     2034,
+     2035
+    ]
+   ],
+   "note": "Riddick’s prints the session as “50-1”: February 19, 1889 was in the 50th Congress, 2d session. P. 2034 ends as Mr. Hoar begins to report from the Committee on Privileges and Elections; the objection and the ruling are on p. 2035, which Riddick’s does not cite: “The resolution lies over under the rules,” and the President pro tempore holds that, objection being made, the resolution is not before the Senate. Both pages are shown."
+  },
+  "17.2": {
+   "pages": [
+    [
+     56,
+     57
+    ]
+   ],
+   "note": "This page does not show what the sentence describes (a resolution agreed to by unanimous consent and then, on a point of order, sent to the Committee To Audit and Control the Contingent Expenses). It shows Mr. Wagner’s S. Res. 272, for a select committee on the sinking of the Vestris: Mr. Warren asks whether it should not first go to the Committee To Audit and Control, Mr. Jones says it should go first to the Committee on Commerce, and at the top of p. 57, which Riddick’s does not cite, the Vice President refers it to the Committee on Commerce. Both pages are shown. The case fits the point of footnote 10 (the substantive committee first) better than this one."
+  },
+  "18.1": {
+   "pages": [
+    [
+     12080,
+     12081
+    ]
+   ],
+   "note": "The Federal Land Bank resolution is not on p. 12080, which holds other business; it is on the next page, p. 12081, under the heading “INVESTIGATION OF FEDERAL LAND BANK, ST. LOUIS”: Mr. Byrnes reports S. Res. 272, Mr. Wheeler proposes to add the land bank at Spokane, and the Vice President rules: “if the proposed amendment incurs additional expense, certainly it would be violative of the spirit of the rule.” Both pages are shown."
+  },
+  "21.1": {
+   "pages": [
+    [
+     1829,
+     1829
+    ],
+    [
+     1841,
+     1841
+    ]
+   ],
+   "note": "P. 1829 prints S. Res. 74 (the investigation of Postmaster General Farley) and Mr. Robinson’s motion to refer it to the Committee on Post Offices and Post Roads. The debate runs on, and the motion is agreed to on p. 1841, which Riddick’s does not cite: “… that Senate Resolution 74 be referred to the Committee on Post Offices and Post Roads. The motion was agreed to.” Both pages are shown."
+  },
+  "22.1": {
+   "pages": [
+    [
+     10222,
+     10223
+    ]
+   ],
+   "note": "P. 10222 holds only the start of the reading of S. Res. 255; Mr. Reed of Pennsylvania’s point of order and the ruling are on the next page, p. 10223, which Riddick’s does not cite: “As the Chair reads the resolution, there is no authority for any expenditure, and on that basis the point of order is overruled.” Both pages are shown."
+  },
+  "22.2": {
+   "note": "This page does not support the sentence. Mr. Trammell’s S. Res. 109 (an investigation of the sinking of the submarine S-4, with power to subpena and no provision for expenses) is laid before the Senate; Mr. Curtis contends that it must go to the Committee To Audit and Control because hearings cost money, Mr. Trammell disagrees, and the resolution goes over without a ruling. The page is shown as cited."
+  },
+  "21.0": {
+   "note": "The Journal’s p. 114 records Mr. Robinson’s motion to refer S. Res. 74 to the Committee on Post Offices and Post Roads and then a call of the roll for a quorum; the result is on p. 115, which Riddick’s does not cite: “The motion of Mr. Robinson was agreed to.” Both pages are shown."
+  },
+  "23.0": {
+   "note": "Riddick’s prints the Journal page as “p. 208.” P. 208 is in the entries for February 23, 1927 and holds nothing on this report. The matter is on p. 268, which is shown here: under the heading “TIMBER PURCHASES IN MALHEUR NATIONAL FOREST,” Mr. Reed of Pennsylvania, who had the floor, is asked by Mr. Stanfield to yield so that he may submit the report of the Committee on Public Lands and Surveys; the Vice President holds that, the Senate having required the report, Mr. Stanfield had the right to file it with the Secretary, “and it was his duty so to do,” and Mr. Stanfield submits the report (No. 1695). The page is headed “March 2,” the legislative day; the Record gives the day as March 3, 1927."
+  }
+ },
+ "markers": {},
+ "extra_notes": {
+  "1.0": "The Journal recorded Wheeler’s report of S. Res. 165 (lobbying on the holding-company bill) and its referral to the Committee to Audit and Control. It showed only the referral; the Vice President’s remark that adoption by unanimous consent would waive the rule appears only in the Record. The page entry falls under ’At 12 o’clock m. (calendar day, Wednesday, July 3, 1935)’, i.e. the Journal ran by legislative day, with July 3 given as the calendar day. On p. 499: “to whom was referred the resolution (S. Res. 165) providing for an investigation of lobbying activities ... reported it without amendment; and Ordered, That it be referred to the Committee to Audit and Control”",
+  "1.1": "Wheeler reported S. Res. 165 (Black’s lobbying investigation) from Interstate Commerce, and it was referred to Audit and Control. Black said the rule required that reference; the Vice President agreed but stated that the Senate could adopt the resolution by unanimous consent, waiving the rule (Long and McNary replied that it was a statute). The S. Res. 165 report fits July 3, 1935, matching the Journal. On p. 10689: “If Senators want to adopt the resolution by unanimous consent they may do it, because that would be waiving the rule requiring reference of the resolution to the Committee to Audit and Control.”",
+  "2.0": "The Journal recorded that the Vice President sustained Stone’s point of order against Gallinger’s substitute (an ICC inquiry into the freight blockade) to Walsh’s resolution, and the resolution was referred to Audit and Control. This is the January 7, 1916 entry; the entry for Saturday, January 8 begins lower on the same page. On p. 93: “Mr. Stone raised a question of order, viz, that the resolution should be referred to the Committee to Audit and Control ... and that no other disposition could be made of it by the offering of an amendment”",
+  "2.1": "Stone raised the point of order on p. 651 against Gallinger’s substitute to the Walsh freight-blockade resolution. On p. 652 the Vice President ruled that a resolution charging the contingent fund must first go to Audit and Control and cannot be amended until reported, but may be amended afterward. The running head reads January 7. On p. 652: “Until that action has been taken the Chair rules that the resolution is not subject to be amended in the Senate of the United States although it is amendable after the report is made.”",
+  "3.0": "Cummins submitted S. Res. 92 to set up a special committee to investigate the lobby and asked for immediate consideration. Gallinger objected and the resolution lay over under the rule. On p. 1759 Owen objected again after Gallinger withdrew, and the resolution went over. The running head reads May 27. On p. 1758: “I do object to its present consideration, and ask that it shall lie over under the rule. The VICE PRESIDENT. Objection having been made, the resolution will lie over under the rule.”",
+  "3.1": "Smoot offered S. Res. 103, which directed the Finance Committee to investigate the Tariff Commission’s work under section 315, and asked for its present consideration. King objected on p. 1406. On p. 1407 Harrison objected to Smoot’s request to refer it to Audit and Control, and the Vice President announced that it would lie over one day under the rule. The running head reads January 4. On p. 1407: “Mr. HARRISON. I object. ... The VICE PRESIDENT. The resolution will lie over for one day under the rule.”",
+  "4.1": "Riddick’s prints the pages as “pp. 6145-46-47,” read here as pp. 6145–6147. Kefauver sought to take up S. Res. 202 (the gambling and racketeering investigation) while a unanimous-consent agreement on the ECA bill was in force. The Vice President ruled that only unanimous consent could lay the bill aside for it. The unanimous-consent request and the reservations continued on pp. 6146-6147. The running head reads May 2. On p. 6145: “The unfinished business cannot be laid aside for any other business except privileged matters. Therefore it would require unanimous consent to lay aside temporarily the unfinished business and to take up Senate Resolution 202”",
+  "5.0": "Overman asked unanimous consent to extend the time for the lobby-investigation committee to report under S. Res. 92. Jones objected, and the President pro tempore held that Overman’s motion was in the nature of a resolution, which must lie over a day. It was put into the form of S. Res. 101. The running head reads June 5. On p. 1900: “The motion is not in order, because the Chair treated the request as in the nature of a resolution, and it will be laid over one day.”",
+  "6.0": "In answer to Brandegee’s inquiry, the President pro tempore ruled that the 10-day reporting requirement in S. Res. 92 could be changed only by reconsidering the vote by which it was adopted. The running head reads June 5. On p. 1900: “move to amend that portion of the resolution by which the committee was instructed to report within 10 days? The PRESIDENT pro tempore. That can only be done by reconsidering the vote by which the resolution was adopted.”",
+  "8.0": "Harrison moved to reconsider the vote adopting Reed’s S. Res. 143 (a Tariff Commission inquiry into depreciated currencies) and to recall the papers. On Robinson’s inquiry about Rule XIII, the Vice President held that a motion to recall was not required for a resolution sent to a commission, and that the Senate could decide whether to recall first or vote on reconsideration. The Senate proceedings of Wednesday, January 20, 1932 begin on p. 2305. On p. 2307: “There is no rule of the Senate in reference to Senate resolutions calling for information and papers from the different departments or from any commission. It is for the Senate to say”",
+  "10.0": "Neely asked that S. Res. 174 (a special committee on American citizens’ negotiations with Mexico over oil) go to Audit and Control. The President pro tempore ruled that it must first go to the substantive committee, and it was referred to Foreign Relations and then to Audit and Control. The page carries no date line; the day is that of the pages around it. On p. 10491: “The resolution deals with a substantive matter, and should be first referred to a committee having charge of substantive matters of that nature.”",
+  "10.1": "Cummins asked that S. Res. 358 (a committee of eight Senators to attend the Paris peace conference) be referred to Audit and Control. Hitchcock, Smoot, Walsh and Lodge argued over whether it should first go to the substantive committee. Walsh cited Vice President Marshall’s earlier reversal, and Hitchcock’s motion to refer it to Foreign Relations was agreed to (pp. 3-5). The running head on p. 4 reads December 2. On p. 5: “The VICE PRESIDENT. The question is on the motion of the Senator from Nebraska [Mr. HITCHCOCK] that the resolution be referred to the Committee on Foreign Relations. The motion was agreed to.”",
+  "10.2": "This is the same January 7, 1916 entry as footnote 2. The Walsh freight-blockade resolution went straight to Audit and Control, not first to a substantive committee. That is the pre-1933 practice, which the footnote itself flags (’amended in 1933 to go first to substantive committee’). As a ’see also’ it holds only in that sense. On p. 93: “The Vice President sustained the question of order; and The resolution was referred to the Committee to Audit and Control the Contingent Expenses of the Senate.”",
+  "10.3": "Clarke and Newlands disputed whether the Walsh resolution belonged to Commerce or Interstate Commerce, and Clarke said it had to go first to Audit and Control. The Vice President’s ruling is on p. 652. This shows the pre-1933 order, consistent with the footnote’s own caveat. On p. 651: “under a mandatory statute of the United States and the specific rule of the Senate, it must go to the Committee to Audit and Control”",
+  "11.0": "Pomerene reported from Privileges and Elections the resolution on Henry Ford’s contest of Newberry’s election, and Lodge asked that it lie over. The Vice President ruled that it must go to Audit and Control, and the ruling was sustained on appeal by a vote of 36 to 26. The running head reads January 27, and the text mentions a ’calendar day’, so the Journal was then using legislative days. On p. 96: “The Vice President ruled that the resolution calls for the payment of money out of the contingent fund of the Senate, and under the statute should be referred to the Committee to Audit and Control”",
+  "11.1": "Pomerene’s Newberry-contest resolution was reported from Privileges and Elections. The Vice President ruled that it went automatically to Audit and Control, and Lodge appealed. The debate ran pp. 2118-2121 and the Chair was sustained 36-26 on p. 2121. The running head on p. 2120 reads January 27. On p. 2121: “So the Senate decided that the decision of the Chair should stand as the judgment of the Senate.”",
+  "11.2": "The Vice President pointed out that Smoot’s Finance Committee investigation resolution (S. Res. 103) carried expenses and asked whether it should go to Audit and Control, and Smoot agreed. Harrison objected, however, and the resolution lay over a day instead of being referred. The page supports the requirement only as stated by the Chair, not as an actual referral. On p. 1407: “Mr. SMOOT. I ask that it be referred to the Committee to Audit and Control the Contingent Expenses of the Senate, to let them decide the matter.”",
+  "11.3": "Bristow’s S. Res. 173 to employ a stenographer from the contingent fund was ruled to go to Audit and Control. Williams later reported it from that committee and it was agreed to. It was an expense resolution, not one reported by a substantive committee. The running head reads August 26. On p. 3736: “Under the law the Chair will have to rule that the resolution must go to the Committee to Audit and Control the Contingent Expenses of the Senate.”",
+  "11.4": "Bankhead asked immediate consideration of S. Res. 85, which authorized the Post Offices and Post Roads Committee to hold hearings and hire a stenographer at contingent-fund expense. The Vice President ruled that it must first go to Audit and Control, and Bacon said the reference was prescribed by statute. The running head reads May 16. On p. 1610: “The resolution is not now in order to be considered. It will have to be first referred to the Committee to Audit and Control the Contingent Expenses of the Senate.”",
+  "11.5": "This is the same entry as 1.0: S. Res. 165, reported by Wheeler from Interstate Commerce, was then referred to Audit and Control. That fits the substantive-committee-then-Audit-and-Control sequence. The entry falls under calendar day July 3, 1935 within a continuing legislative day. On p. 499: “Ordered, That it be referred to the Committee to Audit and Control the Contingent Expenses of the Senate.”",
+  "11.6": "This is the same page as 1.1. S. Res. 165 was reported from Interstate Commerce and referred to Audit and Control, and the Vice President confirmed that the rule required it. On p. 10689: “Under the rule of the Senate the resolution has to be referred to the Committee to Audit and Control the Contingent Expenses of the Senate.”",
+  "11.7": "Fletcher reported S. Res. 56 (enlarging the Banking and Currency stock-exchange investigation) from his committee and asked immediate consideration. McNary insisted that it go to Audit and Control, the Vice President said that was the rule, and Couzens, Robinson and Fess debated whether it carried new expense. The final disposition is not on this page. On p. 1101: “a resolution of this character must necessarily go to the Committee to Audit and Control ... I ask that the resolution be so referred. The VICE PRESIDENT. That is the rule of the Senate.”",
+  "11.9": "Fess (a member of Audit and Control) argued that Walsh of Montana’s utilities-investigation resolution should go first to a committee able to judge the merits, such as Judiciary or Interstate Commerce, and then to Audit and Control for the expenditure. Walsh noted that the reference was statutory. This was debate, not a ruling. The running head reads December 19. On p. 816: “Then if an expenditure is required, it should be sent to the Committee to Audit and Control the Contingent Expenses of the Senate.”",
+  "11.10": "Robinson’s S. J. Res. 68, which advanced contingent-fund money to the Yakima reclamation commission, was referred to Audit and Control. The Vice President refused to rescind the reference over Robinson’s argument that the expense was already authorized by law. The page carries no date line; the day is that of the pages around it. On p. 4331: “The language of the law is clear, and the Chair rules that the joint resolution must go to the Committee to Audit and Control the Contingent Expenses of the Senate.”",
+  "12.0": "Harrison’s S. Res. 37 authorized Finance Committee investigations at contingent-fund expense. Fletcher said it should go to Audit and Control, and the Vice President stated the rule. After Byrnes objected, the resolution was referred to Audit and Control. The resolution was offered for the Finance Committee rather than reported from it. On p. 257: “The Chair is advised that the rule is that such resolutions ought to go to the Committee to Audit and Control the Contingent Expenses of the Senate, and that is necessary unless unanimous consent otherwise be given.”",
+  "12.2": "Manderson’s resolution paying Senator Plumb’s funeral expenses from the contingent fund was considered by unanimous consent and agreed to without reference to Audit and Control. The Senate proceedings of Monday, December 21, 1891 begin on p. 87. It was not a resolution reported by a substantive committee, but it shows the unanimous-consent exception. On p. 88: “ask the unanimous consent of the Senate that it be now considered and that the rule requiring that resolutions of this character shall be referred to the Committee to Audit and Control ... may be suspended”",
+  "12.3": "Swanson’s resolution paying the funeral expenses of Senator Martin from the contingent fund (vouchers to be approved by Audit and Control) was considered by unanimous consent and agreed to without reference. The day is headed ’At 10 o’clock a. m. (calendar day, Saturday, November [15])’ because the Journal ran by legislative day; the day number is illegible in the scan. It was not a resolution from a substantive committee. On p. 279: “Mr. Swanson, by unanimous consent, submitted the following resolution; which was considered by unanimous consent and agreed to”",
+  "14.0": "Langer called up the Civil Service Committee’s postmaster-appointment investigation resolution (Order No. 78). Hayden made a point of order under the 1945 Wherry rule (S. Res. on budgets for investigations) that no budget approved by the committee had been submitted to Rules and Administration. The President pro tempore sustained it on p. 3215. The running head on p. 3214 reads April 8. On p. 3215: “Is the Chair correct in his understanding that the Senators agree on the facts? Mr. LANGER. We agree on the facts. The PRESIDENT pro tempore. Under the circumstances, the point of order is sustained.”",
+  "15.0": "Capehart asked that S. Res. 229 (a $250,000 FHA/housing investigation by Banking and Currency), reported unanimously that day, go to Rules and Administration at once. Gore objected and then withdrew, and the resolution was referred, ’waiving the rule which would otherwise require it to lie on the table for 24 hours.’ The running head reads April 19. On p. 5258: “the resolution be referred to the Committee on Rules and Administration as though it had lain on the table for 24 hours.”",
+  "16.0": "On the King and Smoot Tariff Commission investigation resolutions, Jones of Washington (pp. 1467-68) said that Audit and Control does not go into the merits of resolutions referred to it. Others, including Fess on p. 1469, said the same. Pages 1462-1466 hold unrelated matter. The running head on p. 1468 reads January 5. On p. 1468: “So the Committee to Audit and Control the Contingent Expenses of the Senate really performs no function whatever except the mere perfunctory act of reporting the resolution back to the Senate.”",
+  "16.1": "Fess, a member of Audit and Control, said the committee has no authority to look into the merits and only votes ’yes’ or ’no’ on the expenditure. Walsh and King agreed that its duty is perfunctory. The running head reads December 19. On p. 816: “the proper procedure would be that the policy of the subject should not be considered in our committee.”",
+  "16.2": "On Barkley’s inquiry about Norris’s investigation resolution, the Presiding Officer stated that Audit and Control could amend only the amount of money, not the merits. The running head reads March 15. On p. 3380: “the Committee to Audit and Control the Contingent Expenses of the Senate would have no power to amend the resolution as to its merits but only as to the amount of money”",
+  "17.0": "Smoot reported S. Res. 224 from Finance, paying Albert Reid $200 from the contingent fund, and it was agreed to by unanimous consent. Curtis then raised the point of order that it must go to Audit and Control. The Vice President sustained it and the resolution was referred. The page carries no date line; the day is that of the pages around it. On p. 9672: “The VICE PRESIDENT. The Chair sustains the point of order made by the Senator from Kansas [Mr. CURTIS], and the resolution will be referred to the Committee to Audit and Control”",
+  "17.1": "Norris’s S. Res. 101, renewing the naval oil-lease investigation, was agreed to. After Norris and Moses raised the question, the vote was reconsidered and the resolution referred to Audit and Control. This was done by unanimous consent on a parliamentary inquiry, not by a sustained point of order, which is acceptable for a ’see also’. On p. 1005: “Without objection, the vote whereby the resolution was adopted is reconsidered, and without objection the resolution is referred to the Committee to Audit and Control the Contingent Expenses of the Senate.”",
+  "18.0": "Byrnes reported S. Res. 272 (an investigation of the Federal Land Bank of St. Louis) from Audit and Control, and Wheeler moved to add the Spokane land bank. On Byrnes’s point of order the Vice President ruled as quoted. Austin objected to further consideration and Byrnes withdrew the resolution. The Journal’s running head reads ’June 6’, the legislative day; the calendar day of June 16 is not shown on the page. On p. 608: “The Vice President ruled that if the proposed amendment incurred additional expense, it would be violative of the spirit of the rule.”",
+  "19.0": "The Presiding Officer so stated on Barkley’s inquiry about Norris’s investigation resolution. The running head reads March 15. On p. 3380: “The resolution, when reported by the Committee to Audit and Control the Contingent Expenses of the Senate, would be subject to amendment or any other motion in the Senate, just like any other resolution.”",
+  "20.0": "S. Res. 178 (Minton’s Military Affairs subcommittee investigation of the Jeffersonville quartermaster depot) was reported and agreed to on p. 10924. On p. 10928, on Truman’s request, the vote was reconsidered, the resolution was deemed unanimously reported from Audit and Control, and it was again agreed to. The running heads read August 3. On p. 10928: “Without objection, the vote by which Senate Resolution 178 was agreed to is reconsidered, and the resolution is unanimously reported from the Committee to Audit and Control the Contingent Expenses of the Senate.”",
+  "22.0": "Reed of Pennsylvania made the point of order that S. Res. 255 (Blease’s resolution directing the campaign-expenditures committee to investigate wartime sugar purchases) had not gone to Audit and Control. Vandenberg, in the chair, overruled it, and the resolution was agreed to. The running head reads May 28. On p. 558: “The Presiding Officer overruled the point of order, saying: \"As the Chair reads the resolution, there is no authority for any expenditure, and on that basis the point of order is overruled.\"”",
+  "22.3": "Overman’s S. Res. 36 directed the Civil Service Commission to furnish information. Smoot argued on p. 169 that it should go to Audit and Control because the inquiry would cost money. The President pro tempore stated that nothing on its face called for spending, and Lodge said it would not go to that committee in any event. The resolution was taken up on p. 165 (running head on p. 166: April 12), and pp. 166-168 were mostly the Commission’s letter and debate. On p. 169: “The resolution on its face does not call for the expenditure of any money.”",
+  "23.1": "Stanfield sought to submit the report required by S. Res. 332. Reed of Pennsylvania declined to yield the floor after Neely and King objected. The Vice President held that, since the Senate had directed the report, it could be filed with the clerk. The running head reads March 3. On p. 5512: “if the direction of the Senate was mandatory about the filing of the report, it might be filed with the clerk. No action on the part of the Senate is required, as the Chair understands.”",
+  "12.1": "The Journal for Monday, December 21, 1891 (the page is p. 38, read “88” by the scan’s text; checked by eye). Mr. Manderson submits a resolution to pay the expenses of Senator Plumb’s funeral from the contingent fund; on his motion, by unanimous consent, “so much of Rule XV as requires the reference of the resolution to the Committee to Audit and Control the Contingent Expenses of the Senate be suspended,” and the resolution is considered by unanimous consent and agreed to.",
+  "11.11": "Riddick’s gives this citation without the word “Record”; the pages are the Record’s for May 27, 1913, the same as footnote 3’s. Vice President Marshall so ruled on Cummins’ S. Res. 92 (a special committee to investigate the lobby, with power to subpena). Cummins objected that the resolution made no provision for payment from the contingent fund. Objections followed and the resolution went over (p. 1759), so the page shows the ruling but no actual referral. On p. 1758: “the Chair is compelled to rule that, under the statute, the resolution must go to the Committee to Audit and Control the Contingent Expenses of the Senate.”"
+ },
+ "page_notes": {},
+ "day_cites": {
+  "4": [
+   {
+    "span": "May 2, 1950, 81-2, Record, pp. 6145-46-47",
+    "kind": "record",
+    "dates": "May 2, 1950",
+    "sess": "81-2",
+    "pages": "pp. 6145-6147",
+    "over": true
+   }
+  ],
+  "11": [
+   {
+    "span": "May 27, 1913, 63-1, pp. 1758-59",
+    "kind": "record",
+    "dates": "May 27, 1913",
+    "sess": "63-1",
+    "pages": "pp. 1758-1759"
+   }
+  ]
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "config": {
+  "running_head": [
+   "SENATE PROCEDURE",
+   "JOINT SESSIONS"
+  ],
+  "part": 74,
+  "title": "Joint Sessions",
+  "kw_main": "joint",
+  "keywords": [
+   [
+    "joint",
+    "[Jj]oint\\s+(?:[Ss]ession|[Mm]eeting)|JOINT\\s+(?:SESSION|MEETING)|[Jj]oint|adjourn"
+   ]
+  ]
+ },
+ "tokens": {
+  "ajoint": "a joint",
+  "previouslyadopted": "previously adopted",
+  "lyadopted,": "ly adopted,"
+ },
+ "seqs": [],
+ "cite_fixes": {
+  "1.0": {
+   "note": "This page fits the sentence only in part. On Sunday, May 20, 1934 (left-hand column, near the foot) it was “Ordered, That at the conclusion of the joint session of the two Houses to be held in the Hall of the House of Representatives at 11 o’clock a.m. today, pursuant to House Concurrent Resolution 37, in commemoration of the one hundredth anniversary of the death of Gilbert du Motier, Marquis de Lafayette, the Senate stand in recess until 12 o’clock m. tomorrow”; and at the top of the right-hand column, “the joint session was dissolved; and The Senate, under its order of today, stood in recess until 12 o’clock m. tomorrow.” So the Senate, by a previous order, did not sit again after the joint session until the next day, as the sentence says, but it stood in recess, not in adjournment."
+  }
+ },
+ "markers": {},
+ "extra_notes": {
+  "1.1": "January 4, 1939. In the right-hand column, “ORDER FOR ADJOURNMENT”: on Mr. Barkley’s motion it is “Ordered, That at the conclusion of the address of the President of the United States in the joint session of the two Houses today, the Senate stand adjourned until tomorrow.” The Senate then proceeds to the Hall of the House for the joint assembly under House Concurrent Resolution 3.",
+  "1.2": "February 1932. Page 255 (Friday, February 19): under “ADJOURNMENTS ON TO-DAY AND MONDAY” it is ordered that at the conclusion of the joint meeting of the two Houses on Monday the Senate stand adjourned until Tuesday next. Page 258 (Monday, February 22): “At the conclusion of the ceremonies, the joint assembly was dissolved; whereupon, at 12 o’clock and 30 minutes p. m., The Senate, pursuant to its order of the 19th instant, adjourned.”",
+  "1.3": "February 22, 1932. Under “CEREMONIES IN COMMEMORATION OF TWO HUNDREDTH ANNIVERSARY OF WASHINGTON’S BIRTH,” the Senate proceeds to the Hall of the House of Representatives for the joint session, and “At the expiration of the ceremonies in the House of Representatives the Senate, under the order previously entered, stood adjourned until to-morrow, Tuesday, February 23, 1932.”",
+  "1.4": "July 27, 1948. Mr. Wherry moves that when the joint meeting of the two Houses under House Concurrent Resolution 220 is dissolved, the Senate stand in adjournment until 1 o’clock the next day; after the President’s address, under “ADJOURNMENT,” “The joint meeting of the two Houses having been dissolved, the Senate … under the order previously entered, stood in adjournment until tomorrow, Wednesday, July 28.” The House’s proceedings begin lower on the same page.",
+  "1.5": "January 20, 1949, the inauguration of President Truman. Under “ADJOURNMENT”: “After the conclusion of the inaugural ceremonies … the Senate, without returning to its Chamber, under the order entered on January 18 instant, stood in adjournment until Monday, January 24, 1949.” This was the inaugural ceremony on the east front of the Capitol rather than a joint session in the Hall of the House. The House’s proceedings begin on the same page.",
+  "1.6": "May 31, 1972. Under “ORDER FOR RECESS UNTIL 9 P.M. AFTER CONCLUSION OF BUSINESS TOMORROW; AND ORDER FOR ADJOURNMENT TO 10 A.M. FRIDAY,” Mr. Robert C. Byrd asks unanimous consent that the Senate reassemble at 9 p.m. the next day to go to the House to hear the President’s message to a joint session (House Concurrent Resolution 625), “and that after the President completes his message tomorrow, the Senate stand in adjournment until 10 a.m. Friday.” Agreed to.",
+  "2.0": "The same Journal pages as footnote 1: the order of February 19 (p. 255), and on February 22 (p. 258) the Senate, at the conclusion of the joint assembly in commemoration of Washington’s birth, “pursuant to its order of the 19th instant, adjourned.”",
+  "2.1": "The same Record page as footnote 1: “the Senate, under the order previously entered, stood adjourned until to-morrow,” at the expiration of the ceremonies in the House.",
+  "3.0": "January 4, 1950. Under “JOINT MEETING OF THE TWO HOUSES” the Senate proceeds to the Hall of the House to hear the President’s State of the Union address; then, “The Senate having returned to its Chamber, it reassembled at 1 o’clock and 48 minutes p. m.” and went on with morning business.",
+  "4.0": "April 7, 1913. On p. 57 the House concurrent resolution for the two Houses to assemble on April 8 to receive the President’s communication is laid before the Senate; on p. 58 the Vice President rules “that it is a question of the highest privilege, involving the right of this body to attend a joint session of Congress in the Hall of the House of Representatives,” and that the rule on lying over does not apply; the debate on that ruling runs through p. 61.",
+  "5.0": "Page 365 covers both days. May 21, 1935: the Senate agrees to the concurrent resolution, yeas 44, nays 4, after the Vice President rules that Mr. Long cannot move to refer it. May 22: under “JOINT ASSEMBLY OF THE TWO HOUSES,” the Senate is ordered to proceed to the Hall of the House for the joint assembly authorized by House Concurrent Resolution 22, “for the purpose of receiving a communication from the President of the United States.”",
+  "5.1": "Page 7942 (Senate, May 21): the roll call by which the Senate agrees to the concurrent resolution for the joint meeting, yeas 43, nays 4, as printed in the Record. Page 7993 (House, May 22): “JOINT MEETING OF THE HOUSE AND SENATE”; the President enters and delivers his “VETO MESSAGE … ADJUSTED-SERVICE CERTIFICATES (H. DOC. NO. 197),” returning the bill to the House: “I am glad that the Senate by coming here in joint session gives me opportunity to give my reasons in person to the other House of the Congress.”"
+ },
+ "page_notes": {
+  "7993": "A House page: on May 22, 1935 the President delivered his veto message in person to the joint meeting of the two Houses in the Hall of the House, and the meeting is printed in the House’s proceedings."
+ }
+}

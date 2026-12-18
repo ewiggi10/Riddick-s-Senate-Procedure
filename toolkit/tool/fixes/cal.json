@@ -1,0 +1,280 @@
+{
+ "config": {
+  "running_head": [
+   "CALENDAR",
+   "CALENDAR DAY",
+   "CALENDAR ~5'{"
+  ],
+  "kw_main": "calendar",
+  "keywords": [
+   [
+    "calendar",
+    "[Cc]alendar"
+   ],
+   [
+    "objection",
+    "[Oo]bject"
+   ],
+   [
+    "morning",
+    "[Mm]orning"
+   ]
+  ],
+  "toc_opening": [
+   "Rule "
+  ],
+  "subhead_h": [
+   9.4,
+   9.9
+  ],
+  "restyle": {
+   "254": {
+    "fn": "intro"
+   }
+  },
+  "word_fixes": {
+   "262": [
+    [
+     "Fph",
+     "Feb.",
+     null,
+     666.3,
+     7.0
+    ],
+    [
+     "1",
+     "15,",
+     null,
+     666.3,
+     7.0
+    ],
+    [
+     "fi",
+     ""
+    ],
+    [
+     "Hl4R",
+     "1943,",
+     null,
+     666.3,
+     7.0
+    ],
+    [
+     "7R-l",
+     "78-1,",
+     null,
+     666.3,
+     7.0
+    ],
+    [
+     "Rpf'nrn",
+     "Record,",
+     null,
+     666.9,
+     7.0
+    ],
+    [
+     "n",
+     "p.",
+     null,
+     666.9,
+     7.0
+    ],
+    [
+     "!l?R",
+     "928.",
+     null,
+     666.3,
+     7.0
+    ]
+   ],
+   "260": [
+    [
+     "2,1918,40",
+     "2,1918,"
+    ]
+   ],
+   "263": [
+    [
+     "72-which",
+     "—which"
+    ]
+   ],
+   "256": [
+    [
+     "(A)",
+     "(A)",
+     180
+    ],
+    [
+     "(B)",
+     "(B)",
+     180
+    ]
+   ]
+  },
+  "force": {
+   "[Bill Placed on Calendar Without Reference and": "label",
+   "Resolutions Lie Over]": "label"
+  }
+ },
+ "markers": {
+  "40": {
+   "page": 260,
+   "after": "on July 2,1918,"
+  },
+  "62": {
+   "page": 262,
+   "replace": "62"
+  },
+  "72": {
+   "page": 263,
+   "after": "not debatable"
+  },
+  "73": {
+   "page": 263,
+   "replace": "73"
+  },
+  "81": {
+   "page": 264,
+   "replace": "81"
+  },
+  "84": {
+   "page": 265,
+   "replace": "84"
+  },
+  "86": {
+   "page": 266,
+   "replace": [
+    "8",
+    "6"
+   ]
+  },
+  "89": {
+   "page": 267,
+   "replace": "R9"
+  }
+ },
+ "tokens": {
+  "i;'l": "in",
+  "mEtter": "matter",
+  "fin:lt": "first",
+  "Calendar-Objection": "Calendar—Objection",
+  "Over-Return": "Over—Return",
+  "Recommit-Not": "Recommit—Not",
+  "consideration-see": "consideration—see",
+  "paragraph-": "paragraph—",
+  "to-": "to—",
+  "to-Brought": "to—Brought"
+ },
+ "seqs": [
+  [
+   [
+    "Cal",
+    "en-"
+   ],
+   [
+    "Calen-"
+   ]
+  ],
+  [
+   [
+    "\"Germane",
+    "ness"
+   ],
+   [
+    "\"Germaneness"
+   ]
+  ],
+  [
+   [
+    "unobjected-",
+    "to"
+   ],
+   [
+    "unobjected-to"
+   ]
+  ]
+ ],
+ "fn_replace": {
+  "4": [
+   [
+    "clanse",
+    "clause"
+   ]
+  ],
+  "22": [
+   [
+    "1!J37",
+    "1937"
+   ]
+  ],
+  "42": [
+   [
+    "Aug\\. 5 1940",
+    "Aug. 5, 1940"
+   ]
+  ],
+  "74": [
+   [
+    "un4",
+    "1914"
+   ],
+   [
+    "Record pp\\.",
+    "Record, pp."
+   ]
+  ],
+  "75": [
+   [
+    "74-·2",
+    "74-2"
+   ]
+  ],
+  "85": [
+   [
+    "13314\\. 13331",
+    "13314, 13331"
+   ]
+  ]
+ },
+ "cite_fixes": {
+  "32.0": {
+   "dates": [
+    [
+     1892,
+     7,
+     18
+    ]
+   ],
+   "note": "Riddick's prints “June 18, 1892,” but pp. 6334–6336 of the 1892 Record are in the Senate's proceedings of July 18, 1892 (pp. 6314–6339), where Senator Cockrell asks unanimous consent to take up and pass the House bills on the Calendar unobjected to (p. 6333) and the motion is debated. Footnote 35 cites the same day correctly as “July 18, 1892, 52-1, Record, p. 6333.” The pages shown are pp. 6334–6336 of July 18."
+  },
+  "39.1": {
+   "nofile": true,
+   "note": "govinfo.gov's scan of this volume of the Record (vol. 88, part 7) is missing pages 8837–8868: where they belong, the scan instead has some House pages and a second copy of pages 8813–8836. So pages 8856–8861 cannot be shown here.",
+   "check": "Pages 8856–8861 are not in govinfo.gov's scan of the volume."
+  },
+  "63.4": {
+   "nofile": true,
+   "note": "govinfo.gov's scan of this volume of the Record (vol. 88, part 7) is missing pages 8837–8868: where they belong, the scan instead has some House pages and a second copy of pages 8813–8836. So page 8861 cannot be shown here.",
+   "check": "Page 8861 is not in govinfo.gov's scan of the volume."
+  },
+  "49.0": {
+   "note": "Riddick's prints “Nov. 11, 1918,” but pp. 11580–11581 of the 1918 Record are in the Senate's proceedings of Monday, November 18, 1918 (pp. 11574–11599). The pages shown are those of November 18."
+  },
+  "16.0": {
+   "sess": "48-1",
+   "note": "Riddick's prints “48-2,” the second session of the 48th Congress, which did not begin until December 1884. December 19, 1883 fell in the first session (48-1), and p. 108 of that session's Senate Journal is dated December 19, 1883 and has the order: “Ordered, That the Calendar be printed daily for the use of the Senate.” (Page 108 of the second session's Journal is dated January 8, 1885 and says nothing of the kind.) The page shown is p. 108 of the 48th Congress, 1st session."
+  },
+  "66.0": {
+   "note": "Riddick's prints “Mar. 10, 1928,” but p. 278 of the Senate Journal of the 70th Congress, 1st session is dated March 19, 1928 (footnotes 29 and 59 cite the same page as March 19, 1928). That page has the call of the Calendar under Rule VIII ending with the morning hour and what then became the unfinished business. The page shown is p. 278, of March 19."
+  }
+ },
+ "page_notes": {
+  "rec/1914-02-28_p4092.pdf#4092": "This page’s running head reads “Congressional Record — House,” but the page is the end of the Senate’s proceedings for February 28, 1914 (govinfo.gov files pp. 4068–4092 as the Senate’s day; the House’s proceedings begin lower on this page). The Senate part has the vote, the Vice President’s ruling and the motions to proceed to the consideration of bills."
+ },
+ "extra_notes": {
+  "2.0": "This Journal page’s running head reads “May 16”: the Journal is arranged by legislative day, and in May 1929 the Senate was meeting in recesses within its legislative day of May 16. The proceedings on this page are those of May 23, 1929 (they speak of a resolution reported by the Committee on Rules “on the 22d instant”): Senator Norris’s point of order against S. Res. 65, an original resolution reported from that committee, which is the ruling Riddick’s cites with the Record’s p. 1792 of May 23.",
+  "11.0": "This Journal page’s running head reads “May 16”: the Journal is arranged by legislative day, and in May 1929 the Senate was meeting in recesses within its legislative day of May 16. The proceedings on this page are those of May 23, 1929 (they speak of a resolution reported by the Committee on Rules “on the 22d instant”): Senator Norris’s point of order against S. Res. 65, an original resolution reported from that committee, which is the ruling Riddick’s cites with the Record’s p. 1792 of May 23."
+ }
+}

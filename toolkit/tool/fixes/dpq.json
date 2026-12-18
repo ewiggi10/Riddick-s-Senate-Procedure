@@ -1,0 +1,190 @@
+{
+ "config": {
+  "running_head": [
+   "DIVISION OF PENDING QUESTION",
+   "SENATE PROCEDURE",
+   "DISPLACEMENT OF PENDING BUSINESS"
+  ],
+  "part": 51,
+  "title": "Division of Pending Question",
+  "kw_main": "divide",
+  "keywords": [
+   [
+    "divide",
+    "[Dd]ivi[sd]"
+   ]
+  ],
+  "toc_opening": [
+   "Rule "
+  ],
+  "page_start": {
+   "807": 255
+  },
+  "page_cut": {
+   "812": [
+    [
+     290,
+     632
+    ],
+    [
+     639.5,
+     700
+    ]
+   ]
+  },
+  "word_fixes": {
+   "808": [
+    [
+     "divisible,lo",
+     "divisible. @10",
+     null,
+     359.52
+    ]
+   ]
+  },
+  "law_infos": {
+   "rule-XV": "The rule quoted at the top of this chapter is paragraph 3 of Rule XV (Senate Manual § 15.3), on the 1st of these 2 pages. Riddick’s quotation matches the 1995 text word for word but for one mark: Riddick’s prints “as a question; and motions to amend”, the 1995 Manual “as a question, and motions to amend”."
+  }
+ },
+ "tokens": {
+  "out'": "out",
+  "part..": "part."
+ },
+ "seqs": [],
+ "cite_fixes": {
+  "20.0": {
+   "pages": [
+    [
+     12616,
+     12619
+    ]
+   ],
+   "note": "Riddick’s cites pp. 12618–19, where the Senate is told a motion to table the whole bill is in order. The ruling that both parts cannot be tabled in one motion is two pages earlier, on p. 12616 (the Presiding Officer: “it would be out of order to table both under the same motion”), so pp. 12616–19 are shown."
+  },
+  "25.0": {
+   "pages": [
+    [
+     1846,
+     1847
+    ]
+   ],
+   "note": "Riddick’s cites p. 1846. The Vice-President’s ruling begins at the foot of that page and runs on to p. 1847: “The Chair holds that the resolution can not be divided because of the unanimous consent that the joint resolution should be voted upon at this hour and that the time for amendment has passed.” Both pages are shown."
+  },
+  "40.3": {
+   "pages": [
+    [
+     23004,
+     23006
+    ],
+    [
+     23009,
+     23009
+    ]
+   ],
+   "note": "Riddick’s cites pp. 23004–06, where the division of the amendment is asked for. The ruling the sentence describes comes on p. 23009: “The yeas and nays follow because they were ordered prior to the request for the division. They apply to both divisions.” That page is shown after the cited ones."
+  },
+  "35.1": {
+   "note": "These pages, as cited, do not show what the sentence says: they are about Senator Stennis’s substitute for section 207 and when a motion to strike would be in order (“such a motion to strike would not be in order until the amendment offered by the Senator from Mississippi has been disposed of”). No division of a question and no ruling that a motion to strike out and insert cannot be divided is on them, and none was found anywhere in the Senate’s proceedings for Sept. 27, 1966. The pages are shown as cited."
+  },
+  "33.1": {
+   "note": "Riddick’s cites the Senate’s Executive Journal for Mar. 28, 1922, p. 623. The Executive Journal is not on govinfo.gov, so this shows the same day’s Congressional Record instead, p. 4686, the page Riddick’s cites next: the naval limitation treaty taken up “article by article”, each article agreed to in turn."
+  }
+ },
+ "markers": {
+  "10": {
+   "page": 808,
+   "replace": "@10"
+  }
+ },
+ "extra_notes": {
+  "1.0": "p. 8657: Gallinger asks a division of the Heyburn amendment; the Chair reads Rule XVIII and rules that \"a motion to strike out and insert can not be divided\"; p. 8658 repeats that a strike-and-insert \"is not divisible\".",
+  "1.1": "Journal p. 134: \"Mr. Sutherland demanded a division of the question\"; Lodge's point that the amendment \"is a proposition to strike out and insert, and is therefore not divisible under Rule XVIII\"; \"The President pro tempore sustained the point of order\".",
+  "1.2": "p. 43456: Harris asks \"for a division of my amendment into its two parts\"; p. 43457 the Chair: \"Unanimous consent is not required for that request. If the Senator desires that the amendment be divided it will be divided\"; p. 43463 the two parts \"are going to be voted on separately\".",
+  "1.3": "Chair: Senator from Georgia \"is correct in reference to his request that there be a division of the question, under Senate rule XVIII; and that division, of course, would take place at the time of the vote upon the motion.\"",
+  "1.4": "Schweiker asks \"that my amendment be divided for the purpose of voting\"; Chair: \"according to rule 18, the Senator from Pennsylvania has a right to request a division\"; order of voting \"will be the order in which it is printed\".",
+  "1.5": "p. 16016: Holland asks whether he may \"ask for a division on this question\"; Chair: \"under rule 18, if a question in debate contains several propositions, any Senator may have the same divided\"; p. 16017 \"now that the division has been declared appropriate\".",
+  "1.6": "Demand for \"a division of the question\" on the Jordan amendment; Chair: \"it strikes out and inserts and hence there can be no division.\"",
+  "2.0": "p. 38097 Javits: \"there are five separate issues\"; pp. 38132-34: \"a division was demanded, and it was granted\"; Chair: \"a matter that is susceptible of a division may be divided\".",
+  "2.1": "p. 14156 McClellan: \"is not that title subject to division?\" Chair: \"At the request of any Senator.\"; p. 14157 \"it is mandatory that the division be ordered?\" Chair: \"The Senator's understanding is correct.\"",
+  "2.2": "Same June 15, 1967 ruling: \"any Senator may have the same divided\"; division of the Dodd censure resolution's two charges held appropriate.",
+  "2.3": "p. 32409 Allen: \"I ask for a division of the amendment. I have a right to call for that.\" Chair: \"The Senator demanded the division, and he has a right to do so\"; amendment \"may be divided in two parts, 5(a) and 5(b).\"",
+  "3.0": "Division of S. Res. 112 (Dodd censure) into charges (a) and (b): p. 16989 Holland recalls \"that any Senator had the right to ask for a division\" and that if one were ordered \"it was as if we were voting on two separate resolutions\"; pp. 16991-92 the Chair explains the votes on paragraph (a) and then (b).",
+  "4.0": "Dominick: \"I should like to ask for a division of the amendment\" and a \"separate vote on that particular amendment\" (page 3, lines 23-24); Chair asks \"How does the Senator from Colorado wish to divide the amendment?\"",
+  "5.0": "Talmadge: \"two different propositions. Therefore, under the rule XVIII, I request that they be divided\"; the Senator from Georgia \"has a right to demand a division of the question\".",
+  "5.1": "p. 15907 Kuchel asks that section 9 of the Goldwater amendments be considered separately; Chair: \"The Senator has a right to have a division made.\"; p. 15929 the vote comes \"first ... on to the first portion of the Goldwater amendments\".",
+  "6.0": "Chair: the matter \"to be stricken by the amendment offered by the Senator from Wyoming contains two separate propositions, under the rule the Senator could demand a division\"; \"A division is demanded. The question is on the first half of the amendment to strike section 2.\"",
+  "7.0": "Long: \"I ask that my amendment be divided to the extent that we vote first on the language that appears on page 3, lines 2 through 8\"; afterwards \"I ask for the yeas and nays on the first proposition. The yeas and nays were ordered.\" The yeas and nays were ordered after the division, on the first part only; pp. 5531-34 show no case of a division demanded after yeas and nays had been ordered on the question.",
+  "8.0": "Amendment inserts several new sections (\"At the appropriate place in the bill, insert ... SEC.\"); p. 30777: \"I ask that the question be divided and that a separate vote be taken on each of the following parts\"; Chair: \"the question is divided.\"",
+  "9.0": "p. 14157 McClellan: \"May I ask for the division at this time?\" Chair: \"It is not the pending business at this time. The Senator may propound that request after the vote on the Hart\" substitute.",
+  "10.0": "Green asks \"under rule XVIII ... the two propositions contained in Senate Resolution No. 220 be divided\" (two Resolved clauses on Langer); \"The VICE PRESIDENT. The request will be granted, under the rule.\"",
+  "10.1": "Chair (June 15, 1967): \"the Senate, in 1942 set the precedent to permit a division of the question on the adoption of a resolution, which contained two separate provisions.\"",
+  "11.0": "p. 16996 Chair: lines 3-6 on page 2 \"still be open to amendment\"; p. 16988: if the Senate \"accepts subdivision (b), then the entire resolution will be before the Senate, not subject to further amendment\"; Chair: additional \"language could be added at the end of the resolution\"; pp. 16991-92 order of the two votes.",
+  "12.0": "p. 16996 Stennis modifies S. Res. 112 into \"part 1\" and \"part 2\"; p. 16997 Holland: \"whether my request for a division is applicable to the modified resolution.\" Chair: \"It is applicable.\" \"It still stands with regard to the modified resolution.\"",
+  "13.0": "p. 19726 Chair: \"This resolution has been divided and the sections will be voted on separately, and they are amendable separately\"; \"There would be no need to vote on the resolution as a whole, as amended, after each section has been voted on separately\"; \"If new matter is added at the end of the resolution, then the resolution as amended would be voted on.\"",
+  "14.0": "p. 42533 Chair: \"when you have a demand for a division, you vote on the first part of the division first and the second part second\"; UC on titles IX and X of the Pastore amendment; Senate business continues to the top of p. 42535.",
+  "14.2": "\"The order of voting, according to the Parliamentarian, will be the order in which it is printed. Part IV will be voted on initially.\"",
+  "14.3": "June 20, 1967 p. 16361: Chair: \"the first question, the question having been divided, would come on the adoption of lines 1 through 10 ... and lines 3 through 6, inclusive, on page 2; and the second question\"; Long asks for UC to vote \"the (b) charge first and the (a) charge second\".",
+  "15.1": "p. 15929: \"The vote first would come on to the first portion of the Goldwater amendments, as modified. After that was disposed of, there would be a vote on the second portion\".",
+  "16.0": "Mathias asks to have section (b) voted first; Chair: that \"would require unanimous consent.\" \"Mr. CANNON. I object.\"",
+  "17.0": "After objection, the Chair: \"since the yeas and nays have not been order, the author of the amendment may withdraw his amendment and offer section (b) as an amendment\"; Mathias: \"I will withdraw the amendment and offer section (b)\".",
+  "18.0": "p. 43457: Harris's UC that after time expires on the amendment and \"amendments to this amendment ... To either part of it\" there be two back-to-back votes; Byrd: \"any amendments to the second part must be offered and votes be conducted thereon before the vote on the first part\"; Chair: \"That is the Chair's understanding of the unanimous-consent agreement.\"",
+  "19.0": "p. 42533 Chair: if amendments are offered to title X \"following the vote on title IX, it is the Chair's opinion that would be in order without debate\"; p. 42534 UC that amendments to either title be disposed of before votes on title 9 then title 10.",
+  "19.1": "p. 43457 Chair: without UC \"other amendments would be in order\" and amendments to the second part would be taken up; UC needed to dispose of amendments to both parts first.",
+  "21.0": "p. 28585 Allen: \"it is out of order to move to table all six parts. The motion to table must be directed to part 1.\"; p. 28586 Chair: \"the Chair rules that the motion is not in order. Only division 1 can be tabled\".",
+  "22.0": "McNary wants \"a vote on the adoption or rejection of the title\" (title I of the relief joint resolution); Chair: \"The Chair does not see any parliamentary way by which there can be a direct vote on that\"; Senators may instead move \"to strike out title I or to amend it\".",
+  "23.0": "p. 15242 Roth: \"I ask unanimous consent that the question be divided ... On the final vote-titles I and II\" (\"it is so ordered\"); p. 15254 \"On title I; unanimous consent having been granted to vote separately on each part.\"; \"So the first part of the bill, title I, was passed.\"",
+  "24.0": "Walsh asks that the question on final passage \"be divided so that the vote will be taken separately upon title 1 and title 2\"; VP: \"on the final passage of a bill no separate vote can be had.\"",
+  "26.0": "Same Feb. 16, 1932 ruling: \"on the final passage of a bill no separate vote can be had\"; Norris: \"Nobody has ever suggested for a moment that when we come to the final passage of a bill separate votes may be had on the various titles.\"",
+  "27.0": "Journal p. 117: \"Mr. Lodge asked for a division of the question\"; \"On the question to agree to the first branch of the motion\" (to disagree); Lodge's point that the House amendments \"should be divided\" is overruled; Hardwick's motion \"that the Senate concur in the amendments ... with the following amendment\".",
+  "27.1": "pp. 3932-36: Lodge: \"I make the point that the motion be divided\"; the VP rules that \"the proposition to agree to all these amendments on one motion is not divisible\"; Hardwick's motion to concur with an amendment: \"His motion has precedence\".",
+  "28.0": "Case: incorporating the first recommendation in the Flanders resolution text \"would separate the two propositions and automatically insure a separate vote on each amendment\"; Chair: \"the two paragraphs will be voted on separately.\"",
+  "29.0": "Hayden's motion that the Senate recede from its amendments 8 and 17; VP: \"Only by unanimous consent can both amendments be voted on at the same time.\" Wherry objects (\"Let us vote on the amendments one at a time\").",
+  "30.0": "Journal p. 32: \"Mr. Hitchcock demanded a division of the question, so that a separate vote might be taken upon those proposed for chairmen of the various committees and upon those persons constituting the membership thereof.\"",
+  "30.1": "pp. 314-27: debate on Hitchcock's demand \"under Rule XVIII\" for a separate vote on chairmen; Chair: \"The Chair rules that the question is divisible\".",
+  "31.0": "UC agreement for votes on the sugar bill (Apr. 11) and the army bill (Apr. 18): \"Mr. POINDEXTER ... I ask for a division of this question\"; Chair: \"That is the Senator's privilege.\" and \"The Chair will still hold that it is a divisible question.\"",
+  "32.0": "Executive session: \"Under the order of the Senate, the nominations of Gen. Richard P. Williams and Gen.\" Russell are considered together; Senator asks \"that the nominations be considered separately\"; Chair: \"the Senator is within his rights in asking that the nominations be separately considered.\"",
+  "33.0": "Four-Power treaty in Committee of the Whole: \"The question is on agreeing to article 1\"; \"So article 1 of the treaty was agreed to\"; likewise \"So article 2 was agreed to\", \"So article 3 was agreed to\", \"So article 4 was agreed to\" (separate votes, pp. 4487-90).",
+  "33.2": "p. 4686: treaty read and \"agreed to\" \"article by article\" (articles 1-13 separately, article 3 after a quorum call).",
+  "34.0": "Knox's reservation: Robinson's point of order that it is \"a qualified resolution of ratification\" (overruled); Brandegee asks \"for a division of this reservation\"; Chair rules \"that the reservation is not susceptible of division.\"",
+  "35.0": "Journal p. 53: question of order that Hendricks's amendment, \"being a proposition to strike out and insert, was not susceptible of division in any of its parts\"; decided \"That on a proposition to strike out and insert it is not in order to call for a division of the part proposed to be inserted\".",
+  "35.2": "Chair reads Rule XVIII: \"Is the Senator's amendment a motion to strike out and insert? If that is the case, it cannot be divided.\"",
+  "35.3": "Curtis asks for \"a separate vote on that part which strikes out, and a separate vote on the language to be inserted\"; VP: \"a motion to strike and insert is not divisible, under the rules.\"",
+  "35.4": "\"Mr. CASE of South Dakota. Is an amendment to strike and insert divisible?\" Chair: \"It is not divisible.\"",
+  "35.5": "p. 9181 Chair: \"They are not now divisible because unanimous consent has been agreed to to consider them en bloc.\" Nelson: \"it takes unanimous consent before we divide the question.\" These amendments are indivisible because of an en bloc UC, not because they strike out and insert; no strike-and-insert division ruling is on pp. 9181-82.",
+  "36.0": "p. 26686 Holland asks for \"a division of these two titles\" on final vote; Chair: Senator \"would not have the right to have the titles divided\"; the precedent is read: a bill read the third time \"is not susceptible of a division ... but must be voted upon as a whole\".",
+  "38.0": "During the roll call on Humphrey's motion to recommit with instructions, Case asks: \"Is the question divisible\"; Chair: \"The question is not divisible at this stage, if ever.\" \"The call of the roll could not in any event be interrupted for that purpose.\"",
+  "39.0": "\"The order of voting, according to the Parliamentarian, will be the order in which it is printed. Part IV will be voted on initially.\"",
+  "40.0": "June 14, 1958: yeas and nays ordered on the Ervin amendment; Mundt asks under Rule XVIII that it \"be divided\"; p. 11213 Chair: \"the yeas and nays automatically apply to both branches of the amendment\"; roll calls on the first and second branches.",
+  "40.1": "Smathers: \"on this amendment I ask for the yeas and nays. The yeas and nays were ordered.\" Russell has requested a division; Chair: \"on the division of the amendment, the yea and nay vote will apply to both parts of the amendment.\"",
+  "40.2": "p. 32409: yeas and nays ordered, then Allen asks a division; Allen: the yeas and nays \"would apply to each separate portion of the amendment as divided.\" Chair: \"The Senator is correct.\"",
+  "41.0": "\"Do we have the yeas and nays on both?\" Chair: \"yeas and nays having been authorized for the division, it applies to both.\"",
+  "42.0": "After the question is divided, Goodell asks for \"The yeas and nays on both\"; Byrd: \"I ask unanimous consent that it may be in order to order the yeas and nays on both questions.\" \"The yeas and nays were ordered.\""
+ },
+ "day_cites": {
+  "14": [
+   {
+    "span": "see also p. 16361",
+    "kind": "record",
+    "dates": "June 20, 1967",
+    "sess": "90-1",
+    "pages": "p. 16361"
+   }
+  ],
+  "33": [
+   {
+    "span": "Mar. 28, 1922, 67-2, Executive Journal, p. 623",
+    "kind": "record",
+    "dates": "Mar. 28, 1922",
+    "sess": "67-2",
+    "pages": "p. 4686"
+   },
+   {
+    "span": "Record, p. 4686",
+    "kind": "record",
+    "dates": "Mar. 28, 1922",
+    "sess": "67-2",
+    "pages": "p. 4686"
+   }
+  ]
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "config": {
+  "running_head": ["SENATE PROCEDURE", "FEDERAL PAY INCREASES"],
+  "part": 60,
+  "kw_main": "disclos",
+  "keywords": [["disclos", "[Dd]isclos|DISCLOS"]],
+  "toc_opening": ["Rule "],
+  "page_start": {"843": 370},
+  "page_cut": {"843": [[620, 700]]},
+  "page_end": {"844": 225},
+  "text_links": [["title I of the Ethics in Government Act of 1978", ["stat-92-1824"]]]
+ },
+ "tokens": {},
+ "seqs": [],
+ "cite_fixes": {},
+ "markers": {}
+}

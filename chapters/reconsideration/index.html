@@ -1,0 +1,1208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Riddick&#39;s: Reconsideration</title>
+<meta name="claude:search" content="A reading edition of the Reconsideration chapter of Riddick's Senate Procedure (1992). It opens on a contents page of the chapter's 54 topics; picking one starts the text there, and it runs on from topic to topic. Clicking any sentence shows what its footnote cites (Congressional Record and Senate Journal pages, Senate rules, the U.S. Code) as PDF pages beside the text. It also has a chapter search, a citation index and copy-ready citations.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121418);--ink:light-dark(#17191e,#e8e8e5);--mute:light-dark(#5c616a,#a4a9b0);--line:light-dark(#e4e6ea,#2a2e35);--line2:light-dark(#cdd1d8,#3b4049);--panel:light-dark(#f5f6f8,#1a1d22);--acc:light-dark(#1e44c0,#9cb1ff);--accink:light-dark(#ffffff,#0c1230);--hov:light-dark(#f1f4fc,#1c2234);--sel:light-dark(#e0e8fc,#283359);--warn:light-dark(#9a3412,#fdba74);--warnbg:light-dark(#fdf1e7,#2c1f15);--infobg:light-dark(#eef2fc,#1a2033);--ok:light-dark(#166534,#86efac);--flash:light-dark(#fff0a3,#5a4a00);--serif:"Source Serif 4",Georgia,"Times New Roman",serif;--sans:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;--gut:max(2.2vw,16px)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html{scroll-padding-top:68px;-webkit-text-size-adjust:100%}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 var(--sans);overflow-x:clip}
+button,input{font:inherit;color:inherit}
+a{color:var(--acc)}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+h1{font:600 clamp(34px,5.2vw,52px)/1.05 var(--serif);letter-spacing:-.012em;margin:0 0 20px;text-wrap:balance}
+.src{font:500 15px/1.4 var(--sans);color:var(--mute);margin:0 0 12px}
+.nw{white-space:nowrap}
+.lead{font:17px/1.6 var(--sans);color:var(--mute);max-width:62ch;margin:0 0 28px}
+.lead b{color:var(--ink);font-weight:600}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:8px 20px;border-radius:10px;border:1px solid var(--line2);background:var(--bg);color:var(--ink);font:500 16px/1.25 var(--sans);text-decoration:none;cursor:pointer;text-align:left}
+.btn:hover{background:var(--hov)}
+.btn.primary{background:var(--acc);border-color:var(--acc);color:var(--accink)}
+.btn.primary:hover{filter:brightness(1.1)}
+
+/* top bar */
+.bar{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
+.bar .in{max-width:1480px;margin:0 auto;padding:0 var(--gut);min-height:58px;display:flex;align-items:center;gap:16px}
+.bt{flex:1;display:flex;flex-direction:column;line-height:1.25;overflow:hidden}
+.bt span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#bk{font:500 13px var(--sans);color:var(--mute)}
+#tp{font:600 16px var(--serif)}
+.tabs{display:flex;gap:4px;flex:none}
+.tabs button{position:relative;min-height:44px;padding:0 14px;border:0;border-radius:8px;background:none;color:var(--mute);font:500 15px var(--sans);cursor:pointer;white-space:nowrap}
+.tabs button:hover{color:var(--ink);background:var(--hov)}
+.tabs button[aria-current=true]{color:var(--ink);font-weight:600}
+.tabs button[aria-current=true]::after{content:"";position:absolute;left:12px;right:12px;bottom:-7px;height:2px;border-radius:2px;background:var(--acc)}
+.tabs .sm{display:none}
+.homebtn{flex:none;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 12px 0 10px;margin-left:-10px;border-radius:8px;color:var(--ink);text-decoration:none;font:500 15px var(--sans);white-space:nowrap}
+.homebtn:hover{background:var(--hov)}
+.homebtn svg{width:20px;height:20px;flex:none}
+.homebtn + .bt{border-left:1px solid var(--line);padding-left:16px}
+@media(max-width:639px){.bt{display:none}.tabs{flex:1}.tabs button{flex:1;padding:0 6px}.tabs .lg{display:none}.tabs .sm{display:inline}}
+@media(max-width:639px){.bar .in{gap:6px}.homebtn{padding:0 12px;margin-left:-6px}.homebtn .hl{display:none}}
+
+/* views */
+body[data-view=home] .layout{display:none}
+body:not([data-view=home]) #home{display:none}
+body[data-view=index] #read{display:none}
+body[data-view=read] #ixview{display:none}
+body:not([data-view=read]) #back{display:none}
+
+/* contents page */
+#home{max-width:1000px;margin:0 auto;padding:clamp(32px,6vw,72px) var(--gut) 8px}
+.ctas{display:flex;flex-wrap:wrap;gap:10px;align-items:stretch}
+#cont{flex-direction:column;align-items:flex-start;max-width:100%}
+#cont .k{font-weight:600}
+#cont .v{font-size:14px;font-weight:400;opacity:.9;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#loadstate{font-size:14px;color:var(--mute);margin:12px 0 0}
+.stats{display:flex;flex-wrap:wrap;gap:8px 28px;list-style:none;margin:28px 0 0;padding:20px 0 0;border-top:1px solid var(--line);color:var(--mute);font-size:15px}
+.stats b{font:600 21px var(--serif);color:var(--ink);margin-right:6px}
+.find{margin:44px 0 0}
+.find label{display:block;font:600 16px var(--sans);margin:0 0 8px}
+.qwrap{position:relative}
+.qwrap svg{position:absolute;left:16px;top:50%;width:20px;height:20px;margin-top:-10px;color:var(--mute);pointer-events:none}
+#q{width:100%;min-height:52px;padding:10px 16px 10px 48px;font-size:17px;border:1px solid var(--line2);border-radius:12px;background:var(--bg)}
+#q:focus{border-color:var(--acc)}
+.lh{font:600 clamp(24px,2.6vw,28px)/1.2 var(--serif);margin:48px 0 0;padding:0 0 12px;border-bottom:1px solid var(--ink)}
+#nomatch{color:var(--mute);margin:14px 0 0}
+.az{columns:2 360px;column-gap:56px}
+.grp{break-inside:avoid;padding-top:20px}
+.grp.opening{padding-top:12px}
+.grp h3{font:600 24px/1 var(--serif);margin:0 0 6px;padding:0 0 8px;border-bottom:1px solid var(--line)}
+.tl{list-style:none;margin:0;padding:0}
+.tl a{display:flex;align-items:baseline;gap:16px;min-height:44px;padding:10px;margin:0 -10px;border-radius:8px;text-decoration:none;color:var(--ink)}
+.tl a:hover{background:var(--hov)}
+.tl .t{flex:1;font:17px/1.35 var(--serif)}
+.tl .pg{flex:none;font:500 14px var(--sans);color:var(--mute);font-variant-numeric:tabular-nums}
+.tl a[aria-current=true]{background:var(--sel)}
+.tl a[aria-current=true] .t{font-weight:600}
+.hd .tl li.mj{border-bottom:1px solid var(--line);margin:0 0 6px}
+.hd .tl li.mj .t{font:600 22px/1.25 var(--serif)}
+.tl li.sh a{padding-left:34px}
+.tl li.sh .t{font-size:16px}
+#results{margin:0 0 8px}
+#results .rc{font-size:15px;color:var(--mute);margin:12px 0 4px}
+#results ol{list-style:none;margin:0;padding:0}
+#results li button{display:block;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);padding:12px 8px;cursor:pointer;font:16px/1.5 var(--serif);color:var(--ink)}
+#results li button:hover{background:var(--hov)}
+#results .w{display:block;font:600 13px/1.4 var(--sans);color:var(--mute);margin-bottom:3px}
+mark{background:var(--flash);color:inherit;border-radius:2px;padding:0 1px}
+
+/* reading page and citation index */
+.layout{max-width:1480px;margin:0 auto;padding:0 var(--gut) 56px;display:grid;grid-template-columns:minmax(0,1fr);gap:clamp(28px,4vw,64px);align-items:start}
+@media(min-width:900px){.layout{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}#viewer{position:sticky;top:74px;max-height:calc(100vh - 90px);overflow:auto;margin-top:clamp(24px,4vw,48px)}}
+.chead{padding:clamp(24px,4vw,48px) 0 0;max-width:34em;font-size:18px}
+.chead h1{margin-bottom:32px}
+#text{max-width:34em;font-size:18px}
+#text section.sec+section.sec{margin-top:52px;padding-top:40px;border-top:1px solid var(--line)}
+#text h2{font:600 clamp(23px,2.1vw,27px)/1.2 var(--serif);margin:0 0 .8em;text-wrap:balance}
+#text p{font:1em/1.72 var(--serif);margin:0 0 1em;text-indent:1.5em}
+#text h2+p{text-indent:0}
+#text p.item{text-indent:-1em;padding-left:2.5em;margin-bottom:.5em}
+#text p.see{text-indent:0;font-size:.92em;font-style:italic;color:var(--mute)}
+p.cont{font-style:italic;color:var(--mute);margin:0 0 1em}p.cont a{color:var(--acc)}
+#text p.form{text-indent:0;padding-left:1.2em;border-left:2px solid var(--line2);font-size:.95em}
+#text p.form.ctr{text-align:center;padding-left:0;border-left:0;font-style:italic;color:var(--mute)}
+#text p.lab{text-indent:0;text-align:center;font-style:italic;color:var(--mute);margin:1.4em 0 .7em}
+#text p.lab.date{text-align:left;font-style:normal;font-weight:600;color:var(--ink);margin:1.3em 0 .5em}
+#text h2.major{font-size:clamp(27px,2.6vw,33px)}
+#text h2.sh{font-size:clamp(20px,1.8vw,22px)}
+#text section.sec+section.lv3{margin-top:2.4em;padding-top:0;border-top:0}
+#text section.gh+section.sec{margin-top:0;padding-top:0;border-top:0}
+#text figure.chart{margin:2em 0 2.2em;text-align:center}
+#text figure.chart img{display:block;width:100%;max-width:520px;height:auto;margin:0 auto;background:#fff;border-radius:6px;box-shadow:0 1px 2px rgba(0,0,0,.08),0 4px 16px rgba(0,0,0,.08)}
+#text figure.chart.wide img{max-width:100%}
+#text figure.chart figcaption{font:500 15px/1.4 var(--sans);color:var(--mute);margin:12px 0 0}
+#text figure.chart .fp{white-space:nowrap}
+hr.formrule{border:0;border-top:1px solid var(--line);margin:1.5em 30%}
+@media(max-width:600px){#text,.chead{font-size:17px}#text p{line-height:1.68}}
+.cl{cursor:pointer;border-radius:3px;padding:1px 0;box-decoration-break:clone;-webkit-box-decoration-break:clone;transition:background-color .12s}
+.cl:hover{background:var(--hov)}
+.cl[aria-pressed=true]{background:var(--sel);box-shadow:0 2px 0 var(--acc)}
+.cl sup{font:500 13px var(--sans);color:var(--mute);padding-left:2px;vertical-align:super;line-height:0}
+.pb{display:inline-block;font:500 13px/1 var(--sans);font-style:normal;color:var(--mute);border:1px solid var(--line2);border-radius:4px;padding:2px 5px;margin:0 4px;vertical-align:2px;text-indent:0}
+h2 .pb{margin:0 10px 0 0;vertical-align:4px}
+.law,.xref{font:inherit;color:var(--acc);background:none;border:0;padding:0;margin:0;cursor:pointer;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px;text-indent:0}
+.law[aria-pressed=true],.xref[aria-pressed=true]{background:var(--sel);color:var(--ink);text-decoration:none;border-radius:3px}
+#text h2 .law{color:inherit;text-decoration-color:var(--acc);text-decoration-thickness:2px;text-underline-offset:6px}
+#text h2 .law:hover{color:var(--acc)}
+a.xref{font-style:normal}
+.flash{animation:fl 2.2s ease-out}
+@keyframes fl{0%,40%{background:var(--flash)}100%{background:transparent}}
+
+/* sources panel */
+#viewer{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px 22px 24px}
+.vtop{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+.quote{font:italic 16px/1.5 var(--serif);margin:0 0 12px;color:var(--mute)}
+.close{flex:none;min-height:44px;padding:0 16px;border-radius:10px;border:1px solid var(--line2);background:var(--bg);font-weight:500;cursor:pointer}
+.fnlabel{font:600 14px var(--sans);color:var(--mute);margin:0 0 6px}
+.mq{font:italic 16px/1.5 var(--serif);margin:0 0 8px}
+.fntext{font:17px/1.85 var(--serif);margin:0 0 18px;padding-bottom:18px;border-bottom:1px solid var(--line2)}
+.ref{font:inherit;color:var(--acc);background:none;border:0;padding:3px 2px;margin:0;cursor:pointer;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px;text-align:left}
+.ref[aria-pressed=true]{color:var(--ink);background:var(--sel);border-radius:3px;text-decoration:none;box-shadow:0 2px 0 var(--acc)}
+.ibid{color:var(--mute)}
+#viewer h2{font:600 24px/1.2 var(--serif);margin:0 0 4px}
+.sub{color:var(--mute);margin:0 0 14px;font-size:15px}
+.flagnote,.infonote{font-size:15px;line-height:1.5;border-radius:8px;padding:10px 14px;margin:0 0 10px}
+.flagnote{color:var(--warn);background:var(--warnbg)}
+.infonote{background:var(--infobg)}
+.acts{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 8px}
+.acts a,.acts button{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:10px;font:500 15px var(--sans);text-decoration:none;border:1px solid var(--line2);color:var(--ink);background:var(--bg);cursor:pointer}
+.acts a:hover,.acts button:hover{background:var(--hov)}
+.acts .primary,.acts .primary:hover{background:var(--acc);border-color:var(--acc);color:var(--accink)}
+.said{font-size:14px;color:var(--mute);margin:0 0 8px;min-height:1.2em;overflow-wrap:anywhere}
+.said .sel{user-select:all;color:var(--ink);background:var(--bg);padding:2px 4px;border-radius:4px}
+.pstate{font-size:14px;color:var(--mute);margin:6px 0}
+.pages{display:grid;gap:16px}
+.pages figure{margin:0;overflow:auto;background:#fff;border-radius:6px;box-shadow:0 1px 2px rgba(0,0,0,.08),0 4px 16px rgba(0,0,0,.08)}
+.sheet{background:#fff;aspect-ratio:8.5/11;width:100%}
+.zoom .sheet{width:220%}
+.sheet canvas{display:block;width:100%;height:100%}
+.pages figcaption{font-size:13px;color:#5b5f66;padding:7px 12px;background:#fff;border-top:1px solid #e6e7ea;position:sticky;left:0}
+details{margin-top:16px;font-size:15px}
+summary{cursor:pointer;min-height:44px;display:flex;align-items:center;color:var(--mute);font-weight:500}
+ul.checks{list-style:none;padding:0;margin:4px 0 0}
+.checks li{padding:3px 0 3px 26px;position:relative}
+.checks li::before{position:absolute;left:0;font-weight:700}
+.checks .y::before{content:"✓";color:var(--ok)}
+.checks .n::before{content:"!";color:var(--warn);left:6px}
+.flaghint{color:var(--mute);margin:10px 0 0}
+.empty{color:var(--mute);margin:0}
+.scrim{display:none}
+@media(max-width:899px){
+ #viewer{position:fixed;left:0;right:0;bottom:0;height:88vh;height:88dvh;overflow:auto;z-index:30;border:0;border-radius:18px 18px 0 0;padding:12px 18px 28px;box-shadow:0 -12px 32px rgba(0,0,0,.25);transform:translateY(105%);transition:transform .25s ease;visibility:hidden}
+ #viewer.open{transform:none;visibility:visible}
+ #viewer::before{content:"";display:block;width:40px;height:4px;border-radius:2px;background:var(--line2);margin:0 auto 12px}
+}
+.scrim.open{display:block;position:fixed;inset:0;background:rgba(0,0,0,.35);z-index:29}
+@media(min-width:900px){.close,.quote{display:none}}
+
+/* back button */
+#back{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);z-index:25;min-height:46px;padding:0 20px;border-radius:23px;border:0;background:var(--ink);color:var(--bg);font:500 15px var(--sans);box-shadow:0 8px 24px rgba(0,0,0,.25);cursor:pointer;max-width:calc(100vw - 32px);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+
+/* citation index */
+#ixview{padding-top:clamp(24px,4vw,48px)}
+#ixview h2{font:600 clamp(32px,4vw,44px)/1.05 var(--serif);margin:0 0 14px}
+.ixfind{display:block;max-width:520px;margin:0 0 16px}
+.ixfind span{display:block;font:600 15px var(--sans);margin:0 0 6px}
+#ixq{width:100%;min-height:48px;font-size:16px;padding:8px 14px;border-radius:10px;border:1px solid var(--line2);background:var(--bg)}
+#ixq:focus{border-color:var(--acc)}
+.ixnav{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 8px;padding:0;list-style:none}
+.ixnav a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:1px solid var(--line2);border-radius:22px;text-decoration:none;color:var(--ink);font-size:15px}
+.ixnav a:hover{background:var(--hov)}
+#ixview h3{font:600 23px/1.2 var(--serif);margin:36px 0 8px;scroll-margin-top:72px}
+#ixview h3 span{color:var(--mute);font:500 14px var(--sans);margin-left:8px}
+table.ix{border-collapse:collapse;width:100%;font-size:15px}
+.ix th{text-align:left;font-size:13px;color:var(--mute);font-weight:600;border-bottom:1px solid var(--ink);padding:8px}
+.ix td{border-bottom:1px solid var(--line);padding:4px 8px;vertical-align:top}
+.ix td.d{white-space:nowrap;color:var(--mute);font-variant-numeric:tabular-nums;padding-top:10px}
+.ix .ixc{font:inherit;color:var(--acc);background:none;border:0;padding:6px 0;text-align:left;cursor:pointer;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px;min-height:36px}
+.ix .ixc[aria-pressed=true]{color:var(--ink);background:var(--sel);text-decoration:none}
+.ix .by a{display:inline-block;padding:6px 3px;min-width:24px}
+.ix tr[hidden]{display:none}
+@media(max-width:600px){.ix td.d{white-space:normal}table.ix{font-size:14px}}
+
+footer{max-width:1480px;margin:48px auto 0;padding:28px var(--gut) 72px;border-top:1px solid var(--line);color:var(--mute);font-size:14px;line-height:1.6}
+body[data-view=home] footer{max-width:1000px}
+footer p{margin:0 0 10px;max-width:90ch}
+footer a{color:inherit}
+.src a{color:inherit;text-decoration-color:var(--line2);text-underline-offset:3px}
+.src a:hover{color:var(--acc);text-decoration-color:currentColor}
+.endnav{max-width:34em;margin:64px 0 0;padding:28px 0 0;border-top:1px solid var(--line)}
+.endnav p{margin:0 0 16px;font:18px/1.5 var(--serif);color:var(--mute)}
+.endnav p b{color:var(--ink);font-weight:600}
+@media(prefers-reduced-motion:reduce){#viewer,.cl{transition:none}.flash{animation:none;outline:3px solid var(--acc)}}
+</style>
+</head>
+<body data-view="home">
+<header class="bar"><div class="in">
+ <a class="homebtn" href="https://claude.ai/artifact/87hiW6ARzYdRLaLfUNR2H1" aria-label="All chapters" title="All chapters of Riddick's Senate Procedure"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5.5 9v11h4.5v-6h4v6h4.5V9"/></svg><span class="hl">All chapters</span></a>
+ <div class="bt"><span id="bk">Riddick's Senate Procedure (1992)</span><span id="tp">Reconsideration</span></div>
+ <nav class="tabs" aria-label="Views"><button id="tab-home" aria-current="true">Contents</button><button id="tab-read" aria-current="false">Read</button><button id="tab-index" aria-current="false"><span class="lg">Citation index</span><span class="sm">Index</span></button></nav>
+</div></header>
+
+<section id="home" aria-label="Contents">
+ <p class="src"><a href="https://claude.ai/artifact/87hiW6ARzYdRLaLfUNR2H1">Riddick's Senate Procedure (1992)</a> · <span class="nw">pages 1124–1149</span></p>
+ <h1>Reconsideration</h1>
+ <p class="lead">Pick a topic to start reading there. The chapter runs on from one topic to the next, so you can keep scrolling. <b>Click any sentence</b> to see what its footnote cites, shown as the original printed pages beside the text.</p>
+ <div class="ctas"><button id="cont" class="btn primary" hidden><span class="k">Continue reading</span><span class="v" id="contv"></span></button><button id="start" class="btn primary">Start reading</button></div>
+ <p id="loadstate" role="status">Loading citations…</p>
+ <ul class="stats"><li><b>54</b>topics</li><li><b>203</b>footnotes</li><li><b>455</b>citations</li><li><b>316</b>source PDFs</li></ul>
+ <div class="find">
+  <label for="q">Search the chapter</label>
+  <div class="qwrap"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg><input id="q" type="search" placeholder="Words in the text or the footnotes" autocomplete="off" spellcheck="false"></div>
+ </div>
+ <h2 class="lh">Topics</h2>
+ <p id="nomatch" hidden>No topic titles match.</p>
+ <div id="toclist">
+<div class="az">
+<section class="grp opening" aria-label="Introduction"><ol class="tl"><li><a href="#introduction" data-id="introduction" data-full="Introduction"><span class="t">Introduction</span><span class="pg">1124</span></a></li></ol></section>
+<section class="grp"><h3>A</h3><ol class="tl"><li><a href="#adjournment-resolution" data-id="adjournment-resolution" data-full="Adjournment Resolution"><span class="t">Adjournment Resolution</span><span class="pg">1125</span></a></li><li><a href="#adoption-of-motion" data-id="adoption-of-motion" data-full="Adoption of Motion"><span class="t">Adoption of Motion</span><span class="pg">1126</span></a></li><li><a href="#amendments-between-houses-reconsideration-of" data-id="amendments-between-houses-reconsideration-of" data-full="Amendments Between Houses, Reconsideration of"><span class="t">Amendments Between Houses, Reconsideration of</span><span class="pg">1126</span></a></li><li><a href="#amendments-to-a-bill-reconsideration-of" data-id="amendments-to-a-bill-reconsideration-of" data-full="Amendments to a Bill, Reconsideration of"><span class="t">Amendments to a Bill, Reconsideration of</span><span class="pg">1126</span></a></li><li><a href="#amendments-to-motion-to-reconsider" data-id="amendments-to-motion-to-reconsider" data-full="Amendments to Motion To Reconsider"><span class="t">Amendments to Motion To Reconsider</span><span class="pg">1128</span></a></li></ol></section>
+<section class="grp"><h3>C</h3><ol class="tl"><li><a href="#calendar-call-motions-to-reconsider-during" data-id="calendar-call-motions-to-reconsider-during" data-full="Calendar Call,Motions To Reconsider During"><span class="t">Calendar Call,Motions To Reconsider During</span><span class="pg">1128</span></a></li><li><a href="#cloture" data-id="cloture" data-full="Cloture"><span class="t">Cloture</span><span class="pg">1129</span></a></li><li><a href="#conference-reports-reconsideration-of" data-id="conference-reports-reconsideration-of" data-full="Conference Reports, Reconsideration of"><span class="t">Conference Reports, Reconsideration of</span><span class="pg">1129</span></a></li><li><a href="#conference-requested-bill-reconsidered" data-id="conference-requested-bill-reconsidered" data-full="Conference Requested—Bill Reconsidered"><span class="t">Conference Requested—Bill Reconsidered</span><span class="pg">1129</span></a></li><li><a href="#consideration-of-bill-reconsidered" data-id="consideration-of-bill-reconsidered" data-full="Consideration of Bill Reconsidered"><span class="t">Consideration of Bill Reconsidered</span><span class="pg">1129</span></a></li><li><a href="#consideration-of-motion-to-reconsider" data-id="consideration-of-motion-to-reconsider" data-full="Consideration of Motion To Reconsider"><span class="t">Consideration of Motion To Reconsider</span><span class="pg">1129</span></a></li></ol></section>
+<section class="grp"><h3>D</h3><ol class="tl"><li><a href="#debate-of-motion-to-reconsider" data-id="debate-of-motion-to-reconsider" data-full="Debate of Motion To Reconsider"><span class="t">Debate of Motion To Reconsider</span><span class="pg">1131</span></a></li></ol></section>
+<section class="grp"><h3>E</h3><ol class="tl"><li><a href="#eligibility-of-senators-to-enter-motion-to-reconsider" data-id="eligibility-of-senators-to-enter-motion-to-reconsider" data-full="Eligibility of Senators To Enter Motion To Reconsider"><span class="t">Eligibility of Senators To Enter Motion To Reconsider</span><span class="pg">1132</span></a></li><li><a href="#en-bloc-reconsideration" data-id="en-bloc-reconsideration" data-full="En Bloc Reconsideration"><span class="t">En Bloc Reconsideration</span><span class="pg">1132</span></a></li><li><a href="#enrolled-bills-reconsideration-of" data-id="enrolled-bills-reconsideration-of" data-full="Enrolled Bills, Reconsideration of"><span class="t">Enrolled Bills, Reconsideration of</span><span class="pg">1132</span></a></li><li><a href="#entering-of-motion-to-reconsider" data-id="entering-of-motion-to-reconsider" data-full="Entering of Motion To Reconsider"><span class="t">Entering of Motion To Reconsider</span><span class="pg">1132</span></a></li><li><a href="#entering-of-motions-to-reconsider-when-they-must-be-accompanied" data-id="entering-of-motions-to-reconsider-when-they-must-be-accompanied" data-full="Entering of Motions To Reconsider—When They Must Be Accompanied by Requests To Return Papers"><span class="t">Entering of Motions To Reconsider—When They Must Be Accompanied by Requests To Return Papers</span><span class="pg">1135</span></a></li></ol></section>
+<section class="grp"><h3>F</h3><ol class="tl"><li><a href="#filing-of-motion" data-id="filing-of-motion" data-full="Filing of Motion"><span class="t">Filing of Motion</span><span class="pg">1135</span></a></li></ol></section>
+<section class="grp"><h3>H</h3><ol class="tl"><li><a href="#house-amendments-reconsideration-of" data-id="house-amendments-reconsideration-of" data-full="House Amendments, Reconsideration of"><span class="t">House Amendments, Reconsideration of</span><span class="pg">1135</span></a></li></ol></section>
+<section class="grp"><h3>M</h3><ol class="tl"><li><a href="#motions-in-order-and-number-of" data-id="motions-in-order-and-number-of" data-full="Motions in Order, and Number of"><span class="t">Motions in Order, and Number of</span><span class="pg">1135</span></a></li><li><a href="#motions-not-in-order" data-id="motions-not-in-order" data-full="Motions Not in Order"><span class="t">Motions Not in Order</span><span class="pg">1137</span></a></li><li><a href="#motions-to-reconsider-must-be-accompanied-by-a-request-for" data-id="motions-to-reconsider-must-be-accompanied-by-a-request-for" data-full="Motions To Reconsider Must Be Accompanied by a Request for Return of Papers"><span class="t">Motions To Reconsider Must Be Accompanied by a Request for Return of Papers</span><span class="pg">1137</span></a></li></ol></section>
+<section class="grp"><h3>N</h3><ol class="tl"><li><a href="#nominations-reconsideration-of" data-id="nominations-reconsideration-of" data-full="Nominations, Reconsideration of"><span class="t">Nominations, Reconsideration of</span><span class="pg">1138</span></a></li><li><a href="#notice-of-intention-to-offer-motion-to-reconsider-not-binding" data-id="notice-of-intention-to-offer-motion-to-reconsider-not-binding" data-full="Notice of Intention To Offer Motion To Reconsider Not Binding"><span class="t">Notice of Intention To Offer Motion To Reconsider Not Binding</span><span class="pg">1138</span></a></li><li><a href="#number-of-motions-in-order" data-id="number-of-motions-in-order" data-full="Number of Motions in Order"><span class="t">Number of Motions in Order</span><span class="pg">1138</span></a></li></ol></section>
+<section class="grp"><h3>O</h3><ol class="tl"><li><a href="#one-motion-only-in-order" data-id="one-motion-only-in-order" data-full="One Motion Only, in Order"><span class="t">One Motion Only, in Order</span><span class="pg">1138</span></a></li></ol></section>
+<section class="grp"><h3>P</h3><ol class="tl"><li><a href="#precedence-and-privilege-of-motion-to-reconsider" data-id="precedence-and-privilege-of-motion-to-reconsider" data-full="Precedence and Privilege of Motion To Reconsider"><span class="t">Precedence and Privilege of Motion To Reconsider</span><span class="pg">1138</span></a></li></ol></section>
+<section class="grp"><h3>Q</h3><ol class="tl"><li><a href="#quorum" data-id="quorum" data-full="Quorum"><span class="t">Quorum</span><span class="pg">1139</span></a></li></ol></section>
+<section class="grp"><h3>R</h3><ol class="tl"><li><a href="#rule-xiii" data-id="rule-xiii" data-full="Rule XIII"><span class="t">Rule XIII</span><span class="pg">1124</span></a></li><li><a href="#rule-xxxi-paragraphs-3-and-4" data-id="rule-xxxi-paragraphs-3-and-4" data-full="Rule XXXI, Paragraphs 3 and 4"><span class="t">Rule XXXI, Paragraphs 3 and 4</span><span class="pg">1125</span></a></li><li><a href="#recall-of-papers" data-id="recall-of-papers" data-full="Recall of Papers"><span class="t">Recall of Papers</span><span class="pg">1139</span></a></li><li><a href="#recognition-after-motion-to-reconsider-offered" data-id="recognition-after-motion-to-reconsider-offered" data-full="Recognition After Motion To Reconsider Offered"><span class="t">Recognition After Motion To Reconsider Offered</span><span class="pg">1141</span></a></li><li><a href="#recommit-reconsideration-of-motion-to" data-id="recommit-reconsideration-of-motion-to" data-full="Recommit, Reconsideration of Motion To"><span class="t">Recommit, Reconsideration of Motion To</span><span class="pg">1142</span></a></li><li><a href="#references-reconsideration-of" data-id="references-reconsideration-of" data-full="References, Reconsideration of"><span class="t">References, Reconsideration of</span><span class="pg">1142</span></a></li><li><a href="#report-by-committee-extension-of-time-for-not-by-reconsideration" data-id="report-by-committee-extension-of-time-for-not-by-reconsideration" data-full="Report by Committee, Extension of Time for, Not by Reconsideration"><span class="t">Report by Committee, Extension of Time for, Not by Reconsideration</span><span class="pg">1142</span></a></li><li><a href="#resolution-on-expenditures-for-an-investigation-reconsideration" data-id="resolution-on-expenditures-for-an-investigation-reconsideration" data-full="Resolution on Expenditures for an Investigation, Reconsideration and Reference"><span class="t">Resolution on Expenditures for an Investigation, Reconsideration and Reference</span><span class="pg">1142</span></a></li></ol></section>
+<section class="grp"><h3>S</h3><ol class="tl"><li><a href="#senators-eligible-to-enter-motion-to-reconsider" data-id="senators-eligible-to-enter-motion-to-reconsider" data-full="Senators Eligible To Enter Motion To Reconsider"><span class="t">Senators Eligible To Enter Motion To Reconsider</span><span class="pg">1143</span></a></li><li><a href="#several-separate-actions" data-id="several-separate-actions" data-full="Several Separate Actions"><span class="t">Several Separate Actions</span><span class="pg">1144</span></a></li><li><a href="#signatures-rescinded-for-reconsideration" data-id="signatures-rescinded-for-reconsideration" data-full="Signatures Rescinded for Reconsideration"><span class="t">Signatures Rescinded for Reconsideration</span><span class="pg">1145</span></a></li><li><a href="#suspension-of-rules-reconsideration-of" data-id="suspension-of-rules-reconsideration-of" data-full="Suspension of Rules, Reconsideration of"><span class="t">Suspension of Rules, Reconsideration of</span><span class="pg">1145</span></a></li></ol></section>
+<section class="grp"><h3>T</h3><ol class="tl"><li><a href="#table-reconsider-vote-to" data-id="table-reconsider-vote-to" data-full="Table, Reconsider Vote To"><span class="t">Table, Reconsider Vote To</span><span class="pg">1145</span></a></li><li><a href="#tabling-of-motion-to-reconsider" data-id="tabling-of-motion-to-reconsider" data-full="Tabling of Motion To Reconsider"><span class="t">Tabling of Motion To Reconsider</span><span class="pg">1145</span></a></li><li><a href="#third-reading-and-reconsideration" data-id="third-reading-and-reconsideration" data-full="Third Reading and Reconsideration"><span class="t">Third Reading and Reconsideration</span><span class="pg">1147</span></a></li></ol></section>
+<section class="grp"><h3>U</h3><ol class="tl"><li><a href="#unanimous-consent-and-reconsideration" data-id="unanimous-consent-and-reconsideration" data-full="Unanimous Consent and Reconsideration"><span class="t">Unanimous Consent and Reconsideration</span><span class="pg">1147</span></a></li><li><a href="#unfinished-business-reconsideration-of" data-id="unfinished-business-reconsideration-of" data-full="Unfinished Business, Reconsideration of"><span class="t">Unfinished Business, Reconsideration of</span><span class="pg">1147</span></a></li></ol></section>
+<section class="grp"><h3>V</h3><ol class="tl"><li><a href="#veto-reconsideration-of-veto" data-id="veto-reconsideration-of-veto" data-full="Veto, Reconsideration of Veto"><span class="t">Veto, Reconsideration of Veto</span><span class="pg">1147</span></a></li><li><a href="#vice-president-reconsideration-of-tie-vote-when-he-failed-to" data-id="vice-president-reconsideration-of-tie-vote-when-he-failed-to" data-full="Vice President, Reconsideration of Tie Vote When He Failed To Vote"><span class="t">Vice President, Reconsideration of Tie Vote When He Failed To Vote</span><span class="pg">1148</span></a></li><li><a href="#vote-required-for-reconsideration" data-id="vote-required-for-reconsideration" data-full="Vote Required for Reconsideration"><span class="t">Vote Required for Reconsideration</span><span class="pg">1148</span></a></li></ol></section>
+<section class="grp"><h3>W</h3><ol class="tl"><li><a href="#when-not-in-order" data-id="when-not-in-order" data-full="When Not in Order"><span class="t">When Not in Order</span><span class="pg">1148</span></a></li><li><a href="#withdrawal-of-motion-to-reconsider" data-id="withdrawal-of-motion-to-reconsider" data-full="Withdrawal of Motion To Reconsider"><span class="t">Withdrawal of Motion To Reconsider</span><span class="pg">1148</span></a></li><li><a href="#writing-motion-to-reconsider-reduced-to" data-id="writing-motion-to-reconsider-reduced-to" data-full="Writing, Motion To Reconsider Reduced to"><span class="t">Writing, Motion To Reconsider Reduced to</span><span class="pg">1149</span></a></li></ol></section>
+<section class="grp"><h3>Y</h3><ol class="tl"><li><a href="#yeas-and-nays" data-id="yeas-and-nays" data-full="Yeas and Nays"><span class="t">Yeas and Nays</span><span class="pg">1149</span></a></li><li><a href="#yeas-and-nays-reconsideration-of-order-for" data-id="yeas-and-nays-reconsideration-of-order-for" data-full="Yeas and Nays, Reconsideration of Order for"><span class="t">Yeas and Nays, Reconsideration of Order for</span><span class="pg">1149</span></a></li></ol></section>
+</div>
+ </div>
+ <div id="results" hidden></div>
+</section>
+
+<div class="layout">
+<div id="read">
+ <header class="chead"><p class="src"><a href="https://claude.ai/artifact/87hiW6ARzYdRLaLfUNR2H1">Riddick's Senate Procedure (1992)</a> · <span class="nw">pages 1124–1149</span></p><h1>Reconsideration</h1></header>
+ <article id="text">
+<section class="sec" id="introduction" aria-label="Introduction">
+<p class="intro"><span class="pb" title="Page 1124 of Riddick's begins here">1124</span>Under the rules of the Senate when a question has been decided by the Senate, any Senator voting with the prevailing side or who did not vote may, on the day such action is taken or on either of the next two days of actual session thereafter, move to reconsider that vote, or enter a motion to reconsider that vote. After that time, it takes unanimous consent to make or enter such a motion.</p>
+<p class="intro">Only one motion to reconsider a question may be made, unless upon reconsideration the first result is reversed. Therefore, if a bill is passed and that vote is reconsidered and the bill is then defeated, that action could be reconsidered. Also if the vote on the passage of a bill is reconsidered, and the bill is amended, then another motion to reconsider that bill would be in order.</p>
+<p class="intro">When a motion to reconsider is made immediately after an action is taken, the motion to reconsider becomes the pending question and a motion to table the motion to reconsider would be in order by a Senator who gained recognition. If the motion to table the motion to reconsider is agreed to, that result is conclusive, unless by unanimous consent the Senate orders otherwise.</p>
+<p class="intro">If after an action is taken other business has intervened and the matter is no longer before the Senate, or while other business is pending, a Senator may enter a motion to reconsider within the prescribed time. Under such circumstances, it would then require a motion to proceed to the consideration of the motion to reconsider before action thereon could be taken. If the Senate passes a bill and a motion to reconsider that action is entered before the bill is messaged to the House, the bill will not be sent to the House until the motion to reconsider is disposed of.</p>
+<p class="intro">If a measure on which the Senate has taken action has gone out of its jurisdiction, say, for example, has been sent to the House, when a motion to reconsider is entered, an additional motion at that time to request the return of the bill is required because the Senate cannot take action on any proposition which is not in its possession.</p>
+</section>
+<section class="sec" id="rule-xiii">
+<h2 class="major"><button class="law" data-x="t1">Rule XIII</button></h2>
+<p class="lab">[Procedure on Motion To Reconsider]</p>
+<p class="form">1. When a question has been decided by the Senate, any Senator voting with the prevailing side or who has not voted may, on the same day or on either of the next two days of actual session thereafter, move a reconsideration; and if the Senate shall refuse to reconsider such a motion entered, or if such a motion is withdrawn by leave of the Senate, or if upon reconsideration the Senate shall affirm its first decision, no further motion to reconsider shall be in order unless by <span class="pb" title="Page 1125 of Riddick's begins here">1125</span> unanimous consent. Every motion to reconsider shall be decided by a majority vote, and may be laid on the table without affecting the question in reference to which the same is made, which shall be a final disposition of the motion.</p>
+<p class="form">2. When a bill, resolution, report, amendment, order, or message, upon which a vote has been taken, shall have gone out of the possession of the Senate and been communicated to the House of Representatives, the motion to reconsider shall be accompanied by a motion to request the House to return the same; which last motion shall be acted upon immediately, and without debate, and, if determined in the negative shall be a final disposition of the motion to reconsider.</p>
+</section>
+<section class="sec" id="rule-xxxi-paragraphs-3-and-4">
+<h2 class="major"><button class="law" data-x="t2">Rule XXXI</button>, Paragraphs 3 and 4</h2>
+<p class="lab">[Reconsideration of Nomination]</p>
+<p class="form">3. When a nomination is confirmed or rejected, any Senator voting in the majority may move for a reconsideration on the same day on which the vote was taken, or on either of the next two days of actual executive session of the Senate; but if a notification of the confirmation or rejection of a nomination shall have been sent to the President before the expiration of the time within which a motion to reconsider may be made, the motion to reconsider shall be accompanied by a motion to request the President to return such notification to the Senate. Any motion to reconsider the vote on a nomination may be laid on the table without prejudice to the nomination, and shall be a final disposition of such motion.</p>
+<p class="form">4. Nominations confirmed or rejected by the Senate shall not be returned by the Secretary to the President until the expiration of the time limited for making a motion to reconsider the same, or while a motion to reconsider is pending unless otherwise ordered by the Senate.</p>
+</section>
+<section class="sec" id="adjournment-resolution">
+<h2>Adjournment Resolution</h2>
+<p class="body">A motion to reconsider an adjournment resolution, to be effective at a later date, is in order if done within the required time set forth in the rule. But if the concurrent resolution has gone back to the House at the time of entering the motion, a motion that the Secretary of the Senate be directed to request the House of Representatives to return the concurrent resolution to the Senate must be made.</p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="1" data-i="0">The motion to reconsider having been entered would be held in abeyance until the House returns the concurrent resolution proposed to be reconsidered. The motion to request the return not only has to be made immediately <span class="pb" title="Page 1126 of Riddick's begins here">1126</span> after entering the motion but action on it is not debatable.<sup>1</sup></span></p>
+</section>
+<section class="sec" id="adoption-of-motion">
+<h2>Adoption of Motion</h2>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="2" data-i="1">The motion to reconsider a proposition having been agreed to, that proposition is then before the Senate again for disposition.<sup>2</sup></span></p>
+</section>
+<section class="sec" id="amendments-between-houses-reconsideration-of">
+<h2>Amendments Between Houses, Reconsideration of</h2>
+<p class="see">See also “Reconsider,” p. 142.</p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="3" data-i="2">Where the Senate passes a House bill with amendments and asks for a conference, a motion to reconsider the vote on the passage of the bill is in order, the papers being in possession of the Senate,<sup>3</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="4" data-i="3">and even after the House agrees to a conference requested by the Senate.<sup>4</sup></span></p>
+</section>
+<section class="sec" id="amendments-to-a-bill-reconsideration-of">
+<h2>Amendments to a Bill, Reconsideration of</h2>
+<p class="see">See also “Third Reading,” pp. 245-247; <a class="xref" href="#entering-of-motion-to-reconsider" data-back="1">“Entering of Motion To Reconsider,” pp. 1132-1135</a>.</p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="5" data-i="4">A motion to reconsider amendments, including committee amendments,<sup>5</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="6" data-i="5">may be entered at any time even subsequent to the consideration of individual amendments,<sup>6</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="7" data-i="6">if within the defined limit of time,<sup>7</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="8" data-i="7">but the motion cannot be considered when another amendment is pending,<sup>8</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="9" data-i="8">nor does it come up for consideration automatically;<sup>9</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="10" data-i="9">a motion to reconsider an amendment already agreed to by the Senate would he in order at any time when no other matter is pending,<sup>10</sup></span> if one such motion had not been acted on.</p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="11" data-i="10">It is in order to move to reconsider the vote by which an amendment was rejected or adopted at any time another amendment is not pending until the third reading of the <span class="pb" title="Page 1127 of Riddick's begins here">1127</span> said bill as long as the bill is before the Senate, and unanimous consent is not required.<sup>11</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="12" data-i="11">A motion to reconsider a vote On the adoption of an amendment is not in order when another amendment is pending.<sup>12</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="13" data-i="12">It would take unanimous consent to make it in order to consider such a motion while the Senate has before it another amendment; such a motion could he entered if within the required time.<sup>13</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="14" data-i="13">A motion to reconsider the vote by which an amendment was adopted or defeated immediately after that vote is taken, is in order, if no other business hasintervened and is pending; a motion to table the motion to reconsider would then be in order.<sup>14</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="15" data-i="14">The reconsideration of a vote agreeing to an amendment to a bill after its passage is not in order unless the vote on the final passage of the bill is first reconsidered.<sup>15</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="16" data-i="15">Likewise, after the third reading of the bill, a motion to reconsider the vote agreeing to an amendment is not in order until the vote ordering the engrossment and third reading has first been reconsidered.<sup>16</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="17" data-i="16">If the rejection of a joint resolution is reconsidered, an amendment to it is not in order unless the votes ordering the engrossment and third reading are also reconsidered.<sup>17</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="18" data-i="17">The vote on an amendment may be reconsidered, the amendment rejected, and a motion to reconsider that vote may be tabled;<sup>18</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="19" data-i="18">but if one such motion is entered and laid on the table, another is not in order except by unanimous consent.<sup>19</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="20" data-i="19">By unanimous consent an amendment or amendments may be reconsidered separately or en bloc after the time limit for entering the motion to reconsider has expired.<sup>20</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="21" data-i="20">When an amendment is reconsidered it is before the Senate de novo.<sup>21</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="22" data-i="21"><span class="pb" title="Page 1128 of Riddick's begins here">1128</span> The Senate having agreed to reconsider a resolution for an investigation, the Presiding Officer held in order an amendment in the nature of a substitute reversing the previous action of the Senate on a perfecting amendment authorizing the investigation to be made by a standing committee instead of a select committee.<sup>22</sup></span></p>
+<p class="body">For the effect of a motion to strike out an amendment already agreed to, together with other portions of the bill, without reconsidering the vote on the amendment agreed to, see “Amendments,” “Strike Out, etc.,” pp. 78-82.</p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="23" data-i="22">A committee amendment may he reconsidered under a unanimous consent request for the specific purpose of offering a certain amendment only.<sup>23</sup></span></p>
+</section>
+<section class="sec" id="amendments-to-motion-to-reconsider">
+<h2>Amendments to Motion To Reconsider</h2>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="24" data-i="23">A motion to reconsider is not amendable and an amendment thereto providing that a bill shall be taken up at a certain time and proceeded with until disposed of is not in order,<sup>24</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="25" data-i="24">nor is a substitute for a motion to reconsider in order.<sup>25</sup></span></p>
+</section>
+<section class="sec" id="calendar-call-motions-to-reconsider-during">
+<h2>Calendar Call,Motions To Reconsider During</h2>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="26" data-i="25">A motion to reconsider does not come up on a call of the Calendar<sup>26</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="27" data-i="26">nor is a motion to proceed to the consideration of a motion to reconsider in order while the Senate is considering unobjected-to bills on the Calendar.<sup>27</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="28" data-i="27">In 1954, it was held that a motion to reconsider the vote by which a joint resolution failed to pass is not subject to debate at the time it is entered when the Senate is considering a call of the Calendar, but a Senator could use the five minutes he is entitled to on a bill to discuss the same.<sup>28</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="29" data-i="28">The consideration of a motion to reconsider the vote on the passage of a bill, which, at the time of such passage was not stricken from the Calendar, is not in order when such a bill is reached on the Calendar call.<sup>29</sup></span></p>
+</section>
+<section class="sec" id="cloture">
+<h2><span class="pb" title="Page 1129 of Riddick's begins here">1129</span>Cloture</h2>
+<p class="see">See “Reconsideration of Proposition Acted on Under Cloture,” p. 325.</p>
+</section>
+<section class="sec" id="conference-reports-reconsideration-of">
+<h2>Conference Reports, Reconsideration of</h2>
+<p class="see">See “Concur,” pp. 133-134; “Reconsider,” pp. 488-489.</p>
+</section>
+<section class="sec" id="conference-requested-bill-reconsidered">
+<h2>Conference Requested—Bill Reconsidered</h2>
+<p class="see">See “Amendments Between Houses, Reconsideration of, p. 1126.</p>
+</section>
+<section class="sec" id="consideration-of-bill-reconsidered">
+<h2>Consideration of Bill Reconsidered</h2>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="30" data-i="29">A motion to reconsider the vote taking up a bill having been agreed to, the question then recurs on the original motion to proceed to its consideration.<sup>30</sup></span></p>
+</section>
+<section class="sec" id="consideration-of-motion-to-reconsider">
+<h2>Consideration of Motion To Reconsider</h2>
+<p class="see">See also “Reconsider,” p. 676.</p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="31" data-i="30">The procedure to get a motion to reconsider before the Senate, where such motion was merely entered, is to move to take up or to proceed to the consideration of the motion to reconsider,<sup>31</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="32" data-i="31">which requires a majority vote;<sup>32</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="33" data-i="32">but before a motion to reconsider can be acted upon, it must first be before the Senate.<sup>33</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="34" data-i="33">The question of consideration of a motion to reconsider is not privileged and is superseded at the expiration of the Morning Hour by the unfinished business;<sup>34</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="35" data-i="34">a motion to proceed to its consideration at that time or at any appropriate time is in order.<sup>35</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="36" data-i="35">While unfinished business is pending, a motion is in order to proceed to the consideration of a motion to reconsider.<sup>36</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="37" data-i="36">. A motion to take up a motion to reconsider may be made by any Senator obtaining recognition.<sup>37</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="38" data-i="37"><span class="pb" title="Page 1130 of Riddick's begins here">1130</span> While a motion to reconsider the vote on a matter pending before the Senate may be entered as a matter of privilege, a Senator who entered a motion to reconsider the vote whereby the Senate recommitted a bill after the Senate had proceeded to another matter, was informed by the Chair that he did not have the right to have that motion considered at that time.<sup>38</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="39" data-i="38">It has been the uniform practice of the Senate that a motion to reconsider is entered for subsequent consideration.<sup>39</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="40" data-i="39">It would be in order at any appropriate time to move to proceed to the consideration of a motion to reconsider any action taken by the Senate,<sup>40</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="41" data-i="40">which if agreed to would displace any pending or unfinished business.<sup>41</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="42" data-i="41">Where objection is made to a request for reconsideration of a vote on the passage of a bill, for which a motion to reconsider had been previbusly entered, the first step is a motion to proceed to the consideration of such a motion to reconsider.<sup>42</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="43" data-i="42">If such a motion has previously been entered or is entered during the consideration of the unfinished business, the Senate by a majority vote may take up such a motion, and if agreed to the unfinished business or any pending business<sup>43</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="44" data-i="43">would be displaced.<sup>44</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="45" data-i="44">It is in order for any Senator to make a motion that the Senate proceed to the consideration of a motion to reconsider previously entered by another Senator,<sup>45</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="46" data-i="45">but a Senator cannot call it up as a matter of right; it must be taken upon motion.<sup>46</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="47" data-i="46">Such a motion can be entered but its consideration is not in order while the Senate is considering unobjected-to bills on the Calendar,<sup>47</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="48" data-i="47">or while a motion to take up a bill is pending,<sup>48</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="49" data-i="48">and when a motion had been entered to <span class="pb" title="Page 1131 of Riddick's begins here">1131</span> reconsider the vote on certain amendments, such motion could not be put pending the consideration of another amendment.<sup>49</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="50" data-i="49">On Calendar Monday, during a call of the Calendar, a motion to reconsider the vote on the passage of a bill can be taken up only by unanimous consent, and not upon motion;<sup>50</sup></span> the motion to reconsider can be entered for later consideration.</p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="51" data-i="50">Under a unanimous consent agreement which provided for a vote on committee amendments or upon any motion made in relation to the same, a motion to reconsider the vote by which an amendment was agreed to is a motion in relation to the same and is in order.<sup>51</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="52" data-i="51">If a motion to proceed to the consideration of a motion to reconsider a proposition is rejected, the status of the motion entered to reconsider will not be changed;<sup>52</sup></span> the motion to consider could be renewed later.</p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="53" data-i="52">It is not in order to reconsider the vote on the passage of a bill which has been transmitted to the House of Representatives.<sup>53</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="54" data-i="53">No action can be had on a motion for reconsideration of a matter which has gone out of the jurisdiction of the Senate and transmitted to the House until the papers are returned to the Senate.<sup>54</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="55" data-i="54">A motion to reconsider the vote on agreeing to a concurrent resolution transmitted to the House of Representatives cannot be acted on until the resolution has been returned from the House.<sup>55</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="56" data-i="55">In 1950, a motion was made to reconsider a division vote on the ground that an error had been made in the announcement of the result.<sup>56</sup></span></p>
+</section>
+<section class="sec" id="debate-of-motion-to-reconsider">
+<h2>Debate of Motion To Reconsider</h2>
+<p class="see">See “Reconsideration, Debate of,” pp. 770-771.</p>
+</section>
+<section class="sec" id="eligibility-of-senators-to-enter-motion-to-reconsider">
+<h2><span class="pb" title="Page 1132 of Riddick's begins here">1132</span>Eligibility of Senators To Enter Motion To Reconsider</h2>
+<p class="see">See <a class="xref" href="#senators-eligible-to-enter-motion-to-reconsider" data-back="1">“Senators Eligible To Enter Motion To Reconsider,” pp. 1143-1144</a>.</p>
+</section>
+<section class="sec" id="en-bloc-reconsideration">
+<h2>En Bloc Reconsideration</h2>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="57" data-i="56">A motion to reconsider several separate actions at one time is not in order. It would take unanimous consent that it be in order to request the reconsideration of various propositions en bloc.<sup>57</sup></span></p>
+</section>
+<section class="sec" id="enrolled-bills-reconsideration-of">
+<h2>Enrolled Bills, Reconsideration of</h2>
+<p class="see">See “Reconsideration of,” pp. 828-829; “Signatures on EnrolledBills Rescinded,” pp. 829-830.</p>
+</section>
+<section class="sec" id="entering-of-motion-to-reconsider">
+<h2>Entering of Motion To Reconsider</h2>
+<p class="see">See also <a class="xref" href="#amendments-to-a-bill-reconsideration-of" data-back="1">“Amendments to a Bill, Reconsideration of,” pp. 1126-1128</a>; <a class="xref" href="#notice-of-intention-to-offer-motion-to-reconsider-not-binding" data-back="1">“Notice of Intention To Offer Motion To Reconsider Not Binding,” p. 1138</a>; “Reconsider,” p. 676; <a class="xref" href="#motions-in-order-and-number-of" data-back="1">“Motions in Order, and Number of,” pp. 1135-1137</a>.</p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="58" data-i="57">A Senator who voted on the prevailing side or who did not vote on a question may “move a reconsideration” of that question on the same day or either of the next two days of actual session thereafter.<sup>58</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="59" data-i="58">In 1887 the President pro tempore stated, “it has been the uniform practice in the Senate that a motion to reconsider is entered for subsequent consideration,<sup>59</sup></span> but in current practice the motion is generally made for immediate disposition.</p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="60" data-i="59">A motion to reconsider may be entered at any time,<sup>60</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="61" data-i="60">and on one occasion the Chair permitted a Senator to enter a motion to reconsider the vote On an amendment while a subsequent amendment was being read, after which the Chair then stated that the motion could not be considered unless the Senator who had offered the subsequent amendment (and who in the opinion of the Chair had retained the floor) yielded for that purpose.<sup>61</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="62" data-i="61">It is a <span class="pb" title="Page 1133 of Riddick's begins here">1133</span> privileged matter<sup>62</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="63" data-i="62">on either of the next 2 days of actual session of the Senate following the day on which action was taken,<sup>63</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="64" data-i="63">which is within 3 days of actual session, including the day on which that action on the proposition was taken,<sup>64</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="65" data-i="64">and is not subject to a motion that it be laid on the table when other business, including a motion to consider, is pending before the Senate.<sup>65</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="66" data-i="65">A motion to reconsider is not in order after the expiration of a period of 2 days of actual session of the Senate following the day on which the action was taken;<sup>66</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="67" data-i="66">and can only be entered after that time by unanimous consent.<sup>67</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="68" data-i="67">A motion to reconsider may be entered while another matter is pending before the Senate,<sup>68</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="69" data-i="68">including the unfinished business,<sup>69</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="70" data-i="69">or a motion to take up a bill,<sup>70</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="71" data-i="70">but the motion to reconsider could not be made for consideration at that time,<sup>71</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="72" data-i="71">and a pending bill is not displaced by the entering of a motion to reconsider.<sup>72</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="73" data-i="72">A motion to reconsider may be entered at any time within the prescribed time by a Senator who has been recognized, but a motion to reconsider the vote on an amendment may not be made and considered while another amendment is pending, except by unanimous consent.<sup>73</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="74" data-i="73"><span class="pb" title="Page 1134 of Riddick's begins here">1134</span> When a motion is entered to reconsider a vote, it is not in order to make a motion to reconsider that vote, since only one motion to reconsider a vote is in order.<sup>74</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="75" data-i="74">When a Senator enters a motion to reconsider a vote, it is not in order to move to table that motion, since it is not then pending before the Senate.<sup>75</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="76" data-i="75">It is the order to reconsider (or enter a motion to reconsider) the vote whereby cloture was not invoked, and when such a motion has been entered the procedure that brings a motion before the Senate is a motion to proceed to its consideration.<sup>76</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="77" data-i="76">A motion to reconsider a question (the rejection of a cloture motion on an amendment) may be entered while a different bill is pending before the Senate.<sup>77</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="78" data-i="77">A Senator may enter a motion to reconsider the vote on a question (whereby cloture was not invoked) after the Senate had proceeded to another measure.<sup>78</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="79" data-i="78">The entering of a motion to reconsider a vote whereby a measure was to be recommitted to committee with instructions that it be reported back forthwith with an amendment does not stay that action, and the measure is recommitted and reported back immediately pursuant to the instructions.<sup>79</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="80" data-i="79">The entering of a motion to reconsider the action of the Senate in sending a bill to conference<sup>80</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="81" data-i="80">or the vote on the passage of a measure<sup>81</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="82" data-i="81">prevents the transmittal of the papers thereon to the House of Representatives until the motion to reconsider has been disposed of. In fact, the entering of such motion holds up further action on a bill until the motion is disposed of.<sup>82</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="83" data-i="82">Under Senate practice, the Secretary, upon the request of a Senator may withhold temporarily the transmittal to the House of a bill passed by the Senate for the purpose of permitting the entering of a motion to reconsider.<sup>83</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="84" data-i="83">Pending a request to. send a bill to conference, while another bill is before the Senate, a motion to reconsider <span class="pb" title="Page 1135 of Riddick's begins here">1135</span> the vote on the passage of the former bill may be entered as a privileged motion.<sup>84</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="85" data-i="84">On one occasion, the Majority Leader entered a motion to reconsider the vote whereby a sequester resolution, the vote on passage of which was required by statute to occur by the end of a certain calendar day, failed of passage.<sup>85</sup></span></p>
+</section>
+<section class="sec" id="entering-of-motions-to-reconsider-when-they-must-be-accompanied">
+<h2>Entering of Motions To Reconsider—When They Must Be Accompanied by Requests To Return Papers</h2>
+<p class="see">See <a class="xref" href="#recall-of-papers" data-back="1">“Recall of Papers,” pp. 1139-1141</a>.</p>
+</section>
+<section class="sec" id="filing-of-motion">
+<h2>Filing of Motion</h2>
+<p class="see">See <a class="xref" href="#entering-of-motion-to-reconsider" data-back="1">“Entering of Motion To Reconsider,” pp. 1132-1135</a>.</p>
+</section>
+<section class="sec" id="house-amendments-reconsideration-of">
+<h2>House Amendments, Reconsideration of</h2>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="86" data-i="85">In 1953, when a motion was entered to reconsider the vote agreeing to a House amendment to a Senate bill, the action of the Speaker of the House of Representatives in signing the bill was rescinded by a concurrent resolution, and the bill was subsequently sent to conference.<sup>86</sup></span></p>
+</section>
+<section class="sec" id="motions-in-order-and-number-of">
+<h2>Motions in Order, and Number of</h2>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="87" data-i="86">Only one motion to reconsider the same proposition is in order,<sup>87</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="88" data-i="87">except by unanimous consent<sup>88</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="89" data-i="88">and if one motion is rejected, another is not in order,<sup>89</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="90" data-i="89">but if an amendment is agreed to, and that vote is reconsidered and then the amendment is rejected, a motion to reconsider that latter vote would be in order;<sup>90</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="91" data-i="90">or if an amendment or any proposal is defeated and the vote is reconsidered, and the amendment or any proposal is then adopted, <span class="pb" title="Page 1136 of Riddick's begins here">1136</span> a motion to reconsider that vote is also in order;<sup>91</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="92" data-i="91">or if a bill or amendment when reconsidered should be amended, another motion to reconsider the latter vote would he in order.<sup>92</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="93" data-i="92">When a question has been reconsidered and the first vote reversed, a motion is in order to reconsider that vote.<sup>93</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="94" data-i="93">Therefore, if the Senate agrees to a motion to reconsider the vote whereby a motion to table was not agreed to, and upon reconsideration the motion to table is then agreed to, another motion to reconsider is in order.<sup>94</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="95" data-i="94">When a motion is entered to reconsider a vote, it is not in order to make a motion to reconsider that vote, since only one motion to reconsider a vote is in order.<sup>95</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="96" data-i="95">A vote on an amendment having been reconsidered, and the first decision then affirmed, a further motion to reconsider is not in order.<sup>96</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="97" data-i="96">If a motion is entered and withdrawn by unanimous consent, or on leave of the Senate, another motion to reconsider the same vote would not be in order, except by unanimous consent.<sup>97</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="98" data-i="97">Once a motion to reconsider has been laid on the table, another motion to reconsider is not in order; it would take unanimous consent.<sup>98</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="99" data-i="98">When a question has been reconsidered and the first decision affirmed, a second motion is not in order,<sup>99</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="100" data-i="99">but if the first decision were reversed (for example, if an amendment to a bill were adopted and the bill passed, then the bill and amendment were reconsidered and the amendment rejected) a motion to reconsider that vote is in order.<sup>100</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="101" data-i="100">If a motion to reconsider the vote on the passage of a bill has been determined in the negative, a motion to reconsider <span class="pb" title="Page 1137 of Riddick's begins here">1137</span> that vote is not in order;<sup>101</sup></span> if deterIIlined in the affirmative, the question will recur on the passage of the bill.</p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="102" data-i="101">It is in order for a Senator voting in the negative to move to reconsider a vote where, in the case of a tie, the Vice President did not vote,<sup>102</sup></span> since an issue loses in the case of a tie vote.</p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="103" data-i="102">A motion to reconsider a vote is not precluded by intervening business; and under cloture, the Chair sustained a point of order that it was dilatory to reconsider a vote of 63 yeas to 30 nays.<sup>103</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="104" data-i="103">The rejection of a motion requesting the House to return to the Senate a bill on which a motion to reconsider the passage thereof has been entered is a final disposition of that motion to reconsider,<sup>104</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="105" data-i="104">and a subsequent one is not in order.<sup>105</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="106" data-i="105">On one occasion, a motion to reconsider the vote whereby the Senate tabled an appeal from a ruling of the Chair that an amendment was non-germane, was made while an appeal from a similar ruling on another amendment was pending.<sup>106</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="107" data-i="106">Only one Senator can make a motion to reconsider a specific question, and it is not necessary that another Senatorjoinhim.<sup>107</sup></span></p>
+</section>
+<section class="sec" id="motions-not-in-order">
+<h2>Motions Not in Order</h2>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="108" data-i="107">Various matters are not eligible for reconsideration. For example, a motion to reconsider a resolution to disapprove an alternative plan of the President for pay adjustment for Federal employees is not in order, as stipulated in </span><button class="law" data-x="t3">5 U.S.C. 5305</button><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="108" data-i="107">.<sup>108</sup></span></p>
+</section>
+<section class="sec" id="motions-to-reconsider-must-be-accompanied-by-a-request-for">
+<h2>Motions To Reconsider Must Be Accompanied by a Request for Return of Papers</h2>
+<p class="see">See <a class="xref" href="#recall-of-papers" data-back="1">“Recall of Papers,” pp. 1139-1141</a>.</p>
+</section>
+<section class="sec" id="nominations-reconsideration-of">
+<h2><span class="pb" title="Page 1138 of Riddick's begins here">1138</span>Nominations, Reconsideration of</h2>
+<p class="see">See “Reconsider,” p. 948.</p>
+</section>
+<section class="sec" id="notice-of-intention-to-offer-motion-to-reconsider-not-binding">
+<h2>Notice of Intention To Offer Motion To Reconsider Not Binding</h2>
+<p class="see">See also <a class="xref" href="#entering-of-motion-to-reconsider" data-back="1">“Entering of Motion To Reconsider,” pp. 1132-1135</a>.</p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="109" data-i="108">The giving of notice-”Of an intention to enter a motion to reconsider a proposition is not the entering of the motion,<sup>109</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="110" data-i="109">and such a notice has no parliamentary status.<sup>110</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="111" data-i="110">A notice by a Senator that he will subsequently move to reconsider a vote does not preclude a motion at that time or subsequent thereto by another Senator to reconsider such vote,<sup>111</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="112" data-i="111">which would exclude the Senator giving the notice from subsequently making such motion, inasmuch as there can be only one motion to reconsider made.<sup>112</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="113" data-i="112">A notice given by a Senator of his intention to enter a motion to reconsider is not subject to a motion to lay it on the table.<sup>113</sup></span></p>
+</section>
+<section class="sec" id="number-of-motions-in-order">
+<h2>Number of Motions in Order</h2>
+<p class="see">See <a class="xref" href="#motions-in-order-and-number-of" data-back="1">“Motions in Order, and Number of,” pp. 1135-1137</a>.</p>
+</section>
+<section class="sec" id="one-motion-only-in-order">
+<h2>One Motion Only, in Order</h2>
+<p class="see">See <a class="xref" href="#motions-in-order-and-number-of" data-back="1">“Motions in Order, and Number of,” pp. 1135-1137</a>.</p>
+</section>
+<section class="sec" id="precedence-and-privilege-of-motion-to-reconsider">
+<h2>Precedence and Privilege of Motion To Reconsider</h2>
+<p class="see">See also <a class="xref" href="#consideration-of-motion-to-reconsider" data-back="1">“Consideration of Motion To Reconsider,” pp. 1129-1131</a>; <a class="xref" href="#entering-of-motion-to-reconsider" data-back="1">“Entering of Motion To Reconsider,” pp. 1132-1135</a>.</p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="114" data-i="113">A motion to reconsider a vote affecting a pending bill is privileged<sup>114</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="115" data-i="114">and takes precedence, from the necessity of the case, of other motions connected with the same bill.<sup>115</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="116" data-i="115"><span class="pb" title="Page 1139 of Riddick's begins here">1139</span> A motion to reconsider the vote whereby the Senate proceeded to the consideration of a bill was held to have precedence over a motion to make such a bill a special order.<sup>116</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="117" data-i="116">In 1917, the Senate, on appeal, decided that a motion to reconsider the vote on the passage of a bill, and requesting the House to return the same, was not in order during the consideration of another bill under a unanimous consent agreement limiting debate.<sup>117</sup></span></p>
+</section>
+<section class="sec" id="quorum">
+<h2>Quorum</h2>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="118" data-i="117">A motion to reconsider is not in order when made in the absence of a quorum,<sup>118</sup></span> and no debate is in order under such circumstances.</p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="119" data-i="118">A motion, in the absence of a quorum, to reconsider a vote agreeing to an order directing the Sergeant at Arms to use all necessary means to compel the attendance of absent Senators, is not in order, and the decision on appeal was announced as sustained with less than a quorum voting. The Presiding Officer then declined to entertain a point of order, and after the appearance of a quorum a point of order that the Senate was not empowered to make such an order was overruled as having been made too late.<sup>119</sup></span></p>
+</section>
+<section class="sec" id="recall-of-papers">
+<h2>Recall of Papers</h2>
+<p class="see">See also “Reconsideration of,” pp. 828-829; “Reconsideration of Engrossed Bill,” p. 821; “Signatures on Enrolled Bills Rescinded,” pp. 829-830; “Usages of Concurrent Resolutions,” pp. 446-448.</p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="120" data-i="119">If the papers of the matter proposed to be reconsidered . have gone out of the possession of the Senate, action on the motion for the return of the papers is privileged, and does not disturb the pending or unfinished business,<sup>120</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="121" data-i="120">provided it is submitted before the time for reconsideration under the rule expires.<sup>121</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="122" data-i="121">While unfinished business <span class="pb" title="Page 1140 of Riddick's begins here">1140</span> is pending, a motion to request the House to return a bill to the Senate is in order.<sup>122</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="123" data-i="122">A motion to request the House of Representatives to return a bill to the Senate is a privileged question,<sup>123</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="124" data-i="123">and a pending bill is not displaced by acting on such a motion to recall papers on a matter proposed to be reconsidered.<sup>124</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="125" data-i="124">A motion to reconsider the vote on the passage of a bill which has been transmitted to the House of Representatives must be accompanied by a motion to request the House to return to the Senate<sup>125</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="126" data-i="125">the bill with accompanying papers, and the rule requires that there shall be an immediate vote on the question of returning the matter to the Senate,<sup>126</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="127" data-i="126">and the motion to request the House of Representatives to return such papers is not debatable.<sup>127</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="128" data-i="127">This action must be taken prior to action on the motion to reconsider.<sup>128</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="129" data-i="128">A motion to reconsider a vote on a conference report that has been sent to the House must be accompanied by a motion requesting the House to return the same.<sup>129</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="130" data-i="129">Where it is desired to reconsider the vote on agreeing to a concurrent resolution which has been transmitted to the House of Representatives, the first step is to enter a motion to reconsider and then move that the House be requested to return such resolution to the Senate.<sup>130</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="131" data-i="130">In 1950, the Senate by resolution requested the House to return a House bill passed by the Senate with amendments, upon which a motion to reconsider had been made, but which bill by inadvertence had been messaged to the House.<sup>131</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="132" data-i="131">A resolution requesting the House of Representatives to return to the Senate a concurrent resolution providing for <span class="pb" title="Page 1141 of Riddick's begins here">1141</span> a recess of the two Houses, submitted after the time for reconsideration had passed, is not privileged and not in order.<sup>132</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="133" data-i="132">Motions to recall papers, under </span><button class="law" data-x="t4">Rule XIII</button><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="133" data-i="132">, are limited to instances where papers have been transmitted to the House of Representatives; Departments and Commissions are not within the rule.<sup>133</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="134" data-i="133">Where a motion has been made to reconsider the vote on a resolution directing a Government agency to make an investigation, a motion requesting the return of such resolution is not required under the rules.<sup>134</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="135" data-i="134">The Senate may determine whether it will first order papers on a measure returned by a Government agency or vote on the motion to reconsider.<sup>135</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="136" data-i="135">In 1935, a motion was made to reconsider the vote on a motion requesting the House of Representatives to return a bill to the Senate.<sup>136</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="137" data-i="136">Where the House, on motion, is requested to return a bill to the Senate, without a formal motion to reconsider the vote on its passage being entered, the bill will be returned to the House after the time for making a motion to reconsider has. expired under the rule.<sup>137</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="138" data-i="137">On different occasions the House has refused to comply with a request of the Senate for the return of a conference report agreed to by the Senate,<sup>138</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="139" data-i="138">or to return a House bill<sup>139</sup></span> upon which a motion to reconsider had been entered in the Senate.</p>
+</section>
+<section class="sec" id="recognition-after-motion-to-reconsider-offered">
+<h2>Recognition After Motion To Reconsider Offered</h2>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="140" data-i="139">When a motion to reconsider is made by a Senator, the Chair has a right to recognize some other Senator for debate.<sup>140</sup></span> If a Senator has been recognized and yields to another Senator to enter a motion to reconsider and no one calls for the regular order or makes a point of order, the Chair customarily lets the first Senator retain the floor.</p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="141" data-i="140"><span class="pb" title="Page 1142 of Riddick's begins here">1142</span> When a motion to reconsider is made, it is the normal practice to allow another Senator to make a motion immediately to table the motion to reconsider even without recognition before voting on reconsideration.<sup>141</sup></span></p>
+</section>
+<section class="sec" id="recommit-reconsideration-of-motion-to">
+<h2>Recommit, Reconsideration of Motion To</h2>
+<p class="see">See “Reconsideration of Motion To Recommit,” pp. 1120-1121.</p>
+</section>
+<section class="sec" id="references-reconsideration-of">
+<h2>References, Reconsideration of</h2>
+<p class="see">See also “References and Motion To Refer, Debate of,” pp. 771-772.</p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="142" data-i="141">A resolution providing for an investigation of methods to protect civilians against enemy warfare having been referred to the Committee on Armed Services, a motion was subsequently made to reconsider the reference.<sup>142</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="143" data-i="142">A bill having been referred to two committees jointly, objection was subsequently made to such action as tending to confusion in its consideration, whereupon the vote was reconsidered and the bill referred to one committee.<sup>143</sup></span></p>
+</section>
+<section class="sec" id="report-by-committee-extension-of-time-for-not-by-reconsideration">
+<h2>Report by Committee, Extension of Time for, Not by Reconsideration</h2>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="144" data-i="143">A motion to extend the time for a report by a committee is a resolution and upon objection must lie over 1 day. It would not be in order to act again on the original resolution so as to extend the time for such report, as that could only be done by reconsidering the vote by which the resolution was adopted.<sup>144</sup></span></p>
+</section>
+<section class="sec" id="resolution-on-expenditures-for-an-investigation-reconsideration">
+<h2>Resolution on Expenditures for an Investigation, Reconsideration and Reference</h2>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="145" data-i="144">In 1939, a resolution providing funds for an investigation was agreed to upon being reported by the committee of origin (Committee on Military Affairs); the resolution was then reconsidered and referred to the! Committee To Audit and Control the Contingent Expenses of the Senate (now the Committee on Rules and Administration), <span class="pb" title="Page 1143 of Riddick's begins here">1143</span> which, under the rule, must pass upon such resolutions before they are ready for Senate consideration.<sup>145</sup></span></p>
+</section>
+<section class="sec" id="senators-eligible-to-enter-motion-to-reconsider">
+<h2>Senators Eligible To Enter Motion To Reconsider</h2>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="146" data-i="145">A Senator must vote with the prevailing side to be eligible to enter a motion to reconsider,<sup>146</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="147" data-i="146">unless he did not vote.<sup>147</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="148" data-i="147">Any Senator who voted with the prevailing side or who did not vote,<sup>148</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="149" data-i="148">or who responded “present” and therefore did not vote<sup>149</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="150" data-i="149">on a question, under </span><button class="law" data-x="t5">Rule XIII</button><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="150" data-i="149">, may file or enter a motion to reconsider any action taken by the Senate if done within the prescribed time.<sup>150</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="151" data-i="150">In the case of a tie vote on an amendment, a Senator who voted against the amendment voted with the prevailing side.<sup>151</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="152" data-i="151">When an amendment fails on a tie vote a Senator who voted in the affirmative is not eligible to move to reconsider that vote.<sup>152</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="153" data-i="152">A Senator who is paired is eligible to enter a motion to reconsider since a pair does not count as a vote.<sup>153</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="154" data-i="153">Any Senator who voted with the losing side of a question decided by a yea and nay vote, is not qualified to <span class="pb" title="Page 1144 of Riddick's begins here">1144</span> make a motion to reconsider,<sup>154</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="155" data-i="154">but if he did not vote, he can.<sup>155</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="156" data-i="155">A Senator who was present on the occasion of a rollcall vote, but withheld his vote because of a pair, has a right, under the rule, as amended, relating to reconsideration, to move to reconsider that vote;<sup>156</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="157" data-i="156">or in any case where no yea and nay vote is had, any Senator, under the uniform practices and custom of the Senate, may make or enter such a motion.<sup>157</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="158" data-i="157">If a motion to reconsider is made by a Senator who voted with the losing side and a motion to table has been made and a vote taken thereon, a point of order would come too late.<sup>158</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="159" data-i="158">Where a motion to reconsider the vote on an amendment was made by a Senator who voted on the losing side (which was not then challenged), and a motion to lay the motion on the table was rejected, a point of order, subsequently made during a rollcall on the motion to reconsider, challenging the right of the Senator to make such motion, was overruled by the Presiding Officer on the ground that it was made too late.<sup>159</sup></span></p>
+</section>
+<section class="sec" id="several-separate-actions">
+<h2>Several Separate Actions</h2>
+<p class="see">See <a class="xref" href="#en-bloc-reconsideration" data-back="1">“En Bloc Reconsideration,” p. 1132</a>.</p>
+</section>
+<section class="sec" id="signatures-rescinded-for-reconsideration">
+<h2><span class="pb" title="Page 1145 of Riddick's begins here">1145</span>Signatures Rescinded for Reconsideration</h2>
+<p class="see">See “Postponed Indefinitely,” p. 827; “Reconsideration of,” pp. 828-829; “Usages of Concurrent Resolutions,” pp. 446-448.</p>
+</section>
+<section class="sec" id="suspension-of-rules-reconsideration-of">
+<h2>Suspension of Rules, Reconsideration of</h2>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="160" data-i="159">A vote suspending a rule to offer an amendment may be reconsidered,<sup>160</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="161" data-i="160">by a majority vote,<sup>161</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="162" data-i="161">and such a motion may be made by any Senator voting in the affirmative<sup>162</sup></span> or who did not vote.</p>
+</section>
+<section class="sec" id="table-reconsider-vote-to">
+<h2>Table, Reconsider Vote To</h2>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="163" data-i="162">It is in order to reconsider the vote on a motion to table an amendment.<sup>163</sup></span></p>
+</section>
+<section class="sec" id="tabling-of-motion-to-reconsider">
+<h2>Tabling of Motion To Reconsider</h2>
+<p class="see">See also “Table,” pp. 1273-1289; “Reconsider, Table Motion To,” p. 1283.</p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="164" data-i="163">A motion to reconsider the vote on a motion to table is not debatable, since the motion to table is not debatable.<sup>164</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="165" data-i="164">A motion to reconsider may be laid on the table,<sup>165</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="166" data-i="165">but it cannot be laid on the table unless it is before the Senate for consideration,<sup>166</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="167" data-i="166">except by unanimous consent.<sup>167</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="168" data-i="167">When a Senator enters a motion to reconsider a vote, it is not in order to move to table that motion, since it is not then pending before the Senate.<sup>168</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="169" data-i="168">If a motion to table a motion to reconsider fails, the question recurs on the motion to reconsider.<sup>169</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="170" data-i="169">It is in order for one Senator to make a motion to reconsider and then for another who obtains recognition to move to lay that motion on the table if no other business is <span class="pb" title="Page 1146 of Riddick's begins here">1146</span> pending,<sup>170</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="171" data-i="170">but a Senator must obtain recognition to offer a motion to table.<sup>171</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="172" data-i="171">While a motion to proceed to the consideration of a matter is pending before the Senate, it is not in order to move to lay on the table a motion to reconsider the vote on a bill entered as a privileged matter.<sup>172</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="173" data-i="172">A motion to lay on the table a motion to reconsider made while another matter or business is pending before the Senate is not in order.<sup>173</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="174" data-i="173">If a motion to reconsider the passage of a bill is made as soon as a bill passes or before other business intervenes, a motion to lay on the table that motion to reconsider is in order; but if other business intervenes or is pending after such a bill passes, a motion to lay on the table a motion to reconsider is not in order.<sup>174</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="175" data-i="174">In such case, a motion to reconsider the vote on agreeing to a question, made after business has intervened, is not subject to a motion to lay it on the table.<sup>175</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="176" data-i="175">A motion to reconsider the vote on tabling a motion to reconsider is not in order;<sup>176</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="177" data-i="176">but a motion to reconsider the vote by which an amendment to a bill was laid on the table is in order.<sup>177</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="178" data-i="177">A Senator who moved to reconsider may move to table that motion.<sup>178</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="179" data-i="178">A motion to lay on the table an amendment to a bill having been disagreed to, the Vice President held that a motion to lay on the table a motion to reconsider such vote was in order.<sup>179</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="180" data-i="179">The adoption of a motion to lay on the table a motion to reconsider defeats the motion to reconsider,<sup>180</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="181" data-i="180">which motion is not debatable.<sup>181</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="182" data-i="181"><span class="pb" title="Page 1147 of Riddick's begins here">1147</span> The adoption of a motion to table a motion to reconsider the vote by which a bill was passed does not carry the bill with it;<sup>182</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="183" data-i="182">nor would a motion to table the preamble of a resolution carry the resolution with it, if agreed to.<sup>183</sup></span></p>
+</section>
+<section class="sec" id="third-reading-and-reconsideration">
+<h2>Third Reading and Reconsideration</h2>
+<p class="body">Amendments to bills or resolutions are not in order after their third reading unless that action is reconsidered. See “Third Reading,” pp. 245-247.</p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="184" data-i="183">The Senate having refused to order the third reading of a hill, the vote was subsequently reconsidered and the bill recommitted.<sup>184</sup></span></p>
+</section>
+<section class="sec" id="unanimous-consent-and-reconsideration">
+<h2>Unanimous Consent and Reconsideration</h2>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="185" data-i="184">In 1912 the vote on the passage of an Indian appropriation bill was reconsidered by unanimous consent for the sole purpose of again acting on two committee amendments previously disagreed to.<sup>185</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="186" data-i="185">A committee amendment may be reconsidered under a unanimous consent request for the specific purpose of offering a certain amendment only.<sup>186</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="187" data-i="186">When the Senate was operating under a unanimous consent agreement which provided for a vote on an amendment, to be followed immediately by third reading and passage of the bill without intervening motions, the Chair in response to an inquiry indicated that a motion to reconsider a vote on the amendment would not be in order.<sup>187</sup></span></p>
+</section>
+<section class="sec" id="unfinished-business-reconsideration-of">
+<h2>Unfinished Business, Reconsideration of</h2>
+<p class="form">. See “Unfinished Business,” pp. 1370-1380.</p>
+</section>
+<section class="sec" id="veto-reconsideration-of-veto">
+<h2>Veto, Reconsideration of Veto</h2>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="188" data-i="187">A Senator may, within the prescribed time limits, enter a motion to reconsider the vote by which the Senate failed tv override a veto.<sup>188</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="189" data-i="188">However, a successful vote of the <span class="pb" title="Page 1148 of Riddick's begins here">1148</span> Senate to override a Presidential veto was held by the Chair to be out of order.<sup>189</sup></span></p>
+</section>
+<section class="sec" id="vice-president-reconsideration-of-tie-vote-when-he-failed-to">
+<h2>Vice President, Reconsideration of Tie Vote When He Failed To Vote</h2>
+<p class="see">See <a class="xref" href="#motions-in-order-and-number-of" data-back="1">“Motions in Order, and Number of,” pp. 1135-1137</a>.</p>
+</section>
+<section class="sec" id="vote-required-for-reconsideration">
+<h2>Vote Required for Reconsideration</h2>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="190" data-i="189">A majority vote only is required to reconsider a vote, even if the original approval, adoption, or passage required a two-thirds vote.<sup>190</sup></span></p>
+</section>
+<section class="sec" id="when-not-in-order">
+<h2>When Not in Order</h2>
+<p class="see">See <a class="xref" href="#amendments-to-a-bill-reconsideration-of" data-back="1">“Amendments to a Bill, Reconsideration of,” pp. 1126-1128</a>; <a class="xref" href="#entering-of-motion-to-reconsider" data-back="1">“Entering of a Motion To Reconsider,” pp. 1132-1135</a>; <a class="xref" href="#motions-not-in-order" data-back="1">“Motions Not in Order,” p. 1137</a>.</p>
+</section>
+<section class="sec" id="withdrawal-of-motion-to-reconsider">
+<h2>Withdrawal of Motion To Reconsider</h2>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="191" data-i="190">A motion to reconsider cannot he withdrawn by a Senator as a matter of right under the rule,<sup>191</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="192" data-i="191">nor without the consent or approval of the Senate.<sup>192</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="193" data-i="192">A motion may be withdrawn by unanimous consent,<sup>193</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="194" data-i="193">or, if objection is made, by leave of the Senate by a majorityvote.<sup>194</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="195" data-i="194">If a motion is entered and withdrawn by unanimous consent, another motion to reconsider ‘the same proposition (or vote) would not be in order<sup>195</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="196" data-i="195">except by unanimous consent.<sup>196</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="197" data-i="196">The proponent of a motion to reconsider is not entitled to preferential recognition for the purpose of withdrawing the motion.<sup>197</sup></span></p>
+</section>
+<section class="sec" id="writing-motion-to-reconsider-reduced-to">
+<h2><span class="pb" title="Page 1149 of Riddick's begins here">1149</span>Writing, Motion To Reconsider Reduced to</h2>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="198" data-i="197">Any motion to reconsider a proposition, upon demand, must be reduced to writing.<sup>198</sup></span></p>
+</section>
+<section class="sec" id="yeas-and-nays">
+<h2>Yeas and Nays</h2>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="199" data-i="198">Where the yeas and nays are ordered on a motion to reconsider, a motion to lay such motion on the table is in order without action to dispense with the order for the yeas and nays.<sup>199</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="200" data-i="199">When a question on which the yeas and nays were taken is reconsidered, the order for the yeas and nays will apply automatically to the second vote on that question upon reconsideration.<sup>200</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="201" data-i="200">When the yeas and nays are taken on the adoption of a conference report, and the report is defeated and then that vote is reconsidered, the next vote on the adoption of the report will be by yeas and nays automatically.<sup>201</sup></span></p>
+</section>
+<section class="sec" id="yeas-and-nays-reconsideration-of-order-for">
+<h2>Yeas and Nays, Reconsideration of Order for</h2>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="202" data-i="201">An order for the yeas and nays can be reconsidered or rescinded only by unanimous consent,<sup>202</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="203" data-i="202">since one-fifth of the Members present have a constitutional right to demand the yeas and nays.<sup>203</sup></span></p>
+</section>
+ </article>
+ <nav class="endnav" aria-label="End of the chapter"><p>This is the end of the chapter <b>Reconsideration</b>.</p><div class="ctas"><a class="btn" href="#contents">Back to the contents</a><a class="btn" href="https://claude.ai/artifact/87hiW6ARzYdRLaLfUNR2H1">All chapters</a></div></nav>
+</div>
+
+<section id="ixview" aria-label="Citation index"></section>
+
+<aside id="viewer" aria-live="polite" aria-label="Sources"><p class="empty">Click any sentence in the text to see what its footnote cites. The cited pages appear here.</p></aside>
+</div>
+<div class="scrim" id="scrim"></div>
+<button id="back" hidden></button>
+
+<footer>
+<p>Text of Riddick's Senate Procedure, S. Doc. 101-28 (1992), from the scan on <a href="https://www.govinfo.gov/app/details/GPO-RIDDICK-1992" rel="noopener">govinfo.gov</a>, with scanning errors corrected. Boxed numbers mark where each of the book's pages begins; small raised numbers are its footnote numbers.</p>
+<p>Congressional Record and Senate Journal pages are cut from the U.S. Government Publishing Office's scans on govinfo.gov (Congressional Record, permanent edition; U.S. Serial Set). The cut-out PDFs are plain copies; the signed originals are behind each “on govinfo.gov” link.</p>
+<p>Senate rules from the 1995 Senate Manual and U.S. Code sections from the 1994 U.S. Code: the closest editions on govinfo.gov to the 1992 book. Where Riddick's misprints a date, page or session, the citation's panel says so in orange and explains which pages the link opens.</p>
+<p>Spot a wrong link? Leave a comment on this page that names the footnote.</p>
+</footer>
+
+<script src="lib/pdf.min.js"></script>
+<script id="blobs" type="application/json">{}</script>
+<script>
+{
+// PDFs kept as the artifact's stored files (assets) when the chapter is too big for its own files: path -> /_blob/ url
+const BLOB = (() => { try { return JSON.parse(document.getElementById('blobs').textContent || '{}'); } catch (e) { return {}; } })();
+const $ = (s, el = document) => el.querySelector(s);
+const $$ = (s, el = document) => [...el.querySelectorAll(s)];
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const V = $('#viewer'), S = $('#scrim'), TXT = $('#text'), BACK = $('#back'), IX = $('#ixview'), BK = $('#bk'), TP = $('#tp');
+const wide = () => matchMedia('(min-width: 900px)').matches;
+const LS = "riddick-r116-last-section";
+const CH = "Reconsideration";
+const kb = n => n < 1024 * 1024 ? Math.max(1, Math.round(n / 1024)) + ' KB' : (n / 1048576).toFixed(1) + ' MB';
+const secTitle = Object.create(null);
+for (const a of $$('#toclist a[data-id]')) secTitle[a.dataset.id] = a.dataset.full || a.querySelector('.t').textContent;
+const secEls = $$('section.sec', TXT);
+let D = null, pending = null, cur = null, zoom = false, downloads = null, view = null, backEl = null, curSec = null;
+let rtoken = 0, io = null;
+let scan = recall('riddick-scan') === '1';     /* true: show the original scans, not the retyped copies of Record pages */
+if (window.pdfjsLib) pdfjsLib.GlobalWorkerOptions.workerSrc = 'lib/pdf.worker.min.js';
+
+function store(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+function recall(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
+
+async function readAll(r, onProg) {
+  const total = +r.headers.get('Content-Length') || 0;
+  if (!r.body || !r.body.getReader) return new Uint8Array(await r.arrayBuffer());
+  const rd = r.body.getReader(), chunks = [];
+  let got = 0;
+  for (;;) {
+    const { done, value } = await rd.read();
+    if (done) break;
+    chunks.push(value); got += value.length;
+    if (onProg) onProg(got, total);
+  }
+  return new Uint8Array(await new Blob(chunks).arrayBuffer());
+}
+
+/* ---------- data ---------- */
+const LABEL = {};
+async function loadData() {
+  const st = $('#loadstate');
+  try {
+    const r = await fetch('data.json');
+    if (!r.ok) throw new Error(r.status);
+    const bytes = await readAll(r, got => { st.textContent = `Loading citations… ${kb(got)}`; });
+    const arr = JSON.parse(new TextDecoder().decode(bytes));
+    D = { fns: new Map(), ctx: new Map(), cites: new Map() };
+    for (const x of arr) {
+      if (x.type === 'fn') D.fns.set(x.n, x);
+      else if (x.type === 'ctx') D.ctx.set(x.id, x);
+      else if (x.type === 'cite') D.cites.set(x.id, x);
+    }
+    for (const x of [...D.fns.values(), ...D.ctx.values()])
+      for (const p of x.parts) if (p.c && !LABEL[p.c]) LABEL[p.c] = p.t;
+    st.hidden = true;
+    if (!D.cites.size) {   // Commissions and Committees: no footnotes and no rule or law named, so nothing to show beside the text
+      V.innerHTML = '<p class="empty">This chapter has no footnotes and names no rule or law, so there are no cited pages to show.</p>';
+      const ld = $('#home .lead'); if (ld) ld.textContent = 'Pick a topic to start reading there. This chapter cites no sources: it has no footnotes and names no rule or law.';
+    }
+    if (pending) { const f = pending; pending = null; f(); }
+    else if (wide() && !cur && view === 'read') autoSelect();
+    if (view === 'index') renderIndex();
+    if ($('#q').value.trim()) runSearch();
+  } catch (e) {
+    st.textContent = 'The citations could not be loaded. Reload the page to try again.';
+    if (pending) { pending = null; V.innerHTML = '<p class="empty">The citations could not be loaded. Reload the page to try again.</p>'; }
+  }
+}
+
+/* ---------- viewer ---------- */
+function ctxRec(c) { return !c ? null : c.type === 'fn' ? D.fns.get(c.n) : D.ctx.get(c.id); }
+function firstCite(parts) { for (const p of parts) { if (p.c) return p.c; if (p.cs && p.cs.length) return p.cs[0]; } return null; }
+function quoteOf(el) {
+  if (!el) return '';
+  let t;
+  if (el.classList.contains('cl')) {
+    // a clause split by an in-text link button (Legislative Reorganization Act, 2026-12-17): keep the button's words in the quote
+    const cls = $$(`.cl[data-i="${el.dataset.i}"]`, TXT), last = cls[cls.length - 1];
+    t = '';
+    if (cls.every(x => x.parentNode === cls[0].parentNode)) {
+      for (let n = cls[0]; n; n = n.nextSibling) { t += n.nodeType === 3 ? n.nodeValue : textOf(n); if (n === last) break; }
+    } else t = cls.map(textOf).join(' ');
+  }
+  else t = el.textContent;
+  t = t.replace(/\s+/g, ' ').trim();
+  const w = t.split(' ');
+  return w.length <= 22 ? t : w.slice(0, 9).join(' ') + ' … ' + w.slice(-9).join(' ');
+}
+function textOf(el) {
+  let s = '';
+  const tw = document.createTreeWalker(el, NodeFilter.SHOW_TEXT, { acceptNode: n => n.parentElement.closest('sup, .pb') ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT });
+  while (tw.nextNode()) s += tw.currentNode.nodeValue;
+  return s;
+}
+
+function openCtx(ctx, citeId, el) {
+  if (!D) {
+    pending = () => openCtx(ctx, citeId, el);
+    V.innerHTML = '<p class="empty">Loading citations…</p>';
+    showSheet(); return;
+  }
+  const x = ctxRec(ctx);
+  cur = { ctx, c: citeId || (x ? firstCite(x.parts) : null), el };
+  draw(true);
+  showSheet();
+}
+function partHtml(p) {
+  if (p.c) return `<button class="ref" data-c="${esc(p.c)}" aria-pressed="${p.c === cur.c}">${esc(p.t)}</button>`;
+  if (p.url) return `<a class="ref" href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.t)}</a>`;   // the chapter's other part (a chapter in two halves)
+  if (p.sec) return `<a class="ref" href="#${esc(p.sec)}" data-jump="1">${esc(p.t)}</a>`;
+  if (p.ibid) return `${esc(p.t)} <span class="ibid">(the same source as footnote ${esc(p.ibid)}: ${p.cs.map(c => `<button class="ref" data-c="${esc(c)}" aria-pressed="${c === cur.c}">${esc(LABEL[c] || c)}</button>`).join('; ')})</span>`;
+  if (p.fns) return `${esc(p.t)} <span class="ibid">(${p.fns.length > 1 ? `footnotes ${esc(p.fns[0])}–${esc(p.fns[p.fns.length - 1])} cite` : `footnote ${esc(p.fns[0])} cites`}: ${p.cs.map(c => `<button class="ref" data-c="${esc(c)}" aria-pressed="${c === cur.c}">${esc(LABEL[c] || c)}</button>`).join('; ')})</span>`;
+  return esc(p.t);
+}
+function draw(top) {
+  const x = ctxRec(cur.ctx), c = cur.c ? D.cites.get(cur.c) : null;
+  const quote = cur.el && !wide() ? quoteOf(cur.el) : '';
+  let head = '';
+  if (x && cur.ctx.type === 'fn') head = `<p class="fnlabel">Riddick's footnote ${esc(x.n)} · page ${esc(x.page)}</p><p class="fntext">${x.parts.map(partHtml).join('')}</p>`;
+  else if (x) head = `<p class="fnlabel">${esc(x.label)}</p>${x.quote ? `<p class="mq">“${esc(x.quote)}”</p>` : ''}<p class="fntext">${x.parts.map(partHtml).join('')}</p>`;
+  const only = !c && x && x.parts.some(p => p.sec) ? '<p class="infonote">This footnote points to another part of this chapter. Click the link to go there; a Back button will bring you back.</p>' : '';
+  V.innerHTML = `<div class="vtop">${quote ? `<p class="quote">“${esc(quote)}”</p>` : '<span></span>'}<button class="close" id="close">Close</button></div>${head}${c ? citeHtml(c) : only}`;
+  V.classList.toggle('zoom', zoom);
+  if (c && c.file) renderPdf(c);
+  else { ++rtoken; if (io) { io.disconnect(); io = null; } }      /* stop a PDF still loading for the last citation */
+  if (top) V.scrollTop = 0;
+}
+function citeHtml(c) {
+  const rt = hasRt(c), all = rt && c.rt.every(Boolean), many = c.cap.length > 1;
+  const rtnote = rt && !scan ? `<p class="infonote">${all ? (many ? 'These pages are' : 'This page is') : 'The pages marked “retyped” are'} retyped for easier reading: typed afresh from the scan, line for line, and checked word for word against it. The scan is the official copy: “Show original scan” switches to it${all ? '' : '. The other pages are shown as scanned'}.</p>` : '';
+  return `<h2>${esc(c.h)}</h2><p class="sub">${esc(c.sub)}</p>
+  ${c.notes.map(n => `<p class="${n.w ? 'flagnote' : 'infonote'}">${esc(n.t)}</p>`).join('')}${rtnote}
+  <div class="acts">${c.file ? '<button id="save" class="primary" hidden>Save PDF</button>' : ''}<button id="copy">Copy citation</button>
+  ${c.links.filter(l => /^https:\/\//.test(l.href)).map(l => `<a href="${esc(l.href)}" target="_blank" rel="noopener">${esc(l.t)}</a>`).join('')}
+  ${rt ? `<button id="rtmode">${scan ? (c.rt.filter(Boolean).length > 1 ? 'Show retyped pages' : 'Show retyped page') : 'Show original scan'}</button>` : ''}
+  ${c.file ? `<button id="zoom" aria-pressed="${zoom}">${zoom ? 'Fit to width' : 'Enlarge'}</button>` : ''}</div>
+  <p class="said" id="said" role="status"></p>
+  ${c.file ? '<p class="pstate" id="pstate" role="status">Loading the PDF…</p><div class="pages" id="pages"></div>' : ''}
+  <details><summary>How this link was checked</summary><ul class="checks">${c.checks.map(k => `<li class="${k.ok ? 'y' : 'n'}">${esc(k.t)}</li>`).join('')}${rt ? `<li class="y">${all && !many ? 'The retyped page' : 'Each retyped page'}: every line read three ways (by eye, and by two reading programs); wherever the eye reading and govinfo’s text did not agree exactly, and for any number all three did not agree on, the word looked at again in the enlarged scan; the new page then checked by machine for any word left out, and its text checked word for word against that reading.</li>` : ''}</ul>
+  <p class="flaghint">Spot a wrong link? Leave a comment on this page that names the footnote.</p></details>`;
+}
+
+/* ---------- PDF pages ---------- */
+/* A Record page that has been retyped has a clean new copy: "rt" lists, beside the captions, [file, page] of each
+   page's retyped copy (or null). The retyped copies are shown unless the reader chose the original scans. */
+function hasRt(c) { return !!(c.file && c.rt && c.rt.some(Boolean)); }
+function shown(c) {
+  if (c.fp) return c.fp.map(([file, p]) => ({ file, p, rt: false }));   // a citation too long for one file (pack.py)
+  const idx = c.pg || c.cap.map((_, i) => i);
+  return idx.map((p, i) => !scan && c.rt && c.rt[i] ? { file: c.rt[i][0], p: c.rt[i][1], rt: true } : { file: c.file, p, rt: false });
+}
+function capOf(c, i, s) {
+  const base = c.cap[i] || `Page ${i + 1} of ${c.cap.length}`;
+  if (scan || !hasRt(c)) return base;
+  return base + (s.rt ? ' · retyped from the scan' : ' · original scan (not retyped yet)');
+}
+const pdfCache = new Map();
+function loadPdf(file, onProg) {
+  if (pdfCache.has(file)) { const p = pdfCache.get(file); pdfCache.delete(file); pdfCache.set(file, p); return p; }
+  const p = (async () => {
+    const r = await fetch(BLOB[file] || file);
+    if (!r.ok) throw new Error('HTTP ' + r.status);
+    const bytes = await readAll(r, onProg);
+    const doc = await pdfjsLib.getDocument({ data: bytes.slice(), isEvalSupported: false }).promise;
+    return { bytes, doc };
+  })();
+  pdfCache.set(file, p);
+  p.catch(() => pdfCache.delete(file));
+  while (pdfCache.size > 6) {
+    const k = pdfCache.keys().next().value, old = pdfCache.get(k);
+    pdfCache.delete(k);
+    old.then(o => o.doc.destroy()).catch(() => {});
+  }
+  return p;
+}
+async function renderPdf(c) {
+  const tok = ++rtoken, st = $('#pstate'), box = $('#pages');
+  if (io) { io.disconnect(); io = null; }
+  if (!window.pdfjsLib) { st.textContent = 'The page viewer did not load. Reload the page to try again.'; return; }
+  const list = shown(c), files = [...new Set(list.map(s => s.file))], got = {};
+  const prog = () => {
+    if (tok !== rtoken) return;
+    let g = 0, t = 0, whole = true;
+    for (const f of files) { const q = got[f]; g += q ? q[0] : 0; if (q && q[1]) t += q[1]; else whole = false; }
+    st.textContent = `Loading the PDF… ${kb(g)}${whole ? ' of ' + kb(t) : ''}`;
+  };
+  let docs;
+  try {
+    docs = await Promise.all(files.map(f => loadPdf(f, (g, t) => { got[f] = [g, t]; prog(); })));
+  } catch (e) {
+    if (tok === rtoken) st.textContent = 'This PDF could not be loaded. Check the connection, then click the citation again.';
+    return;
+  }
+  if (tok !== rtoken) return;
+  const docOf = new Map(files.map((f, i) => [f, docs[i].doc]));
+  st.hidden = true;
+  const sb = $('#save');
+  if (downloads && sb) sb.hidden = false;
+  if (downloads && (c.pg || list.some(s => s.rt))) pdfLib().catch(() => {});
+  box.innerHTML = list.map((s, i) => `<figure><div class="sheet" data-p="${s.p}"${s.rt ? ' data-rt="1"' : ''}><canvas></canvas></div><figcaption>${esc(capOf(c, i, s))}</figcaption></figure>`).join('');
+  const sheets = $$('.sheet', box);
+  for (const [i, sh] of sheets.entries()) {
+    const pg = await docOf.get(list[i].file).getPage(list[i].p + 1);
+    if (tok !== rtoken) return;
+    const vp = pg.getViewport({ scale: 1 });
+    sh.style.aspectRatio = `${vp.width} / ${vp.height}`;
+    sh._pg = pg;
+  }
+  io = new IntersectionObserver(es => {
+    for (const e of es) if (e.isIntersecting) { io.unobserve(e.target); paint(e.target, tok); }
+  }, { root: V, rootMargin: '800px 0px' });
+  sheets.forEach(sh => io.observe(sh));
+}
+async function paint(sh, tok) {
+  if (tok !== rtoken || !sh._pg) return;
+  const w = sh.clientWidth;
+  if (!w) return;
+  const pg = sh._pg, cv = $('canvas', sh);
+  const dpr = Math.min(window.devicePixelRatio || 1, 2);
+  const vp = pg.getViewport({ scale: w * dpr / pg.getViewport({ scale: 1 }).width });
+  cv.width = Math.round(vp.width); cv.height = Math.round(vp.height);
+  try { await pg.render({ canvasContext: cv.getContext('2d'), viewport: vp }).promise; } catch (e) {}
+}
+
+/* ---------- copy and save ---------- */
+async function copyCite() {
+  const c = D.cites.get(cur.c), out = $('#said');
+  try { await navigator.clipboard.writeText(c.copy); out.textContent = 'Copied: ' + c.copy; }
+  catch (e) {
+    out.innerHTML = `Copy this text: <span class="sel">${esc(c.copy)}</span>`;
+    const r = document.createRange(); r.selectNodeContents($('.sel', out));
+    const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+  }
+}
+/* Several citations can share one PDF file; "pg" lists the pages that are this citation's. */
+let pdfLibP = null;
+function pdfLib() {
+  if (window.PDFLib) return Promise.resolve(window.PDFLib);
+  if (!pdfLibP) pdfLibP = new Promise((res, rej) => {
+    const s = document.createElement('script');
+    s.src = 'lib/pdf-lib.min.js';
+    s.onload = () => (window.PDFLib ? res(window.PDFLib) : rej(new Error('pdf-lib missing')));
+    s.onerror = () => { pdfLibP = null; s.remove(); rej(new Error('pdf-lib did not load')); };
+    document.head.appendChild(s);
+  });
+  return pdfLibP;
+}
+/* Save PDF saves the pages as shown: a citation's own whole file as it is, otherwise its pages (or their retyped
+   copies) cut out with pdf-lib, in order. */
+async function citeBytes(c) {
+  const list = shown(c);
+  if (!c.pg && !c.fp && !list.some(s => s.rt)) return (await loadPdf(c.file)).bytes;
+  const L = await pdfLib();
+  const doc = await L.PDFDocument.create(), copies = new Map();
+  for (const f of new Set(list.map(s => s.file))) {
+    const src = await L.PDFDocument.load((await loadPdf(f)).bytes);
+    copies.set(f, await doc.copyPages(src, list.filter(s => s.file === f).map(s => s.p)));
+  }
+  for (const s of list) doc.addPage(copies.get(s.file).shift());
+  return doc.save();
+}
+function saveName(c) { return shown(c).some(s => s.rt) ? c.save.replace(/\.pdf$/i, '-retyped.pdf') : c.save; }
+async function savePdf() {
+  const c = D.cites.get(cur.c), out = $('#said');
+  if (!downloads) return;
+  let bytes;
+  try { bytes = await citeBytes(c); }
+  catch (e) { out.textContent = 'This PDF could not be prepared for saving. Check the connection, then try again.'; return; }
+  try {
+    const name = saveName(c);
+    const res = await downloads.save({ filename: name, data: new Blob([bytes], { type: 'application/pdf' }) });
+    out.textContent = res && res.status === 'saved' ? 'Saved ' + name : '';
+  } catch (err) {
+    const code = err && err.code;
+    if (code === 'declined') out.textContent = 'Not saved.';
+    else if (code === 'rate_limited') out.textContent = 'A save is already waiting for an answer.';
+    else if (code === 'host_unavailable') { out.textContent = 'This app cannot save files. Open the page in a browser or on a computer to save it.'; }
+    else { out.textContent = 'Saving is not available here.'; }
+    if (['unavailable', 'not_granted', 'capability_disabled', 'capability_removed', 'host_unavailable'].includes(code)) { downloads = null; const b = $('#save'); if (b) b.hidden = true; }
+  }
+}
+(async () => {
+  try {
+    if (window.claude && typeof window.claude.use === 'function') {
+      downloads = await window.claude.use('downloads');
+      const b = $('#save');
+      if (downloads && b && $('#pstate') && $('#pstate').hidden) b.hidden = false;
+    }
+  } catch (e) { downloads = null; }
+})();
+
+/* ---------- sheet and back ---------- */
+function showSheet() { if (!wide()) { V.classList.add('open'); S.classList.add('open'); const b = $('#close'); if (b) b.focus({ preventScroll: true }); } }
+function closeSheet() { V.classList.remove('open'); S.classList.remove('open'); }
+function flash(el) { el.classList.remove('flash'); void el.offsetWidth; el.classList.add('flash'); }
+function setBack(el) {
+  if (!el) return;
+  backEl = el;
+  const fn = el.closest('.cl') ? el.closest('.cl').dataset.fn : null;
+  const sec = el.closest('section.sec');
+  BACK.textContent = '← Back to ' + (fn ? `footnote ${fn}` : sec ? `“${secTitle[sec.id] || 'the text'}”` : 'where you were');
+  BACK.hidden = false;
+}
+function press(el) {
+  for (const x of $$('[aria-pressed="true"]', TXT)) x.setAttribute('aria-pressed', 'false');
+  if (!el) return;
+  if (el.classList.contains('cl')) for (const x of $$(`.cl[data-i="${el.dataset.i}"]`, TXT)) x.setAttribute('aria-pressed', 'true');
+  else el.setAttribute('aria-pressed', 'true');
+}
+function selectClause(el, sheet = true) {
+  press(el);
+  if (sheet) openCtx({ type: 'fn', n: +el.dataset.fn }, null, el);
+  else if (D) { const x = D.fns.get(+el.dataset.fn); cur = { ctx: { type: 'fn', n: x.n }, c: firstCite(x.parts), el }; draw(true); }
+}
+function firstClauseIn(id) { const s = id && document.getElementById(id); return s ? $('.cl', s) : null; }
+function autoSelect() { const el = firstClauseIn(curSec) || $('.cl', TXT); if (el) selectClause(el, false); }
+
+TXT.addEventListener('click', e => {
+  const law = e.target.closest('.law');
+  if (law) { press(law); openCtx({ type: 'ctx', id: law.dataset.x }, null, law); return; }
+  const xr = e.target.closest('.xref');
+  if (xr) {
+    if (xr.dataset.c) { press(xr); openCtx({ type: 'ctx', id: xr.dataset.x }, xr.dataset.c, xr); }
+    else setBack(xr);
+    return;
+  }
+  const cl = e.target.closest('.cl');
+  if (cl) selectClause(cl);
+});
+TXT.addEventListener('keydown', e => {
+  const el = e.target.closest && e.target.closest('.cl');
+  if (el && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); selectClause(el); }
+});
+V.addEventListener('click', e => {
+  const r = e.target.closest('.ref');
+  if (r && r.dataset.c) { cur.c = r.dataset.c; draw(true); return; }
+  if (r && r.dataset.jump) { e.preventDefault(); setBack(cur.el && TXT.contains(cur.el) ? cur.el : null); closeSheet(); goTo(r.getAttribute('href').slice(1)); return; }
+  if (e.target.closest('#zoom')) { zoom = !zoom; draw(false); return; }
+  if (e.target.closest('#rtmode')) {
+    scan = !scan; store('riddick-scan', scan ? '1' : '0'); draw(false);
+    const b = $('#rtmode'); if (b) b.focus({ preventScroll: true });
+    return;
+  }
+  if (e.target.closest('#close')) { closeSheet(); return; }
+  if (e.target.closest('#copy')) { copyCite(); return; }
+  if (e.target.closest('#save')) { savePdf(); return; }
+});
+S.addEventListener('click', closeSheet);
+document.addEventListener('keydown', e => { if (e.key === 'Escape') closeSheet(); });
+BACK.addEventListener('click', () => {
+  const el = backEl;
+  BACK.hidden = true; backEl = null;
+  if (el) goTo(el.closest('section.sec').id, () => { el.scrollIntoView({ block: 'center' }); flash(el); });
+});
+
+/* ---------- views: contents page, reading, citation index ----------
+   #contents (or no hash) is the contents page, #index the citation index,
+   and a topic's id is the reading page, scrolled to that topic. */
+const pos = { home: 0, read: 0, index: 0 };
+let readHash = null, readPos = null, after = null;
+function show(v) {
+  const from = view;
+  if (from === v) return from;
+  if (from) pos[from] = scrollY;
+  if (from === 'read') readPos = { hash: readHash, y: scrollY };
+  view = v;
+  document.body.dataset.view = v;
+  $('#tab-home').setAttribute('aria-current', v === 'home');
+  $('#tab-read').setAttribute('aria-current', v === 'read');
+  $('#tab-index').setAttribute('aria-current', v === 'index');
+  closeSheet();
+  TP.dataset.id = '';
+  if (v === 'home') { BK.textContent = "Riddick's Senate Procedure (1992)"; TP.textContent = CH; }
+  else if (v === 'index') { BK.textContent = CH; TP.textContent = 'Citation index'; }
+  else BK.textContent = CH;
+  return from;
+}
+function toSection(t) { if (t === secEls[0]) scrollTo(0, 0); else t.scrollIntoView(); }
+function route() {
+  const h = decodeURIComponent(location.hash.slice(1));
+  const t = h && document.getElementById(h);
+  if (t && t.classList.contains('sec')) {
+    const from = show('read'), f = after;
+    after = null;
+    readHash = h;
+    if (f) f();
+    else if (from !== 'read' && readPos && readPos.hash === h) scrollTo(0, readPos.y);
+    else toSection(t);
+    trackSection();
+    if (D && wide() && !cur) autoSelect();
+    return;
+  }
+  after = null;
+  if (h === 'index') {
+    if (show('index') !== 'index') { if (D) renderIndex(); scrollTo(0, pos.index); }
+    return;
+  }
+  if (h && h !== 'contents' && view) return;
+  const from = show('home');
+  if (from !== 'home') { refreshHome(); scrollTo(0, pos.home); if (from) keepRowInView(); }
+}
+addEventListener('hashchange', route);
+/* Open the reading page at a topic; fn, if given, does the scrolling instead. */
+function goTo(id, fn) {
+  const t = document.getElementById(id);
+  if (!t) return;
+  after = fn || (() => toSection(t));
+  if (decodeURIComponent(location.hash.slice(1)) === id) route(); else location.hash = id;
+}
+/* Back to the exact spot last read, or the topic remembered from an earlier visit. */
+function resume() {
+  if (view === 'read') return;
+  if (readPos) { location.hash = readPos.hash; return; }
+  const s = recall(LS);
+  goTo(s && secTitle[s] ? s : secEls[0].id);
+}
+function refreshHome() {
+  const id = curSec || recall(LS), ok = !!(id && secTitle[id]);
+  for (const a of $$('#toclist a[aria-current]')) a.removeAttribute('aria-current');
+  if (ok) $(`#toclist a[data-id="${id}"]`).setAttribute('aria-current', 'true');
+  const more = ok && (!!readPos || id !== secEls[0].id), s = $('#start');
+  $('#cont').hidden = !more;
+  if (more) $('#contv').textContent = secTitle[id];
+  s.textContent = more ? 'Start from the beginning' : 'Start reading';
+  s.classList.toggle('primary', !more);
+}
+function keepRowInView() {
+  if ($('#q').value.trim()) return;
+  const a = $('#toclist a[aria-current="true"]');
+  if (!a) return;
+  const r = a.getBoundingClientRect();
+  if (r.top < 80 || r.bottom > innerHeight - 24) a.scrollIntoView({ block: 'center' });
+}
+$('#tab-home').addEventListener('click', () => { if (view === 'home') scrollTo(0, 0); else location.hash = 'contents'; });
+$('#tab-read').addEventListener('click', resume);
+$('#tab-index').addEventListener('click', () => { if (view === 'index') scrollTo(0, 0); else location.hash = 'index'; });
+$('#cont').addEventListener('click', resume);
+$('#start').addEventListener('click', () => goTo(secEls[0].id));
+$('#toclist').addEventListener('click', e => { const a = e.target.closest('a[data-id]'); if (!a) return; e.preventDefault(); goTo(a.dataset.id); });
+
+let ticking = false;
+function trackSection() {
+  ticking = false;
+  if (view !== 'read') return;
+  let id = secEls[0].id;
+  for (const s of secEls) { if (s.getBoundingClientRect().top <= 140) id = s.id; else break; }
+  if (TP.dataset.id !== id) { TP.dataset.id = id; TP.textContent = secTitle[id] || CH; }
+  if (id === curSec) return;
+  curSec = id;
+  store(LS, id);
+}
+addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(trackSection); } }, { passive: true });
+
+/* ---------- search ---------- */
+let paras = null;
+const norm = s => s.toLowerCase().replace(/[­]/g, '').replace(/[’‘]/g, "'").replace(/[“”]/g, '"').replace(/\s+/g, ' ');
+function fnText(f) { return f.parts.map(p => p.t + (p.ibid ? ` (footnote ${p.ibid})` : '')).join(''); }
+function snippet(raw, words) {
+  const low = norm(raw);
+  let i = low.indexOf(words[0]);
+  if (i < 0) i = 0;
+  const a = Math.max(0, i - 70), b = Math.min(raw.length, i + 130);
+  let s = esc((a > 0 ? '…' : '') + raw.slice(a, b) + (b < raw.length ? '…' : ''));
+  for (const w of words) {
+    if (w.length < 2) continue;
+    const re = new RegExp(esc(w).replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'gi');
+    s = s.replace(re, m => `<mark>${m}</mark>`);
+  }
+  return s;
+}
+function runSearch() {
+  const q = $('#q').value, words = norm(q).trim().split(' ').filter(Boolean), res = $('#results');
+  let shown = 0;
+  for (const li of $$('#toclist li')) {
+    const a = $('a', li), t = norm((a && a.dataset.full ? a.dataset.full + ' ' : '') + li.textContent);
+    li.hidden = words.length > 0 && !words.every(w => t.includes(w));
+    if (!li.hidden) shown++;
+  }
+  /* a matching subheading keeps its topic in view, and any match its group's main heading */
+  let topic = null;
+  for (const li of $$('#toclist li')) {
+    if (li.classList.contains('mj')) topic = null;
+    else if (!li.classList.contains('sh')) topic = li;
+    else if (!li.hidden && topic) topic.hidden = false;
+  }
+  for (const g of $$('#toclist .grp')) {
+    const any = $('li:not([hidden])', g), mj = $('li.mj', g);
+    g.hidden = !any;
+    if (mj && any) mj.hidden = false;
+  }
+  $('#nomatch').hidden = shown > 0;
+  if (q.trim().length < 2) { res.hidden = true; res.innerHTML = ''; return; }
+  if (!paras) paras = $$('#text p, #text h2').map(el => { const raw = textOf(el).replace(/\s+/g, ' ').trim(); return { el, raw, t: norm(raw), sec: el.closest('section.sec').id }; });
+  const hits = [];
+  for (const p of paras) if (words.every(w => p.t.includes(w))) hits.push(p);
+  const fh = [];
+  if (D) for (const f of D.fns.values()) { const raw = fnText(f), t = norm(raw); if (words.every(w => t.includes(w))) fh.push({ f, raw }); }
+  const total = hits.length + fh.length, cut = hits.length > 60 || fh.length > 40;
+  const li = [];
+  for (const p of hits.slice(0, 60)) li.push(`<li><button data-p="${paras.indexOf(p)}"><span class="w">${esc(secTitle[p.sec] || '')}</span>${snippet(p.raw, words)}</button></li>`);
+  for (const h of fh.slice(0, 40)) li.push(`<li><button data-f="${h.f.n}"><span class="w">Footnote ${h.f.n} · ${esc(secTitle[h.f.sec] || '')}</span>${snippet(h.raw, words)}</button></li>`);
+  res.innerHTML = `<h2 class="lh">In the text and footnotes</h2><p class="rc">${total ? `${hits.length} in the text, ${fh.length} in footnotes${cut ? ' (the first ones are listed)' : ''}` : 'No matches in the text or footnotes'}${!D ? ' (footnotes still loading)' : ''}</p><ol>${li.join('')}</ol>`;
+  res.hidden = false;
+}
+let st;
+$('#q').addEventListener('input', () => { clearTimeout(st); st = setTimeout(runSearch, 160); });
+$('#results').addEventListener('click', e => {
+  const b = e.target.closest('button');
+  if (!b) return;
+  if (b.dataset.p) { const p = paras[+b.dataset.p]; goTo(p.sec, () => { p.el.scrollIntoView({ block: 'center' }); flash(p.el); }); }
+  else if (b.dataset.f) goFootnote(+b.dataset.f);
+});
+function goFootnote(n) {
+  const el = $(`.cl[data-fn="${n}"]`, TXT);
+  if (!el) return;
+  goTo(el.closest('section.sec').id, () => { el.scrollIntoView({ block: 'center' }); flash(el); selectClause(el); });
+}
+
+/* ---------- citation index ---------- */
+let ixDone = false;
+const GROUPS = [["rec", "Congressional Record"], ["jrn", "Senate Journal"], ["rule", "Senate rules"], ["usc", "U.S. Code"]];
+function renderIndex() {
+  if (ixDone) return;
+  ixDone = true;
+  const rows = new Map();
+  for (const c of D.cites.values()) {
+    const g = c.ix.g;
+    const key = g + '|' + (c.file ? c.file + '#' + (c.pg ? c.pg.join(',') : '') : c.id);
+    if (!rows.has(key)) rows.set(key, { c, g, by: [] });
+    const r = rows.get(key);
+    for (const b of c.by) if (!r.by.includes(b)) r.by.push(b);
+  }
+  const all = [...rows.values()];
+  if (!all.length) { IX.innerHTML = '<h2>Citation index</h2><p class="lead">This chapter cites no sources: it has no footnotes and names no rule or law.</p>'; return; }   // Commissions and Committees
+  const byLink = b => typeof b === 'number' ? `<a href="#" data-fn="${b}">${b}</a>` : `<a href="#" data-x="${esc(b)}">text</a>`;
+  let html = `<h2>Citation index</h2><p class="lead">Every source this chapter cites, oldest first within each kind. Click a citation to see its pages; the numbers on the right are the footnotes that cite it, and jump to the text.</p>
+  <label class="ixfind" for="ixq"><span>Filter the index</span><input id="ixq" type="search" placeholder="A year, a page, a rule…" autocomplete="off"></label>
+  <ul class="ixnav">${GROUPS.map(([g, t]) => `<li><a href="#" data-g="${g}">${esc(t)} (${all.filter(r => r.g === g).length})</a></li>`).join('')}</ul>`;
+  for (const [g, title] of GROUPS) {
+    const rs = all.filter(r => r.g === g).sort((a, b) => a.c.ix.sort < b.c.ix.sort ? -1 : 1);
+    if (!rs.length) continue;
+    const dated = g === 'rec' || g === 'jrn';
+    html += `<h3 id="ix-${g}">${esc(title)}<span>${rs.length}</span></h3><table class="ix"><thead><tr>${dated ? '<th>Date</th>' : ''}<th>Citation</th><th>Footnotes</th></tr></thead><tbody>`;
+    for (const r of rs) html += `<tr>${dated ? `<td class="d">${esc(r.c.ix.date)}</td>` : ''}<td><button class="ixc" data-c="${esc(r.c.id)}">${esc(r.c.ix.c)}</button></td><td class="by">${r.by.map(byLink).join(' ')}</td></tr>`;
+    html += '</tbody></table>';
+  }
+  IX.innerHTML = html;
+  $('#ixq').addEventListener('input', e => {
+    const q = norm(e.target.value).trim().split(' ').filter(Boolean);
+    for (const tr of $$('tbody tr', IX)) { const t = norm(tr.textContent); tr.hidden = q.length > 0 && !q.every(w => t.includes(w)); }
+  });
+}
+IX.addEventListener('click', e => {
+  const g = e.target.closest('[data-g]');
+  if (g) { e.preventDefault(); const h = $('#ix-' + g.dataset.g); if (h) h.scrollIntoView(); return; }
+  const b = e.target.closest('.ixc');
+  if (b) {
+    for (const x of $$('.ixc[aria-pressed="true"]', IX)) x.setAttribute('aria-pressed', 'false');
+    b.setAttribute('aria-pressed', 'true');
+    const c = D.cites.get(b.dataset.c), first = c.by[0];
+    const ctx = typeof first === 'number' ? { type: 'fn', n: first } : first ? { type: 'ctx', id: first } : null;
+    openCtx(ctx, c.id, null);
+    return;
+  }
+  const a = e.target.closest('.by a');
+  if (a) {
+    e.preventDefault();
+    if (a.dataset.fn) goFootnote(+a.dataset.fn);
+    else {
+      const el = $(`[data-x="${a.dataset.x}"]`, TXT);
+      if (el) goTo(el.closest('section.sec').id, () => { el.scrollIntoView({ block: 'center' }); flash(el); press(el); openCtx({ type: 'ctx', id: a.dataset.x }, null, el); });
+    }
+  }
+});
+
+/* ---------- start ---------- */
+route();
+loadData();
+}
+</script>
+</body>
+</html>

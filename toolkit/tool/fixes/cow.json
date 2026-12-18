@@ -1,0 +1,51 @@
+{
+ "config": {
+  "running_head": [
+   "COMMITTEE OF THE WHOLE"
+  ],
+  "kw_main": "committee of the whole",
+  "keywords": [
+   [
+    "committee of the whole",
+    "[Cc]ommittee of the [Ww]hole"
+   ],
+   [
+    "rule",
+    "[Rr]ule"
+   ]
+  ],
+  "page_start": {
+   "335": 330
+  },
+  "part": 22
+ },
+ "tokens": {},
+ "footnote_pages": {
+  "335": [
+   [
+    1,
+    "May 16, 1930, 71-2, Journal, p. 357, Record, p. 9056; see also Mar. 8, 1930, 71-2, Journal, p. 191, Record, p. 4996."
+   ],
+   [
+    2,
+    "See S. Res. 28 adopted on February 27, 1986, the 2nd Session of the 99th Congress."
+   ]
+  ]
+ },
+ "day_cites": {
+  "2": [
+   "February 27, 1986"
+  ]
+ },
+ "cite_fixes": {
+  "2.0": {
+   "pages": [
+    [
+     3156,
+     3157
+    ]
+   ],
+   "note": "Riddick’s gives only the day, February 27, 1986, with no page. Page 3156 is in the Senate’s proceedings for that day: the Senate votes 67 to 21 and “the resolution (S. Res. 28) as amended, was agreed to,” and its text begins. Its section 9, on p. 3157, amends paragraph 1(b) of Rule XXX, on treaties reported from committee, the change the text describes. The pages shown are pp. 3156–3157 of February 27, 1986."
+  }
+ }
+}

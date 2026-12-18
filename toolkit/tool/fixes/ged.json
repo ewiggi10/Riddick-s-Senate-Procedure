@@ -1,0 +1,79 @@
+{
+ "config": {
+  "running_head": [
+   "SENATE PROCEDURE",
+   "HEARINGS"
+  ],
+  "part": 67,
+  "title": "Germaneness of Debate",
+  "kw_main": "germane",
+  "keywords": [
+   [
+    "germane",
+    "[Gg]erman|GERMAN|relevan|[Rr]ule XIX|RULE XIX"
+   ]
+  ],
+  "toc_opening": [
+   "Rule "
+  ],
+  "page_start": {
+   "862": 215
+  },
+  "word_fixes": {
+   "862": [
+    [
+     "l(b)",
+     "1(b)",
+     null
+    ]
+   ],
+   "863": [
+    [
+     "houts",
+     "hours",
+     null
+    ],
+    [
+     "-",
+     "",
+     null
+    ]
+   ]
+  }
+ },
+ "tokens": {},
+ "seqs": [],
+ "cite_fixes": {
+  "1.0": {
+   "pages": [
+    [
+     1076,
+     1076
+    ]
+   ],
+   "note": "Riddick’s gives the day but no page. The Pastore resolution (S. Res. 89), which added this germaneness rule to the Senate’s rules (as a new paragraph of Rule VIII; it is now Rule XIX, paragraph 1(b)), was agreed to on January 23, 1964, on p. 1076 of the bound Record: the yea-and-nay vote (yeas 57, nays 25) and, at the right, “So the resolution (S. Res. 89) was agreed to, as follows,” with its text. Page 1076 is shown."
+  },
+  "6.0": {
+   "dates": [
+    [
+     1964,
+     1,
+     27
+    ]
+   ],
+   "note": "Riddick’s prints the date as January 23, 1964, but pp. 1109–1110 of the bound Record fall on Monday, January 27, 1964 (January 23 runs to p. 1102). The pages are right: on p. 1110, during morning business, the Presiding Officer advises that “morning business continues until it is completed within the limits of the morning hour as prescribed. Under the rule the morning hour terminates at 2 o’clock”; the Senate had met at noon. Pages 1109–1110 of January 27, 1964, are shown."
+  }
+ },
+ "markers": {},
+ "day_cites": {
+  "1": [
+   "Jan. 23, 1964"
+  ]
+ },
+ "extra_notes": {
+  "2.0": "January 27, 1964, under “Germaneness of Debate” (left column): Mr. Dirksen asks whether the Chair will enforce the new rule on its own or only on a point of order. The Presiding Officer answers that the Chair “would have the right, under rule XIX, to call any Member of the Senate to order,” but that it would be enforced “in accordance with the customary procedure, by reason of a point of order being raised from the floor. It is not self-enforcing.”",
+  "3.0": "January 28, 1964: Mr. Mansfield states that “the term ‘pending business’ should be interpreted to mean any business which the Senate has proceeded to consider, either by motion or by unanimous consent, exclusive of morning hour business under rule VII”; the Acting President pro tempore replies that this is the interpretation the Parliamentarian considers proper and that “the Chair will so rule.” The exchange is on p. 1267; p. 1268 holds other matter.",
+  "4.0": "January 28, 1964, beginning at the foot of p. 1312: Mr. Clark asks why the germaneness rule will run until about 7 p.m.; the Presiding Officer explains that the Senate was in recess from 12:49 to 3:58 p.m. and that “the time taken by the recess period would not be counted” (p. 1313).",
+  "5.0": "January 30, 1964: on p. 1426 Mr. Javits, “now that the rule of germaneness no longer applies to the remainder of the Senate’s proceedings today,” claims the right to speak on any matter; on p. 1435 the Presiding Officer tells Mr. Dirksen that “the time for germaneness has expired for this day” and that the rule will apply again tomorrow, “for 3 hours each day.”"
+ }
+}

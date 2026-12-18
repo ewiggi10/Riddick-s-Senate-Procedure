@@ -1,0 +1,37 @@
+{
+ "config": {
+  "running_head": [
+   "SENATE PROCEDURE",
+   "SERGEANT AT ARMS"
+  ],
+  "part": 129,
+  "title": "Sergeant at Arms",
+  "kw_main": "sergeant at arms",
+  "keywords": [
+   [
+    "sergeant at arms",
+    "[Ss]ergeant\\s+at\\s+[Aa]rms|SERGEANT AT ARMS|[Cc]ustody|[Bb]ond"
+   ]
+  ],
+  "toc_opening": [
+   "Rule "
+  ],
+  "page_cut": {
+   "1256": [
+    [
+     500,
+     700
+    ]
+   ]
+  },
+  "force": {
+   "[Sergeant at Arms Executes Senate Order To": "label",
+   "Get Absent Senators]": "label"
+  }
+ },
+ "cite_fixes": {},
+ "extra_notes": {
+  "1.1": "On p. 2666 the Chief Clerk reads S. Res. 89, which authorizes the Sergeant at Arms, after Thomas W. Cunningham (a recusant witness before the special committee on senatorial campaign expenditures) is taken into custody, “to release him from custody upon the furnishing … of a good and sufficient bond in the sum of $1,000.” On p. 2667 Mr. Walsh of Montana asks, “Is not the resolution of a privileged character?” The Vice President: “It is.” Would its consideration affect the status of the unfinished business? “It would not.”",
+  "1.0": "At the foot of Journal p. 107 Mr. King, from the special committee investigating expenditures in senatorial elections, reports S. Res. 89; its text runs onto p. 108, where the Senate resumes its consideration (“authorizing bond to be furnished by Thomas W. Cunningham for his appearance at the bar of the Senate”) and agrees to it. Page 108 is added so that the action can be seen. Page 108’s running head reads “June 4,” the legislative day under which the Journal records this sitting."
+ }
+}

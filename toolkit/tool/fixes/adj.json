@@ -1,0 +1,322 @@
+{
+ "config": {
+  "running_head": "ADJOURNMENT",
+  "subhead_h": [
+   9.3,
+   9.95
+  ],
+  "label_re": "(January|February|March|April|May|June|July|August|September|October|November|December) \\d{1,2}, \\d{4}:",
+  "force": {
+   "CONGRESSIONAL ADJOURNMENT": "major",
+   "(2 U.S.C. 198)": "major"
+  },
+  "keywords": [
+   [
+    "adjourn",
+    "adjourn"
+   ],
+   [
+    "recess",
+    "recess"
+   ],
+   [
+    "quorum",
+    "quorum"
+   ]
+  ],
+  "kw_main": "adjourn",
+  "toc": "heads"
+ },
+ "footnote_pages": {
+  "15": [
+   [
+    76,
+    "Aug. 3, 1888, 50-1, Record, p. 7212."
+   ],
+   [
+    77,
+    "July 24, 1956, 84-2, Record, pp. 14171, 14228-30."
+   ],
+   [
+    78,
+    "July 24, 1956, 84-2, Record, pp. 14228-30."
+   ],
+   [
+    79,
+    "Article I, sec. 5, cl. 4."
+   ],
+   [
+    80,
+    "Illustrations will be found at the following citations: Nov. 18, 1954, 83-2, Record, pp. 16132-33; Aug. 20, 1954, 83-2, Record, pp. 15414-15; June 4, 1936, 74-2, Journal, p. 365; June 17, 1929, 71-1, Journal, pp. 119, 122; July 5, 1921, 67-1, Journal, p. 181; Nov. 19, 1919, 66-1, Journal, p. 281."
+   ],
+   [
+    81,
+    "Illustrations will be found at the following citations: Aug. 27, 1951, 82-1, Record, pp. 10678-79; May 2, 1951, 82-1, Record, pp. 4703-05; May 1, 1935, 74-1, Journal, p. 308, Record, p. 6686; June 14, 1933, 73-1, Journal, p. 294, Record, p. 5965; Mar. 2, 1921, 63-3, Journal, p. 159; June 1, 1920, 66-2, Journal, p. 330, Record, p. 8084; July 18, 1919, 65-2, Record, p. 9171; July 13, 1918, 65-2, Record, p. 9096; Feb. 28, 1917, 64-2, Record, pp. 4524-25; Mar. 1, 1917, 64-2, Journal, p. 212; May 29, 1916, 64-1, Journal, p. 412, Record, p. 8853; Mar. 3, 1915, 63-3, Journal, p. 197; Mar. 2, 1887, 49-2, Record, pp. 2547, 2552; Mar. 3, 1885, 48-2, Record, pp. 2385, 2389, 2397."
+   ],
+   [
+    82,
+    "May 29, 1916, 64-1, Journal, p. 412, Record, p. 8853."
+   ]
+  ]
+ },
+ "markers": {
+  "110": {
+   "page": 19,
+   "replace": [
+    "11",
+    "°"
+   ]
+  }
+ },
+ "tokens": {
+  "but-": "but—",
+  "shall-": "shall—",
+  "lO:O(f": "10:00",
+  "an~": "any",
+  "\\Vait": "Wait",
+  "(aeting": "(acting",
+  "ofWednes-": "of Wednes-",
+  "oftitle": "of title"
+ },
+ "joins": [],
+ "fn_text": {},
+ "cite_fixes": {
+  "81.9": {
+   "dates": [
+    [
+     1918,
+     7,
+     18
+    ]
+   ],
+   "note": "The book prints the year as 1919, but its session (65-2) is 1918, and p. 9171 is in the Senate's proceedings for July 18, 1918."
+  },
+  "105.3": {
+   "dates": [
+    [
+     1928,
+     5,
+     29
+    ]
+   ],
+   "note": "The book prints “Mar. 29, 1928,” but p. 10511 is in the Senate's proceedings for May 29, 1928, the day of the footnote's next citation (Journal, p. 567)."
+  },
+  "100.2": {
+   "daily": true,
+   "note": "The book leaves off the “S”: in 1983, page 16858 of the permanent edition falls in the summer, so this is the daily edition's page S 16858 for November 18, 1983."
+  },
+  "100.3": {
+   "daily": true,
+   "note": "The book leaves off the “S”: in 1985, page 18302 of the permanent edition falls in July, so this is the daily edition's page S 18302 for December 20, 1985."
+  },
+  "66.1": {
+   "dates": [
+    [
+     1954,
+     8,
+     20
+    ],
+    [
+     1954,
+     11,
+     18
+    ]
+   ],
+   "note": "The book gives one date, August 20, 1954, for all these pages, but pp. 16132–33 are in the Senate's proceedings for November 18, 1954 (footnote 80 cites them under that date)."
+  },
+  "124.4": {
+   "note": "On the Senate's pages for July 29, 1983 in the permanent edition, the only mention of H. Con. Res. 153 is the House's message asking the Senate to agree to it (p. 21618, shown here). The Senate's own vote on the resolution could not be found on that day's pages, so this may not be the passage Riddick's cites."
+  },
+  "81.6": {
+   "sess": "66-3",
+   "note": "The book prints the session as “63-3,” but March 2, 1921 fell in the 66th Congress, 3rd session. Page 159 of that session's Journal has the Senate adjourning to meet again at 4:20 p.m. the same day, and the heading for the new legislative day of Wednesday, March 2, 1921, so this is the cited page."
+  },
+  "14.0": {
+   "note": "The book prints the session as 36-2. March 27, 1861 fell in the Senate's special session of the 37th Congress (March 4–28, 1861), whose Journal is bound in the same volume as the 36th Congress, 2nd session, and numbered on from it. Page 431 has the end of that day's proceedings, so this is the cited page.",
+   "sess_label": "37th Congress, special session",
+   "copy_sess": "37th Cong., Spec. Sess."
+  },
+  "18.4": {
+   "nofile": true,
+   "note": "govinfo.gov's scan of this volume of the Record (vol. 88, part 7) is missing pages 8837–8868: where they belong, the scan instead has some House pages and a second copy of pages 8813–8836. So page 8838 cannot be shown here.",
+   "check": "Page 8838 is not in govinfo.gov's scan of the volume."
+  },
+  "66.2": {
+   "pages": [
+    [
+     1704,
+     1705
+    ]
+   ],
+   "note": "The book cites p. 1704, but that page has other business (a resolution honoring a Senate staff member and the start of a benefits bill). S. Con. Res. 107 is read and agreed to on the next page, 1705, so both pages are shown."
+  }
+ },
+ "seqs": [
+  [
+   [
+    "may",
+    "he",
+    "enter-"
+   ],
+   [
+    "may",
+    "be",
+    "enter-"
+   ]
+  ],
+  [
+   [
+    "12",
+    "0",
+    "clock",
+    "meridi-"
+   ],
+   [
+    "12",
+    "o'clock",
+    "meridi-"
+   ]
+  ],
+  [
+   [
+    "vote",
+    "on",
+    "a",
+    "bill,"
+   ],
+   [
+    "vote",
+    "on",
+    "a",
+    "bill."
+   ]
+  ]
+ ],
+ "fn_replace": {
+  "1": [
+   [
+    "\\(Mr\\. Morsel was",
+    "(Mr. Morse) was"
+   ]
+  ],
+  "34": [
+   [
+    "^3\\. (?=May 29)",
+    ""
+   ]
+  ],
+  "66": [
+   [
+    "the Housel and",
+    "the House) and"
+   ]
+  ]
+ },
+ "daily_phrases": {
+  "75.2": {
+   "S": "adjournment for 2 seconds"
+  },
+  "84.3": {
+   "S": "adjournment for 2 seconds"
+  },
+  "124.4": {
+   "S": "Res\\.?\\s*153\\b"
+  },
+  "66.4": {
+   "S": "Res\\.?\\s*299\\b|Resolution 299\\b"
+  },
+  "67.0": {
+   "S": "Res\\.?\\s*299\\b|Resolution 299\\b"
+  },
+  "66.5": {
+   "S": "CONCURRENT RESOLUTION 360\\b"
+  },
+  "100.3": {
+   "S": "Res\\.?\\s*267\\b|Resolution 267\\b"
+  },
+  "127.0": {
+   "H": "Res\\.?\\s*179\\b|Resolution 179\\b",
+   "S": "Res\\.?\\s*179\\b|Resolution 179\\b"
+  },
+  "101.2": {
+   "S": "Res\\.?\\s*399\\b|Resolution 399\\b"
+  }
+ },
+ "daily_pick": {
+  "66.3.S": 7035,
+  "66.4.S": 6752,
+  "67.0.S": 6752,
+  "66.5.S": 22798,
+  "100.3.S": 38752,
+  "100.4.S": 31712,
+  "101.2.S": 36447,
+  "127.0.H": 17054,
+  "127.0.S": 16958
+ },
+ "daily_confidence": {
+  "124.4.S": "probable"
+ },
+ "jrn_search": {
+  "65.2": {
+   "S": "January 2, 1948",
+   "pick": 10400,
+   "span": [
+    10400,
+    10401
+   ],
+   "note": "Page 10400 has the concurrent resolution (S. Con. Res. 33) adjourning the two Houses until January 2, 1948, with a proviso for reassembling them sooner."
+  },
+  "65.3": {
+   "S": "reassemble",
+   "pick": 9157,
+   "span": [
+    9156,
+    9158
+   ],
+   "days": [
+    "1948-06-19"
+   ],
+   "note": "Pages 9156–58 have the concurrent resolution adjourning the two Houses until December 31, 1948, with a proviso for reassembling them sooner. The Senate's session of June 19, 1948 ran until 7:14 a.m. on June 20, so govinfo.gov files these pages under June 19."
+  },
+  "83.1": {
+   "S": "April 10, 1950|Monday, April 10",
+   "pick": 4835,
+   "span": [
+    4834,
+    4835
+   ],
+   "note": "Page 4835 has the end of the day's session: the Senate takes a recess until noon on Monday, April 10, 1950."
+  },
+  "124.0": {
+   "S": "Res\\.?\\s*384\\b",
+   "pick": 28227,
+   "span": [
+    28226,
+    28227
+   ],
+   "note": "Pages 28226–27 have the House's message asking the Senate to agree to H. Con. Res. 384, and the resolution as the Senate took it up."
+  },
+  "125.0": {
+   "S": "132\\s*\\(\\s*a\\.?\\s*\\)",
+   "pick": 25075,
+   "span": [
+    25075,
+    25076
+   ],
+   "note": "Pages 25075–76 have the concurrent resolution as read in the Senate: “That notwithstanding the provisions of sec. 132(a) of the Legislative Reorganization Act of 1946…”."
+  },
+  "126.0": {
+   "S": "CON\\s*\\.?\\s*RES\\s*\\.?\\s*98\\b",
+   "pick": 22506,
+   "span": [
+    22506,
+    22507
+   ],
+   "note": "Page 22506 has S. Con. Res. 98 as read in the Senate: “That notwithstanding the provisions of sec. 132(a) of the Legislative Reorganization Act of 1946…”."
+  }
+ },
+ "page_notes": {
+  "31395": "Page 31395 is the first page of the Extensions of Remarks printed after the Senate's proceedings for September 11, 1970, so its running head reads “Extensions of Remarks.” The Senate's adjournment that day is on page 31394.",
+  "43327": "Page 43327 is in the House's proceedings: it has the House agreeing to the Senate's amendments to H. Con. Res. 412 (“The Senate amendment was concurred in”), the “concurred in by the House” of this footnote, so its running head reads “Congressional Record — House.”"
+ }
+}

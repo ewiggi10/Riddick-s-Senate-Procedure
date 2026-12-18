@@ -1,0 +1,85 @@
+{
+ "config": {
+  "running_head": [
+   "APPEALS",
+   "SEKATE PROCEDURE"
+  ],
+  "kw_main": "appeal",
+  "keywords": [
+   [
+    "appeal",
+    "appeal"
+   ],
+   [
+    "chair",
+    "[Cc]hair"
+   ],
+   [
+    "point of order",
+    "point of order"
+   ]
+  ],
+  "toc_opening": [
+   "Rule "
+  ],
+  "force": {
+   "[Appeal From the Ruling of the Chair on Points of": "label",
+   "Order]": "label"
+  }
+ },
+ "markers": {
+  "1": {
+   "page": 146,
+   "replace": "1"
+  },
+  "2": {
+   "page": 146,
+   "replace": "2"
+  }
+ },
+ "cite_fixes": {
+  "2.2": {
+   "dates": [
+    [
+     1935,
+     3,
+     6
+    ]
+   ],
+   "note": "Riddick's prints the year as 1939, but the session it gives (74-1) is the 74th Congress, 1st session, which sat in 1935, and the Record of March 6, 1939 does not reach p. 3028 (that page falls on March 21, 1939). The Record of March 6, 1935 does: on pp. 3028–3029 the Senate votes on the question “Shall the decision of the Chair stand as the judgment of the Senate?” So the year is a misprint for 1935, and the page shown is p. 3028 of March 6, 1935."
+  },
+  "2.1": {
+   "dates": [
+    [
+     1935,
+     3,
+     6
+    ]
+   ],
+   "note": "Riddick's prints the year as 1939, but the session it gives (74-1) is the 74th Congress, 1st session, which sat in 1935; the Senate Journal of that session has the proceedings of March 6, 1935 on p. 169. The same misprint is in the Record citation that follows (p. 3028 is in the Record of March 6, 1935). The page shown is p. 169 of the Journal of the 74th Congress, 1st session."
+  }
+ },
+ "extra_notes": {
+  "2.8": "Pages 2125–2131 hold the Senate's proceedings of March 10, 1949; on pp. 2214–2275, the next day, the Senate debates the appeal from the ruling the Vice President announced on the night of March 10 (the question put: “Shall the decision of the Chair overruling the point of order made by the Senator from Georgia [Mr. Russell] stand as the judgment of the Senate?”).",
+  "2.14": "The appeal was taken on July 3, 1947 (footnote 5 cites that day's p. 8255). On July 8 the Senate, “under the order of the 3d instant,” resumed the appeal by Senator Hayden from the Chair's decision referring S. J. Res. 145 to the Judiciary Committee, debated it and voted on it: these are pp. 8423–8430.",
+  "2.13": "The Record pages shown, pp. 8423–8430, are from July 8, 1947, the day the Senate took up and decided the appeal taken on July 3 (see the Record citation that follows in this footnote).",
+  "13.1": "Page 10007 is from July 24, 1947. On pp. 10128–10129, the next day, Senator Hatch objects to being “forcibly taken from the floor” when the Chair recognized another Senator while he still held it."
+ },
+ "daily_phrases": {
+  "4.0": {
+   "S": "most valuable right"
+  },
+  "16.0": {
+   "S": "appeal is not debatable"
+  }
+ },
+ "page_notes": {
+  "91": "This page's running head reads “Congressional Record—House,” but the page itself holds the Senate's proceedings of December 7, 1876 (bills introduced by Senators Howe, McMillan and Paddock, and Senator Edmunds on the point of order to be raised on the constitutional amendment): the running head is a printer's error."
+ },
+ "tokens": {
+  "Pp.": "pp.",
+  "Agreement,'": "Agreement,\"",
+  "Jurisdiction-Appeals": "Jurisdiction—Appeals",
+  "4:": "4"
+ }
+}

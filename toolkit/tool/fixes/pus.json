@@ -1,0 +1,474 @@
+{
+ "config": {
+  "running_head": [
+   "SENATE PROCEDURE",
+   "PRESIDENT OF THE UNITED STATES",
+   "SEl'iATE PROCEDURE"
+  ],
+  "part": 106,
+  "title": "President of the United States",
+  "kw_main": "President",
+  "keywords": [
+   [
+    "President",
+    "[Pp]resident|PRESIDENT"
+   ]
+  ],
+  "word_fixes": {
+   "1013": [
+    [
+     "JOINT",
+     "JOINT",
+     null,
+     366.1,
+     8.7
+    ],
+    [
+     "SESSION",
+     "SESSION",
+     null,
+     366.1,
+     8.7
+    ],
+    [
+     "FOR",
+     "FOR",
+     null,
+     366.1,
+     8.7
+    ],
+    [
+     "COUNTING",
+     "COUNTING",
+     null,
+     366.1,
+     8.7
+    ],
+    [
+     "OF",
+     "OF",
+     null,
+     366.1,
+     8.7
+    ],
+    [
+     "ELECTORAL",
+     "ELECTORAL",
+     null,
+     366.1,
+     8.7
+    ],
+    [
+     "VOTES",
+     "VOTES",
+     null,
+     366.1,
+     8.7
+    ],
+    [
+     "AT",
+     "AT",
+     null,
+     417.1,
+     8.7
+    ],
+    [
+     "4",
+     "4",
+     null,
+     417.1,
+     8.7
+    ],
+    [
+     "O'CLOCK",
+     "O'CLOCK",
+     null,
+     417.1,
+     8.7
+    ],
+    [
+     "AND",
+     "AND",
+     null,
+     417.1,
+     8.7
+    ],
+    [
+     "47",
+     "47",
+     null,
+     417.1,
+     8.7
+    ],
+    [
+     "MINUTES",
+     "MINUTES",
+     null,
+     417.1,
+     8.7
+    ],
+    [
+     "P.M.",
+     "P.M.",
+     null,
+     417.1,
+     8.7
+    ]
+   ],
+   "1016": [
+    [
+     "June",
+     "June",
+     null,
+     630.5,
+     6.4
+    ],
+    [
+     "Record,",
+     "Record,",
+     null,
+     630.5,
+     6.4
+    ],
+    [
+     "June",
+     "June",
+     null,
+     638,
+     6.4
+    ],
+    [
+     "Joumal,",
+     "Journal,",
+     null,
+     638,
+     6.4
+    ],
+    [
+     "p.178,Record,",
+     "p. 178, Record,",
+     null,
+     638,
+     6.4
+    ],
+    [
+     "Record,",
+     "Record,",
+     null,
+     645,
+     6.4
+    ],
+    [
+     "Record,",
+     "Record,",
+     null,
+     653,
+     6.4
+    ]
+   ],
+   "1009": [
+    [
+     "1974,3",
+     "1974, @3",
+     null,
+     379.8
+    ]
+   ],
+   "1010": [
+    [
+     "him.Is",
+     "him. @15",
+     null,
+     493.7
+    ]
+   ]
+  },
+  "force": {
+   "[Messages to Congress and Adjournment of Congress": "label",
+   "by President]": "label"
+  },
+  "text_links": [
+   [
+    "Article I, Section 7 of Constitution",
+    [
+     "doc-const-art1-s7c2"
+    ]
+   ],
+   [
+    "Article II, Section 3 of Constitution",
+    [
+     "doc-const-art2-s3"
+    ]
+   ],
+   [
+    "First Amendment to the Constitution",
+    [
+     "doc-const-amdt1"
+    ]
+   ],
+   [
+    "title 3, sec\\. 15",
+    [
+     "usc-3-15_18"
+    ]
+   ]
+  ],
+  "toc_opening": [
+   "Article "
+  ]
+ },
+ "tokens": {
+  "i'The": "\"The",
+  "fIled.)": "filed.)",
+  "bilL": "bill.",
+  "893-90l.": "893-901.",
+  "notified-and": "notified—and",
+  "doing-of": "doing—of"
+ },
+ "seqs": [
+  [
+   [
+    "Pres",
+    "i-"
+   ],
+   [
+    "Presi-"
+   ]
+  ],
+  [
+   [
+    "430-",
+    "441;"
+   ],
+   [
+    "430-441;"
+   ]
+  ],
+  [
+   [
+    "certifi··",
+    "cate"
+   ],
+   [
+    "certificate"
+   ]
+  ]
+ ],
+ "cite_fixes": {
+  "8.7": {
+   "pages": [
+    [
+     9362,
+     9362
+    ]
+   ],
+   "note": "Riddick’s prints p. 9521, but that page is a House page of July 29, 1948 (speeches on the special session and on high prices), with nothing on the point. The Senate’s proceedings of July 26, 1948, the opening day of the special session, are on pp. 9353–62: on p. 9362 a committee is appointed to notify the President that Congress is ready to receive any communication, and Mr. Wherry then moves to adjourn “in keeping with the custom, the tradition, and the precedents of the Senate.” That page is shown."
+  },
+  "8.8": {
+   "sess": "79-2",
+   "note": "Riddick’s prints the session as “79-1,” but January 14, 1946 was the first day of the 2nd session of the 79th Congress (79-2). Page 4 of that session’s Record is the cited page."
+  },
+  "15.0": {
+   "pages": [
+    [
+     4,
+     4
+    ]
+   ]
+  },
+  "22.1": {
+   "pages": [
+    [
+     1532,
+     1533
+    ]
+   ],
+   "note": "Riddick’s prints p. 1532, where the count of the electoral votes in the joint meeting of February 11, 1885 begins (the Senate entering the Hall of the House, the opening of the certificates). The declaration Riddick’s describes is on the next page, p. 1533: the President of the Senate “makes this declaration only as a public statement … and not as possessing any authority in law to declare any legal conclusion whatever.” Both pages are shown."
+  }
+ },
+ "extra_notes": {
+  "15.0": "Riddick’s “62-3” after “p. 4” is the session of the Journal cited next, not more Record pages: the Senate Journal of the special session of March 1913 is bound in the volume of the 62d Congress, 3d session. Only Record p. 4 is shown here.",
+  "8.10": "Pages 1 and 2 of this Journal are its title page and the back of it (here stamped by the library); the proceedings of December 7, 1914 begin on p. 3. All seven pages are shown, as Riddick’s cites pp. 1–7."
+ },
+ "footnote_pages": {
+  "1009": [
+   [
+    1,
+    "May 17, 1968, 90-2, Record, p. 13830; Nov. 13, 1969, 91-1, Record, p. 34028."
+   ],
+   [
+    2,
+    "Ibid."
+   ],
+   [
+    3,
+    "Aug. 21, 1974, 93-2, Record, p. 29596."
+   ],
+   [
+    4,
+    "Nov. 13, 1969, 91-1, Record, p. 34028; May 17, 1968, 90-2, Record, p. 13830."
+   ],
+   [
+    5,
+    "Nov. 21, 1980, 96-2, Record, pp. 30752-53."
+   ],
+   [
+    6,
+    "31 U.S.C. 1105(a)."
+   ]
+  ],
+  "1010": [
+   [
+    7,
+    "Dec. 1, 1919, 66-2, Record, p. 3."
+   ],
+   [
+    8,
+    "Dec. 6, 1887, 50-1, Record, p. 8; Dec. 2, 1901, 57-1, Record, p. 42; Dec. 7, 1903, 58-2, Record, p. 2; Jan. 3 and 7, 1953, 83-1, Record, pp. 8, 145; Jan. 5, 1951, 82-1, Record, pp. 46-47; Jan. 3, 1951, 82-1, Record, p. 5; Jan. 3, 1949, 81-1, Record, p. 6; July 26, 1948, 80-2, Record, p. 9521; Jan. 14, 1946, 79-1, Record, p. 4; Apr. 11, 1921, 67-1, Record, p. 76; see also Dec. 7, 1914, 63-3, Journal, pp. 1-7, Record, pp. 2-9; Nov. 17, 1947, 80-1, Record, p. 10575. If the time before the message is too long, the Senate will or can go ahead with business as in 1961. (Jan. 4, 1961, 87-1, Record, pp. 72-74.)"
+   ],
+   [
+    9,
+    "See Jan. 15, 1968, 90-2, Record, p. 4; Jan. 19, 1970, 91-2, Record, p. 4; see also proceedings for 1973."
+   ],
+   [
+    10,
+    "Jan. 23, 1984, 98-2, Record, pp. 5, 44-45."
+   ],
+   [
+    11,
+    "See Jan. 15, 1968, 90-2, Record, p. 4."
+   ],
+   [
+    12,
+    "Ibid."
+   ],
+   [
+    13,
+    "Mar. 5, 1903, 58-Special Session, Record, p. 3."
+   ],
+   [
+    14,
+    "See Jan. 15, 1968, 90-2, Record, p. 4."
+   ],
+   [
+    15,
+    "Mar. 5, 1913, 63-Special Session, Record, p. 4, 62-3, Journal, p. 307."
+   ]
+  ],
+  "1011": [
+   [
+    16,
+    "Nov. 13, 1969, 91-1, Record, p. 34028."
+   ],
+   [
+    17,
+    "15 U.S.C. 1022."
+   ],
+   [
+    18,
+    "May 20, 1920, 66-2, Journal, p. 275, Record, p. 7327."
+   ],
+   [
+    19,
+    "June 5, 1920, 66-2, Journal, p. 377, Record, p. 8637."
+   ],
+   [
+    20,
+    "Aug. 24, 1912, 62-2, Journal, p. 617, Record, p. 11792-93."
+   ],
+   [
+    21,
+    "Feb. 3, 1897, 54-2, Journal, p. 92, Record, p. 1480."
+   ],
+   [
+    22,
+    "Feb. 11 and 12, 1885, 48-2, Journal, p. 279, Record, p. 1532."
+   ]
+  ],
+  "1016": [
+   [
+    27,
+    "June 23, 1884, 48-1, Record, p. 5469."
+   ],
+   [
+    28,
+    "June 30, 1921, 67-1, Journal, p. 178, Record, p. 3238."
+   ],
+   [
+    29,
+    "Mar. 5, 1949, 81-1, Record, p. 1923."
+   ],
+   [
+    30,
+    "Mar. 17, 1886, 49-1, Record, p. 2430."
+   ]
+  ]
+ },
+ "markers": {
+  "3": {
+   "page": 1009,
+   "replace": "@3"
+  },
+  "15": {
+   "page": 1010,
+   "replace": "@15"
+  }
+ },
+ "para_split": [
+  "\"The state of the vote for President",
+  "\"The state of the vote for Vice",
+  "\"The whole number of the electors appointed to vote for Vice"
+ ],
+ "jrn_search": {
+  "23.0": {
+   "pieces": [
+    {
+     "day": "1969-01-06",
+     "S": "12 o'clock and 45 minutes",
+     "pick": 209,
+     "span": [
+      209,
+      210
+     ]
+    },
+    {
+     "day": "1969-01-06",
+     "S": "nays 58",
+     "pick": 246,
+     "span": [
+      246,
+      247
+     ]
+    }
+   ],
+   "note": "January 6, 1969, in the Record: on p. 209 the Senate stands in recess at 12:45 p.m. to attend the joint session for counting the electoral votes; on p. 210 it is back in its Chamber, the President pro tempore makes the statement Riddick’s quotes about the objection to North Carolina’s vote, and the section of title 3 of the Code is read; on p. 246 the Senate rejects the objection, 33 yeas to 58 nays, and on p. 247 Mr. Curtis reports for the tellers on the part of the Senate. The joint session itself is printed among the House’s pages of that day."
+  },
+  "24.0": {
+   "S": "Res\\.\\s*78",
+   "pick": 18495,
+   "span": [
+    18495,
+    18495
+   ],
+   "note": "October 1, 1963, in the Record: on this page the Senate considers S. Res. 78, reported from the Committee on Rules and Administration with an amendment that adds to Rule XIX a new paragraph: “8. Former Presidents of the United States shall be entitled to address the Senate …”."
+  },
+  "26.0": {
+   "S": "inauguration of the President",
+   "pick": 15584,
+   "span": [
+    15584,
+    15584
+   ],
+   "note": "May 29, 1968, in the Record: on this page the Senate takes up and agrees to the concurrent resolution (S. Con. Res. 73) creating a joint committee of three Senators and three Representatives to make the arrangements for the inauguration of January 20, 1969, the resolution Riddick’s quotes."
+  }
+ },
+ "page_notes": {
+  "rec/1901-12-02_p42.pdf#42": "The Senate’s proceedings of December 2, 1901 end near the top of this page; the House’s begin below them, so the page carries the House’s running head.",
+  "rec/1951-01-03_p5.pdf#5": "The Senate’s proceedings of January 3, 1951 end near the top of this page; the House’s begin below them, so the page carries the House’s running head.",
+  "rec/1948-07-26_p9362.pdf#9362": "The Senate’s proceedings of July 26, 1948 end in the upper part of this page (the committee to notify the President, and the motion to adjourn); the House’s begin below them, so the page carries the House’s running head.",
+  "rec/1914-12-07_p2-9.pdf#9": "The Senate’s proceedings of December 7, 1914 end on this page; the House’s begin below them, so the page carries the House’s running head.",
+  "rec/1885-02-11_p1532-1533.pdf#1532": "The two Houses met to count the electoral votes in the Hall of the House of Representatives, so the joint meeting is printed among the House’s pages.",
+  "rec/1885-02-11_p1532-1533.pdf#1533": "The two Houses met to count the electoral votes in the Hall of the House of Representatives, so the joint meeting is printed among the House’s pages.",
+  "rec/1969-01-06_p209-210_246-247.pdf#247": "The Senate’s proceedings of January 6, 1969 end in the upper part of this page (Mr. Curtis’s report for the tellers, and the adjournment); the Extensions of Remarks begin below them, so the page carries their running head."
+ }
+}

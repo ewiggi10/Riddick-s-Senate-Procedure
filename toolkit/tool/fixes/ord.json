@@ -1,0 +1,30 @@
+{
+ "config": {
+  "running_head": [
+   "SENATE PROCEDURE",
+   "ORDER OF THE SENATE"
+  ],
+  "part": 92,
+  "title": "Order of the Senate",
+  "kw_main": "order",
+  "keywords": [
+   [
+    "order",
+    "[Oo]rder|ORDER|[Uu]nanimous consent|[Aa]greement"
+   ]
+  ],
+  "page_start": {
+   "956": 265
+  }
+ },
+ "tokens": {
+  "ofthe": "of the"
+ },
+ "extra_notes": {
+  "1.0": "On March 13, 1916, Mr. Swanson asks how the Chair would rule on the unanimous-consent agreement to vote on the armor-plant bill at 4 o’clock on March 21 if some other measure were then the unfinished business (pp. 3992–93). The Vice President answers that before the last Congress such an agreement was a mere “gentleman’s agreement,” reads the clause then added to the rules (now Rule XII), that “when a unanimous consent is thus given the same shall operate as the order of the Senate,” and says this changes the standing of such agreements (p. 3993). Later that day, on the water-power bill, he rules again: “The rule says that a unanimous-consent agreement is an order of the Senate when it is once entered into. Like every other order of the Senate, when the hour arrives the Chair lays the bill automatically before the Senate” (p. 3998, end of the right-hand column).",
+  "2.0": "The Journal’s account of October 17, 1914, on the cotton bill: on Mr. Smith of Georgia’s motion to lay the bill on the table, “Mr. Bryan raised a question of order, viz, that under the unanimous-consent agreement the Senate has agreed to vote upon the final disposition of the bill, and that the motion of Mr. Smith of Georgia to lay the bill upon the table is not a final disposition of it, and therefore is not in order. The Vice President sustained the point of order” (right-hand column).",
+  "2.1": "The same ruling in the Record: the Vice President reads the rule adopted “sometime last January” and says “The effect of that rule is to make this present agreement an order of the Senate, which can only be set aside by unanimous consent after one day’s notice.” The agreement of the day before provided that the Senate vote on the bill “through the regular parliamentary stages, to its final disposition”; he then sustains Mr. Bryan’s point of order against the motion to lay the bill on the table.",
+  "3.0": "During the debate of February 27, 1986, on a proposed rule that Senators vote from their desks, Mr. Stevens asks: “Is it part of the Standing Rules of the Senate that a Senator shall vote from the assigned desk of that Senator?” The Presiding Officer: “It is not part of the standing rules but it is a standing order, which is equal.” Mr. Levin: “Did the Chair say the standing order was equal in effect to the rule?” The Presiding Officer: “That is correct.” Mr. Evans explains that the standing order came from Senator Randolph’s request.",
+  "4.0": "On April 5, 1967, during the investment tax credit bill, Mr. Lausche asks that the committee’s chief of staff study the revenue cost of the pending amendments and report to the Senate; asked “Is there objection?”, he changes his request to a report to himself, adding “If that is not in order I shall make the request directly to the staff and the committee that they give it to me.” The Presiding Officer: “The Chair would so suggest.” The whole exchange is at the foot of p. 8385; p. 8386 opens with the quorum call that followed being rescinded, then turns to other business. The page does not use the words “order of the Senate”: the statement in the text is Riddick’s reading of the Chair’s answer."
+ }
+}

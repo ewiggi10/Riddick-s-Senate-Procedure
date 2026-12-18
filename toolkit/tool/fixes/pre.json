@@ -1,0 +1,73 @@
+{
+ "config": {
+  "running_head": [
+   "SENATE PROCEDURE",
+   "PRESIDENT OF THE SENATE"
+  ],
+  "part": 105,
+  "title": "Preambles",
+  "kw_main": "preamble",
+  "toc_opening": [
+   "Rule "
+  ],
+  "keywords": [
+   [
+    "preamble",
+    "[Pp]reamble|PREAMBLE|[Ww]hereas|WHEREAS"
+   ]
+  ],
+  "word_fixes": {
+   "1006": [
+    [
+     "s",
+     "",
+     null,
+     381.1
+    ]
+   ]
+  }
+ },
+ "tokens": {},
+ "seqs": [],
+ "cite_fixes": {
+  "16.1": {
+   "nofile": true,
+   "source": "Congressional Globe",
+   "note": "In 1872 the Senate's debates were printed in the Congressional Globe; the Congressional Record, which Riddick's names here, began in 1873. govinfo.gov has the Record but not the Globe, so pages 1290–98 cannot be shown here. The Library of Congress has the Globe online, in “A Century of Lawmaking for a New Nation.” The cited pages could not be checked here.",
+   "check": "The Congressional Globe (1833–1873) is not on govinfo.gov.",
+   "copy": "Cong. Globe, 42d Cong., 2d Sess. 1290–98 (1872)"
+  }
+ },
+ "extra_notes": {
+  "2.2": "February 1, 1980, on S. Res. 109 (review of the Senate Code of Official Conduct): Mr. Weicker offers three amendments, the second proposing a preamble, and the Presiding Officer tells him “that amendments are in order only to the body of the resolution at this time, except by unanimous consent.” The same passage is shown for this day’s cite in “Titles of Bills and Resolutions.”",
+  "2.3": "January 29, 1980: Mr. Church sends to the desk an amendment to the preamble of H. Con. Res. 249, and the Presiding Officer answers: “The amendment to the preamble would be in order after the resolution has been acted upon.”"
+ },
+ "markers": {
+  "8": {
+   "page": 1006,
+   "after": "should not have a preamble."
+  }
+ },
+ "daily_phrases": {
+  "2.2": {
+   "S": "proposes a preamble"
+  },
+  "2.3": {
+   "S": "preamble would be"
+  }
+ },
+ "daily_pick": {
+  "2.2.S": 1571,
+  "2.3.S": 1066
+ },
+ "daily_span": {
+  "2.2.S": [
+   1571,
+   1573
+  ]
+ },
+ "page_notes": {
+  "10292": "The running head reads “House” because the House’s proceedings for this day begin on this page; its first column is the end of the Senate’s proceedings, where the joint resolution is passed and Mr. Taft moves to strike out “whereases” in the preamble.",
+  "1033": "The running head reads “House” because the House’s proceedings for this day begin on this page; its first column is the end of the Senate’s proceedings, on the amendments to the preamble."
+ }
+}

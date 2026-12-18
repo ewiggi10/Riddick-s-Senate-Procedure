@@ -1,0 +1,127 @@
+{
+ "config": {
+  "running_head": [
+   "SENATE PROCEDURE"
+  ],
+  "part": 44,
+  "kw_main": "meeting",
+  "keywords": [
+   [
+    "meeting",
+    "[Mm]eeting|[Cc]onvene|o.clock|meridian"
+   ]
+  ],
+  "page_cut": {
+   "712": [
+    [
+     460,
+     600
+    ]
+   ]
+  },
+  "word_fixes": {
+   "712": [
+    [
+     "-",
+     "",
+     null,
+     328.1258
+    ]
+   ]
+  }
+ },
+ "tokens": {},
+ "seqs": [
+  [
+   [
+    "120'",
+    "clock"
+   ],
+   [
+    "12",
+    "o'clock"
+   ]
+  ]
+ ],
+ "cite_fixes": {
+  "2.0": {
+   "dates": [
+    [
+     1979,
+     1,
+     15
+    ]
+   ],
+   "pages": [
+    [
+     141,
+     141
+    ]
+   ],
+   "note": "Riddick’s prints “S. Res. 3, Jan. 3, 1979, 96-1, Record, p. 8,” but the 96th Congress did not meet on January 3, 1979: its first session began on Monday, January 15, 1979, and page 8 of the bound Record is in the House’s proceedings of that day (the House’s amendments to its rules for the 96th Congress). S. Res. 3 was offered by Senator Cranston and agreed to on January 15, 1979, under the heading “Hour of Daily Meeting,” on page 141, which is shown here: “Resolved, That the hour of daily meeting of the Senate be 12 o’clock meridian unless otherwise ordered.” Riddick’s “p. 8” may be the page of the daily edition, which govinfo.gov does not have for 1979."
+  },
+  "7.0": {
+   "pages": [
+    [
+     7210,
+     7211
+    ]
+   ],
+   "note": "Riddick’s cites page 7210 only. That page has the start of the debate on Senator Hoar’s resolution fixing the hour of daily meeting; the amendment fixing “the daily hour of adjournment” and the President pro tempore’s ruling on the point of order against it (“the Chair knows of no reason why the Senate has not the same right to fix the hour for the termination of its sessions as it has to fix the hour of their commencement”) are on the next page, 7211, so both pages are shown."
+  }
+ },
+ "markers": {
+  "7": {
+   "page": 712,
+   "replace": "7"
+  },
+  "8": {
+   "page": 712,
+   "replace": "s"
+  },
+  "9": {
+   "page": 712,
+   "replace": "9"
+  }
+ },
+ "extra_notes": {
+  "1.0": "The Senate’s first day of the second session of the 98th Congress. Page 3 has the report that the President has been notified and Senator Baker’s opening statement “today we begin the 2d session of the 98th Congress”; no resolution fixing the hour of daily meeting was offered that day: the Senate went on under the one adopted at the start of the first session.",
+  "4.1": "Under the heading “Hour of Daily Meeting,” Senator Gallinger’s resolution: “Resolved, That until otherwise ordered the hour of daily meeting of the Senate shall be 12 o’clock noon”; considered by unanimous consent and agreed to. (The Record prints “noon” where Riddick’s says “meridian.”)",
+  "6.0": "The Senate’s proceedings of Monday, May 3, 1948, “legislative day of Friday, April 30, 1948,” begin at the foot of page 5167 (right-hand column), with Senator Overton’s point of order that the Senate “is not legally convened” because it met at 12 noon daylight-saving time; on page 5168 the President pro tempore rules: “The point of order is overruled.” Riddick’s date is the legislative day."
+ },
+ "footnote_pages": {
+  "712": [
+   [
+    3,
+    "Dec. 4, 1911, 62-2, Journal, p. 4, Record, p. 2."
+   ],
+   [
+    4,
+    "May 8, 1912, 62-2, Journal, p. 331, Record, p. 6056."
+   ],
+   [
+    5,
+    "July 11, 1956, 84-2, Record, p. 12245."
+   ],
+   [
+    6,
+    "Apr. 30, 1948, 80-2, Record, pp. 5167-68."
+   ],
+   [
+    7,
+    "Aug. 3, 1888, 50-1, Record, p. 7210."
+   ],
+   [
+    8,
+    "Dec. 2, 1913, 63-2, Record, pp. 35-37."
+   ],
+   [
+    9,
+    "Nov. 14, 1929, 71-1, Journal, p. 203, Record, p. 5552."
+   ]
+  ]
+ },
+ "page_notes": {
+  "2": "This page is headed “Congressional Record—House.” because the House’s proceedings of December 4, 1911 begin on it; the Senate’s first day of the session runs on in the upper part of the left-hand column, where Senator Lodge’s resolution fixing the hour of daily meeting (S. Res. 152) was amended on Senator Bailey’s motion to read “2 o’clock p. m.” and agreed to."
+ }
+}

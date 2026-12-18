@@ -1,0 +1,62 @@
+{
+ "config": {
+  "running_head": [
+   "SENATE PROCEDURE"
+  ],
+  "part": 55,
+  "title": "Enacting Clause",
+  "kw_main": "enact",
+  "keywords": [
+   [
+    "enact",
+    "[Ee]nact|[Rr]esolving"
+   ]
+  ],
+  "force": {
+   "[Enacting and Resolving Clauses and Sections of Bills": "topic",
+   "and Joint Resolutions and Titles of Appropriation": "topic",
+   "Bills]": "topic"
+  },
+  "text_links": [
+   [
+    "U\\.S\\. Code\\. Title 1, Sections 101-105",
+    [
+     "usc-1-101_105"
+    ]
+   ],
+   [
+    "The enacting clause of all Acts of Congress",
+    [
+     "usc-1-101_105"
+    ]
+   ],
+   [
+    "The resolving clause of all joint resolutions",
+    [
+     "usc-1-101_105"
+    ]
+   ],
+   [
+    "No enacting or resolving words shall be used",
+    [
+     "usc-1-101_105"
+    ]
+   ],
+   [
+    "Each section shall be numbered",
+    [
+     "usc-1-101_105"
+    ]
+   ],
+   [
+    "The style and title of all Acts making appropriations",
+    [
+     "usc-1-101_105"
+    ]
+   ]
+  ]
+ },
+ "tokens": {},
+ "seqs": [],
+ "cite_fixes": {}
+}

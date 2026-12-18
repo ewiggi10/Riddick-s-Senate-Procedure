@@ -1,0 +1,56 @@
+{
+ "4.0": {
+  "label": "May 13, 1987, 100-1, Record, pp. S 6346-55",
+  "date": "1987-05-13",
+  "began": null,
+  "pieces": [
+   {
+    "pfx": "S",
+    "s_first": 6346,
+    "s_last": 6355,
+    "match_page": 12253,
+    "rpos": 0.24,
+    "first": 12252,
+    "last": 12262,
+    "phrase": "most valuable right",
+    "context": "ecedents a point of order is not ordered. in order at this time, the right to appeal is a most valuable right and is not to be abridged except under the most extraordinary circumstances. The Chair does not believe that these qualify. appeal The question is, S",
+    "confidence": "matched",
+    "gid": "GPO-CRECB-1987-pt9-7-1",
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1987-pt9/pdf/GPO-CRECB-1987-pt9-7-1.pdf",
+    "gfirst": 12251,
+    "glast": 12328,
+    "gdate": "1987-05-13",
+    "gtitle": "Senate: May 13, 1987",
+    "volume": 133,
+    "part": "GPO-CRECB-1987-pt9"
+   }
+  ]
+ },
+ "16.0": {
+  "label": "May 13, 1987, 100-1, Record, p. S 6347",
+  "date": "1987-05-13",
+  "began": null,
+  "pieces": [
+   {
+    "pfx": "S",
+    "s_first": 6347,
+    "s_last": 6347,
+    "match_page": 12255,
+    "rpos": 0.82,
+    "first": 12255,
+    "last": 12256,
+    "phrase": "appeal is not debatable",
+    "context": "nd nays have been orand the clerk will call the roll. Mr. DOLE. Mr. President, I underthe appeal is not debatable, is correct? The PRESIDING OFFICER. The is correct. Mr. DOLE. Mr. President, a further following the vote, I assume we could indicate whether or not",
+    "confidence": "matched",
+    "gid": "GPO-CRECB-1987-pt9-7-1",
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1987-pt9/pdf/GPO-CRECB-1987-pt9-7-1.pdf",
+    "gfirst": 12251,
+    "glast": 12328,
+    "gdate": "1987-05-13",
+    "gtitle": "Senate: May 13, 1987",
+    "volume": 133,
+    "part": "GPO-CRECB-1987-pt9"
+   }
+  ]
+ }
+}

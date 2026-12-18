@@ -1,0 +1,62 @@
+{
+ "config": {
+  "running_head": [
+   "SENATE PROCEDURE",
+   "FEDERAL PAY INCREASES"
+  ],
+  "part": 59,
+  "kw_main": "expel",
+  "keywords": [
+   [
+    "expel",
+    "[Ee]xpel|[Ee]xpulsion|EXPULSION|Sebastian|La Follette|LA FOLLETTE"
+   ]
+  ],
+  "page_start": {
+   "842": 560
+  },
+  "page_cut": {
+   "842": [
+    [
+     630,
+     659
+    ]
+   ],
+   "843": [
+    [
+     370,
+     615
+    ]
+   ]
+  }
+ },
+ "tokens": {},
+ "seqs": [],
+ "cite_fixes": {},
+ "markers": {},
+ "extra_notes": {
+  "2.0": "December 2, 1918. Under “Senator from Wisconsin,” Mr. Dillingham, from the Committee on Privileges and Elections, “to whom was referred the resolutions of the Minnesota Commission of Public Safety petitioning the Senate of the United States to institute proceedings looking to the expulsion of Robert M. La Follette from the Senate,” submits a report (No. 614) with a resolution that the petition “be, and the same hereby are, dismissed for the reason that the speech in question does not justify any action by the Senate.”",
+  "2.1": "The same report as the Journal entry: Mr. Dillingham's report from the Committee on Privileges and Elections on the Minnesota Commission of Public Safety's petition for the expulsion of Senator La Follette, with the committee's recommendation that the petition be dismissed and its resolution to that effect.",
+  "2.2": "January 16, 1919. Under “Senator from Wisconsin” (lower left), on Mr. Dillingham's motion the Senate takes up the committee's resolution dismissing the Minnesota Commission of Public Safety's petition; after a quorum call and debate “it was determined in the affirmative, yeas 50, nays 21,” and (top right) “Resolved, That the Senate agree thereto.” The entries for the next day, January 17, begin lower in the right-hand column.",
+  "2.3": "The end of the vote on the committee's resolution: the roll call (yeas 50, nays 21) and “So the resolution was agreed to.” The question and the start of the roll call are on the page before, p. 1526, which Riddick's does not cite; the result is on this page.",
+  "3.0": "Riddick's gives no day for these pages; they are all March 3, 1877, the last day of the 44th Congress. On p. 2193, under “William K. Sebastian,” the Senate takes up Mr. Cameron of Wisconsin's resolution that the Senate's resolution of July 11, 1861, expelling the late William K. Sebastian of Arkansas, “be, and the same is hereby, revoked.” The debate (including a proposed amendment on paying his salary to his heirs) runs through these pages; at the foot of the right-hand column of p. 2203 the amendment is rejected, yeas 10, nays 34, and “The resolution was agreed to.”"
+ },
+ "day_cites": {
+  "1": [
+   {
+    "span": "Constitution of the United States, Article I, Section 5, Clause 2",
+    "kind": "law",
+    "id": "doc-const-art1-s5c2"
+   }
+  ],
+  "3": [
+   {
+    "span": "Record, 44-2, pp. 2193-2203",
+    "kind": "record",
+    "dates": "Mar. 3, 1877",
+    "sess": "44-2",
+    "pages": "pp. 2193-2203"
+   }
+  ]
+ }
+}

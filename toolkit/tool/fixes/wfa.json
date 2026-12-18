@@ -1,0 +1,71 @@
+{
+ "config": {
+  "running_head": [
+   "SENATE PROCEDURE",
+   "WASHINGTON'S FAREWELL ADDRESS",
+   "YIELDING"
+  ],
+  "part": 144,
+  "title": "Washington's Farewell Address",
+  "kw_main": "farewell address",
+  "keywords": [
+   [
+    "farewell address",
+    "[Ff]arewell\\s+[Aa]ddress|FAREWELL ADDRESS|Washington"
+   ]
+  ],
+  "page_start": {
+   "1437": 500
+  },
+  "page_cut": {
+   "1437": [
+    [
+     625,
+     650
+    ]
+   ]
+  },
+  "word_fixes": {
+   "1437": [
+    [
+     "year,l",
+     "year,1",
+     null
+    ]
+   ]
+  },
+  "force": {
+   "[Form Used To Designate Person To Read": "label",
+   "Washington's Farewell Address:]": "label"
+  }
+ },
+ "cite_fixes": {},
+ "extra_notes": {
+  "1.1": "On p. 1385, under the heading “Reading of Washington’s Farewell Address,” on motion of Mr. Hoar the Senate makes the order quoted in the text (“unless otherwise directed, on the 22d day of February in each year …”).",
+  "2.0": "On p. 2485 the Vice President, “confronted by two orders of the Senate” (the unanimous-consent agreement and the order of 1901), holds that there is no conflict between them, since “no Senator can lose any right,” and that the reading of Washington’s Farewell Address is in order.",
+  "3.0": "On p. 3111, under the heading “Reading of Washington’s Farewell Address,” the Acting President pro tempore appoints Mr. Hughes in lieu of Mr. Allen, in the words quoted in the text.",
+  "1.0": "On Journal p. 103 of January 24, 1901, under the heading “Reading of Washington’s Farewell Address,” on motion by Mr. Hoar the Senate makes the order quoted in the text."
+ },
+ "para_join": [
+  "Washington's Farewell Address shall be read to the Senate"
+ ],
+ "seqs": [
+  [
+   [
+    "934-",
+    "936;"
+   ],
+   [
+    "934-936;"
+   ]
+  ]
+ ],
+ "fn_replace": {
+  "1": [
+   [
+    "Jou\\.rnal",
+    "Journal"
+   ]
+  ]
+ }
+}

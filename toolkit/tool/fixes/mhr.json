@@ -1,0 +1,266 @@
+{
+ "config": {
+  "running_head": [
+   "MORNING HOUR",
+   "SENATE PROCEDURE"
+  ],
+  "part": 86,
+  "title": "Morning Hour",
+  "kw_main": "morning",
+  "keywords": [
+   [
+    "morning",
+    "[Mm]orning|MORNING|[Uu]nfinished|[Cc]alendar"
+   ]
+  ],
+  "toc_opening": [
+   "Rule "
+  ],
+  "page_cut": {
+   "934": [
+    [
+     300,
+     640
+    ],
+    [
+     653,
+     700
+    ]
+   ]
+  },
+  "force": {
+   "[Call of Calendar Procedure; Motion To Consider Not": "label",
+   "Debatable; and Germaneness of Debate]": "label"
+  },
+  "word_fixes": {
+   "929": [
+    [
+     "Senate,IO",
+     "Senate,10",
+     null,
+     446.192
+    ]
+   ]
+  }
+ },
+ "tokens": {
+  "76l.": "761.",
+  "Recess-No": "Recess—No"
+ },
+ "joins": [
+  [
+   "1311-",
+   "1369."
+  ]
+ ],
+ "markers": {
+  "8": {
+   "page": 929,
+   "replace": "s"
+  }
+ },
+ "cite_fixes": {
+  "4.2": {
+   "dates": [
+    [
+     1960,
+     8,
+     17
+    ]
+   ],
+   "note": "Riddick’s dates this citation August 16, 1960, but p. 16543 is the first page of the next day’s proceedings, Wednesday, August 17, 1960 (the Senate met at 10 a.m. “on the expiration of the recess”). The page is right: Mr. Javits asks, “are we to have a morning hour this morning as of right?” and the Vice President answers, “The Senate convened this morning following a recess, and there is not to be a morning hour.” The page is shown under its own date."
+  },
+  "7.0": {
+   "dates": [
+    [
+     1960,
+     5,
+     4
+    ]
+   ],
+   "note": "Riddick’s prints the date as “Mar. 4, 1960,” but pp. 9370–71 of volume 106 are in the proceedings of May 4, 1960 (March 4 is on pp. 4427–4552), the same pages footnote 5 cites under May 4. “Mar.” is a misprint for “May.” On p. 9371 Mr. Clark asks whether a unanimous consent request “to extend the morning hour until 2:15” would be in order; the Presiding Officer: “It would be in order.” Mr. Clark then asks it, but withdraws the request at Mr. Kuchel’s suggestion, so the Morning Hour was not in fact extended that day. The May 4 pages are shown."
+  },
+  "18.3": {
+   "note": "Riddick’s refers here to “pp. 689-96, 253-54, and 257-62 of this volume.” Pages 253–254 and 257–262 are in the chapter “Calendar” (the call of the Calendar under Rules VII and VIII, and on p. 257 matters taken up but not disposed of before the expiration of the Morning Hour), which fit. But pages 689–696 of this edition hold the end of “Contempts” and the short chapters “Contingent Fund,” “Continuous Session,” “Contributions for Senatorial Candidates” and “Convening of a New Session,” and the first page of “Credentials and Oath of Office”; none of them deals with the unfinished business at the end of the Morning Hour. Those page numbers may be left over from an earlier edition. The reference is kept as printed; like other references to other chapters, it is not linked yet."
+  },
+  "13.4": {
+   "pages": [
+    [
+     4820,
+     4821
+    ]
+   ],
+   "note": "On February 25, 1927, Mr. Reed of Missouri moved to take up S. Res. 364, and Mr. Lenroot made the point of order that it would displace the unfinished business; the Vice President begins reading his written ruling on p. 4820. The ruling ends on p. 4821: the Chair follows “a practically unbroken line of precedents holding that a motion to proceed to the consideration of a bill is in order while another bill is pending before the Senate as unfinished business, and therefore overrules the point of order.” (The ruling concerns the time after the morning hour, so it supports “always in order” only in that broad sense.)"
+  },
+  "13.8": {
+   "pages": [
+    [
+     3419,
+     3420
+    ]
+   ],
+   "note": "P. 3419 of March 2, 1901 has only Mr. Jones of Arkansas’s motion to take up a resolution on the Calendar, Mr. Aldrich’s point of order and the reading of the rule. The ruling is on p. 3420: “The Chair overrules the point of order.” The motion was made after 2 o’clock, so it shows a Calendar motion in order, not the 1-hour point."
+  },
+  "13.10": {
+   "pages": [
+    [
+     240,
+     241
+    ]
+   ],
+   "note": "On December 12, 1894, on Mr. Vest’s motion to take up his resolution on the Calendar while the Nicaraguan Canal bill was pending, the Presiding Officer said that “under the rules a motion to proceed to the consideration of any question on the Calendar is in order” (p. 240). After Rule IX was read, he ruled on p. 241: “The Chair will therefore rule that the motion of the Senator from Missouri is in order.”"
+  },
+  "14.0": {
+   "pages": [
+    [
+     11223,
+     11224
+    ]
+   ],
+   "note": "On June 27, 1914, p. 11223 has the debate (Mr. Simmons, Mr. Smoot) on whether such a motion is in order before 1 o’clock once morning business is closed, but no ruling: the Vice President “believes rulings have been made on both sides of this question,” and on p. 11224 says he “is not going to decide the question again” and leaves it to the Senate. The point was settled on June 29, 1914 (the next citation)."
+  },
+  "14.9": {
+   "pages": [
+    [
+     3419,
+     3420
+    ]
+   ],
+   "note": "Same as fn. 13 (13.8): p. 3419 of March 2, 1901 has only the motion to take up a resolution on the Calendar and Mr. Aldrich’s point of order; the ruling is on p. 3420: “The Chair overrules the point of order.” The motion was made after 2 o’clock."
+  },
+  "19.1": {
+   "pages": [
+    [
+     16112,
+     16112
+    ],
+    [
+     16317,
+     16321
+    ],
+    [
+     16324,
+     16325
+    ]
+   ],
+   "note": "On August 9, 1962, Mr. Keating objected to a second reading of H.R. 3460 (Trading With the Enemy Act), and the Chair said it would be laid before the Senate “During the morning hour” (p. 16112). On August 13 Mr. Keating objected under Rule XIV and Mr. Johnston made the point of order that Rule XIV “was superseded and annulled” and the bill should be referred under Rule XXV (pp. 16317–21); on p. 16324, not cited, “The hour of 12 o’clock having arrived, the Chair lays before the Senate the unfinished business.” On p. 16325 the Chair said the bill “will not come up in the next morning hour; it will have to come up on motion at some appropriate time.”"
+  },
+  "22.5": {
+   "pages": [
+    [
+     11099,
+     11100
+    ]
+   ],
+   "note": "On June 25, 1914, p. 11099 shows only competing motions to take up the trade commission bill and the river and harbor bill, and the Vice President’s view that it “is not 2 o’clock” and Mr. Simmons’s motion is not privileged. The supporting answer is on the next page, p. 11100: asked whether the bill, if taken up now and continued after 2 o’clock, would become the unfinished business, the Vice President said: “If it be continued until after 2 o’clock and be not displaced by some other bill prior to the adjournment of the Senate, it will be the unfinished business.”"
+  },
+  "25.0": {
+   "pages": [
+    [
+     491,
+     492
+    ]
+   ],
+   "note": "On December 22, 1914, p. 491 shows only Mr. O’Gorman’s motion to proceed to executive business and the roll call on it. The ruling is on the next page, p. 492: when the doors were reopened Mr. Townsend asked whether S. 392, pending when the Senate went into executive session, was before the Senate, and the Presiding Officer said: “It is. … Its consideration was suspended pending the executive session. When the Senate returned to legislative session … the business which was before the Senate at the time of the executive session is again before the Senate.”"
+  }
+ },
+ "daily_phrases": {
+  "8.0": {
+   "S": "RECESS FOR 10 MINUTES"
+  },
+  "32.0": {
+   "S": "SENATORIAL ELECTION CAMPAIGN ACT"
+  }
+ },
+ "daily_pick": {
+  "8.0.S": 23815,
+  "32.0.S": 23725
+ },
+ "daily_span": {
+  "8.0.S": [
+   23815,
+   23815
+  ],
+  "32.0.S": [
+   23725,
+   23725
+  ]
+ },
+ "extra_notes": {
+  "13.3": "February 25, 1927, on p. 234: on Mr. Reed of Missouri’s motion “that the Senate proceed to the consideration of the resolution (S. Res. 364)” on senatorial campaign expenditures, Mr. Lenroot raised a question of order that the motion was not in order; the Vice President overruled it, holding (as the page prints his ruling) that “Rule VIII expressly provides that after the morning business has been concluded the calendar of bills and resolutions is in order” and following “a practically unbroken line of precedents.”",
+  "13.6": "August 18, 1911, on p. 185: on Mr. Smith of Michigan’s motion to proceed to the joint resolution (S. R. 57) for statehood for New Mexico and Arizona, “Mr. Bailey raised a question of order, viz, that it is not in order to entertain a motion to proceed to the consideration of a bill on the calendar out of its regular order. The Vice President overruled the question of order,” and the Senate sustained him on appeal.",
+  "14.7": "August 18, 1911, on p. 185: on Mr. Smith of Michigan’s motion to proceed to the joint resolution (S. R. 57) for statehood for New Mexico and Arizona, “Mr. Bailey raised a question of order, viz, that it is not in order to entertain a motion to proceed to the consideration of a bill on the calendar out of its regular order. The Vice President overruled the question of order,” and the Senate sustained him on appeal.",
+  "16.9": "August 18, 1911, on p. 185: on Mr. Smith of Michigan’s motion to proceed to the joint resolution (S. R. 57) for statehood for New Mexico and Arizona, “Mr. Bailey raised a question of order, viz, that it is not in order to entertain a motion to proceed to the consideration of a bill on the calendar out of its regular order. The Vice President overruled the question of order,” and the Senate sustained him on appeal.",
+  "13.9": "December 12, 1894, on p. 25: on Mr. Vest’s motion that the Senate proceed to the consideration of his resolution on terminating debate, “Mr. Manderson raised a question of order, viz, that a motion to displace a pending bill under the second subdivision of Rule IX applied only to bills on the Calendar and not to simple resolutions of the Senate.” The Presiding Officer “ruled that the motion was in order”; it was then determined in the negative.",
+  "26.0": "January 7, 1927, on p. 68: after the hour of 2 o’clock, when the unfinished business (the maternity and infancy bill, H. R. 7555) had been laid before the Senate, “Mr. Reed of Missouri raised a question of order, viz, that the bill was not properly before the Senate as the unfinished business in that it had been displaced by the Senate going into executive session at 2 p. m. on the 5th instant.” This Journal page was picked by hand: the tool first cut p. 129 of the volume; p. 68 was found and checked by eye.",
+  "29.0": "December 16, 1924, on p. 38: on Mr. Ashurst’s motion to proceed to the reconsideration of the bill (S. 1898) reclassifying postal salaries, returned with the President’s objections, “Mr. Sterling raised a question of order, viz, that the motion was in violation of the unanimous-consent agreement relative to H. R. 518, the so-called Muscle Shoals bill. The President pro tempore overruled the point of order.”",
+  "8.0": "September 11, 1987 (daily edition p. S 11991; shown in the permanent edition, p. 23815): the Senate met at 10 a.m. on a new legislative day and twice stood in recess for about 10 minutes (“RECESS FOR 10 MINUTES,” 11:26 to 11:36 and 11:37 to 11:49 a.m.). Mr. Byrd then explains that if the vote on his motion to proceed were announced “before the hour of 12:20 p.m. today, a call for the regular order then could bring back the unfinished business, S. 2”: the 2 hours of the Morning Hour, lengthened by the time in recess.",
+  "32.0": "September 10, 1987 (daily edition p. S 11929; shown in the permanent edition, p. 23725): under the previous order the period for routine morning business was “not to exceed 20 minutes” (p. 23714). On this page, under the heading “Senatorial Election Campaign Act,” the Presiding Officer announces that morning business having expired, “the clerk will report the unfinished business,” S. 2.",
+  "1.0": "On January 24, 1949, under the heading “Order of Business During Morning Hour,” the Vice President (Barkley) said: “Before the Senate embarks on the routine morning business, the Chair wishes to make an announcement.” Riddick’s quotation is part of that announcement on p. 481, ending: “Therefore there is no morning hour after a recess, but only after an adjournment.”",
+  "2.0": "On June 27, 1884, Mr. Ingalls asked whether, the Senate meeting at 11 o’clock, “the morning hour practically expires at 12 and Rule VIII comes into operation at 1 o’clock?” The Presiding Officer answered that he “would hold that the rule is not changed by the change in the hour of meeting” (p. 5670).",
+  "3.0": "On December 18, 1945, Mr. O’Mahoney asked whether making a matter the pending business precludes a morning hour; the Presiding Officer answered: “It depends upon whether there is a recess or an adjournment. If there is a recess, it does. If there is an adjournment, it does not” (p. 12260). P. 12259 has the start of the exchange (Mr. Revercomb’s request to reconsider so that there could be a morning hour the next day).",
+  "4.0": "On July 24, 1956, the President pro tempore ruled: “In view of the fact that the Senate recessed yesterday, morning business is not in order except by unanimous consent” (p. 14160), and on p. 14161 that “In the event of an adjournment, automatically there would be a morning hour on the following day,” but after a recess “A morning hour could then be had only by unanimous consent”; Mr. Russell objected. On p. 14171 Mr. Russell again objects (“I object”) when Mr. Douglas asks consent to submit a resolution.",
+  "4.1": "On July 25, 1956, the Senate met “on the expiration of the recess,” and when Mr. Lehman asked whether the Senate was in the morning hour, the Vice President answered: “The Senate is not in the morning hour. The Senate is meeting following a recess” (p. 14323). The debate on the point runs through p. 14327, and on p. 14328 routine business is transacted only “By unanimous consent.”",
+  "5.0": "On November 27, 1950 (Senate met at noon), the Vice President said: “Morning business has been concluded, but the morning hour ends at 2 o’clock,” and later: “the Senate is still in the morning hour, which lasts until 2 o’clock” (p. 15778).",
+  "5.1": "On August 7, 1888, with the Senate meeting at 11 o’clock, the President pro tempore asked the Senate to decide whether the Calendar under Rule VIII “shall continue until 2, as specified in the rule, or shall be concluded at 1 o’clock” (p. 7284). On August 10 he raised it again (p. 7424), and the Senate agreed to Mr. Hoar’s resolution: “That after to-day, unless otherwise ordered, the morning hour shall terminate at the expiration of two hours after the meeting of the Senate” (p. 7426).",
+  "5.2": "On May 28, 1948, after it was ordered that the Senate meet on Tuesday at 11 o’clock, Mr. Russell asked: “And that will mean that the morning hour will be concluded at 1 o’clock?” The Presiding Officer: “That is correct” (p. 6668).",
+  "5.3": "On February 16, 1956, Mr. Mansfield asked the Chair to “define what is meant by the morning hour,” and the Presiding Officer answered: “The morning hour embraces the 2-hour period following the meeting of the Senate after an adjournment” (p. 2634).",
+  "5.4": "On May 4, 1960 (the Senate met at 12 o’clock), Mr. Kuchel asked, “So the morning hour would be concluded at 2 o’clock?” and the Presiding Officer answered: “Yes; at 2 o’clock the morning hour will be concluded” (p. 9370); Mr. Butler’s inquiry got the same answer. P. 9371 has Mr. Clark’s request to extend the morning hour to 2:15.",
+  "5.5": "On January 26, 1966, Mr. Dirksen asked: “Am I correct in assuming, since the Senate convened at the hour of 11 o’clock, that the morning hour will end at 1 o’clock?” The Vice President: “The Senator is correct” (p. 1160).",
+  "6.0": "On November 27, 1950, Mr. Lucas asked “unanimous consent that the morning hour be considered as having been concluded” before 2 o’clock; after discussion (p. 15778) there was no objection, and the Vice President said: “The morning hour therefore will be regarded as having terminated” (p. 15779).",
+  "9.0": "On March 15, 1951, the Senate agreed that on March 16 “between the hours of 12 o’clock noon and 2 p. m., debate on the bill (S. 445)” be divided and controlled. When Mr. McFarland moved to adjourn, the Vice President noted that “an adjournment would require a morning hour,” but was advised that “the unanimous-consent agreement having been entered into, it would take effect immediately at 12 noon, whether there be an adjournment or a recess” (p. 2490).",
+  "10.0": "On June 20, 1952, on the motion to adjourn, the Vice President said: “In view of the unanimous-consent agreement heretofore entered into about calling the calendar tomorrow at 10:30 o’clock instead of 12 o’clock, the Chair assumes that that contemplated the suspension of the morning hour which usually is in order after an adjournment”; Mr. Johnson of Texas confirmed it (p. 7700).",
+  "11.0": "On March 28, 1950, when Mr. Johnson of Colorado moved to adjourn, Mr. Knowland asked whether, under the agreement dividing the time, “the entire unanimous-consent agreement will be in precisely the same situation as if the Senate should recess,” adding, “I want to be sure that there will be no morning hour to cut down the time for debate.” The Presiding Officer: “The Parliamentarian advises the Chair that the Senator is correct” (p. 4230).",
+  "12.0": "On December 10, 1941, Mr. Barkley asked: “Is it now in order to move to proceed with the consideration of the unfinished business?” The Vice President: “It is.” The motion was agreed to (p. 9605).",
+  "13.0": "On February 20, 1884, when “concurrent or other resolutions” were closed and the Calendar was about to be taken up under Rule VIII, the President pro tempore told Mr. Allison: “The Senator from Iowa is entitled to move at this time, the morning business being through, to take the bill up” (p. 1251).",
+  "13.1": "On January 30, 1935, after “Morning business is closed,” Mr. Harrison moved to take up H.R. 4304; asked by Mr. Borah whether the motion was in order before 2 o’clock, the Vice President answered: “Yes. Morning business is closed and the motion is in order at this time under the rule” (p. 1215).",
+  "13.2": "On March 11, 1916, after the President pro tempore announced “Morning business is closed” (p. 3940), he told Mr. Owen that his resolution was on the Calendar and “It will therefore be necessary for the senior Senator from Oklahoma … to make a motion to proceed to its consideration”; Mr. Owen so moved, and the Chair ruled the motion “not debatable if taken up before 2 o’clock” (p. 3941).",
+  "13.5": "On June 2, 1913, Mr. Smoot moved to take up S. Res. 19; Mr. Williams said it needed unanimous consent. The Vice President confirmed “Morning business is closed” and ruled: “The Chair thinks the Senator from Utah is in order in making the motion, and leaving it to the Senate to decide whether the resolution shall be taken up or not” (p. 1844). That day was a Monday.",
+  "13.7": "On August 18, 1911, when Mr. Smith of Michigan moved to take up a joint resolution on the Calendar, the Vice President said: “It is a motion. Morning business is closed, and the motion is in order” (p. 4118), and overruled Mr. Bailey’s point of order.",
+  "13.11": "On April 28, 1914 (a “see also” citation), after morning business was closed, Mr. Walsh asked whether his motion would be in order later; the Vice President answered: “A motion to take up a bill is always in order after 1 o’clock” (p. 7357).",
+  "13.12": "On February 20, 1885 (a “see also” citation), after resolutions were exhausted, Mr. Hoar moved to take up Order of Business 1236 and Mr. Cockrell objected that “that is setting aside the Calendar.” The President pro tempore overruled the point of order “because Rule VIII as modified provides that the Senate shall go to the Calendar ‘unless the Senate shall at any time otherwise order’” (p. 1932).",
+  "14.1": "On June 29, 1914, after “The morning business is closed,” Mr. Simmons moved to take up the river and harbor bill and Mr. Smoot made a point of order under Rule VII (pp. 11286–87). The Vice President put it to the Senate — “The point of order is that no motion to take up a bill is in order prior to the hour of 1 o’clock” — and “the Senate decided the point of order to be not well taken” (p. 11288). That day was a Monday.",
+  "14.2": "On February 28, 1907, Mr. Piles moved to take up S. 7382 before 1 o’clock; the Vice President ruled: “The Chair is of the opinion that the motion is in order, morning business having closed,” adding that “The rule is in the alternative” (p. 4223).",
+  "14.3": "Same page as fn. 13 (13.0): on February 20, 1884, the President pro tempore told Mr. Allison: “The Senator from Iowa is entitled to move at this time, the morning business being through, to take the bill up” (p. 1251).",
+  "14.4": "Same page as fn. 13 (13.1): on January 30, 1935, asked whether the motion was in order before 2 o’clock, the Vice President answered: “Yes. Morning business is closed and the motion is in order at this time under the rule” (p. 1215).",
+  "14.5": "On May 2, 1914, after morning business was closed, the President pro tempore first told Mr. Gore his motion would not be in order until 1 o’clock, but after Mr. Lodge read paragraph 3 of Rule VII he said “The Chair stands corrected” and ruled: “The motion is in order” (p. 7607).",
+  "14.6": "Same page as fn. 13 (13.5): on June 2, 1913, with “Morning business is closed,” the Vice President held Mr. Smoot “in order in making the motion” to take up S. Res. 19 (p. 1844). That day was a Monday.",
+  "14.8": "Same page as fn. 13 (13.7): on August 18, 1911, the Vice President said: “It is a motion. Morning business is closed, and the motion is in order” (p. 4118).",
+  "15.0": "On February 8, 1888, after reading the first paragraph of Rule VIII, the President pro tempore said: “Under that rule it is obviously in the power of any Senator to move and of a majority of the Senate to proceed to the consideration of any measure upon the Calendar,” and: “a majority of the Senate has a right at any time, by its vote, to dispense with the provisions of Rule VIII entirely during the period that elapses between the completion of morning business and 2 o’clock” (p. 1044).",
+  "16.0": "On February 25, 1897, Mr. Pettigrew moved to take up the Indian appropriation bill while the Vice President was laying a resolution before the Senate as morning business. Mr. Hill made the point “that until the morning business is disposed of, or until one hour has elapsed, it is not in order to take up a bill from the Calendar,” and after the rule was read the Vice President said: “The Chair thinks there can be no question as to the rule which has been read.”",
+  "16.1": "On February 28, 1913 (the Senate met at 10 a.m.), Mr. McCumber sought to call up the pension bill right after the Journal, and Mr. Poindexter objected that routine morning business “can not be set aside unless by unanimous consent.” The President pro tempore ruled: “The Chair sustains the point of order made by the Senator from Washington. The motion of the Senator from North Dakota can not be entertained until 11 o’clock.”",
+  "16.2": "On January 3, 1917, Mr. Ashurst moved to take up H.R. 12426 (mining on Indian reservations). Mr. Gallinger made the point of order “that until the hour of 1 o’clock has arrived, under the rules, the motion is not in order,” and the President pro tempore answered: “The point of order must be sustained by the Chair.”",
+  "16.3": "On July 10, 1947, at the start of the day, Mr. Morse moved to take up S. 1394 (subsistence allowance to veterans). The President pro tempore ruled: “The Senator’s motion is not in order at this time, because the Senate adjourned yesterday, and the rules require a morning hour today.”",
+  "16.4": "On May 26, 1942, Mr. Bankhead moved to take up S. 2508 before morning business was done. The Vice President said “The motion is not in order at this time”; Mr. Barkley added, “I suppose the motion is not in order, because we have a morning hour,” and the Vice President replied, “The Senator is correct.”",
+  "16.5": "On April 28, 1928, Mr. Robinson of Arkansas moved to take up the bill for a gold medal to Lincoln Ellsworth, and the Vice President ruled (p. 7371): “The motion is not in order until 1 o’clock.” On p. 7373 the motion was renewed, “the hour of 1 o’clock having arrived,” and agreed to; asked whether this was so even though morning business had not been concluded, the Vice President answered “Yes.”",
+  "16.6": "On July 8, 1921, Mr. Sterling moved to take up a prohibition bill and Mr. Smoot objected that the motion was not in order. The Presiding Officer ruled: “The motion of the Senator from South Dakota is not in order. The Chair rules it will not be in order until the morning business is closed or until the hour of 1 o’clock.”",
+  "16.7": "On April 24, 1918, the presiding officer at first did not entertain Mr. Swanson’s motion to take up a housing bill “because the morning business had not been concluded” (p. 5546). Mr. Gallinger pointed out “It is in order after the conclusion of morning business, or after the hour of 1 o’clock,” and the presiding officer then held “that the motion made by the Senator from Virginia is in order” (p. 5547).",
+  "16.8": "On March 21, 1914, during the call of the Calendar, Mr. Brandegee made a point of order against Mr. Poindexter’s motion to proceed notwithstanding objection. The Vice President said: “The Chair has already ruled this morning that until the hour of 1 o’clock has arrived, although the morning business has been concluded, no motion to proceed to the consideration of a bill was in order, but after 1 o’clock … the Senate may consider any bill upon the calendar” (p. 5216); the Chair was sustained on appeal, and the point is argued further on p. 5217.",
+  "16.10": "On August 18, 1911, Mr. Smith of Michigan moved to take up a joint resolution on the Calendar; asked whether this was a request for unanimous consent, the Vice President said: “It is a motion. Morning business is closed, and the motion is in order.” He overruled Mr. Bailey’s point of order, and the Senate sustained the Chair on appeal. (Only the Record page was checked, not Journal p. 185.)",
+  "16.11": "On March 27, 1914, Mr. Williams moved, if objection was made, to take up the Army appropriation bill (H.R. 13453). The Vice President held “the motion is not in order,” and, asked by Mr. Warren “What about the hour of 1 o’clock?”, said: “There is an absolute inhibition against taking up any bill before the hour of 1 o’clock, except by unanimous consent.”",
+  "16.12": "On November 16, 1937 (a “see also” citation), Mr. Harrison asked whether Mr. Byrnes could move to take up the reorganization bill. The Vice President answered: “The Chair will not. The morning business has not yet been concluded. When the morning business shall have been concluded the Chair will look over the Senate and see who he thinks ought to be recognized.”",
+  "17.0": "On April 28, 1914, after “Morning business is closed,” Mr. Walsh asked what the situation would be if Mr. Bryan’s bill (H.R. 7967) were taken up. The Vice President answered: “If the bill be taken up, the parliamentary situation would be that it would run until 2 o’clock, at which time it would be the duty of the Chair to lay before the Senate the unfinished business.”",
+  "17.1": "On February 26, 1927, during debate on a motion by Mr. Reed of Pennsylvania to take up the alien property bill, Mr. Borah asked “What becomes of the bill at 2 o’clock if the motion prevails?” The Vice President answered: “Its consideration would stop at 2 o’clock if it is taken up now,” and, asked whether it would remain the unfinished business, “It would not remain the unfinished business,” noting “There is unfinished business.”",
+  "18.0": "On March 21, 1914, the Senate had voted to take up Senate joint resolution 41 (Republic Coal Co.) after 1 o’clock; then “The hour of 2 o’clock having arrived, the Chair lays before the Senate the unfinished business, which is Senate bill 120.” Mr. Nelson made the point of order that the joint resolution, taken up by motion, “can not be displaced except by a vote of the Senate,” and the Vice President ruled “that the point of order is not well taken.”",
+  "18.1": "On July 17, 1912, Mr. Stone asked whether taking up the appropriation bill would displace “the unfinished business that would come up at 1 o’clock.” The President pro tempore answered: “In the opinion of the Chair, it does not interfere with the unfinished business, which will come up automatically at 1 o’clock under the rule.”",
+  "18.2": "On January 21, 1914, before Mr. Ashurst moved to take up S.J. Res. 1 in the morning hour, Senators explained its status: Mr. Gallinger and Mr. Lodge said “It falls at 2 o’clock,” and Mr. Bristow said “At 2 o’clock the joint resolution would have to give way to the unfinished business”; the Vice President remarked that “it has been ruled otherwise in this body,” so the page has no ruling. The motion was agreed to, and on p. 2027, during Mr. Ashurst’s speech, “The hour of 2 o’clock having arrived, the Chair lays before the Senate the unfinished business.”",
+  "19.0": "On July 23, 1962, after objection to further proceedings on the farm bill (H.R. 12391), Mr. Dirksen made a point of order that it should be referred to committee rather than go to the calendar under Rule XIV; the Chair noted “the point of order must be made before 2 o’clock,” and then “The hour of 2 o’clock having arrived, the Chair lays before the Senate the unfinished business.” After a quorum call was ended by unanimous consent, Mr. Dirksen returned to the farm bill and said “I am now prepared to withdraw the point of order,” and the Vice President confirmed he “has withdrawn his point of order” (p. 14503); a motion to refer followed on p. 14504. The page shows no separate consent to resume the point of order.",
+  "20.0": "On February 18, 1909, the Senate had voted during the morning hour to take up the post-office appropriation bill; at 2 o’clock the Vice President laid the unfinished business (postal savings banks) before the Senate. Asked by Mr. Bailey whether the vote displaced the regular order, the Vice President said: “If the motion had been made after the hour of 2 o’clock, the Chair is of opinion that it would, but having been made in the morning hour, the Chair is of opinion that it does not displace the unfinished business.”",
+  "21.0": "On September 22, 1950, while “The Senate is still in the morning hour,” a motion by the Senator from Alabama to take up a bill was rejected (“The motion is rejected”). Asked by Mr. Lucas whether that bill would still be the pending business, the Vice President said that after the conference reports were disposed of “it will be the unfinished business, having been heretofore made the unfinished business.”",
+  "22.0": "On December 9, 1914, a bill had been taken up on a vote in the morning hour, and Mr. Reed asked whether its “right of way will expire … at 2 o’clock.” The Vice President answered: “No. There is no unfinished business. If there were unfinished business, it would expire then. There being no unfinished business, it will proceed until disposed of.”",
+  "22.1": "On February 7, 1916, with “no unfinished business now,” the Vice President said that a ruling had been made that “when there was no unfinished business before the Senate, and a bill was taken up prior to 2 o’clock, it was proper to continue the consideration of the bill beyond 2 o’clock, and that it became the unfinished business unless displaced by something else.” He added that the power bill, if resumed before adjournment and not displaced on a motion, “would be the unfinished business of the Senate.”",
+  "22.2": "On March 9, 1916, during the morning hour, Mr. Oliver asked whether adoption of the motion to take up the bill would make it the unfinished business after 2 o’clock. The President pro tempore answered: “If it is under consideration at that time; yes. … The effect of the adoption of the motion will be to keep the bill the business of the Senate as long as the Senate chooses to consider it. It will not require another motion after 2 o’clock to bring it under consideration.”",
+  "22.3": "On March 27, 1939, at 2 o’clock Mr. Barkley said Mr. George’s resolution “will go to the calendar,” but Mr. McNary said: “there is no unfinished business. Therefore, the resolution does not go to the calendar at 2 o’clock but goes on continuously in the absence of unfinished business,” and the Presiding Officer said “That is correct” (p. 3335). On p. 3336 the resolution was laid aside by consent.",
+  "22.4": "On December 9, 1926, the Senate took up S. 3804 (a Columbia River bridge bill) on motion “in the morning hour.” Asked whether its consideration would stop at 2 o’clock, the Presiding Officer (Mr. Sheppard) ruled: “There being no unfinished business at present on the calendar, the consideration of the bill will continue at 2 o’clock and beyond unless and until displaced by motion.”",
+  "22.6": "On March 30, 1960, after morning business was concluded, Mr. Case of South Dakota asked whether, since “there is no unfinished business,” the civil rights bill “made the pending business by motion during the morning hour, and before the hour of 2 o’clock … will continue to be the pending business unless it is displaced by motion.” The Presiding Officer (Mr. Frear) replied: “The Senator is correct.”",
+  "22.7": "Same page as the preceding citation (printed twice by Riddick): on March 30, 1960, p. 6931, the Presiding Officer agreed that the civil rights bill, taken up by motion in the morning hour with no unfinished business, “will continue to be the pending business unless it is displaced by motion”: “The Senator is correct.”",
+  "23.0": "On December 9, 1926, the Presiding Officer ruled that S. 3804, taken up by motion in the morning hour, would continue “at 2 o’clock and beyond unless and until displaced by motion.” He added that an executive session “would suspend but would not displace the pending business.”",
+  "24.0": "On September 13, 1940, the Senate agreed to Mr. Harrison’s motion to take up the revenue bill (H.R. 10413), and he then asked consent to make it the unfinished business; Mr. McNary objected that “The motion is sufficient in itself.” The President pro tempore said: “A bill taken up by motion, until displaced, is the unfinished business,” and agreed with Mr. Barkley that it could be displaced by consent or by a motion to consider another bill. The page does not say the motion was made in the morning hour.",
+  "24.1": "On February 7, 1916, the Vice President said a bill taken up prior to 2 o’clock with no unfinished business “became the unfinished business unless displaced by something else,” and that the power bill, if resumed before adjournment and not “displaced on a motion to take up something else,” “would be the unfinished business of the Senate.”",
+  "26.1": "On January 7, 1927, Mr. Reed of Missouri made the point of order that the maternity bill (H.R. 7555), taken up on motion in the morning hour the previous legislative day and interrupted at 2 o’clock by an executive session, was not properly the unfinished business; it was debated on pp. 1215–18. The Vice President ruled (p. 1218) that, the bill not having been displaced before adjournment, “it thereby became, upon adjournment, the unfinished business for the next day at 2 o’clock. The Chair therefore overrules the point of order made by the Senator from Missouri.”",
+  "27.0": "On September 23, 1919, the Senate agreed to Mr. McLean’s motion to take up H.R. 7478 (a banking bill), and Mr. Lenroot made a point of order against it (p. 5769). The next day the Presiding Officer ruled the bill “is not the unfinished business,” because the motion to take it up “was made before 2 o’clock. If the motion had been made after 2 o’clock and the Senate had had the bill under consideration at the time of its adjournment, it would thereby have become the unfinished business,” adding that “when morning business was closed on yesterday at 2 o’clock the bill then pending went back to the calendar” (p. 5840).",
+  "28.0": "On January 17, 1918, Mr. Hitchcock submitted a resolution (S. Res. 186) asking the Fuel Administrator to delay his order closing industrial plants and asked for its present consideration (p. 912). On p. 919 Mr. Swanson asked whether “when the hour of 2 o’clock comes, this resolution will go to the calendar,” and the Presiding Officer said: “That would be true if there were any unfinished business before the Senate, but there is no unfinished business, and therefore the resolution will remain before the Senate until disposed of.”",
+  "30.0": "On February 2, 1966, there was debate over whether committees could meet during a “morning hour” held by unanimous consent (p. 1863). Answering Mr. Tower, the Presiding Officer (Mr. Mondale) said: “There is no morning hour following a recess. By unanimous consent the Senate transacts routine morning business” (p. 1863); the discussion continues on p. 1864.",
+  "31.0": "On August 29, 1959, after Mr. McNamara objected to a request to extend the morning hour, Mr. Mansfield said “I move that the morning hour be terminated at 11 o’clock a.m. and that at that time we proceed to a vote on the tabling motion.” The Vice President ruled: “Such a motion is not in order.”"
+ }
+}

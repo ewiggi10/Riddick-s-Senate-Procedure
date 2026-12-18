@@ -1,0 +1,3547 @@
+[
+{
+"key": "[[\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1877-pt1-v5/pdf/GPO-CRECB-1877-pt1-v5-3-1.pdf\", 64], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1877-pt1-v5/pdf/GPO-CRECB-1877-pt1-v5-4-1.pdf\", 75], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1877-pt1-v5/pdf/GPO-CRECB-1877-pt1-v5-4-1.pdf\", 91]]",
+"file": "rec/1876-12-06_p64_75_91.pdf",
+"pages": [
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1877-pt1-v5/pdf/GPO-CRECB-1877-pt1-v5-3-1.pdf",
+"gfirst": 46,
+"glast": 64,
+"printed": 64,
+"title": "Senate: December 6, 1876",
+"date": "1876-12-06",
+"volume": 5,
+"part": "GPO-CRECB-1877-pt1-v5",
+"gid": "GPO-CRECB-1877-pt1-v5-3-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1877-pt1-v5/pdf/GPO-CRECB-1877-pt1-v5-4-1.pdf",
+"gfirst": 72,
+"glast": 91,
+"printed": 75,
+"title": "Senate: December 7, 1876",
+"date": "1876-12-07",
+"volume": 5,
+"part": "GPO-CRECB-1877-pt1-v5",
+"gid": "GPO-CRECB-1877-pt1-v5-4-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1877-pt1-v5/pdf/GPO-CRECB-1877-pt1-v5-4-1.pdf",
+"gfirst": 72,
+"glast": 91,
+"printed": 91,
+"title": "Senate: December 7, 1876",
+"date": "1876-12-07",
+"volume": 5,
+"part": "GPO-CRECB-1877-pt1-v5",
+"gid": "GPO-CRECB-1877-pt1-v5-4-1"
+}
+]
+},
+{
+"key": "[[\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1964-pt8/pdf/GPO-CRECB-1964-pt8-8-2.pdf\", 10783], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1964-pt8/pdf/GPO-CRECB-1964-pt8-8-2.pdf\", 10784], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1964-pt8/pdf/GPO-CRECB-1964-pt8-8-2.pdf\", 10785], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1964-pt8/pdf/GPO-CRECB-1964-pt8-8-2.pdf\", 10786], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1964-pt8/pdf/GPO-CRECB-1964-pt8-8-2.pdf\", 10787], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1964-pt8/pdf/GPO-CRECB-1964-pt8-8-2.pdf\", 10788], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1964-pt8/pdf/GPO-CRECB-1964-pt8-8-2.pdf\", 10789], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1964-pt8/pdf/GPO-CRECB-1964-pt8-8-2.pdf\", 10790], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1964-pt8/pdf/GPO-CRECB-1964-pt8-8-2.pdf\", 10791], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1964-pt8/pdf/GPO-CRECB-1964-pt8-8-2.pdf\", 10792], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1964-pt8/pdf/GPO-CRECB-1964-pt8-8-2.pdf\", 10793], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1964-pt8/pdf/GPO-CRECB-1964-pt8-8-2.pdf\", 10794]]",
+"file": "rec/1964-05-13_p10783-10794.pdf",
+"pages": [
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1964-pt8/pdf/GPO-CRECB-1964-pt8-8-2.pdf",
+"gfirst": 10757,
+"glast": 10847,
+"printed": 10783,
+"title": "Senate: May 13, 1964",
+"date": "1964-05-13",
+"volume": 110,
+"part": "GPO-CRECB-1964-pt8",
+"gid": "GPO-CRECB-1964-pt8-8-2"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1964-pt8/pdf/GPO-CRECB-1964-pt8-8-2.pdf",
+"gfirst": 10757,
+"glast": 10847,
+"printed": 10784,
+"title": "Senate: May 13, 1964",
+"date": "1964-05-13",
+"volume": 110,
+"part": "GPO-CRECB-1964-pt8",
+"gid": "GPO-CRECB-1964-pt8-8-2"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1964-pt8/pdf/GPO-CRECB-1964-pt8-8-2.pdf",
+"gfirst": 10757,
+"glast": 10847,
+"printed": 10785,
+"title": "Senate: May 13, 1964",
+"date": "1964-05-13",
+"volume": 110,
+"part": "GPO-CRECB-1964-pt8",
+"gid": "GPO-CRECB-1964-pt8-8-2"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1964-pt8/pdf/GPO-CRECB-1964-pt8-8-2.pdf",
+"gfirst": 10757,
+"glast": 10847,
+"printed": 10786,
+"title": "Senate: May 13, 1964",
+"date": "1964-05-13",
+"volume": 110,
+"part": "GPO-CRECB-1964-pt8",
+"gid": "GPO-CRECB-1964-pt8-8-2"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1964-pt8/pdf/GPO-CRECB-1964-pt8-8-2.pdf",
+"gfirst": 10757,
+"glast": 10847,
+"printed": 10787,
+"title": "Senate: May 13, 1964",
+"date": "1964-05-13",
+"volume": 110,
+"part": "GPO-CRECB-1964-pt8",
+"gid": "GPO-CRECB-1964-pt8-8-2"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1964-pt8/pdf/GPO-CRECB-1964-pt8-8-2.pdf",
+"gfirst": 10757,
+"glast": 10847,
+"printed": 10788,
+"title": "Senate: May 13, 1964",
+"date": "1964-05-13",
+"volume": 110,
+"part": "GPO-CRECB-1964-pt8",
+"gid": "GPO-CRECB-1964-pt8-8-2"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1964-pt8/pdf/GPO-CRECB-1964-pt8-8-2.pdf",
+"gfirst": 10757,
+"glast": 10847,
+"printed": 10789,
+"title": "Senate: May 13, 1964",
+"date": "1964-05-13",
+"volume": 110,
+"part": "GPO-CRECB-1964-pt8",
+"gid": "GPO-CRECB-1964-pt8-8-2"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1964-pt8/pdf/GPO-CRECB-1964-pt8-8-2.pdf",
+"gfirst": 10757,
+"glast": 10847,
+"printed": 10790,
+"title": "Senate: May 13, 1964",
+"date": "1964-05-13",
+"volume": 110,
+"part": "GPO-CRECB-1964-pt8",
+"gid": "GPO-CRECB-1964-pt8-8-2"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1964-pt8/pdf/GPO-CRECB-1964-pt8-8-2.pdf",
+"gfirst": 10757,
+"glast": 10847,
+"printed": 10791,
+"title": "Senate: May 13, 1964",
+"date": "1964-05-13",
+"volume": 110,
+"part": "GPO-CRECB-1964-pt8",
+"gid": "GPO-CRECB-1964-pt8-8-2"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1964-pt8/pdf/GPO-CRECB-1964-pt8-8-2.pdf",
+"gfirst": 10757,
+"glast": 10847,
+"printed": 10792,
+"title": "Senate: May 13, 1964",
+"date": "1964-05-13",
+"volume": 110,
+"part": "GPO-CRECB-1964-pt8",
+"gid": "GPO-CRECB-1964-pt8-8-2"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1964-pt8/pdf/GPO-CRECB-1964-pt8-8-2.pdf",
+"gfirst": 10757,
+"glast": 10847,
+"printed": 10793,
+"title": "Senate: May 13, 1964",
+"date": "1964-05-13",
+"volume": 110,
+"part": "GPO-CRECB-1964-pt8",
+"gid": "GPO-CRECB-1964-pt8-8-2"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1964-pt8/pdf/GPO-CRECB-1964-pt8-8-2.pdf",
+"gfirst": 10757,
+"glast": 10847,
+"printed": 10794,
+"title": "Senate: May 13, 1964",
+"date": "1964-05-13",
+"volume": 110,
+"part": "GPO-CRECB-1964-pt8",
+"gid": "GPO-CRECB-1964-pt8-8-2"
+}
+]
+},
+{
+"key": "[[\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1964-pt8/pdf/GPO-CRECB-1964-pt8-9-1.pdf\", 10926], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1964-pt8/pdf/GPO-CRECB-1964-pt8-9-1.pdf\", 10927], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1964-pt8/pdf/GPO-CRECB-1964-pt8-9-1.pdf\", 10928], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1964-pt8/pdf/GPO-CRECB-1964-pt8-9-1.pdf\", 10929], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1964-pt8/pdf/GPO-CRECB-1964-pt8-9-1.pdf\", 10930], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1964-pt8/pdf/GPO-CRECB-1964-pt8-9-1.pdf\", 10931], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1964-pt8/pdf/GPO-CRECB-1964-pt8-9-1.pdf\", 10936], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1964-pt8/pdf/GPO-CRECB-1964-pt8-9-1.pdf\", 10937]]",
+"file": "rec/1964-05-14_p10926-10931_10936-10937.pdf",
+"pages": [
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1964-pt8/pdf/GPO-CRECB-1964-pt8-9-1.pdf",
+"gfirst": 10871,
+"glast": 10959,
+"printed": 10926,
+"title": "Senate: May 14, 1964",
+"date": "1964-05-14",
+"volume": 110,
+"part": "GPO-CRECB-1964-pt8",
+"gid": "GPO-CRECB-1964-pt8-9-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1964-pt8/pdf/GPO-CRECB-1964-pt8-9-1.pdf",
+"gfirst": 10871,
+"glast": 10959,
+"printed": 10927,
+"title": "Senate: May 14, 1964",
+"date": "1964-05-14",
+"volume": 110,
+"part": "GPO-CRECB-1964-pt8",
+"gid": "GPO-CRECB-1964-pt8-9-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1964-pt8/pdf/GPO-CRECB-1964-pt8-9-1.pdf",
+"gfirst": 10871,
+"glast": 10959,
+"printed": 10928,
+"title": "Senate: May 14, 1964",
+"date": "1964-05-14",
+"volume": 110,
+"part": "GPO-CRECB-1964-pt8",
+"gid": "GPO-CRECB-1964-pt8-9-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1964-pt8/pdf/GPO-CRECB-1964-pt8-9-1.pdf",
+"gfirst": 10871,
+"glast": 10959,
+"printed": 10929,
+"title": "Senate: May 14, 1964",
+"date": "1964-05-14",
+"volume": 110,
+"part": "GPO-CRECB-1964-pt8",
+"gid": "GPO-CRECB-1964-pt8-9-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1964-pt8/pdf/GPO-CRECB-1964-pt8-9-1.pdf",
+"gfirst": 10871,
+"glast": 10959,
+"printed": 10930,
+"title": "Senate: May 14, 1964",
+"date": "1964-05-14",
+"volume": 110,
+"part": "GPO-CRECB-1964-pt8",
+"gid": "GPO-CRECB-1964-pt8-9-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1964-pt8/pdf/GPO-CRECB-1964-pt8-9-1.pdf",
+"gfirst": 10871,
+"glast": 10959,
+"printed": 10931,
+"title": "Senate: May 14, 1964",
+"date": "1964-05-14",
+"volume": 110,
+"part": "GPO-CRECB-1964-pt8",
+"gid": "GPO-CRECB-1964-pt8-9-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1964-pt8/pdf/GPO-CRECB-1964-pt8-9-1.pdf",
+"gfirst": 10871,
+"glast": 10959,
+"printed": 10936,
+"title": "Senate: May 14, 1964",
+"date": "1964-05-14",
+"volume": 110,
+"part": "GPO-CRECB-1964-pt8",
+"gid": "GPO-CRECB-1964-pt8-9-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1964-pt8/pdf/GPO-CRECB-1964-pt8-9-1.pdf",
+"gfirst": 10871,
+"glast": 10959,
+"printed": 10937,
+"title": "Senate: May 14, 1964",
+"date": "1964-05-14",
+"volume": 110,
+"part": "GPO-CRECB-1964-pt8",
+"gid": "GPO-CRECB-1964-pt8-9-1"
+}
+]
+},
+{
+"key": "[[\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1935-pt3-v79/pdf/GPO-CRECB-1935-pt3-v79-10-1.pdf\", 3028]]",
+"file": "rec/1935-03-06_p3028.pdf",
+"pages": [
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1935-pt3-v79/pdf/GPO-CRECB-1935-pt3-v79-10-1.pdf",
+"gfirst": 2987,
+"glast": 3031,
+"printed": 3028,
+"title": "Senate: March 6, 1935",
+"date": "1935-03-06",
+"volume": 79,
+"part": "GPO-CRECB-1935-pt3-v79",
+"gid": "GPO-CRECB-1935-pt3-v79-10-1"
+}
+]
+},
+{
+"key": "[[\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt8/pdf/GPO-CRECB-1949-pt8-11-1.pdf\", 10742], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt8/pdf/GPO-CRECB-1949-pt8-11-1.pdf\", 10743], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt8/pdf/GPO-CRECB-1949-pt8-11-1.pdf\", 10744], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt8/pdf/GPO-CRECB-1949-pt8-11-1.pdf\", 10745], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt8/pdf/GPO-CRECB-1949-pt8-11-1.pdf\", 10746], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt8/pdf/GPO-CRECB-1949-pt8-11-1.pdf\", 10747], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt8/pdf/GPO-CRECB-1949-pt8-11-1.pdf\", 10748], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt8/pdf/GPO-CRECB-1949-pt8-11-1.pdf\", 10749], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt8/pdf/GPO-CRECB-1949-pt8-11-1.pdf\", 10750], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt8/pdf/GPO-CRECB-1949-pt8-11-1.pdf\", 10751], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt8/pdf/GPO-CRECB-1949-pt8-11-1.pdf\", 10752], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt8/pdf/GPO-CRECB-1949-pt8-11-1.pdf\", 10753], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt8/pdf/GPO-CRECB-1949-pt8-11-1.pdf\", 10754], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt8/pdf/GPO-CRECB-1949-pt8-11-1.pdf\", 10755], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt8/pdf/GPO-CRECB-1949-pt8-11-1.pdf\", 10756], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt8/pdf/GPO-CRECB-1949-pt8-11-1.pdf\", 10757], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt8/pdf/GPO-CRECB-1949-pt8-11-1.pdf\", 10758], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt8/pdf/GPO-CRECB-1949-pt8-11-1.pdf\", 10759], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt8/pdf/GPO-CRECB-1949-pt8-11-1.pdf\", 10760], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt8/pdf/GPO-CRECB-1949-pt8-11-1.pdf\", 10761], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt8/pdf/GPO-CRECB-1949-pt8-11-1.pdf\", 10762], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt8/pdf/GPO-CRECB-1949-pt8-11-1.pdf\", 10763], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt8/pdf/GPO-CRECB-1949-pt8-11-1.pdf\", 10764], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt8/pdf/GPO-CRECB-1949-pt8-11-1.pdf\", 10765], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt8/pdf/GPO-CRECB-1949-pt8-11-1.pdf\", 10766], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt8/pdf/GPO-CRECB-1949-pt8-11-1.pdf\", 10767]]",
+"file": "rec/1949-08-04_p10742-10767.pdf",
+"pages": [
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt8/pdf/GPO-CRECB-1949-pt8-11-1.pdf",
+"gfirst": 10732,
+"glast": 10771,
+"printed": 10742,
+"title": "Senate: August 4, 1949",
+"date": "1949-08-04",
+"volume": 95,
+"part": "GPO-CRECB-1949-pt8",
+"gid": "GPO-CRECB-1949-pt8-11-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt8/pdf/GPO-CRECB-1949-pt8-11-1.pdf",
+"gfirst": 10732,
+"glast": 10771,
+"printed": 10743,
+"title": "Senate: August 4, 1949",
+"date": "1949-08-04",
+"volume": 95,
+"part": "GPO-CRECB-1949-pt8",
+"gid": "GPO-CRECB-1949-pt8-11-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt8/pdf/GPO-CRECB-1949-pt8-11-1.pdf",
+"gfirst": 10732,
+"glast": 10771,
+"printed": 10744,
+"title": "Senate: August 4, 1949",
+"date": "1949-08-04",
+"volume": 95,
+"part": "GPO-CRECB-1949-pt8",
+"gid": "GPO-CRECB-1949-pt8-11-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt8/pdf/GPO-CRECB-1949-pt8-11-1.pdf",
+"gfirst": 10732,
+"glast": 10771,
+"printed": 10745,
+"title": "Senate: August 4, 1949",
+"date": "1949-08-04",
+"volume": 95,
+"part": "GPO-CRECB-1949-pt8",
+"gid": "GPO-CRECB-1949-pt8-11-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt8/pdf/GPO-CRECB-1949-pt8-11-1.pdf",
+"gfirst": 10732,
+"glast": 10771,
+"printed": 10746,
+"title": "Senate: August 4, 1949",
+"date": "1949-08-04",
+"volume": 95,
+"part": "GPO-CRECB-1949-pt8",
+"gid": "GPO-CRECB-1949-pt8-11-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt8/pdf/GPO-CRECB-1949-pt8-11-1.pdf",
+"gfirst": 10732,
+"glast": 10771,
+"printed": 10747,
+"title": "Senate: August 4, 1949",
+"date": "1949-08-04",
+"volume": 95,
+"part": "GPO-CRECB-1949-pt8",
+"gid": "GPO-CRECB-1949-pt8-11-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt8/pdf/GPO-CRECB-1949-pt8-11-1.pdf",
+"gfirst": 10732,
+"glast": 10771,
+"printed": 10748,
+"title": "Senate: August 4, 1949",
+"date": "1949-08-04",
+"volume": 95,
+"part": "GPO-CRECB-1949-pt8",
+"gid": "GPO-CRECB-1949-pt8-11-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt8/pdf/GPO-CRECB-1949-pt8-11-1.pdf",
+"gfirst": 10732,
+"glast": 10771,
+"printed": 10749,
+"title": "Senate: August 4, 1949",
+"date": "1949-08-04",
+"volume": 95,
+"part": "GPO-CRECB-1949-pt8",
+"gid": "GPO-CRECB-1949-pt8-11-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt8/pdf/GPO-CRECB-1949-pt8-11-1.pdf",
+"gfirst": 10732,
+"glast": 10771,
+"printed": 10750,
+"title": "Senate: August 4, 1949",
+"date": "1949-08-04",
+"volume": 95,
+"part": "GPO-CRECB-1949-pt8",
+"gid": "GPO-CRECB-1949-pt8-11-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt8/pdf/GPO-CRECB-1949-pt8-11-1.pdf",
+"gfirst": 10732,
+"glast": 10771,
+"printed": 10751,
+"title": "Senate: August 4, 1949",
+"date": "1949-08-04",
+"volume": 95,
+"part": "GPO-CRECB-1949-pt8",
+"gid": "GPO-CRECB-1949-pt8-11-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt8/pdf/GPO-CRECB-1949-pt8-11-1.pdf",
+"gfirst": 10732,
+"glast": 10771,
+"printed": 10752,
+"title": "Senate: August 4, 1949",
+"date": "1949-08-04",
+"volume": 95,
+"part": "GPO-CRECB-1949-pt8",
+"gid": "GPO-CRECB-1949-pt8-11-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt8/pdf/GPO-CRECB-1949-pt8-11-1.pdf",
+"gfirst": 10732,
+"glast": 10771,
+"printed": 10753,
+"title": "Senate: August 4, 1949",
+"date": "1949-08-04",
+"volume": 95,
+"part": "GPO-CRECB-1949-pt8",
+"gid": "GPO-CRECB-1949-pt8-11-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt8/pdf/GPO-CRECB-1949-pt8-11-1.pdf",
+"gfirst": 10732,
+"glast": 10771,
+"printed": 10754,
+"title": "Senate: August 4, 1949",
+"date": "1949-08-04",
+"volume": 95,
+"part": "GPO-CRECB-1949-pt8",
+"gid": "GPO-CRECB-1949-pt8-11-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt8/pdf/GPO-CRECB-1949-pt8-11-1.pdf",
+"gfirst": 10732,
+"glast": 10771,
+"printed": 10755,
+"title": "Senate: August 4, 1949",
+"date": "1949-08-04",
+"volume": 95,
+"part": "GPO-CRECB-1949-pt8",
+"gid": "GPO-CRECB-1949-pt8-11-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt8/pdf/GPO-CRECB-1949-pt8-11-1.pdf",
+"gfirst": 10732,
+"glast": 10771,
+"printed": 10756,
+"title": "Senate: August 4, 1949",
+"date": "1949-08-04",
+"volume": 95,
+"part": "GPO-CRECB-1949-pt8",
+"gid": "GPO-CRECB-1949-pt8-11-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt8/pdf/GPO-CRECB-1949-pt8-11-1.pdf",
+"gfirst": 10732,
+"glast": 10771,
+"printed": 10757,
+"title": "Senate: August 4, 1949",
+"date": "1949-08-04",
+"volume": 95,
+"part": "GPO-CRECB-1949-pt8",
+"gid": "GPO-CRECB-1949-pt8-11-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt8/pdf/GPO-CRECB-1949-pt8-11-1.pdf",
+"gfirst": 10732,
+"glast": 10771,
+"printed": 10758,
+"title": "Senate: August 4, 1949",
+"date": "1949-08-04",
+"volume": 95,
+"part": "GPO-CRECB-1949-pt8",
+"gid": "GPO-CRECB-1949-pt8-11-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt8/pdf/GPO-CRECB-1949-pt8-11-1.pdf",
+"gfirst": 10732,
+"glast": 10771,
+"printed": 10759,
+"title": "Senate: August 4, 1949",
+"date": "1949-08-04",
+"volume": 95,
+"part": "GPO-CRECB-1949-pt8",
+"gid": "GPO-CRECB-1949-pt8-11-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt8/pdf/GPO-CRECB-1949-pt8-11-1.pdf",
+"gfirst": 10732,
+"glast": 10771,
+"printed": 10760,
+"title": "Senate: August 4, 1949",
+"date": "1949-08-04",
+"volume": 95,
+"part": "GPO-CRECB-1949-pt8",
+"gid": "GPO-CRECB-1949-pt8-11-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt8/pdf/GPO-CRECB-1949-pt8-11-1.pdf",
+"gfirst": 10732,
+"glast": 10771,
+"printed": 10761,
+"title": "Senate: August 4, 1949",
+"date": "1949-08-04",
+"volume": 95,
+"part": "GPO-CRECB-1949-pt8",
+"gid": "GPO-CRECB-1949-pt8-11-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt8/pdf/GPO-CRECB-1949-pt8-11-1.pdf",
+"gfirst": 10732,
+"glast": 10771,
+"printed": 10762,
+"title": "Senate: August 4, 1949",
+"date": "1949-08-04",
+"volume": 95,
+"part": "GPO-CRECB-1949-pt8",
+"gid": "GPO-CRECB-1949-pt8-11-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt8/pdf/GPO-CRECB-1949-pt8-11-1.pdf",
+"gfirst": 10732,
+"glast": 10771,
+"printed": 10763,
+"title": "Senate: August 4, 1949",
+"date": "1949-08-04",
+"volume": 95,
+"part": "GPO-CRECB-1949-pt8",
+"gid": "GPO-CRECB-1949-pt8-11-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt8/pdf/GPO-CRECB-1949-pt8-11-1.pdf",
+"gfirst": 10732,
+"glast": 10771,
+"printed": 10764,
+"title": "Senate: August 4, 1949",
+"date": "1949-08-04",
+"volume": 95,
+"part": "GPO-CRECB-1949-pt8",
+"gid": "GPO-CRECB-1949-pt8-11-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt8/pdf/GPO-CRECB-1949-pt8-11-1.pdf",
+"gfirst": 10732,
+"glast": 10771,
+"printed": 10765,
+"title": "Senate: August 4, 1949",
+"date": "1949-08-04",
+"volume": 95,
+"part": "GPO-CRECB-1949-pt8",
+"gid": "GPO-CRECB-1949-pt8-11-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt8/pdf/GPO-CRECB-1949-pt8-11-1.pdf",
+"gfirst": 10732,
+"glast": 10771,
+"printed": 10766,
+"title": "Senate: August 4, 1949",
+"date": "1949-08-04",
+"volume": 95,
+"part": "GPO-CRECB-1949-pt8",
+"gid": "GPO-CRECB-1949-pt8-11-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt8/pdf/GPO-CRECB-1949-pt8-11-1.pdf",
+"gfirst": 10732,
+"glast": 10771,
+"printed": 10767,
+"title": "Senate: August 4, 1949",
+"date": "1949-08-04",
+"volume": 95,
+"part": "GPO-CRECB-1949-pt8",
+"gid": "GPO-CRECB-1949-pt8-11-1"
+}
+]
+},
+{
+"key": "[[\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt8/pdf/GPO-CRECB-1949-pt8-5-1.pdf\", 10262], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt8/pdf/GPO-CRECB-1949-pt8-5-1.pdf\", 10263], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt8/pdf/GPO-CRECB-1949-pt8-5-1.pdf\", 10264], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt8/pdf/GPO-CRECB-1949-pt8-5-1.pdf\", 10265], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt8/pdf/GPO-CRECB-1949-pt8-5-1.pdf\", 10266], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt8/pdf/GPO-CRECB-1949-pt8-5-1.pdf\", 10267], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt8/pdf/GPO-CRECB-1949-pt8-5-1.pdf\", 10268], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt8/pdf/GPO-CRECB-1949-pt8-5-1.pdf\", 10269], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt8/pdf/GPO-CRECB-1949-pt8-5-1.pdf\", 10270], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt8/pdf/GPO-CRECB-1949-pt8-5-1.pdf\", 10271], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt8/pdf/GPO-CRECB-1949-pt8-5-1.pdf\", 10272], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt8/pdf/GPO-CRECB-1949-pt8-5-1.pdf\", 10273], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt8/pdf/GPO-CRECB-1949-pt8-5-1.pdf\", 10274], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt8/pdf/GPO-CRECB-1949-pt8-5-1.pdf\", 10275], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt8/pdf/GPO-CRECB-1949-pt8-5-1.pdf\", 10276], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt8/pdf/GPO-CRECB-1949-pt8-5-1.pdf\", 10277], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt8/pdf/GPO-CRECB-1949-pt8-5-1.pdf\", 10278]]",
+"file": "rec/1949-07-27_p10262-10278.pdf",
+"pages": [
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt8/pdf/GPO-CRECB-1949-pt8-5-1.pdf",
+"gfirst": 10255,
+"glast": 10288,
+"printed": 10262,
+"title": "Senate: July 27, 1949",
+"date": "1949-07-27",
+"volume": 95,
+"part": "GPO-CRECB-1949-pt8",
+"gid": "GPO-CRECB-1949-pt8-5-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt8/pdf/GPO-CRECB-1949-pt8-5-1.pdf",
+"gfirst": 10255,
+"glast": 10288,
+"printed": 10263,
+"title": "Senate: July 27, 1949",
+"date": "1949-07-27",
+"volume": 95,
+"part": "GPO-CRECB-1949-pt8",
+"gid": "GPO-CRECB-1949-pt8-5-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt8/pdf/GPO-CRECB-1949-pt8-5-1.pdf",
+"gfirst": 10255,
+"glast": 10288,
+"printed": 10264,
+"title": "Senate: July 27, 1949",
+"date": "1949-07-27",
+"volume": 95,
+"part": "GPO-CRECB-1949-pt8",
+"gid": "GPO-CRECB-1949-pt8-5-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt8/pdf/GPO-CRECB-1949-pt8-5-1.pdf",
+"gfirst": 10255,
+"glast": 10288,
+"printed": 10265,
+"title": "Senate: July 27, 1949",
+"date": "1949-07-27",
+"volume": 95,
+"part": "GPO-CRECB-1949-pt8",
+"gid": "GPO-CRECB-1949-pt8-5-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt8/pdf/GPO-CRECB-1949-pt8-5-1.pdf",
+"gfirst": 10255,
+"glast": 10288,
+"printed": 10266,
+"title": "Senate: July 27, 1949",
+"date": "1949-07-27",
+"volume": 95,
+"part": "GPO-CRECB-1949-pt8",
+"gid": "GPO-CRECB-1949-pt8-5-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt8/pdf/GPO-CRECB-1949-pt8-5-1.pdf",
+"gfirst": 10255,
+"glast": 10288,
+"printed": 10267,
+"title": "Senate: July 27, 1949",
+"date": "1949-07-27",
+"volume": 95,
+"part": "GPO-CRECB-1949-pt8",
+"gid": "GPO-CRECB-1949-pt8-5-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt8/pdf/GPO-CRECB-1949-pt8-5-1.pdf",
+"gfirst": 10255,
+"glast": 10288,
+"printed": 10268,
+"title": "Senate: July 27, 1949",
+"date": "1949-07-27",
+"volume": 95,
+"part": "GPO-CRECB-1949-pt8",
+"gid": "GPO-CRECB-1949-pt8-5-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt8/pdf/GPO-CRECB-1949-pt8-5-1.pdf",
+"gfirst": 10255,
+"glast": 10288,
+"printed": 10269,
+"title": "Senate: July 27, 1949",
+"date": "1949-07-27",
+"volume": 95,
+"part": "GPO-CRECB-1949-pt8",
+"gid": "GPO-CRECB-1949-pt8-5-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt8/pdf/GPO-CRECB-1949-pt8-5-1.pdf",
+"gfirst": 10255,
+"glast": 10288,
+"printed": 10270,
+"title": "Senate: July 27, 1949",
+"date": "1949-07-27",
+"volume": 95,
+"part": "GPO-CRECB-1949-pt8",
+"gid": "GPO-CRECB-1949-pt8-5-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt8/pdf/GPO-CRECB-1949-pt8-5-1.pdf",
+"gfirst": 10255,
+"glast": 10288,
+"printed": 10271,
+"title": "Senate: July 27, 1949",
+"date": "1949-07-27",
+"volume": 95,
+"part": "GPO-CRECB-1949-pt8",
+"gid": "GPO-CRECB-1949-pt8-5-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt8/pdf/GPO-CRECB-1949-pt8-5-1.pdf",
+"gfirst": 10255,
+"glast": 10288,
+"printed": 10272,
+"title": "Senate: July 27, 1949",
+"date": "1949-07-27",
+"volume": 95,
+"part": "GPO-CRECB-1949-pt8",
+"gid": "GPO-CRECB-1949-pt8-5-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt8/pdf/GPO-CRECB-1949-pt8-5-1.pdf",
+"gfirst": 10255,
+"glast": 10288,
+"printed": 10273,
+"title": "Senate: July 27, 1949",
+"date": "1949-07-27",
+"volume": 95,
+"part": "GPO-CRECB-1949-pt8",
+"gid": "GPO-CRECB-1949-pt8-5-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt8/pdf/GPO-CRECB-1949-pt8-5-1.pdf",
+"gfirst": 10255,
+"glast": 10288,
+"printed": 10274,
+"title": "Senate: July 27, 1949",
+"date": "1949-07-27",
+"volume": 95,
+"part": "GPO-CRECB-1949-pt8",
+"gid": "GPO-CRECB-1949-pt8-5-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt8/pdf/GPO-CRECB-1949-pt8-5-1.pdf",
+"gfirst": 10255,
+"glast": 10288,
+"printed": 10275,
+"title": "Senate: July 27, 1949",
+"date": "1949-07-27",
+"volume": 95,
+"part": "GPO-CRECB-1949-pt8",
+"gid": "GPO-CRECB-1949-pt8-5-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt8/pdf/GPO-CRECB-1949-pt8-5-1.pdf",
+"gfirst": 10255,
+"glast": 10288,
+"printed": 10276,
+"title": "Senate: July 27, 1949",
+"date": "1949-07-27",
+"volume": 95,
+"part": "GPO-CRECB-1949-pt8",
+"gid": "GPO-CRECB-1949-pt8-5-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt8/pdf/GPO-CRECB-1949-pt8-5-1.pdf",
+"gfirst": 10255,
+"glast": 10288,
+"printed": 10277,
+"title": "Senate: July 27, 1949",
+"date": "1949-07-27",
+"volume": 95,
+"part": "GPO-CRECB-1949-pt8",
+"gid": "GPO-CRECB-1949-pt8-5-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt8/pdf/GPO-CRECB-1949-pt8-5-1.pdf",
+"gfirst": 10255,
+"glast": 10288,
+"printed": 10278,
+"title": "Senate: July 27, 1949",
+"date": "1949-07-27",
+"volume": 95,
+"part": "GPO-CRECB-1949-pt8",
+"gid": "GPO-CRECB-1949-pt8-5-1"
+}
+]
+},
+{
+"key": "[[\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-14-1.pdf\", 2125], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-14-1.pdf\", 2126], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-14-1.pdf\", 2127], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-14-1.pdf\", 2128], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-14-1.pdf\", 2129], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-14-1.pdf\", 2130], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-14-1.pdf\", 2131], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-14.pdf\", 2214], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-15-1.pdf\", 2215], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-15-1.pdf\", 2216], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-15-1.pdf\", 2217], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-15-1.pdf\", 2218], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-15-1.pdf\", 2219], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-15-1.pdf\", 2220], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-15-1.pdf\", 2221], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-15-1.pdf\", 2222], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-15-1.pdf\", 2223], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-15-1.pdf\", 2224], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-15-1.pdf\", 2225], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-15-1.pdf\", 2226], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-15-1.pdf\", 2227], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-15-1.pdf\", 2228], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-15-1.pdf\", 2229], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-15-1.pdf\", 2230], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-15-1.pdf\", 2231], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-15-1.pdf\", 2232], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-15-1.pdf\", 2233], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-15-1.pdf\", 2234], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-15-1.pdf\", 2235], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-15-1.pdf\", 2236], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-15-1.pdf\", 2237], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-15-1.pdf\", 2238], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-15-1.pdf\", 2239], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-15-1.pdf\", 2240], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-15-1.pdf\", 2241], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-15-1.pdf\", 2242], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-15-1.pdf\", 2243], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-15-1.pdf\", 2244], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-15-1.pdf\", 2245], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-15-1.pdf\", 2246], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-15-1.pdf\", 2247], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-15-1.pdf\", 2248], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-15-1.pdf\", 2249], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-15-1.pdf\", 2250], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-15-1.pdf\", 2251], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-15-1.pdf\", 2252], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-15-1.pdf\", 2253], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-15-1.pdf\", 2254], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-15-1.pdf\", 2255], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-15-1.pdf\", 2256], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-15-1.pdf\", 2257], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-15-1.pdf\", 2258], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-15-1.pdf\", 2259], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-15-1.pdf\", 2260], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-15-1.pdf\", 2261], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-15-1.pdf\", 2262], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-15-1.pdf\", 2263], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-15-1.pdf\", 2264], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-15-1.pdf\", 2265], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-15-1.pdf\", 2266], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-15-1.pdf\", 2267], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-15-1.pdf\", 2268], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-15-1.pdf\", 2269], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-15-1.pdf\", 2270], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-15-1.pdf\", 2271], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-15-1.pdf\", 2272], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-15-1.pdf\", 2273], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-15-1.pdf\", 2274], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-15-1.pdf\", 2275]]",
+"file": "rec/1949-03-10_p2125-2131_2214-2275.pdf",
+"pages": [
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-14-1.pdf",
+"gfirst": 2124,
+"glast": 2177,
+"printed": 2125,
+"title": "Senate: March 10, 1949",
+"date": "1949-03-10",
+"volume": 95,
+"part": "GPO-CRECB-1949-pt2",
+"gid": "GPO-CRECB-1949-pt2-14-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-14-1.pdf",
+"gfirst": 2124,
+"glast": 2177,
+"printed": 2126,
+"title": "Senate: March 10, 1949",
+"date": "1949-03-10",
+"volume": 95,
+"part": "GPO-CRECB-1949-pt2",
+"gid": "GPO-CRECB-1949-pt2-14-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-14-1.pdf",
+"gfirst": 2124,
+"glast": 2177,
+"printed": 2127,
+"title": "Senate: March 10, 1949",
+"date": "1949-03-10",
+"volume": 95,
+"part": "GPO-CRECB-1949-pt2",
+"gid": "GPO-CRECB-1949-pt2-14-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-14-1.pdf",
+"gfirst": 2124,
+"glast": 2177,
+"printed": 2128,
+"title": "Senate: March 10, 1949",
+"date": "1949-03-10",
+"volume": 95,
+"part": "GPO-CRECB-1949-pt2",
+"gid": "GPO-CRECB-1949-pt2-14-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-14-1.pdf",
+"gfirst": 2124,
+"glast": 2177,
+"printed": 2129,
+"title": "Senate: March 10, 1949",
+"date": "1949-03-10",
+"volume": 95,
+"part": "GPO-CRECB-1949-pt2",
+"gid": "GPO-CRECB-1949-pt2-14-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-14-1.pdf",
+"gfirst": 2124,
+"glast": 2177,
+"printed": 2130,
+"title": "Senate: March 10, 1949",
+"date": "1949-03-10",
+"volume": 95,
+"part": "GPO-CRECB-1949-pt2",
+"gid": "GPO-CRECB-1949-pt2-14-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-14-1.pdf",
+"gfirst": 2124,
+"glast": 2177,
+"printed": 2131,
+"title": "Senate: March 10, 1949",
+"date": "1949-03-10",
+"volume": 95,
+"part": "GPO-CRECB-1949-pt2",
+"gid": "GPO-CRECB-1949-pt2-14-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-14.pdf",
+"gfirst": 2124,
+"glast": 2214,
+"printed": 2214,
+"title": "March 10, 1949",
+"date": "1949-03-10",
+"volume": 95,
+"part": "GPO-CRECB-1949-pt2",
+"gid": "GPO-CRECB-1949-pt2-14"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-15-1.pdf",
+"gfirst": 2214,
+"glast": 2276,
+"printed": 2215,
+"title": "Senate: March 11, 1949",
+"date": "1949-03-11",
+"volume": 95,
+"part": "GPO-CRECB-1949-pt2",
+"gid": "GPO-CRECB-1949-pt2-15-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-15-1.pdf",
+"gfirst": 2214,
+"glast": 2276,
+"printed": 2216,
+"title": "Senate: March 11, 1949",
+"date": "1949-03-11",
+"volume": 95,
+"part": "GPO-CRECB-1949-pt2",
+"gid": "GPO-CRECB-1949-pt2-15-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-15-1.pdf",
+"gfirst": 2214,
+"glast": 2276,
+"printed": 2217,
+"title": "Senate: March 11, 1949",
+"date": "1949-03-11",
+"volume": 95,
+"part": "GPO-CRECB-1949-pt2",
+"gid": "GPO-CRECB-1949-pt2-15-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-15-1.pdf",
+"gfirst": 2214,
+"glast": 2276,
+"printed": 2218,
+"title": "Senate: March 11, 1949",
+"date": "1949-03-11",
+"volume": 95,
+"part": "GPO-CRECB-1949-pt2",
+"gid": "GPO-CRECB-1949-pt2-15-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-15-1.pdf",
+"gfirst": 2214,
+"glast": 2276,
+"printed": 2219,
+"title": "Senate: March 11, 1949",
+"date": "1949-03-11",
+"volume": 95,
+"part": "GPO-CRECB-1949-pt2",
+"gid": "GPO-CRECB-1949-pt2-15-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-15-1.pdf",
+"gfirst": 2214,
+"glast": 2276,
+"printed": 2220,
+"title": "Senate: March 11, 1949",
+"date": "1949-03-11",
+"volume": 95,
+"part": "GPO-CRECB-1949-pt2",
+"gid": "GPO-CRECB-1949-pt2-15-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-15-1.pdf",
+"gfirst": 2214,
+"glast": 2276,
+"printed": 2221,
+"title": "Senate: March 11, 1949",
+"date": "1949-03-11",
+"volume": 95,
+"part": "GPO-CRECB-1949-pt2",
+"gid": "GPO-CRECB-1949-pt2-15-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-15-1.pdf",
+"gfirst": 2214,
+"glast": 2276,
+"printed": 2222,
+"title": "Senate: March 11, 1949",
+"date": "1949-03-11",
+"volume": 95,
+"part": "GPO-CRECB-1949-pt2",
+"gid": "GPO-CRECB-1949-pt2-15-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-15-1.pdf",
+"gfirst": 2214,
+"glast": 2276,
+"printed": 2223,
+"title": "Senate: March 11, 1949",
+"date": "1949-03-11",
+"volume": 95,
+"part": "GPO-CRECB-1949-pt2",
+"gid": "GPO-CRECB-1949-pt2-15-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-15-1.pdf",
+"gfirst": 2214,
+"glast": 2276,
+"printed": 2224,
+"title": "Senate: March 11, 1949",
+"date": "1949-03-11",
+"volume": 95,
+"part": "GPO-CRECB-1949-pt2",
+"gid": "GPO-CRECB-1949-pt2-15-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-15-1.pdf",
+"gfirst": 2214,
+"glast": 2276,
+"printed": 2225,
+"title": "Senate: March 11, 1949",
+"date": "1949-03-11",
+"volume": 95,
+"part": "GPO-CRECB-1949-pt2",
+"gid": "GPO-CRECB-1949-pt2-15-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-15-1.pdf",
+"gfirst": 2214,
+"glast": 2276,
+"printed": 2226,
+"title": "Senate: March 11, 1949",
+"date": "1949-03-11",
+"volume": 95,
+"part": "GPO-CRECB-1949-pt2",
+"gid": "GPO-CRECB-1949-pt2-15-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-15-1.pdf",
+"gfirst": 2214,
+"glast": 2276,
+"printed": 2227,
+"title": "Senate: March 11, 1949",
+"date": "1949-03-11",
+"volume": 95,
+"part": "GPO-CRECB-1949-pt2",
+"gid": "GPO-CRECB-1949-pt2-15-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-15-1.pdf",
+"gfirst": 2214,
+"glast": 2276,
+"printed": 2228,
+"title": "Senate: March 11, 1949",
+"date": "1949-03-11",
+"volume": 95,
+"part": "GPO-CRECB-1949-pt2",
+"gid": "GPO-CRECB-1949-pt2-15-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-15-1.pdf",
+"gfirst": 2214,
+"glast": 2276,
+"printed": 2229,
+"title": "Senate: March 11, 1949",
+"date": "1949-03-11",
+"volume": 95,
+"part": "GPO-CRECB-1949-pt2",
+"gid": "GPO-CRECB-1949-pt2-15-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-15-1.pdf",
+"gfirst": 2214,
+"glast": 2276,
+"printed": 2230,
+"title": "Senate: March 11, 1949",
+"date": "1949-03-11",
+"volume": 95,
+"part": "GPO-CRECB-1949-pt2",
+"gid": "GPO-CRECB-1949-pt2-15-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-15-1.pdf",
+"gfirst": 2214,
+"glast": 2276,
+"printed": 2231,
+"title": "Senate: March 11, 1949",
+"date": "1949-03-11",
+"volume": 95,
+"part": "GPO-CRECB-1949-pt2",
+"gid": "GPO-CRECB-1949-pt2-15-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-15-1.pdf",
+"gfirst": 2214,
+"glast": 2276,
+"printed": 2232,
+"title": "Senate: March 11, 1949",
+"date": "1949-03-11",
+"volume": 95,
+"part": "GPO-CRECB-1949-pt2",
+"gid": "GPO-CRECB-1949-pt2-15-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-15-1.pdf",
+"gfirst": 2214,
+"glast": 2276,
+"printed": 2233,
+"title": "Senate: March 11, 1949",
+"date": "1949-03-11",
+"volume": 95,
+"part": "GPO-CRECB-1949-pt2",
+"gid": "GPO-CRECB-1949-pt2-15-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-15-1.pdf",
+"gfirst": 2214,
+"glast": 2276,
+"printed": 2234,
+"title": "Senate: March 11, 1949",
+"date": "1949-03-11",
+"volume": 95,
+"part": "GPO-CRECB-1949-pt2",
+"gid": "GPO-CRECB-1949-pt2-15-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-15-1.pdf",
+"gfirst": 2214,
+"glast": 2276,
+"printed": 2235,
+"title": "Senate: March 11, 1949",
+"date": "1949-03-11",
+"volume": 95,
+"part": "GPO-CRECB-1949-pt2",
+"gid": "GPO-CRECB-1949-pt2-15-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-15-1.pdf",
+"gfirst": 2214,
+"glast": 2276,
+"printed": 2236,
+"title": "Senate: March 11, 1949",
+"date": "1949-03-11",
+"volume": 95,
+"part": "GPO-CRECB-1949-pt2",
+"gid": "GPO-CRECB-1949-pt2-15-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-15-1.pdf",
+"gfirst": 2214,
+"glast": 2276,
+"printed": 2237,
+"title": "Senate: March 11, 1949",
+"date": "1949-03-11",
+"volume": 95,
+"part": "GPO-CRECB-1949-pt2",
+"gid": "GPO-CRECB-1949-pt2-15-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-15-1.pdf",
+"gfirst": 2214,
+"glast": 2276,
+"printed": 2238,
+"title": "Senate: March 11, 1949",
+"date": "1949-03-11",
+"volume": 95,
+"part": "GPO-CRECB-1949-pt2",
+"gid": "GPO-CRECB-1949-pt2-15-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-15-1.pdf",
+"gfirst": 2214,
+"glast": 2276,
+"printed": 2239,
+"title": "Senate: March 11, 1949",
+"date": "1949-03-11",
+"volume": 95,
+"part": "GPO-CRECB-1949-pt2",
+"gid": "GPO-CRECB-1949-pt2-15-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-15-1.pdf",
+"gfirst": 2214,
+"glast": 2276,
+"printed": 2240,
+"title": "Senate: March 11, 1949",
+"date": "1949-03-11",
+"volume": 95,
+"part": "GPO-CRECB-1949-pt2",
+"gid": "GPO-CRECB-1949-pt2-15-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-15-1.pdf",
+"gfirst": 2214,
+"glast": 2276,
+"printed": 2241,
+"title": "Senate: March 11, 1949",
+"date": "1949-03-11",
+"volume": 95,
+"part": "GPO-CRECB-1949-pt2",
+"gid": "GPO-CRECB-1949-pt2-15-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-15-1.pdf",
+"gfirst": 2214,
+"glast": 2276,
+"printed": 2242,
+"title": "Senate: March 11, 1949",
+"date": "1949-03-11",
+"volume": 95,
+"part": "GPO-CRECB-1949-pt2",
+"gid": "GPO-CRECB-1949-pt2-15-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-15-1.pdf",
+"gfirst": 2214,
+"glast": 2276,
+"printed": 2243,
+"title": "Senate: March 11, 1949",
+"date": "1949-03-11",
+"volume": 95,
+"part": "GPO-CRECB-1949-pt2",
+"gid": "GPO-CRECB-1949-pt2-15-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-15-1.pdf",
+"gfirst": 2214,
+"glast": 2276,
+"printed": 2244,
+"title": "Senate: March 11, 1949",
+"date": "1949-03-11",
+"volume": 95,
+"part": "GPO-CRECB-1949-pt2",
+"gid": "GPO-CRECB-1949-pt2-15-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-15-1.pdf",
+"gfirst": 2214,
+"glast": 2276,
+"printed": 2245,
+"title": "Senate: March 11, 1949",
+"date": "1949-03-11",
+"volume": 95,
+"part": "GPO-CRECB-1949-pt2",
+"gid": "GPO-CRECB-1949-pt2-15-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-15-1.pdf",
+"gfirst": 2214,
+"glast": 2276,
+"printed": 2246,
+"title": "Senate: March 11, 1949",
+"date": "1949-03-11",
+"volume": 95,
+"part": "GPO-CRECB-1949-pt2",
+"gid": "GPO-CRECB-1949-pt2-15-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-15-1.pdf",
+"gfirst": 2214,
+"glast": 2276,
+"printed": 2247,
+"title": "Senate: March 11, 1949",
+"date": "1949-03-11",
+"volume": 95,
+"part": "GPO-CRECB-1949-pt2",
+"gid": "GPO-CRECB-1949-pt2-15-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-15-1.pdf",
+"gfirst": 2214,
+"glast": 2276,
+"printed": 2248,
+"title": "Senate: March 11, 1949",
+"date": "1949-03-11",
+"volume": 95,
+"part": "GPO-CRECB-1949-pt2",
+"gid": "GPO-CRECB-1949-pt2-15-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-15-1.pdf",
+"gfirst": 2214,
+"glast": 2276,
+"printed": 2249,
+"title": "Senate: March 11, 1949",
+"date": "1949-03-11",
+"volume": 95,
+"part": "GPO-CRECB-1949-pt2",
+"gid": "GPO-CRECB-1949-pt2-15-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-15-1.pdf",
+"gfirst": 2214,
+"glast": 2276,
+"printed": 2250,
+"title": "Senate: March 11, 1949",
+"date": "1949-03-11",
+"volume": 95,
+"part": "GPO-CRECB-1949-pt2",
+"gid": "GPO-CRECB-1949-pt2-15-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-15-1.pdf",
+"gfirst": 2214,
+"glast": 2276,
+"printed": 2251,
+"title": "Senate: March 11, 1949",
+"date": "1949-03-11",
+"volume": 95,
+"part": "GPO-CRECB-1949-pt2",
+"gid": "GPO-CRECB-1949-pt2-15-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-15-1.pdf",
+"gfirst": 2214,
+"glast": 2276,
+"printed": 2252,
+"title": "Senate: March 11, 1949",
+"date": "1949-03-11",
+"volume": 95,
+"part": "GPO-CRECB-1949-pt2",
+"gid": "GPO-CRECB-1949-pt2-15-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-15-1.pdf",
+"gfirst": 2214,
+"glast": 2276,
+"printed": 2253,
+"title": "Senate: March 11, 1949",
+"date": "1949-03-11",
+"volume": 95,
+"part": "GPO-CRECB-1949-pt2",
+"gid": "GPO-CRECB-1949-pt2-15-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-15-1.pdf",
+"gfirst": 2214,
+"glast": 2276,
+"printed": 2254,
+"title": "Senate: March 11, 1949",
+"date": "1949-03-11",
+"volume": 95,
+"part": "GPO-CRECB-1949-pt2",
+"gid": "GPO-CRECB-1949-pt2-15-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-15-1.pdf",
+"gfirst": 2214,
+"glast": 2276,
+"printed": 2255,
+"title": "Senate: March 11, 1949",
+"date": "1949-03-11",
+"volume": 95,
+"part": "GPO-CRECB-1949-pt2",
+"gid": "GPO-CRECB-1949-pt2-15-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-15-1.pdf",
+"gfirst": 2214,
+"glast": 2276,
+"printed": 2256,
+"title": "Senate: March 11, 1949",
+"date": "1949-03-11",
+"volume": 95,
+"part": "GPO-CRECB-1949-pt2",
+"gid": "GPO-CRECB-1949-pt2-15-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-15-1.pdf",
+"gfirst": 2214,
+"glast": 2276,
+"printed": 2257,
+"title": "Senate: March 11, 1949",
+"date": "1949-03-11",
+"volume": 95,
+"part": "GPO-CRECB-1949-pt2",
+"gid": "GPO-CRECB-1949-pt2-15-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-15-1.pdf",
+"gfirst": 2214,
+"glast": 2276,
+"printed": 2258,
+"title": "Senate: March 11, 1949",
+"date": "1949-03-11",
+"volume": 95,
+"part": "GPO-CRECB-1949-pt2",
+"gid": "GPO-CRECB-1949-pt2-15-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-15-1.pdf",
+"gfirst": 2214,
+"glast": 2276,
+"printed": 2259,
+"title": "Senate: March 11, 1949",
+"date": "1949-03-11",
+"volume": 95,
+"part": "GPO-CRECB-1949-pt2",
+"gid": "GPO-CRECB-1949-pt2-15-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-15-1.pdf",
+"gfirst": 2214,
+"glast": 2276,
+"printed": 2260,
+"title": "Senate: March 11, 1949",
+"date": "1949-03-11",
+"volume": 95,
+"part": "GPO-CRECB-1949-pt2",
+"gid": "GPO-CRECB-1949-pt2-15-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-15-1.pdf",
+"gfirst": 2214,
+"glast": 2276,
+"printed": 2261,
+"title": "Senate: March 11, 1949",
+"date": "1949-03-11",
+"volume": 95,
+"part": "GPO-CRECB-1949-pt2",
+"gid": "GPO-CRECB-1949-pt2-15-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-15-1.pdf",
+"gfirst": 2214,
+"glast": 2276,
+"printed": 2262,
+"title": "Senate: March 11, 1949",
+"date": "1949-03-11",
+"volume": 95,
+"part": "GPO-CRECB-1949-pt2",
+"gid": "GPO-CRECB-1949-pt2-15-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-15-1.pdf",
+"gfirst": 2214,
+"glast": 2276,
+"printed": 2263,
+"title": "Senate: March 11, 1949",
+"date": "1949-03-11",
+"volume": 95,
+"part": "GPO-CRECB-1949-pt2",
+"gid": "GPO-CRECB-1949-pt2-15-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-15-1.pdf",
+"gfirst": 2214,
+"glast": 2276,
+"printed": 2264,
+"title": "Senate: March 11, 1949",
+"date": "1949-03-11",
+"volume": 95,
+"part": "GPO-CRECB-1949-pt2",
+"gid": "GPO-CRECB-1949-pt2-15-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-15-1.pdf",
+"gfirst": 2214,
+"glast": 2276,
+"printed": 2265,
+"title": "Senate: March 11, 1949",
+"date": "1949-03-11",
+"volume": 95,
+"part": "GPO-CRECB-1949-pt2",
+"gid": "GPO-CRECB-1949-pt2-15-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-15-1.pdf",
+"gfirst": 2214,
+"glast": 2276,
+"printed": 2266,
+"title": "Senate: March 11, 1949",
+"date": "1949-03-11",
+"volume": 95,
+"part": "GPO-CRECB-1949-pt2",
+"gid": "GPO-CRECB-1949-pt2-15-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-15-1.pdf",
+"gfirst": 2214,
+"glast": 2276,
+"printed": 2267,
+"title": "Senate: March 11, 1949",
+"date": "1949-03-11",
+"volume": 95,
+"part": "GPO-CRECB-1949-pt2",
+"gid": "GPO-CRECB-1949-pt2-15-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-15-1.pdf",
+"gfirst": 2214,
+"glast": 2276,
+"printed": 2268,
+"title": "Senate: March 11, 1949",
+"date": "1949-03-11",
+"volume": 95,
+"part": "GPO-CRECB-1949-pt2",
+"gid": "GPO-CRECB-1949-pt2-15-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-15-1.pdf",
+"gfirst": 2214,
+"glast": 2276,
+"printed": 2269,
+"title": "Senate: March 11, 1949",
+"date": "1949-03-11",
+"volume": 95,
+"part": "GPO-CRECB-1949-pt2",
+"gid": "GPO-CRECB-1949-pt2-15-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-15-1.pdf",
+"gfirst": 2214,
+"glast": 2276,
+"printed": 2270,
+"title": "Senate: March 11, 1949",
+"date": "1949-03-11",
+"volume": 95,
+"part": "GPO-CRECB-1949-pt2",
+"gid": "GPO-CRECB-1949-pt2-15-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-15-1.pdf",
+"gfirst": 2214,
+"glast": 2276,
+"printed": 2271,
+"title": "Senate: March 11, 1949",
+"date": "1949-03-11",
+"volume": 95,
+"part": "GPO-CRECB-1949-pt2",
+"gid": "GPO-CRECB-1949-pt2-15-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-15-1.pdf",
+"gfirst": 2214,
+"glast": 2276,
+"printed": 2272,
+"title": "Senate: March 11, 1949",
+"date": "1949-03-11",
+"volume": 95,
+"part": "GPO-CRECB-1949-pt2",
+"gid": "GPO-CRECB-1949-pt2-15-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-15-1.pdf",
+"gfirst": 2214,
+"glast": 2276,
+"printed": 2273,
+"title": "Senate: March 11, 1949",
+"date": "1949-03-11",
+"volume": 95,
+"part": "GPO-CRECB-1949-pt2",
+"gid": "GPO-CRECB-1949-pt2-15-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-15-1.pdf",
+"gfirst": 2214,
+"glast": 2276,
+"printed": 2274,
+"title": "Senate: March 11, 1949",
+"date": "1949-03-11",
+"volume": 95,
+"part": "GPO-CRECB-1949-pt2",
+"gid": "GPO-CRECB-1949-pt2-15-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt2/pdf/GPO-CRECB-1949-pt2-15-1.pdf",
+"gfirst": 2214,
+"glast": 2276,
+"printed": 2275,
+"title": "Senate: March 11, 1949",
+"date": "1949-03-11",
+"volume": 95,
+"part": "GPO-CRECB-1949-pt2",
+"gid": "GPO-CRECB-1949-pt2-15-1"
+}
+]
+},
+{
+"key": "[[\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1948-pt5/pdf/GPO-CRECB-1948-pt5-12-1.pdf\", 6552], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1948-pt5/pdf/GPO-CRECB-1948-pt5-12-1.pdf\", 6553], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1948-pt5/pdf/GPO-CRECB-1948-pt5-12-1.pdf\", 6554], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1948-pt5/pdf/GPO-CRECB-1948-pt5-12-1.pdf\", 6555], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1948-pt5/pdf/GPO-CRECB-1948-pt5-12-1.pdf\", 6556], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1948-pt5/pdf/GPO-CRECB-1948-pt5-12-1.pdf\", 6557], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1948-pt5/pdf/GPO-CRECB-1948-pt5-12-1.pdf\", 6558], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1948-pt5/pdf/GPO-CRECB-1948-pt5-12-1.pdf\", 6559], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1948-pt5/pdf/GPO-CRECB-1948-pt5-12-1.pdf\", 6560], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1948-pt5/pdf/GPO-CRECB-1948-pt5-12-1.pdf\", 6561]]",
+"file": "rec/1948-05-27_p6552-6561.pdf",
+"pages": [
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1948-pt5/pdf/GPO-CRECB-1948-pt5-12-1.pdf",
+"gfirst": 6549,
+"glast": 6589,
+"printed": 6552,
+"title": "Senate: May 27, 1948",
+"date": "1948-05-27",
+"volume": 94,
+"part": "GPO-CRECB-1948-pt5",
+"gid": "GPO-CRECB-1948-pt5-12-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1948-pt5/pdf/GPO-CRECB-1948-pt5-12-1.pdf",
+"gfirst": 6549,
+"glast": 6589,
+"printed": 6553,
+"title": "Senate: May 27, 1948",
+"date": "1948-05-27",
+"volume": 94,
+"part": "GPO-CRECB-1948-pt5",
+"gid": "GPO-CRECB-1948-pt5-12-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1948-pt5/pdf/GPO-CRECB-1948-pt5-12-1.pdf",
+"gfirst": 6549,
+"glast": 6589,
+"printed": 6554,
+"title": "Senate: May 27, 1948",
+"date": "1948-05-27",
+"volume": 94,
+"part": "GPO-CRECB-1948-pt5",
+"gid": "GPO-CRECB-1948-pt5-12-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1948-pt5/pdf/GPO-CRECB-1948-pt5-12-1.pdf",
+"gfirst": 6549,
+"glast": 6589,
+"printed": 6555,
+"title": "Senate: May 27, 1948",
+"date": "1948-05-27",
+"volume": 94,
+"part": "GPO-CRECB-1948-pt5",
+"gid": "GPO-CRECB-1948-pt5-12-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1948-pt5/pdf/GPO-CRECB-1948-pt5-12-1.pdf",
+"gfirst": 6549,
+"glast": 6589,
+"printed": 6556,
+"title": "Senate: May 27, 1948",
+"date": "1948-05-27",
+"volume": 94,
+"part": "GPO-CRECB-1948-pt5",
+"gid": "GPO-CRECB-1948-pt5-12-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1948-pt5/pdf/GPO-CRECB-1948-pt5-12-1.pdf",
+"gfirst": 6549,
+"glast": 6589,
+"printed": 6557,
+"title": "Senate: May 27, 1948",
+"date": "1948-05-27",
+"volume": 94,
+"part": "GPO-CRECB-1948-pt5",
+"gid": "GPO-CRECB-1948-pt5-12-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1948-pt5/pdf/GPO-CRECB-1948-pt5-12-1.pdf",
+"gfirst": 6549,
+"glast": 6589,
+"printed": 6558,
+"title": "Senate: May 27, 1948",
+"date": "1948-05-27",
+"volume": 94,
+"part": "GPO-CRECB-1948-pt5",
+"gid": "GPO-CRECB-1948-pt5-12-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1948-pt5/pdf/GPO-CRECB-1948-pt5-12-1.pdf",
+"gfirst": 6549,
+"glast": 6589,
+"printed": 6559,
+"title": "Senate: May 27, 1948",
+"date": "1948-05-27",
+"volume": 94,
+"part": "GPO-CRECB-1948-pt5",
+"gid": "GPO-CRECB-1948-pt5-12-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1948-pt5/pdf/GPO-CRECB-1948-pt5-12-1.pdf",
+"gfirst": 6549,
+"glast": 6589,
+"printed": 6560,
+"title": "Senate: May 27, 1948",
+"date": "1948-05-27",
+"volume": 94,
+"part": "GPO-CRECB-1948-pt5",
+"gid": "GPO-CRECB-1948-pt5-12-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1948-pt5/pdf/GPO-CRECB-1948-pt5-12-1.pdf",
+"gfirst": 6549,
+"glast": 6589,
+"printed": 6561,
+"title": "Senate: May 27, 1948",
+"date": "1948-05-27",
+"volume": 94,
+"part": "GPO-CRECB-1948-pt5",
+"gid": "GPO-CRECB-1948-pt5-12-1"
+}
+]
+},
+{
+"key": "[[\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1948-pt4/pdf/GPO-CRECB-1948-pt4-15-1.pdf\", 5219], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1948-pt4/pdf/GPO-CRECB-1948-pt4-15-1.pdf\", 5220], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1948-pt4/pdf/GPO-CRECB-1948-pt4-15-1.pdf\", 5221], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1948-pt4/pdf/GPO-CRECB-1948-pt4-15-1.pdf\", 5222], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1948-pt4/pdf/GPO-CRECB-1948-pt4-15-1.pdf\", 5223], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1948-pt4/pdf/GPO-CRECB-1948-pt4-15-1.pdf\", 5224], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1948-pt4/pdf/GPO-CRECB-1948-pt4-15-1.pdf\", 5225], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1948-pt4/pdf/GPO-CRECB-1948-pt4-15-1.pdf\", 5226], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1948-pt4/pdf/GPO-CRECB-1948-pt4-15-1.pdf\", 5227], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1948-pt4/pdf/GPO-CRECB-1948-pt4-15-1.pdf\", 5228], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1948-pt4/pdf/GPO-CRECB-1948-pt4-15-1.pdf\", 5229], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1948-pt4/pdf/GPO-CRECB-1948-pt4-15-1.pdf\", 5230], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1948-pt4/pdf/GPO-CRECB-1948-pt4-15-1.pdf\", 5231], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1948-pt4/pdf/GPO-CRECB-1948-pt4-15-1.pdf\", 5232], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1948-pt4/pdf/GPO-CRECB-1948-pt4-15-1.pdf\", 5233], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1948-pt4/pdf/GPO-CRECB-1948-pt4-15-1.pdf\", 5234], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1948-pt4/pdf/GPO-CRECB-1948-pt4-15-1.pdf\", 5235], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1948-pt4/pdf/GPO-CRECB-1948-pt4-15-1.pdf\", 5236], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1948-pt4/pdf/GPO-CRECB-1948-pt4-15-1.pdf\", 5237], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1948-pt4/pdf/GPO-CRECB-1948-pt4-15-1.pdf\", 5238], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1948-pt4/pdf/GPO-CRECB-1948-pt4-15-1.pdf\", 5239], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1948-pt4/pdf/GPO-CRECB-1948-pt4-16-1.pdf\", 5293], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1948-pt4/pdf/GPO-CRECB-1948-pt4-16-1.pdf\", 5294]]",
+"file": "rec/1948-05-04_p5219-5239_5293-5294.pdf",
+"pages": [
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1948-pt4/pdf/GPO-CRECB-1948-pt4-15-1.pdf",
+"gfirst": 5214,
+"glast": 5253,
+"printed": 5219,
+"title": "Senate: May 4, 1948",
+"date": "1948-05-04",
+"volume": 94,
+"part": "GPO-CRECB-1948-pt4",
+"gid": "GPO-CRECB-1948-pt4-15-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1948-pt4/pdf/GPO-CRECB-1948-pt4-15-1.pdf",
+"gfirst": 5214,
+"glast": 5253,
+"printed": 5220,
+"title": "Senate: May 4, 1948",
+"date": "1948-05-04",
+"volume": 94,
+"part": "GPO-CRECB-1948-pt4",
+"gid": "GPO-CRECB-1948-pt4-15-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1948-pt4/pdf/GPO-CRECB-1948-pt4-15-1.pdf",
+"gfirst": 5214,
+"glast": 5253,
+"printed": 5221,
+"title": "Senate: May 4, 1948",
+"date": "1948-05-04",
+"volume": 94,
+"part": "GPO-CRECB-1948-pt4",
+"gid": "GPO-CRECB-1948-pt4-15-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1948-pt4/pdf/GPO-CRECB-1948-pt4-15-1.pdf",
+"gfirst": 5214,
+"glast": 5253,
+"printed": 5222,
+"title": "Senate: May 4, 1948",
+"date": "1948-05-04",
+"volume": 94,
+"part": "GPO-CRECB-1948-pt4",
+"gid": "GPO-CRECB-1948-pt4-15-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1948-pt4/pdf/GPO-CRECB-1948-pt4-15-1.pdf",
+"gfirst": 5214,
+"glast": 5253,
+"printed": 5223,
+"title": "Senate: May 4, 1948",
+"date": "1948-05-04",
+"volume": 94,
+"part": "GPO-CRECB-1948-pt4",
+"gid": "GPO-CRECB-1948-pt4-15-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1948-pt4/pdf/GPO-CRECB-1948-pt4-15-1.pdf",
+"gfirst": 5214,
+"glast": 5253,
+"printed": 5224,
+"title": "Senate: May 4, 1948",
+"date": "1948-05-04",
+"volume": 94,
+"part": "GPO-CRECB-1948-pt4",
+"gid": "GPO-CRECB-1948-pt4-15-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1948-pt4/pdf/GPO-CRECB-1948-pt4-15-1.pdf",
+"gfirst": 5214,
+"glast": 5253,
+"printed": 5225,
+"title": "Senate: May 4, 1948",
+"date": "1948-05-04",
+"volume": 94,
+"part": "GPO-CRECB-1948-pt4",
+"gid": "GPO-CRECB-1948-pt4-15-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1948-pt4/pdf/GPO-CRECB-1948-pt4-15-1.pdf",
+"gfirst": 5214,
+"glast": 5253,
+"printed": 5226,
+"title": "Senate: May 4, 1948",
+"date": "1948-05-04",
+"volume": 94,
+"part": "GPO-CRECB-1948-pt4",
+"gid": "GPO-CRECB-1948-pt4-15-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1948-pt4/pdf/GPO-CRECB-1948-pt4-15-1.pdf",
+"gfirst": 5214,
+"glast": 5253,
+"printed": 5227,
+"title": "Senate: May 4, 1948",
+"date": "1948-05-04",
+"volume": 94,
+"part": "GPO-CRECB-1948-pt4",
+"gid": "GPO-CRECB-1948-pt4-15-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1948-pt4/pdf/GPO-CRECB-1948-pt4-15-1.pdf",
+"gfirst": 5214,
+"glast": 5253,
+"printed": 5228,
+"title": "Senate: May 4, 1948",
+"date": "1948-05-04",
+"volume": 94,
+"part": "GPO-CRECB-1948-pt4",
+"gid": "GPO-CRECB-1948-pt4-15-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1948-pt4/pdf/GPO-CRECB-1948-pt4-15-1.pdf",
+"gfirst": 5214,
+"glast": 5253,
+"printed": 5229,
+"title": "Senate: May 4, 1948",
+"date": "1948-05-04",
+"volume": 94,
+"part": "GPO-CRECB-1948-pt4",
+"gid": "GPO-CRECB-1948-pt4-15-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1948-pt4/pdf/GPO-CRECB-1948-pt4-15-1.pdf",
+"gfirst": 5214,
+"glast": 5253,
+"printed": 5230,
+"title": "Senate: May 4, 1948",
+"date": "1948-05-04",
+"volume": 94,
+"part": "GPO-CRECB-1948-pt4",
+"gid": "GPO-CRECB-1948-pt4-15-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1948-pt4/pdf/GPO-CRECB-1948-pt4-15-1.pdf",
+"gfirst": 5214,
+"glast": 5253,
+"printed": 5231,
+"title": "Senate: May 4, 1948",
+"date": "1948-05-04",
+"volume": 94,
+"part": "GPO-CRECB-1948-pt4",
+"gid": "GPO-CRECB-1948-pt4-15-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1948-pt4/pdf/GPO-CRECB-1948-pt4-15-1.pdf",
+"gfirst": 5214,
+"glast": 5253,
+"printed": 5232,
+"title": "Senate: May 4, 1948",
+"date": "1948-05-04",
+"volume": 94,
+"part": "GPO-CRECB-1948-pt4",
+"gid": "GPO-CRECB-1948-pt4-15-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1948-pt4/pdf/GPO-CRECB-1948-pt4-15-1.pdf",
+"gfirst": 5214,
+"glast": 5253,
+"printed": 5233,
+"title": "Senate: May 4, 1948",
+"date": "1948-05-04",
+"volume": 94,
+"part": "GPO-CRECB-1948-pt4",
+"gid": "GPO-CRECB-1948-pt4-15-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1948-pt4/pdf/GPO-CRECB-1948-pt4-15-1.pdf",
+"gfirst": 5214,
+"glast": 5253,
+"printed": 5234,
+"title": "Senate: May 4, 1948",
+"date": "1948-05-04",
+"volume": 94,
+"part": "GPO-CRECB-1948-pt4",
+"gid": "GPO-CRECB-1948-pt4-15-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1948-pt4/pdf/GPO-CRECB-1948-pt4-15-1.pdf",
+"gfirst": 5214,
+"glast": 5253,
+"printed": 5235,
+"title": "Senate: May 4, 1948",
+"date": "1948-05-04",
+"volume": 94,
+"part": "GPO-CRECB-1948-pt4",
+"gid": "GPO-CRECB-1948-pt4-15-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1948-pt4/pdf/GPO-CRECB-1948-pt4-15-1.pdf",
+"gfirst": 5214,
+"glast": 5253,
+"printed": 5236,
+"title": "Senate: May 4, 1948",
+"date": "1948-05-04",
+"volume": 94,
+"part": "GPO-CRECB-1948-pt4",
+"gid": "GPO-CRECB-1948-pt4-15-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1948-pt4/pdf/GPO-CRECB-1948-pt4-15-1.pdf",
+"gfirst": 5214,
+"glast": 5253,
+"printed": 5237,
+"title": "Senate: May 4, 1948",
+"date": "1948-05-04",
+"volume": 94,
+"part": "GPO-CRECB-1948-pt4",
+"gid": "GPO-CRECB-1948-pt4-15-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1948-pt4/pdf/GPO-CRECB-1948-pt4-15-1.pdf",
+"gfirst": 5214,
+"glast": 5253,
+"printed": 5238,
+"title": "Senate: May 4, 1948",
+"date": "1948-05-04",
+"volume": 94,
+"part": "GPO-CRECB-1948-pt4",
+"gid": "GPO-CRECB-1948-pt4-15-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1948-pt4/pdf/GPO-CRECB-1948-pt4-15-1.pdf",
+"gfirst": 5214,
+"glast": 5253,
+"printed": 5239,
+"title": "Senate: May 4, 1948",
+"date": "1948-05-04",
+"volume": 94,
+"part": "GPO-CRECB-1948-pt4",
+"gid": "GPO-CRECB-1948-pt4-15-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1948-pt4/pdf/GPO-CRECB-1948-pt4-16-1.pdf",
+"gfirst": 5282,
+"glast": 5319,
+"printed": 5293,
+"title": "Senate: May 5, 1948",
+"date": "1948-05-05",
+"volume": 94,
+"part": "GPO-CRECB-1948-pt4",
+"gid": "GPO-CRECB-1948-pt4-16-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1948-pt4/pdf/GPO-CRECB-1948-pt4-16-1.pdf",
+"gfirst": 5282,
+"glast": 5319,
+"printed": 5294,
+"title": "Senate: May 5, 1948",
+"date": "1948-05-05",
+"volume": 94,
+"part": "GPO-CRECB-1948-pt4",
+"gid": "GPO-CRECB-1948-pt4-16-1"
+}
+]
+},
+{
+"key": "[[\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1947-pt7/pdf/GPO-CRECB-1947-pt7-3-1.pdf\", 8423], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1947-pt7/pdf/GPO-CRECB-1947-pt7-3-1.pdf\", 8424], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1947-pt7/pdf/GPO-CRECB-1947-pt7-3-1.pdf\", 8425], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1947-pt7/pdf/GPO-CRECB-1947-pt7-3-1.pdf\", 8426], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1947-pt7/pdf/GPO-CRECB-1947-pt7-3-1.pdf\", 8427], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1947-pt7/pdf/GPO-CRECB-1947-pt7-3-1.pdf\", 8428], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1947-pt7/pdf/GPO-CRECB-1947-pt7-3-1.pdf\", 8429], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1947-pt7/pdf/GPO-CRECB-1947-pt7-3-1.pdf\", 8430]]",
+"file": "rec/1947-07-08_p8423-8430.pdf",
+"pages": [
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1947-pt7/pdf/GPO-CRECB-1947-pt7-3-1.pdf",
+"gfirst": 8394,
+"glast": 8434,
+"printed": 8423,
+"title": "Senate: July 8, 1947",
+"date": "1947-07-08",
+"volume": 93,
+"part": "GPO-CRECB-1947-pt7",
+"gid": "GPO-CRECB-1947-pt7-3-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1947-pt7/pdf/GPO-CRECB-1947-pt7-3-1.pdf",
+"gfirst": 8394,
+"glast": 8434,
+"printed": 8424,
+"title": "Senate: July 8, 1947",
+"date": "1947-07-08",
+"volume": 93,
+"part": "GPO-CRECB-1947-pt7",
+"gid": "GPO-CRECB-1947-pt7-3-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1947-pt7/pdf/GPO-CRECB-1947-pt7-3-1.pdf",
+"gfirst": 8394,
+"glast": 8434,
+"printed": 8425,
+"title": "Senate: July 8, 1947",
+"date": "1947-07-08",
+"volume": 93,
+"part": "GPO-CRECB-1947-pt7",
+"gid": "GPO-CRECB-1947-pt7-3-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1947-pt7/pdf/GPO-CRECB-1947-pt7-3-1.pdf",
+"gfirst": 8394,
+"glast": 8434,
+"printed": 8426,
+"title": "Senate: July 8, 1947",
+"date": "1947-07-08",
+"volume": 93,
+"part": "GPO-CRECB-1947-pt7",
+"gid": "GPO-CRECB-1947-pt7-3-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1947-pt7/pdf/GPO-CRECB-1947-pt7-3-1.pdf",
+"gfirst": 8394,
+"glast": 8434,
+"printed": 8427,
+"title": "Senate: July 8, 1947",
+"date": "1947-07-08",
+"volume": 93,
+"part": "GPO-CRECB-1947-pt7",
+"gid": "GPO-CRECB-1947-pt7-3-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1947-pt7/pdf/GPO-CRECB-1947-pt7-3-1.pdf",
+"gfirst": 8394,
+"glast": 8434,
+"printed": 8428,
+"title": "Senate: July 8, 1947",
+"date": "1947-07-08",
+"volume": 93,
+"part": "GPO-CRECB-1947-pt7",
+"gid": "GPO-CRECB-1947-pt7-3-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1947-pt7/pdf/GPO-CRECB-1947-pt7-3-1.pdf",
+"gfirst": 8394,
+"glast": 8434,
+"printed": 8429,
+"title": "Senate: July 8, 1947",
+"date": "1947-07-08",
+"volume": 93,
+"part": "GPO-CRECB-1947-pt7",
+"gid": "GPO-CRECB-1947-pt7-3-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1947-pt7/pdf/GPO-CRECB-1947-pt7-3-1.pdf",
+"gfirst": 8394,
+"glast": 8434,
+"printed": 8430,
+"title": "Senate: July 8, 1947",
+"date": "1947-07-08",
+"volume": 93,
+"part": "GPO-CRECB-1947-pt7",
+"gid": "GPO-CRECB-1947-pt7-3-1"
+}
+]
+},
+{
+"key": "[[\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1944-pt3/pdf/GPO-CRECB-1944-pt3-3-1.pdf\", 3037], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1944-pt3/pdf/GPO-CRECB-1944-pt3-3-1.pdf\", 3038], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1944-pt3/pdf/GPO-CRECB-1944-pt3-3-1.pdf\", 3039], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1944-pt3/pdf/GPO-CRECB-1944-pt3-3-1.pdf\", 3040], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1944-pt3/pdf/GPO-CRECB-1944-pt3-3-1.pdf\", 3041], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1944-pt3/pdf/GPO-CRECB-1944-pt3-3-1.pdf\", 3042], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1944-pt3/pdf/GPO-CRECB-1944-pt3-3-1.pdf\", 3043], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1944-pt3/pdf/GPO-CRECB-1944-pt3-3-1.pdf\", 3044], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1944-pt3/pdf/GPO-CRECB-1944-pt3-3-1.pdf\", 3045], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1944-pt3/pdf/GPO-CRECB-1944-pt3-3-1.pdf\", 3046], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1944-pt3/pdf/GPO-CRECB-1944-pt3-3-1.pdf\", 3047], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1944-pt3/pdf/GPO-CRECB-1944-pt3-3-1.pdf\", 3048], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1944-pt3/pdf/GPO-CRECB-1944-pt3-3-1.pdf\", 3049]]",
+"file": "rec/1944-03-24_p3037-3049.pdf",
+"pages": [
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1944-pt3/pdf/GPO-CRECB-1944-pt3-3-1.pdf",
+"gfirst": 3029,
+"glast": 3091,
+"printed": 3037,
+"title": "Senate: March 24, 1944",
+"date": "1944-03-24",
+"volume": 90,
+"part": "GPO-CRECB-1944-pt3",
+"gid": "GPO-CRECB-1944-pt3-3-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1944-pt3/pdf/GPO-CRECB-1944-pt3-3-1.pdf",
+"gfirst": 3029,
+"glast": 3091,
+"printed": 3038,
+"title": "Senate: March 24, 1944",
+"date": "1944-03-24",
+"volume": 90,
+"part": "GPO-CRECB-1944-pt3",
+"gid": "GPO-CRECB-1944-pt3-3-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1944-pt3/pdf/GPO-CRECB-1944-pt3-3-1.pdf",
+"gfirst": 3029,
+"glast": 3091,
+"printed": 3039,
+"title": "Senate: March 24, 1944",
+"date": "1944-03-24",
+"volume": 90,
+"part": "GPO-CRECB-1944-pt3",
+"gid": "GPO-CRECB-1944-pt3-3-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1944-pt3/pdf/GPO-CRECB-1944-pt3-3-1.pdf",
+"gfirst": 3029,
+"glast": 3091,
+"printed": 3040,
+"title": "Senate: March 24, 1944",
+"date": "1944-03-24",
+"volume": 90,
+"part": "GPO-CRECB-1944-pt3",
+"gid": "GPO-CRECB-1944-pt3-3-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1944-pt3/pdf/GPO-CRECB-1944-pt3-3-1.pdf",
+"gfirst": 3029,
+"glast": 3091,
+"printed": 3041,
+"title": "Senate: March 24, 1944",
+"date": "1944-03-24",
+"volume": 90,
+"part": "GPO-CRECB-1944-pt3",
+"gid": "GPO-CRECB-1944-pt3-3-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1944-pt3/pdf/GPO-CRECB-1944-pt3-3-1.pdf",
+"gfirst": 3029,
+"glast": 3091,
+"printed": 3042,
+"title": "Senate: March 24, 1944",
+"date": "1944-03-24",
+"volume": 90,
+"part": "GPO-CRECB-1944-pt3",
+"gid": "GPO-CRECB-1944-pt3-3-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1944-pt3/pdf/GPO-CRECB-1944-pt3-3-1.pdf",
+"gfirst": 3029,
+"glast": 3091,
+"printed": 3043,
+"title": "Senate: March 24, 1944",
+"date": "1944-03-24",
+"volume": 90,
+"part": "GPO-CRECB-1944-pt3",
+"gid": "GPO-CRECB-1944-pt3-3-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1944-pt3/pdf/GPO-CRECB-1944-pt3-3-1.pdf",
+"gfirst": 3029,
+"glast": 3091,
+"printed": 3044,
+"title": "Senate: March 24, 1944",
+"date": "1944-03-24",
+"volume": 90,
+"part": "GPO-CRECB-1944-pt3",
+"gid": "GPO-CRECB-1944-pt3-3-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1944-pt3/pdf/GPO-CRECB-1944-pt3-3-1.pdf",
+"gfirst": 3029,
+"glast": 3091,
+"printed": 3045,
+"title": "Senate: March 24, 1944",
+"date": "1944-03-24",
+"volume": 90,
+"part": "GPO-CRECB-1944-pt3",
+"gid": "GPO-CRECB-1944-pt3-3-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1944-pt3/pdf/GPO-CRECB-1944-pt3-3-1.pdf",
+"gfirst": 3029,
+"glast": 3091,
+"printed": 3046,
+"title": "Senate: March 24, 1944",
+"date": "1944-03-24",
+"volume": 90,
+"part": "GPO-CRECB-1944-pt3",
+"gid": "GPO-CRECB-1944-pt3-3-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1944-pt3/pdf/GPO-CRECB-1944-pt3-3-1.pdf",
+"gfirst": 3029,
+"glast": 3091,
+"printed": 3047,
+"title": "Senate: March 24, 1944",
+"date": "1944-03-24",
+"volume": 90,
+"part": "GPO-CRECB-1944-pt3",
+"gid": "GPO-CRECB-1944-pt3-3-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1944-pt3/pdf/GPO-CRECB-1944-pt3-3-1.pdf",
+"gfirst": 3029,
+"glast": 3091,
+"printed": 3048,
+"title": "Senate: March 24, 1944",
+"date": "1944-03-24",
+"volume": 90,
+"part": "GPO-CRECB-1944-pt3",
+"gid": "GPO-CRECB-1944-pt3-3-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1944-pt3/pdf/GPO-CRECB-1944-pt3-3-1.pdf",
+"gfirst": 3029,
+"glast": 3091,
+"printed": 3049,
+"title": "Senate: March 24, 1944",
+"date": "1944-03-24",
+"volume": 90,
+"part": "GPO-CRECB-1944-pt3",
+"gid": "GPO-CRECB-1944-pt3-3-1"
+}
+]
+},
+{
+"key": "[[\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1942-pt7/pdf/GPO-CRECB-1942-pt7-30-1.pdf\", 9335]]",
+"file": "rec/1942-12-04_p9335.pdf",
+"pages": [
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1942-pt7/pdf/GPO-CRECB-1942-pt7-30-1.pdf",
+"gfirst": 9317,
+"glast": 9345,
+"printed": 9335,
+"title": "Senate: December 4, 1942",
+"date": "1942-12-04",
+"volume": 88,
+"part": "GPO-CRECB-1942-pt7",
+"gid": "GPO-CRECB-1942-pt7-30-1"
+}
+]
+},
+{
+"key": "[[\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1971-pt5/pdf/GPO-CRECB-1971-pt5-1-1.pdf\", 5485], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1971-pt5/pdf/GPO-CRECB-1971-pt5-1-1.pdf\", 5486], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1971-pt5/pdf/GPO-CRECB-1971-pt5-1-1.pdf\", 5487]]",
+"file": "rec/1971-03-09_p5485-5487.pdf",
+"pages": [
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1971-pt5/pdf/GPO-CRECB-1971-pt5-1-1.pdf",
+"gfirst": 5461,
+"glast": 5586,
+"printed": 5485,
+"title": "Senate: March 9, 1971",
+"date": "1971-03-09",
+"volume": 117,
+"part": "GPO-CRECB-1971-pt5",
+"gid": "GPO-CRECB-1971-pt5-1-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1971-pt5/pdf/GPO-CRECB-1971-pt5-1-1.pdf",
+"gfirst": 5461,
+"glast": 5586,
+"printed": 5486,
+"title": "Senate: March 9, 1971",
+"date": "1971-03-09",
+"volume": 117,
+"part": "GPO-CRECB-1971-pt5",
+"gid": "GPO-CRECB-1971-pt5-1-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1971-pt5/pdf/GPO-CRECB-1971-pt5-1-1.pdf",
+"gfirst": 5461,
+"glast": 5586,
+"printed": 5487,
+"title": "Senate: March 9, 1971",
+"date": "1971-03-09",
+"volume": 117,
+"part": "GPO-CRECB-1971-pt5",
+"gid": "GPO-CRECB-1971-pt5-1-1"
+}
+]
+},
+{
+"key": "[[\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt15/pdf/GPO-CRECB-1961-pt15-3-2.pdf\", 19857], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt15/pdf/GPO-CRECB-1961-pt15-3-2.pdf\", 19858], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt15/pdf/GPO-CRECB-1961-pt15-3-2.pdf\", 19859]]",
+"file": "rec/1961-09-16_p19857-19859.pdf",
+"pages": [
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt15/pdf/GPO-CRECB-1961-pt15-3-2.pdf",
+"gfirst": 19827,
+"glast": 19899,
+"printed": 19857,
+"title": "Senate: September 16, 1961",
+"date": "1961-09-16",
+"volume": 107,
+"part": "GPO-CRECB-1961-pt15",
+"gid": "GPO-CRECB-1961-pt15-3-2"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt15/pdf/GPO-CRECB-1961-pt15-3-2.pdf",
+"gfirst": 19827,
+"glast": 19899,
+"printed": 19858,
+"title": "Senate: September 16, 1961",
+"date": "1961-09-16",
+"volume": 107,
+"part": "GPO-CRECB-1961-pt15",
+"gid": "GPO-CRECB-1961-pt15-3-2"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt15/pdf/GPO-CRECB-1961-pt15-3-2.pdf",
+"gfirst": 19827,
+"glast": 19899,
+"printed": 19859,
+"title": "Senate: September 16, 1961",
+"date": "1961-09-16",
+"volume": 107,
+"part": "GPO-CRECB-1961-pt15",
+"gid": "GPO-CRECB-1961-pt15-3-2"
+}
+]
+},
+{
+"key": "[[\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt15/pdf/GPO-CRECB-1961-pt15-4-1.pdf\", 20018], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt15/pdf/GPO-CRECB-1961-pt15-4-1.pdf\", 20019], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt15/pdf/GPO-CRECB-1961-pt15-4-1.pdf\", 20020]]",
+"file": "rec/1961-09-18_p20018-20020.pdf",
+"pages": [
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt15/pdf/GPO-CRECB-1961-pt15-4-1.pdf",
+"gfirst": 19911,
+"glast": 20026,
+"printed": 20018,
+"title": "Senate: September 18, 1961",
+"date": "1961-09-18",
+"volume": 107,
+"part": "GPO-CRECB-1961-pt15",
+"gid": "GPO-CRECB-1961-pt15-4-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt15/pdf/GPO-CRECB-1961-pt15-4-1.pdf",
+"gfirst": 19911,
+"glast": 20026,
+"printed": 20019,
+"title": "Senate: September 18, 1961",
+"date": "1961-09-18",
+"volume": 107,
+"part": "GPO-CRECB-1961-pt15",
+"gid": "GPO-CRECB-1961-pt15-4-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1961-pt15/pdf/GPO-CRECB-1961-pt15-4-1.pdf",
+"gfirst": 19911,
+"glast": 20026,
+"printed": 20020,
+"title": "Senate: September 18, 1961",
+"date": "1961-09-18",
+"volume": 107,
+"part": "GPO-CRECB-1961-pt15",
+"gid": "GPO-CRECB-1961-pt15-4-1"
+}
+]
+},
+{
+"key": "[[\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1964-pt1/pdf/GPO-CRECB-1964-pt1-14-2.pdf\", 1267], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1964-pt1/pdf/GPO-CRECB-1964-pt1-14-2.pdf\", 1268]]",
+"file": "rec/1964-01-28_p1267-1268.pdf",
+"pages": [
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1964-pt1/pdf/GPO-CRECB-1964-pt1-14-2.pdf",
+"gfirst": 1266,
+"glast": 1316,
+"printed": 1267,
+"title": "Senate: January 28, 1964",
+"date": "1964-01-28",
+"volume": 110,
+"part": "GPO-CRECB-1964-pt1",
+"gid": "GPO-CRECB-1964-pt1-14-2"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1964-pt1/pdf/GPO-CRECB-1964-pt1-14-2.pdf",
+"gfirst": 1266,
+"glast": 1316,
+"printed": 1268,
+"title": "Senate: January 28, 1964",
+"date": "1964-01-28",
+"volume": 110,
+"part": "GPO-CRECB-1964-pt1",
+"gid": "GPO-CRECB-1964-pt1-14-2"
+}
+]
+},
+{
+"key": "[[\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1982-pt1/pdf/GPO-CRECB-1982-pt1-10-1.pdf\", 1176], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1982-pt1/pdf/GPO-CRECB-1982-pt1-10-1.pdf\", 1177]]",
+"file": "rec/1982-02-09_p1176-1177.pdf",
+"pages": [
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1982-pt1/pdf/GPO-CRECB-1982-pt1-10-1.pdf",
+"gfirst": 1160,
+"glast": 1255,
+"printed": 1176,
+"title": "Senate: February 9, 1982",
+"date": "1982-02-09",
+"volume": 128,
+"part": "GPO-CRECB-1982-pt1",
+"gid": "GPO-CRECB-1982-pt1-10-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1982-pt1/pdf/GPO-CRECB-1982-pt1-10-1.pdf",
+"gfirst": 1160,
+"glast": 1255,
+"printed": 1177,
+"title": "Senate: February 9, 1982",
+"date": "1982-02-09",
+"volume": 128,
+"part": "GPO-CRECB-1982-pt1",
+"gid": "GPO-CRECB-1982-pt1-10-1"
+}
+]
+},
+{
+"key": "[[\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1916-pt12-v53/pdf/GPO-CRECB-1916-pt12-v53-4-1.pdf\", 11748], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1916-pt12-v53/pdf/GPO-CRECB-1916-pt12-v53-4-1.pdf\", 11749], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1916-pt12-v53/pdf/GPO-CRECB-1916-pt12-v53-4-1.pdf\", 11750]]",
+"file": "rec/1916-07-28_p11748-11750.pdf",
+"pages": [
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1916-pt12-v53/pdf/GPO-CRECB-1916-pt12-v53-4-1.pdf",
+"gfirst": 11719,
+"glast": 11769,
+"printed": 11748,
+"title": "Senate: July 28, 1916",
+"date": "1916-07-28",
+"volume": 53,
+"part": "GPO-CRECB-1916-pt12-v53",
+"gid": "GPO-CRECB-1916-pt12-v53-4-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1916-pt12-v53/pdf/GPO-CRECB-1916-pt12-v53-4-1.pdf",
+"gfirst": 11719,
+"glast": 11769,
+"printed": 11749,
+"title": "Senate: July 28, 1916",
+"date": "1916-07-28",
+"volume": 53,
+"part": "GPO-CRECB-1916-pt12-v53",
+"gid": "GPO-CRECB-1916-pt12-v53-4-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1916-pt12-v53/pdf/GPO-CRECB-1916-pt12-v53-4-1.pdf",
+"gfirst": 11719,
+"glast": 11769,
+"printed": 11750,
+"title": "Senate: July 28, 1916",
+"date": "1916-07-28",
+"volume": 53,
+"part": "GPO-CRECB-1916-pt12-v53",
+"gid": "GPO-CRECB-1916-pt12-v53-4-1"
+}
+]
+},
+{
+"key": "[[\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1917-pt7-v55/pdf/GPO-CRECB-1917-pt7-v55-23-1.pdf\", 7409]]",
+"file": "rec/1917-09-25_p7409.pdf",
+"pages": [
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1917-pt7-v55/pdf/GPO-CRECB-1917-pt7-v55-23-1.pdf",
+"gfirst": 7387,
+"glast": 7417,
+"printed": 7409,
+"title": "Senate: September 25, 1917",
+"date": "1917-09-25",
+"volume": 55,
+"part": "GPO-CRECB-1917-pt7-v55",
+"gid": "GPO-CRECB-1917-pt7-v55-23-1"
+}
+]
+},
+{
+"key": "[[\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1948-pt4/pdf/GPO-CRECB-1948-pt4-15-1.pdf\", 5219], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1948-pt4/pdf/GPO-CRECB-1948-pt4-15-1.pdf\", 5220], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1948-pt4/pdf/GPO-CRECB-1948-pt4-15-1.pdf\", 5221], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1948-pt4/pdf/GPO-CRECB-1948-pt4-15-1.pdf\", 5222], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1948-pt4/pdf/GPO-CRECB-1948-pt4-15-1.pdf\", 5223], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1948-pt4/pdf/GPO-CRECB-1948-pt4-15-1.pdf\", 5224], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1948-pt4/pdf/GPO-CRECB-1948-pt4-15-1.pdf\", 5225], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1948-pt4/pdf/GPO-CRECB-1948-pt4-15-1.pdf\", 5233], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1948-pt4/pdf/GPO-CRECB-1948-pt4-16-1.pdf\", 5283], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1948-pt4/pdf/GPO-CRECB-1948-pt4-16-1.pdf\", 5284], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1948-pt4/pdf/GPO-CRECB-1948-pt4-16-1.pdf\", 5285], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1948-pt4/pdf/GPO-CRECB-1948-pt4-16-1.pdf\", 5286], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1948-pt4/pdf/GPO-CRECB-1948-pt4-16-1.pdf\", 5287], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1948-pt4/pdf/GPO-CRECB-1948-pt4-16-1.pdf\", 5288], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1948-pt4/pdf/GPO-CRECB-1948-pt4-16-1.pdf\", 5289], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1948-pt4/pdf/GPO-CRECB-1948-pt4-16-1.pdf\", 5290], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1948-pt4/pdf/GPO-CRECB-1948-pt4-16-1.pdf\", 5291], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1948-pt4/pdf/GPO-CRECB-1948-pt4-16-1.pdf\", 5292], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1948-pt4/pdf/GPO-CRECB-1948-pt4-16-1.pdf\", 5293], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1948-pt4/pdf/GPO-CRECB-1948-pt4-16-1.pdf\", 5294]]",
+"file": "rec/1948-05-04_p5219-5225_5233_5283-5294.pdf",
+"pages": [
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1948-pt4/pdf/GPO-CRECB-1948-pt4-15-1.pdf",
+"gfirst": 5214,
+"glast": 5253,
+"printed": 5219,
+"title": "Senate: May 4, 1948",
+"date": "1948-05-04",
+"volume": 94,
+"part": "GPO-CRECB-1948-pt4",
+"gid": "GPO-CRECB-1948-pt4-15-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1948-pt4/pdf/GPO-CRECB-1948-pt4-15-1.pdf",
+"gfirst": 5214,
+"glast": 5253,
+"printed": 5220,
+"title": "Senate: May 4, 1948",
+"date": "1948-05-04",
+"volume": 94,
+"part": "GPO-CRECB-1948-pt4",
+"gid": "GPO-CRECB-1948-pt4-15-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1948-pt4/pdf/GPO-CRECB-1948-pt4-15-1.pdf",
+"gfirst": 5214,
+"glast": 5253,
+"printed": 5221,
+"title": "Senate: May 4, 1948",
+"date": "1948-05-04",
+"volume": 94,
+"part": "GPO-CRECB-1948-pt4",
+"gid": "GPO-CRECB-1948-pt4-15-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1948-pt4/pdf/GPO-CRECB-1948-pt4-15-1.pdf",
+"gfirst": 5214,
+"glast": 5253,
+"printed": 5222,
+"title": "Senate: May 4, 1948",
+"date": "1948-05-04",
+"volume": 94,
+"part": "GPO-CRECB-1948-pt4",
+"gid": "GPO-CRECB-1948-pt4-15-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1948-pt4/pdf/GPO-CRECB-1948-pt4-15-1.pdf",
+"gfirst": 5214,
+"glast": 5253,
+"printed": 5223,
+"title": "Senate: May 4, 1948",
+"date": "1948-05-04",
+"volume": 94,
+"part": "GPO-CRECB-1948-pt4",
+"gid": "GPO-CRECB-1948-pt4-15-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1948-pt4/pdf/GPO-CRECB-1948-pt4-15-1.pdf",
+"gfirst": 5214,
+"glast": 5253,
+"printed": 5224,
+"title": "Senate: May 4, 1948",
+"date": "1948-05-04",
+"volume": 94,
+"part": "GPO-CRECB-1948-pt4",
+"gid": "GPO-CRECB-1948-pt4-15-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1948-pt4/pdf/GPO-CRECB-1948-pt4-15-1.pdf",
+"gfirst": 5214,
+"glast": 5253,
+"printed": 5225,
+"title": "Senate: May 4, 1948",
+"date": "1948-05-04",
+"volume": 94,
+"part": "GPO-CRECB-1948-pt4",
+"gid": "GPO-CRECB-1948-pt4-15-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1948-pt4/pdf/GPO-CRECB-1948-pt4-15-1.pdf",
+"gfirst": 5214,
+"glast": 5253,
+"printed": 5233,
+"title": "Senate: May 4, 1948",
+"date": "1948-05-04",
+"volume": 94,
+"part": "GPO-CRECB-1948-pt4",
+"gid": "GPO-CRECB-1948-pt4-15-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1948-pt4/pdf/GPO-CRECB-1948-pt4-16-1.pdf",
+"gfirst": 5282,
+"glast": 5319,
+"printed": 5283,
+"title": "Senate: May 5, 1948",
+"date": "1948-05-05",
+"volume": 94,
+"part": "GPO-CRECB-1948-pt4",
+"gid": "GPO-CRECB-1948-pt4-16-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1948-pt4/pdf/GPO-CRECB-1948-pt4-16-1.pdf",
+"gfirst": 5282,
+"glast": 5319,
+"printed": 5284,
+"title": "Senate: May 5, 1948",
+"date": "1948-05-05",
+"volume": 94,
+"part": "GPO-CRECB-1948-pt4",
+"gid": "GPO-CRECB-1948-pt4-16-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1948-pt4/pdf/GPO-CRECB-1948-pt4-16-1.pdf",
+"gfirst": 5282,
+"glast": 5319,
+"printed": 5285,
+"title": "Senate: May 5, 1948",
+"date": "1948-05-05",
+"volume": 94,
+"part": "GPO-CRECB-1948-pt4",
+"gid": "GPO-CRECB-1948-pt4-16-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1948-pt4/pdf/GPO-CRECB-1948-pt4-16-1.pdf",
+"gfirst": 5282,
+"glast": 5319,
+"printed": 5286,
+"title": "Senate: May 5, 1948",
+"date": "1948-05-05",
+"volume": 94,
+"part": "GPO-CRECB-1948-pt4",
+"gid": "GPO-CRECB-1948-pt4-16-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1948-pt4/pdf/GPO-CRECB-1948-pt4-16-1.pdf",
+"gfirst": 5282,
+"glast": 5319,
+"printed": 5287,
+"title": "Senate: May 5, 1948",
+"date": "1948-05-05",
+"volume": 94,
+"part": "GPO-CRECB-1948-pt4",
+"gid": "GPO-CRECB-1948-pt4-16-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1948-pt4/pdf/GPO-CRECB-1948-pt4-16-1.pdf",
+"gfirst": 5282,
+"glast": 5319,
+"printed": 5288,
+"title": "Senate: May 5, 1948",
+"date": "1948-05-05",
+"volume": 94,
+"part": "GPO-CRECB-1948-pt4",
+"gid": "GPO-CRECB-1948-pt4-16-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1948-pt4/pdf/GPO-CRECB-1948-pt4-16-1.pdf",
+"gfirst": 5282,
+"glast": 5319,
+"printed": 5289,
+"title": "Senate: May 5, 1948",
+"date": "1948-05-05",
+"volume": 94,
+"part": "GPO-CRECB-1948-pt4",
+"gid": "GPO-CRECB-1948-pt4-16-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1948-pt4/pdf/GPO-CRECB-1948-pt4-16-1.pdf",
+"gfirst": 5282,
+"glast": 5319,
+"printed": 5290,
+"title": "Senate: May 5, 1948",
+"date": "1948-05-05",
+"volume": 94,
+"part": "GPO-CRECB-1948-pt4",
+"gid": "GPO-CRECB-1948-pt4-16-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1948-pt4/pdf/GPO-CRECB-1948-pt4-16-1.pdf",
+"gfirst": 5282,
+"glast": 5319,
+"printed": 5291,
+"title": "Senate: May 5, 1948",
+"date": "1948-05-05",
+"volume": 94,
+"part": "GPO-CRECB-1948-pt4",
+"gid": "GPO-CRECB-1948-pt4-16-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1948-pt4/pdf/GPO-CRECB-1948-pt4-16-1.pdf",
+"gfirst": 5282,
+"glast": 5319,
+"printed": 5292,
+"title": "Senate: May 5, 1948",
+"date": "1948-05-05",
+"volume": 94,
+"part": "GPO-CRECB-1948-pt4",
+"gid": "GPO-CRECB-1948-pt4-16-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1948-pt4/pdf/GPO-CRECB-1948-pt4-16-1.pdf",
+"gfirst": 5282,
+"glast": 5319,
+"printed": 5293,
+"title": "Senate: May 5, 1948",
+"date": "1948-05-05",
+"volume": 94,
+"part": "GPO-CRECB-1948-pt4",
+"gid": "GPO-CRECB-1948-pt4-16-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1948-pt4/pdf/GPO-CRECB-1948-pt4-16-1.pdf",
+"gfirst": 5282,
+"glast": 5319,
+"printed": 5294,
+"title": "Senate: May 5, 1948",
+"date": "1948-05-05",
+"volume": 94,
+"part": "GPO-CRECB-1948-pt4",
+"gid": "GPO-CRECB-1948-pt4-16-1"
+}
+]
+},
+{
+"key": "[[\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1947-pt7/pdf/GPO-CRECB-1947-pt7-1-1.pdf\", 8255]]",
+"file": "rec/1947-07-03_p8255.pdf",
+"pages": [
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1947-pt7/pdf/GPO-CRECB-1947-pt7-1-1.pdf",
+"gfirst": 8179,
+"glast": 8256,
+"printed": 8255,
+"title": "Senate: July 3, 1947",
+"date": "1947-07-03",
+"volume": 93,
+"part": "GPO-CRECB-1947-pt7",
+"gid": "GPO-CRECB-1947-pt7-1-1"
+}
+]
+},
+{
+"key": "[[\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1914-pt10-v51/pdf/GPO-CRECB-1914-pt10-v51-3-1.pdf\", 9532], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1914-pt10-v51/pdf/GPO-CRECB-1914-pt10-v51-3-1.pdf\", 9533]]",
+"file": "rec/1914-06-01_p9532-9533.pdf",
+"pages": [
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1914-pt10-v51/pdf/GPO-CRECB-1914-pt10-v51-3-1.pdf",
+"gfirst": 9500,
+"glast": 9537,
+"printed": 9532,
+"title": "Senate: June 1, 1914",
+"date": "1914-06-01",
+"volume": 51,
+"part": "GPO-CRECB-1914-pt10-v51",
+"gid": "GPO-CRECB-1914-pt10-v51-3-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1914-pt10-v51/pdf/GPO-CRECB-1914-pt10-v51-3-1.pdf",
+"gfirst": 9500,
+"glast": 9537,
+"printed": 9533,
+"title": "Senate: June 1, 1914",
+"date": "1914-06-01",
+"volume": 51,
+"part": "GPO-CRECB-1914-pt10-v51",
+"gid": "GPO-CRECB-1914-pt10-v51-3-1"
+}
+]
+},
+{
+"key": "[[\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1894-pt5-v26/pdf/GPO-CRECB-1894-pt5-v26-6-1.pdf\", 4247]]",
+"file": "rec/1894-04-30_p4247.pdf",
+"pages": [
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1894-pt5-v26/pdf/GPO-CRECB-1894-pt5-v26-6-1.pdf",
+"gfirst": 4245,
+"glast": 4273,
+"printed": 4247,
+"title": "Senate: April 30, 1894",
+"date": "1894-04-30",
+"volume": 26,
+"part": "GPO-CRECB-1894-pt5-v26",
+"gid": "GPO-CRECB-1894-pt5-v26-6-1"
+}
+]
+},
+{
+"key": "[[\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1910-pt5-v45/pdf/GPO-CRECB-1910-pt5-v45-4-1.pdf\", 4608], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1910-pt5-v45/pdf/GPO-CRECB-1910-pt5-v45-4-1.pdf\", 4609], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1910-pt5-v45/pdf/GPO-CRECB-1910-pt5-v45-4-1.pdf\", 4610]]",
+"file": "rec/1910-04-13_p4608-4610.pdf",
+"pages": [
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1910-pt5-v45/pdf/GPO-CRECB-1910-pt5-v45-4-1.pdf",
+"gfirst": 4592,
+"glast": 4619,
+"printed": 4608,
+"title": "Senate: April 13, 1910",
+"date": "1910-04-13",
+"volume": 45,
+"part": "GPO-CRECB-1910-pt5-v45",
+"gid": "GPO-CRECB-1910-pt5-v45-4-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1910-pt5-v45/pdf/GPO-CRECB-1910-pt5-v45-4-1.pdf",
+"gfirst": 4592,
+"glast": 4619,
+"printed": 4609,
+"title": "Senate: April 13, 1910",
+"date": "1910-04-13",
+"volume": 45,
+"part": "GPO-CRECB-1910-pt5-v45",
+"gid": "GPO-CRECB-1910-pt5-v45-4-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1910-pt5-v45/pdf/GPO-CRECB-1910-pt5-v45-4-1.pdf",
+"gfirst": 4592,
+"glast": 4619,
+"printed": 4610,
+"title": "Senate: April 13, 1910",
+"date": "1910-04-13",
+"volume": 45,
+"part": "GPO-CRECB-1910-pt5-v45",
+"gid": "GPO-CRECB-1910-pt5-v45-4-1"
+}
+]
+},
+{
+"key": "[[\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1947-pt8/pdf/GPO-CRECB-1947-pt8-4-1.pdf\", 9994], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1947-pt8/pdf/GPO-CRECB-1947-pt8-4-1.pdf\", 9996], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1947-pt8/pdf/GPO-CRECB-1947-pt8-4-1.pdf\", 9997], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1947-pt8/pdf/GPO-CRECB-1947-pt8-4-1.pdf\", 10000]]",
+"file": "rec/1947-07-24_p9994_9996-9997_10000.pdf",
+"pages": [
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1947-pt8/pdf/GPO-CRECB-1947-pt8-4-1.pdf",
+"gfirst": 9895,
+"glast": 10031,
+"printed": 9994,
+"title": "Senate: July 24, 1947",
+"date": "1947-07-24",
+"volume": 93,
+"part": "GPO-CRECB-1947-pt8",
+"gid": "GPO-CRECB-1947-pt8-4-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1947-pt8/pdf/GPO-CRECB-1947-pt8-4-1.pdf",
+"gfirst": 9895,
+"glast": 10031,
+"printed": 9996,
+"title": "Senate: July 24, 1947",
+"date": "1947-07-24",
+"volume": 93,
+"part": "GPO-CRECB-1947-pt8",
+"gid": "GPO-CRECB-1947-pt8-4-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1947-pt8/pdf/GPO-CRECB-1947-pt8-4-1.pdf",
+"gfirst": 9895,
+"glast": 10031,
+"printed": 9997,
+"title": "Senate: July 24, 1947",
+"date": "1947-07-24",
+"volume": 93,
+"part": "GPO-CRECB-1947-pt8",
+"gid": "GPO-CRECB-1947-pt8-4-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1947-pt8/pdf/GPO-CRECB-1947-pt8-4-1.pdf",
+"gfirst": 9895,
+"glast": 10031,
+"printed": 10000,
+"title": "Senate: July 24, 1947",
+"date": "1947-07-24",
+"volume": 93,
+"part": "GPO-CRECB-1947-pt8",
+"gid": "GPO-CRECB-1947-pt8-4-1"
+}
+]
+},
+{
+"key": "[[\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1927-pt5-v68/pdf/GPO-CRECB-1927-pt5-v68-1-1.pdf\", 4661], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1927-pt5-v68/pdf/GPO-CRECB-1927-pt5-v68-1-1.pdf\", 4662]]",
+"file": "rec/1927-02-24_p4661-4662.pdf",
+"pages": [
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1927-pt5-v68/pdf/GPO-CRECB-1927-pt5-v68-1-1.pdf",
+"gfirst": 4637,
+"glast": 4672,
+"printed": 4661,
+"title": "Senate: February 24, 1927",
+"date": "1927-02-24",
+"volume": 68,
+"part": "GPO-CRECB-1927-pt5-v68",
+"gid": "GPO-CRECB-1927-pt5-v68-1-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1927-pt5-v68/pdf/GPO-CRECB-1927-pt5-v68-1-1.pdf",
+"gfirst": 4637,
+"glast": 4672,
+"printed": 4662,
+"title": "Senate: February 24, 1927",
+"date": "1927-02-24",
+"volume": 68,
+"part": "GPO-CRECB-1927-pt5-v68",
+"gid": "GPO-CRECB-1927-pt5-v68-1-1"
+}
+]
+},
+{
+"key": "[[\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1935-pt8-v79/pdf/GPO-CRECB-1935-pt8-v79-13-1.pdf\", 9128]]",
+"file": "rec/1935-06-12_p9128.pdf",
+"pages": [
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1935-pt8-v79/pdf/GPO-CRECB-1935-pt8-v79-13-1.pdf",
+"gfirst": 9081,
+"glast": 9191,
+"printed": 9128,
+"title": "Senate: June 12, 1935",
+"date": "1935-06-12",
+"volume": 79,
+"part": "GPO-CRECB-1935-pt8-v79",
+"gid": "GPO-CRECB-1935-pt8-v79-13-1"
+}
+]
+},
+{
+"key": "[[\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1923-pt4-v64/pdf/GPO-CRECB-1923-pt4-v64-15-1.pdf\", 4254]]",
+"file": "rec/1923-02-22_p4254.pdf",
+"pages": [
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1923-pt4-v64/pdf/GPO-CRECB-1923-pt4-v64-15-1.pdf",
+"gfirst": 4213,
+"glast": 4268,
+"printed": 4254,
+"title": "Senate: February 22, 1923",
+"date": "1923-02-22",
+"volume": 64,
+"part": "GPO-CRECB-1923-pt4-v64",
+"gid": "GPO-CRECB-1923-pt4-v64-15-1"
+}
+]
+},
+{
+"key": "[[\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1978-pt28/pdf/GPO-CRECB-1978-pt28-1-1.pdf\", 37388], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1978-pt28/pdf/GPO-CRECB-1978-pt28-1-1.pdf\", 37389], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1978-pt28/pdf/GPO-CRECB-1978-pt28-1-1.pdf\", 37390]]",
+"file": "rec/1978-10-14_p37388-37390.pdf",
+"pages": [
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1978-pt28/pdf/GPO-CRECB-1978-pt28-1-1.pdf",
+"gfirst": 37379,
+"glast": 38089,
+"printed": 37388,
+"title": "Senate: October 14, 1978",
+"date": "1978-10-14",
+"volume": 124,
+"part": "GPO-CRECB-1978-pt28",
+"gid": "GPO-CRECB-1978-pt28-1-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1978-pt28/pdf/GPO-CRECB-1978-pt28-1-1.pdf",
+"gfirst": 37379,
+"glast": 38089,
+"printed": 37389,
+"title": "Senate: October 14, 1978",
+"date": "1978-10-14",
+"volume": 124,
+"part": "GPO-CRECB-1978-pt28",
+"gid": "GPO-CRECB-1978-pt28-1-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1978-pt28/pdf/GPO-CRECB-1978-pt28-1-1.pdf",
+"gfirst": 37379,
+"glast": 38089,
+"printed": 37390,
+"title": "Senate: October 14, 1978",
+"date": "1978-10-14",
+"volume": 124,
+"part": "GPO-CRECB-1978-pt28",
+"gid": "GPO-CRECB-1978-pt28-1-1"
+}
+]
+},
+{
+"key": "[[\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1938-pt1-v83/pdf/GPO-CRECB-1938-pt1-v83-18-1.pdf\", 1000]]",
+"file": "rec/1938-01-24_p1000.pdf",
+"pages": [
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1938-pt1-v83/pdf/GPO-CRECB-1938-pt1-v83-18-1.pdf",
+"gfirst": 936,
+"glast": 1002,
+"printed": 1000,
+"title": "Senate: January 24, 1938",
+"date": "1938-01-24",
+"volume": 83,
+"part": "GPO-CRECB-1938-pt1-v83",
+"gid": "GPO-CRECB-1938-pt1-v83-18-1"
+}
+]
+},
+{
+"key": "[[\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt3/pdf/GPO-CRECB-1960-pt3-10-1.pdf\", 3796], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt3/pdf/GPO-CRECB-1960-pt3-10-1.pdf\", 3797], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt3/pdf/GPO-CRECB-1960-pt3-10-1.pdf\", 3798], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt3/pdf/GPO-CRECB-1960-pt3-10-1.pdf\", 3799]]",
+"file": "rec/1960-02-29_p3796-3799.pdf",
+"pages": [
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt3/pdf/GPO-CRECB-1960-pt3-10-1.pdf",
+"gfirst": 3708,
+"glast": 3808,
+"printed": 3796,
+"title": "Senate: February 29, 1960",
+"date": "1960-02-29",
+"volume": 106,
+"part": "GPO-CRECB-1960-pt3",
+"gid": "GPO-CRECB-1960-pt3-10-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt3/pdf/GPO-CRECB-1960-pt3-10-1.pdf",
+"gfirst": 3708,
+"glast": 3808,
+"printed": 3797,
+"title": "Senate: February 29, 1960",
+"date": "1960-02-29",
+"volume": 106,
+"part": "GPO-CRECB-1960-pt3",
+"gid": "GPO-CRECB-1960-pt3-10-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt3/pdf/GPO-CRECB-1960-pt3-10-1.pdf",
+"gfirst": 3708,
+"glast": 3808,
+"printed": 3798,
+"title": "Senate: February 29, 1960",
+"date": "1960-02-29",
+"volume": 106,
+"part": "GPO-CRECB-1960-pt3",
+"gid": "GPO-CRECB-1960-pt3-10-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt3/pdf/GPO-CRECB-1960-pt3-10-1.pdf",
+"gfirst": 3708,
+"glast": 3808,
+"printed": 3799,
+"title": "Senate: February 29, 1960",
+"date": "1960-02-29",
+"volume": 106,
+"part": "GPO-CRECB-1960-pt3",
+"gid": "GPO-CRECB-1960-pt3-10-1"
+}
+]
+},
+{
+"key": "[[\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt5/pdf/GPO-CRECB-1960-pt5-8-1.pdf\", 6469], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt5/pdf/GPO-CRECB-1960-pt5-8-1.pdf\", 6470], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt5/pdf/GPO-CRECB-1960-pt5-8-1.pdf\", 6471]]",
+"file": "rec/1960-03-24_p6469-6471.pdf",
+"pages": [
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt5/pdf/GPO-CRECB-1960-pt5-8-1.pdf",
+"gfirst": 6425,
+"glast": 6509,
+"printed": 6469,
+"title": "Senate: March 24, 1960",
+"date": "1960-03-24",
+"volume": 106,
+"part": "GPO-CRECB-1960-pt5",
+"gid": "GPO-CRECB-1960-pt5-8-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt5/pdf/GPO-CRECB-1960-pt5-8-1.pdf",
+"gfirst": 6425,
+"glast": 6509,
+"printed": 6470,
+"title": "Senate: March 24, 1960",
+"date": "1960-03-24",
+"volume": 106,
+"part": "GPO-CRECB-1960-pt5",
+"gid": "GPO-CRECB-1960-pt5-8-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt5/pdf/GPO-CRECB-1960-pt5-8-1.pdf",
+"gfirst": 6425,
+"glast": 6509,
+"printed": 6471,
+"title": "Senate: March 24, 1960",
+"date": "1960-03-24",
+"volume": 106,
+"part": "GPO-CRECB-1960-pt5",
+"gid": "GPO-CRECB-1960-pt5-8-1"
+}
+]
+},
+{
+"key": "[[\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1915-pt3-v52/pdf/GPO-CRECB-1915-pt3-v52-6-1.pdf\", 2577], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1915-pt3-v52/pdf/GPO-CRECB-1915-pt3-v52-6-1.pdf\", 2578]]",
+"file": "rec/1915-01-29_p2577-2578.pdf",
+"pages": [
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1915-pt3-v52/pdf/GPO-CRECB-1915-pt3-v52-6-1.pdf",
+"gfirst": 2538,
+"glast": 2660,
+"printed": 2577,
+"title": "Senate: January 29, 1915",
+"date": "1915-01-29",
+"volume": 52,
+"part": "GPO-CRECB-1915-pt3-v52",
+"gid": "GPO-CRECB-1915-pt3-v52-6-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1915-pt3-v52/pdf/GPO-CRECB-1915-pt3-v52-6-1.pdf",
+"gfirst": 2538,
+"glast": 2660,
+"printed": 2578,
+"title": "Senate: January 29, 1915",
+"date": "1915-01-29",
+"volume": 52,
+"part": "GPO-CRECB-1915-pt3-v52",
+"gid": "GPO-CRECB-1915-pt3-v52-6-1"
+}
+]
+},
+{
+"key": "[[\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1915-pt4-v52/pdf/GPO-CRECB-1915-pt4-v52-5-1.pdf\", 3578]]",
+"file": "rec/1915-02-11_p3578.pdf",
+"pages": [
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1915-pt4-v52/pdf/GPO-CRECB-1915-pt4-v52-5-1.pdf",
+"gfirst": 3537,
+"glast": 3579,
+"printed": 3578,
+"title": "Senate: February 11, 1915",
+"date": "1915-02-11",
+"volume": 52,
+"part": "GPO-CRECB-1915-pt4-v52",
+"gid": "GPO-CRECB-1915-pt4-v52-5-1"
+}
+]
+},
+{
+"key": "[[\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1962-pt12/pdf/GPO-CRECB-1962-pt12-9-2.pdf\", 16633], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1962-pt12/pdf/GPO-CRECB-1962-pt12-9-2.pdf\", 16634]]",
+"file": "rec/1962-08-15_p16633-16634.pdf",
+"pages": [
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1962-pt12/pdf/GPO-CRECB-1962-pt12-9-2.pdf",
+"gfirst": 16562,
+"glast": 16660,
+"printed": 16633,
+"title": "Senate: August 15, 1962",
+"date": "1962-08-15",
+"volume": 108,
+"part": "GPO-CRECB-1962-pt12",
+"gid": "GPO-CRECB-1962-pt12-9-2"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1962-pt12/pdf/GPO-CRECB-1962-pt12-9-2.pdf",
+"gfirst": 16562,
+"glast": 16660,
+"printed": 16634,
+"title": "Senate: August 15, 1962",
+"date": "1962-08-15",
+"volume": 108,
+"part": "GPO-CRECB-1962-pt12",
+"gid": "GPO-CRECB-1962-pt12-9-2"
+}
+]
+},
+{
+"key": "[[\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1953-pt5/pdf/GPO-CRECB-1953-pt5-2-1.pdf\", 5820]]",
+"file": "rec/1953-06-01_p5820.pdf",
+"pages": [
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1953-pt5/pdf/GPO-CRECB-1953-pt5-2-1.pdf",
+"gfirst": 5789,
+"glast": 5842,
+"printed": 5820,
+"title": "Senate: June 1, 1953",
+"date": "1953-06-01",
+"volume": 99,
+"part": "GPO-CRECB-1953-pt5",
+"gid": "GPO-CRECB-1953-pt5-2-1"
+}
+]
+},
+{
+"key": "[[\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1947-pt8/pdf/GPO-CRECB-1947-pt8-4-1.pdf\", 10007], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1947-pt8/pdf/GPO-CRECB-1947-pt8-5-1.pdf\", 10128], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1947-pt8/pdf/GPO-CRECB-1947-pt8-5-1.pdf\", 10129]]",
+"file": "rec/1947-07-24_p10007_10128-10129.pdf",
+"pages": [
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1947-pt8/pdf/GPO-CRECB-1947-pt8-4-1.pdf",
+"gfirst": 9895,
+"glast": 10031,
+"printed": 10007,
+"title": "Senate: July 24, 1947",
+"date": "1947-07-24",
+"volume": 93,
+"part": "GPO-CRECB-1947-pt8",
+"gid": "GPO-CRECB-1947-pt8-4-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1947-pt8/pdf/GPO-CRECB-1947-pt8-5-1.pdf",
+"gfirst": 10100,
+"glast": 10190,
+"printed": 10128,
+"title": "Senate: July 25, 1947",
+"date": "1947-07-25",
+"volume": 93,
+"part": "GPO-CRECB-1947-pt8",
+"gid": "GPO-CRECB-1947-pt8-5-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1947-pt8/pdf/GPO-CRECB-1947-pt8-5-1.pdf",
+"gfirst": 10100,
+"glast": 10190,
+"printed": 10129,
+"title": "Senate: July 25, 1947",
+"date": "1947-07-25",
+"volume": 93,
+"part": "GPO-CRECB-1947-pt8",
+"gid": "GPO-CRECB-1947-pt8-5-1"
+}
+]
+},
+{
+"key": "[[\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1947-pt8/pdf/GPO-CRECB-1947-pt8-6-1.pdf\", 10405], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1947-pt8/pdf/GPO-CRECB-1947-pt8-6-1.pdf\", 10406]]",
+"file": "rec/1947-07-26_p10405-10406.pdf",
+"pages": [
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1947-pt8/pdf/GPO-CRECB-1947-pt8-6-1.pdf",
+"gfirst": 10290,
+"glast": 10443,
+"printed": 10405,
+"title": "Senate: July 26, 1947",
+"date": "1947-07-26",
+"volume": 93,
+"part": "GPO-CRECB-1947-pt8",
+"gid": "GPO-CRECB-1947-pt8-6-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1947-pt8/pdf/GPO-CRECB-1947-pt8-6-1.pdf",
+"gfirst": 10290,
+"glast": 10443,
+"printed": 10406,
+"title": "Senate: July 26, 1947",
+"date": "1947-07-26",
+"volume": 93,
+"part": "GPO-CRECB-1947-pt8",
+"gid": "GPO-CRECB-1947-pt8-6-1"
+}
+]
+},
+{
+"key": "[[\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1894-pt8-v26/pdf/GPO-CRECB-1894-pt8-v26-34-1.pdf\", 8620]]",
+"file": "rec/1894-08-20_p8620.pdf",
+"pages": [
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1894-pt8-v26/pdf/GPO-CRECB-1894-pt8-v26-34-1.pdf",
+"gfirst": 8616,
+"glast": 8622,
+"printed": 8620,
+"title": "Senate: August 20, 1894",
+"date": "1894-08-20",
+"volume": 26,
+"part": "GPO-CRECB-1894-pt8-v26",
+"gid": "GPO-CRECB-1894-pt8-v26-34-1"
+}
+]
+},
+{
+"key": "[[\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1890-pt8-v21/pdf/GPO-CRECB-1890-pt8-v21-6-1.pdf\", 7291]]",
+"file": "rec/1890-07-15_p7291.pdf",
+"pages": [
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1890-pt8-v21/pdf/GPO-CRECB-1890-pt8-v21-6-1.pdf",
+"gfirst": 7266,
+"glast": 7292,
+"printed": 7291,
+"title": "Senate: July 15, 1890",
+"date": "1890-07-15",
+"volume": 21,
+"part": "GPO-CRECB-1890-pt8-v21",
+"gid": "GPO-CRECB-1890-pt8-v21-6-1"
+}
+]
+},
+{
+"key": "[[\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1890-pt8-v21/pdf/GPO-CRECB-1890-pt8-v21-13-1.pdf\", 7612]]",
+"file": "rec/1890-07-23_p7612.pdf",
+"pages": [
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1890-pt8-v21/pdf/GPO-CRECB-1890-pt8-v21-13-1.pdf",
+"gfirst": 7585,
+"glast": 7615,
+"printed": 7612,
+"title": "Senate: July 23, 1890",
+"date": "1890-07-23",
+"volume": 21,
+"part": "GPO-CRECB-1890-pt8-v21",
+"gid": "GPO-CRECB-1890-pt8-v21-13-1"
+}
+]
+},
+{
+"key": "[[\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1982-pt5/pdf/GPO-CRECB-1982-pt5-4-2.pdf\", 6167], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1982-pt5/pdf/GPO-CRECB-1982-pt5-4-2.pdf\", 6168], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1982-pt5/pdf/GPO-CRECB-1982-pt5-4-2.pdf\", 6169], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1982-pt5/pdf/GPO-CRECB-1982-pt5-4-2.pdf\", 6170]]",
+"file": "rec/1982-03-31_p6167-6170.pdf",
+"pages": [
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1982-pt5/pdf/GPO-CRECB-1982-pt5-4-2.pdf",
+"gfirst": 6131,
+"glast": 6254,
+"printed": 6167,
+"title": "Senate: March 31, 1982",
+"date": "1982-03-31",
+"volume": 128,
+"part": "GPO-CRECB-1982-pt5",
+"gid": "GPO-CRECB-1982-pt5-4-2"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1982-pt5/pdf/GPO-CRECB-1982-pt5-4-2.pdf",
+"gfirst": 6131,
+"glast": 6254,
+"printed": 6168,
+"title": "Senate: March 31, 1982",
+"date": "1982-03-31",
+"volume": 128,
+"part": "GPO-CRECB-1982-pt5",
+"gid": "GPO-CRECB-1982-pt5-4-2"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1982-pt5/pdf/GPO-CRECB-1982-pt5-4-2.pdf",
+"gfirst": 6131,
+"glast": 6254,
+"printed": 6169,
+"title": "Senate: March 31, 1982",
+"date": "1982-03-31",
+"volume": 128,
+"part": "GPO-CRECB-1982-pt5",
+"gid": "GPO-CRECB-1982-pt5-4-2"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1982-pt5/pdf/GPO-CRECB-1982-pt5-4-2.pdf",
+"gfirst": 6131,
+"glast": 6254,
+"printed": 6170,
+"title": "Senate: March 31, 1982",
+"date": "1982-03-31",
+"volume": 128,
+"part": "GPO-CRECB-1982-pt5",
+"gid": "GPO-CRECB-1982-pt5-4-2"
+}
+]
+},
+{
+"key": "[[\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1942-pt7/pdf/GPO-CRECB-1942-pt7-17-1.pdf\", 8897], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1942-pt7/pdf/GPO-CRECB-1942-pt7-17-1.pdf\", 8898]]",
+"file": "rec/1942-11-17_p8897-8898.pdf",
+"pages": [
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1942-pt7/pdf/GPO-CRECB-1942-pt7-17-1.pdf",
+"gfirst": 8897,
+"glast": 8922,
+"printed": 8897,
+"title": "Senate: November 17, 1942",
+"date": "1942-11-17",
+"volume": 88,
+"part": "GPO-CRECB-1942-pt7",
+"gid": "GPO-CRECB-1942-pt7-17-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1942-pt7/pdf/GPO-CRECB-1942-pt7-17-1.pdf",
+"gfirst": 8897,
+"glast": 8922,
+"printed": 8898,
+"title": "Senate: November 17, 1942",
+"date": "1942-11-17",
+"volume": 88,
+"part": "GPO-CRECB-1942-pt7",
+"gid": "GPO-CRECB-1942-pt7-17-1"
+}
+]
+},
+{
+"key": "[[\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1914-pt12-v51/pdf/GPO-CRECB-1914-pt12-v51-3-1.pdf\", 11590]]",
+"file": "rec/1914-07-03_p11590.pdf",
+"pages": [
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1914-pt12-v51/pdf/GPO-CRECB-1914-pt12-v51-3-1.pdf",
+"gfirst": 11580,
+"glast": 11604,
+"printed": 11590,
+"title": "Senate: July 3, 1914",
+"date": "1914-07-03",
+"volume": 51,
+"part": "GPO-CRECB-1914-pt12-v51",
+"gid": "GPO-CRECB-1914-pt12-v51-3-1"
+}
+]
+},
+{
+"key": "[[\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt12/pdf/GPO-CRECB-1960-pt12-1-1.pdf\", 15430]]",
+"file": "rec/1960-07-01_p15430.pdf",
+"pages": [
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt12/pdf/GPO-CRECB-1960-pt12-1-1.pdf",
+"gfirst": 15293,
+"glast": 15450,
+"printed": 15430,
+"title": "Senate: July 1, 1960",
+"date": "1960-07-01",
+"volume": 106,
+"part": "GPO-CRECB-1960-pt12",
+"gid": "GPO-CRECB-1960-pt12-1-1"
+}
+]
+},
+{
+"key": "[[\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1986-pt17/pdf/GPO-CRECB-1986-pt17-3-2.pdf\", 24908]]",
+"file": "rec/1986-09-19_p24908.pdf",
+"pages": [
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1986-pt17/pdf/GPO-CRECB-1986-pt17-3-2.pdf",
+"gfirst": 24804,
+"glast": 25060,
+"printed": 24908,
+"title": "Senate: September 19, 1986",
+"date": "1986-09-19",
+"volume": 132,
+"part": "GPO-CRECB-1986-pt17",
+"gid": "GPO-CRECB-1986-pt17-3-2"
+}
+]
+},
+{
+"key": "[[\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1962-pt11/pdf/GPO-CRECB-1962-pt11-5-2.pdf\", 14857], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1962-pt11/pdf/GPO-CRECB-1962-pt11-5-2.pdf\", 14858], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1962-pt11/pdf/GPO-CRECB-1962-pt11-5-2.pdf\", 14859], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1962-pt11/pdf/GPO-CRECB-1962-pt11-5-2.pdf\", 14860], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1962-pt11/pdf/GPO-CRECB-1962-pt11-5-2.pdf\", 14861], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1962-pt11/pdf/GPO-CRECB-1962-pt11-5-2.pdf\", 14862], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1962-pt11/pdf/GPO-CRECB-1962-pt11-5-2.pdf\", 14863], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1962-pt11/pdf/GPO-CRECB-1962-pt11-5-2.pdf\", 14864], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1962-pt11/pdf/GPO-CRECB-1962-pt11-5-2.pdf\", 14865], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1962-pt11/pdf/GPO-CRECB-1962-pt11-5-2.pdf\", 14866], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1962-pt11/pdf/GPO-CRECB-1962-pt11-5-2.pdf\", 14867], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1962-pt11/pdf/GPO-CRECB-1962-pt11-5-2.pdf\", 14868], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1962-pt11/pdf/GPO-CRECB-1962-pt11-5-2.pdf\", 14869]]",
+"file": "rec/1962-07-26_p14857-14869.pdf",
+"pages": [
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1962-pt11/pdf/GPO-CRECB-1962-pt11-5-2.pdf",
+"gfirst": 14857,
+"glast": 14869,
+"printed": 14857,
+"title": "Senate: July 26, 1962",
+"date": "1962-07-26",
+"volume": 108,
+"part": "GPO-CRECB-1962-pt11",
+"gid": "GPO-CRECB-1962-pt11-5-2"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1962-pt11/pdf/GPO-CRECB-1962-pt11-5-2.pdf",
+"gfirst": 14857,
+"glast": 14869,
+"printed": 14858,
+"title": "Senate: July 26, 1962",
+"date": "1962-07-26",
+"volume": 108,
+"part": "GPO-CRECB-1962-pt11",
+"gid": "GPO-CRECB-1962-pt11-5-2"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1962-pt11/pdf/GPO-CRECB-1962-pt11-5-2.pdf",
+"gfirst": 14857,
+"glast": 14869,
+"printed": 14859,
+"title": "Senate: July 26, 1962",
+"date": "1962-07-26",
+"volume": 108,
+"part": "GPO-CRECB-1962-pt11",
+"gid": "GPO-CRECB-1962-pt11-5-2"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1962-pt11/pdf/GPO-CRECB-1962-pt11-5-2.pdf",
+"gfirst": 14857,
+"glast": 14869,
+"printed": 14860,
+"title": "Senate: July 26, 1962",
+"date": "1962-07-26",
+"volume": 108,
+"part": "GPO-CRECB-1962-pt11",
+"gid": "GPO-CRECB-1962-pt11-5-2"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1962-pt11/pdf/GPO-CRECB-1962-pt11-5-2.pdf",
+"gfirst": 14857,
+"glast": 14869,
+"printed": 14861,
+"title": "Senate: July 26, 1962",
+"date": "1962-07-26",
+"volume": 108,
+"part": "GPO-CRECB-1962-pt11",
+"gid": "GPO-CRECB-1962-pt11-5-2"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1962-pt11/pdf/GPO-CRECB-1962-pt11-5-2.pdf",
+"gfirst": 14857,
+"glast": 14869,
+"printed": 14862,
+"title": "Senate: July 26, 1962",
+"date": "1962-07-26",
+"volume": 108,
+"part": "GPO-CRECB-1962-pt11",
+"gid": "GPO-CRECB-1962-pt11-5-2"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1962-pt11/pdf/GPO-CRECB-1962-pt11-5-2.pdf",
+"gfirst": 14857,
+"glast": 14869,
+"printed": 14863,
+"title": "Senate: July 26, 1962",
+"date": "1962-07-26",
+"volume": 108,
+"part": "GPO-CRECB-1962-pt11",
+"gid": "GPO-CRECB-1962-pt11-5-2"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1962-pt11/pdf/GPO-CRECB-1962-pt11-5-2.pdf",
+"gfirst": 14857,
+"glast": 14869,
+"printed": 14864,
+"title": "Senate: July 26, 1962",
+"date": "1962-07-26",
+"volume": 108,
+"part": "GPO-CRECB-1962-pt11",
+"gid": "GPO-CRECB-1962-pt11-5-2"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1962-pt11/pdf/GPO-CRECB-1962-pt11-5-2.pdf",
+"gfirst": 14857,
+"glast": 14869,
+"printed": 14865,
+"title": "Senate: July 26, 1962",
+"date": "1962-07-26",
+"volume": 108,
+"part": "GPO-CRECB-1962-pt11",
+"gid": "GPO-CRECB-1962-pt11-5-2"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1962-pt11/pdf/GPO-CRECB-1962-pt11-5-2.pdf",
+"gfirst": 14857,
+"glast": 14869,
+"printed": 14866,
+"title": "Senate: July 26, 1962",
+"date": "1962-07-26",
+"volume": 108,
+"part": "GPO-CRECB-1962-pt11",
+"gid": "GPO-CRECB-1962-pt11-5-2"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1962-pt11/pdf/GPO-CRECB-1962-pt11-5-2.pdf",
+"gfirst": 14857,
+"glast": 14869,
+"printed": 14867,
+"title": "Senate: July 26, 1962",
+"date": "1962-07-26",
+"volume": 108,
+"part": "GPO-CRECB-1962-pt11",
+"gid": "GPO-CRECB-1962-pt11-5-2"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1962-pt11/pdf/GPO-CRECB-1962-pt11-5-2.pdf",
+"gfirst": 14857,
+"glast": 14869,
+"printed": 14868,
+"title": "Senate: July 26, 1962",
+"date": "1962-07-26",
+"volume": 108,
+"part": "GPO-CRECB-1962-pt11",
+"gid": "GPO-CRECB-1962-pt11-5-2"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1962-pt11/pdf/GPO-CRECB-1962-pt11-5-2.pdf",
+"gfirst": 14857,
+"glast": 14869,
+"printed": 14869,
+"title": "Senate: July 26, 1962",
+"date": "1962-07-26",
+"volume": 108,
+"part": "GPO-CRECB-1962-pt11",
+"gid": "GPO-CRECB-1962-pt11-5-2"
+}
+]
+},
+{
+"key": "[[\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1962-pt11/pdf/GPO-CRECB-1962-pt11-6-1.pdf\", 14892], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1962-pt11/pdf/GPO-CRECB-1962-pt11-6-1.pdf\", 14893]]",
+"file": "rec/1962-07-27_p14892-14893.pdf",
+"pages": [
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1962-pt11/pdf/GPO-CRECB-1962-pt11-6-1.pdf",
+"gfirst": 14873,
+"glast": 14948,
+"printed": 14892,
+"title": "Senate: July 27, 1962",
+"date": "1962-07-27",
+"volume": 108,
+"part": "GPO-CRECB-1962-pt11",
+"gid": "GPO-CRECB-1962-pt11-6-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1962-pt11/pdf/GPO-CRECB-1962-pt11-6-1.pdf",
+"gfirst": 14873,
+"glast": 14948,
+"printed": 14893,
+"title": "Senate: July 27, 1962",
+"date": "1962-07-27",
+"volume": 108,
+"part": "GPO-CRECB-1962-pt11",
+"gid": "GPO-CRECB-1962-pt11-6-1"
+}
+]
+},
+{
+"key": "[[\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt1/pdf/GPO-CRECB-1949-pt1-17-1.pdf\", 978]]",
+"file": "rec/1949-02-08_p978.pdf",
+"pages": [
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1949-pt1/pdf/GPO-CRECB-1949-pt1-17-1.pdf",
+"gfirst": 933,
+"glast": 980,
+"printed": 978,
+"title": "Senate: February 8, 1949",
+"date": "1949-02-08",
+"volume": 95,
+"part": "GPO-CRECB-1949-pt1",
+"gid": "GPO-CRECB-1949-pt1-17-1"
+}
+]
+},
+{
+"key": "[[\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1986-pt18/pdf/GPO-CRECB-1986-pt18-4-1.pdf\", 26137], [\"https://www.govinfo.gov/content/pkg/GPO-CRECB-1986-pt18/pdf/GPO-CRECB-1986-pt18-4-1.pdf\", 26138]]",
+"file": "rec/1986-09-25_p26137-26138.pdf",
+"pages": [
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1986-pt18/pdf/GPO-CRECB-1986-pt18-4-1.pdf",
+"gfirst": 26089,
+"glast": 26190,
+"printed": 26137,
+"title": "Senate: September 25, 1986",
+"date": "1986-09-25",
+"volume": 132,
+"part": "GPO-CRECB-1986-pt18",
+"gid": "GPO-CRECB-1986-pt18-4-1"
+},
+{
+"url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1986-pt18/pdf/GPO-CRECB-1986-pt18-4-1.pdf",
+"gfirst": 26089,
+"glast": 26190,
+"printed": 26138,
+"title": "Senate: September 25, 1986",
+"date": "1986-09-25",
+"volume": 132,
+"part": "GPO-CRECB-1986-pt18",
+"gid": "GPO-CRECB-1986-pt18-4-1"
+}
+]
+}
+]

@@ -1,0 +1,84 @@
+{
+ "2.0": {
+  "file": "jrn/70-2_p235.pdf",
+  "size": 1184948,
+  "raw": 1184948,
+  "volume": "SERIALSET-08975_00_00-001-0000-0000",
+  "volume_label": "Senate Journal, 70th Congress, 2d session",
+  "pdf": "https://www.govinfo.gov/content/pkg/SERIALSET-08975_00_00-001-0000-0000/pdf/SERIALSET-08975_00_00-001-0000-0000.pdf",
+  "pages": [
+   {
+    "printed": 235,
+    "idx": 236,
+    "header_ok": "printed",
+    "date_ok": true
+   }
+  ]
+ },
+ "2.1": {
+  "file": "jrn/74-1_p169.pdf",
+  "size": 962979,
+  "raw": 962979,
+  "volume": "SERIALSET-09876_00_00-001-0000-0000",
+  "volume_label": "Senate Journal, 74th Congress, 1st session",
+  "pdf": "https://www.govinfo.gov/content/pkg/SERIALSET-09876_00_00-001-0000-0000/pdf/SERIALSET-09876_00_00-001-0000-0000.pdf",
+  "pages": [
+   {
+    "printed": 169,
+    "idx": 168,
+    "header_ok": "printed",
+    "date_ok": true
+   }
+  ]
+ },
+ "2.3": {
+  "error": "no Journal volume found for 81-1"
+ },
+ "2.5": {
+  "error": "no Journal volume found for 81-1"
+ },
+ "2.7": {
+  "error": "no Journal volume found for 81-1"
+ },
+ "2.9": {
+  "error": "no Journal volume found for 80-2"
+ },
+ "2.11": {
+  "error": "no Journal volume found for 80-2"
+ },
+ "2.13": {
+  "error": "no Journal volume found for 80-1"
+ },
+ "8.1": {
+  "file": "jrn/74-1_p434.pdf",
+  "size": 1052869,
+  "raw": 1052869,
+  "volume": "SERIALSET-09876_00_00-001-0000-0000",
+  "volume_label": "Senate Journal, 74th Congress, 1st session",
+  "pdf": "https://www.govinfo.gov/content/pkg/SERIALSET-09876_00_00-001-0000-0000/pdf/SERIALSET-09876_00_00-001-0000-0000.pdf",
+  "pages": [
+   {
+    "printed": 434,
+    "idx": 433,
+    "header_ok": "printed",
+    "date_ok": true
+   }
+  ]
+ },
+ "23.0": {
+  "file": "jrn/74-1_p434.pdf",
+  "size": 1052869,
+  "raw": 1052869,
+  "volume": "SERIALSET-09876_00_00-001-0000-0000",
+  "volume_label": "Senate Journal, 74th Congress, 1st session",
+  "pdf": "https://www.govinfo.gov/content/pkg/SERIALSET-09876_00_00-001-0000-0000/pdf/SERIALSET-09876_00_00-001-0000-0000.pdf",
+  "pages": [
+   {
+    "printed": 434,
+    "idx": 433,
+    "header_ok": "printed",
+    "date_ok": true
+   }
+  ]
+ }
+}

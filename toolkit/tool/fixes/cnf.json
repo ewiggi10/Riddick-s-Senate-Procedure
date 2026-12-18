@@ -1,0 +1,1035 @@
+{
+ "config": {
+  "running_head": [
+   "CONFERENCES AND CONFERENCE REPORTS",
+   "CONFIRMATIONS"
+  ],
+  "part": 31,
+  "kw_main": "conference",
+  "keywords": [
+   [
+    "conference",
+    "[Cc]onference"
+   ],
+   [
+    "conferees",
+    "[Cc]onferees"
+   ]
+  ],
+  "word_fixes": {
+   "452": [
+    [
+     "order.s",
+     "order. @8"
+    ]
+   ],
+   "466": [
+    [
+     "House,loo",
+     "House, @100"
+    ]
+   ],
+   "456": [
+    [
+     "*",
+     "*",
+     null,
+     330.66,
+     10.44
+    ],
+    [
+     "*",
+     "*",
+     null,
+     330.66,
+     10.44
+    ],
+    [
+     "*.",
+     "*.",
+     null,
+     330.66,
+     10.44
+    ],
+    [
+     "*",
+     "*",
+     null,
+     365.28,
+     10.44
+    ],
+    [
+     "*",
+     "*",
+     null,
+     367.97,
+     10.44
+    ],
+    [
+     "*\"",
+     "*\"",
+     null,
+     365.28,
+     10.44
+    ]
+   ],
+   "471": [
+    [
+     "*",
+     "*",
+     null,
+     423.47,
+     10.53
+    ],
+    [
+     "*",
+     "*",
+     null,
+     423.47,
+     10.53
+    ],
+    [
+     "*\"",
+     "*\"",
+     null,
+     423.47,
+     10.53
+    ]
+   ],
+   "493": [
+    [
+     "517",
+     ""
+    ]
+   ],
+   "460": [
+    [
+     ".",
+     "",
+     null,
+     515.2
+    ]
+   ],
+   "489": [
+    [
+     "j",
+     ""
+    ]
+   ]
+  },
+  "subhead_h": [
+   9.4,
+   9.95
+  ],
+  "subhead_kinds": [
+   "small",
+   "body"
+  ],
+  "force": {
+   "Conferences": "topic",
+   "Motion To Consider:": "subhead",
+   "Papers Must Be in Possession of Body:": "subhead",
+   "Precedence Over Other Business:": "subhead",
+   "Suspends Other Business But Does Not Displace:": "subhead",
+   "Tabling of:": "subhead"
+  },
+  "toc_opening": [
+   "Rule "
+  ],
+  "head_break": [
+   "Motion To Consider:"
+  ],
+  "law_targets": {
+   "309": [
+    "rule-XXVIII"
+   ]
+  }
+ },
+ "footnote_pages": {
+  "453": [
+   [
+    10,
+    "March 22, 1983, 98-1, Record, p. 6628."
+   ],
+   [
+    11,
+    "See Oct. 17, 1972, 92-2, Record, p. 36848."
+   ],
+   [
+    12,
+    "July 24, 1914, 63-2, Record, pp. 12606-09; Feb. 25, 1885, 48-2, Record, p. 2119; see also Sept. 19, 1962, 87-2, Record, pp. 19913-14."
+   ],
+   [
+    13,
+    "See July 30, 1959, 86-1, Record, pp. 14698-99."
+   ],
+   [
+    14,
+    "See Sept. 19, 1962, 87-2, Record, pp. 19913-14."
+   ],
+   [
+    15,
+    "Sept. 29, 1966, 89-2, Record, pp. 24403-04."
+   ]
+  ],
+  "454": [
+   [
+    16,
+    "See Sept. 22, 1961, 87-1, Record, p. 20773."
+   ],
+   [
+    17,
+    "See Oct. 17, 1972, 92-2, Record, p. 36848."
+   ],
+   [
+    18,
+    "See Oct. 9, 1968, 90-2, Record, pp. 30188-89."
+   ],
+   [
+    19,
+    "Ibid."
+   ],
+   [
+    20,
+    "Ibid."
+   ],
+   [
+    21,
+    "Ibid."
+   ],
+   [
+    22,
+    "See June 10, 1938, 75-3, Record, p. 8769."
+   ],
+   [
+    23,
+    "June 18, 1968, 90-2, Record, pp. 17618-24."
+   ]
+  ],
+  "490": [
+   [
+    295,
+    "See proceedings of the House and Senate on H.R. 15390 found in Record of June 30, 1972."
+   ],
+   [
+    296,
+    "Aug. 1, 1894, 53-2, Record, p. 8065; see Feb. 10, 1938, 75-3, Record, p. 1748."
+   ],
+   [
+    297,
+    "May 18, 1910, 61-2 Record, p. 6443."
+   ],
+   [
+    298,
+    "Mar. 2, 1901, 56-2, Journal, p. 265, Record, pp. 3490-92, 3496, 3705."
+   ],
+   [
+    299,
+    "July 31, 1935, 74-1, Record, pp. 12237-38."
+   ],
+   [
+    300,
+    "May 29, 1944, 78-2, Journal, p. 283, Record, p. 5079."
+   ],
+   [
+    301,
+    "Feb. 7 and 11, 1919, 65-3, Journal, p. 141, Record, pp. 2897, 3116."
+   ],
+   [
+    302,
+    "Feb. 20, 1907, 59-2, Journal, p. 318, Record, p. 3449."
+   ],
+   [
+    303,
+    "May 21, 1908, 60-1, Record, p. 6668; June 2, 1906, 59-1, Journal, pp. 553-57; July 27, 1955, 84-1, Record, p. 11853; June 3, 1952, 82-2, Record, p. 6628; Oct. 10, 1951, 82-1, Record, pp. 12983-84; Aug. 20, 1951, 82-1, Record, p. 10466; Sept. 22, 1950, 81-2, Record, p. 15480; Aug. 5, 1935, 74-1, Journal, p. 573, Record, p. 12486; Mar. 1, 1933, 72-2, Journal, p. 282, Record, p. 5469: Feb. 24, 1933, 72-2, Journal, p. 239, Record, p. 4890; May 17, 1924, 68-1, Journal, pp. 360-61, Record, p. 8790."
+   ]
+  ]
+ },
+ "markers": {
+  "8": {
+   "page": 452,
+   "replace": "@8"
+  },
+  "16": {
+   "page": 454,
+   "replace": "IS"
+  },
+  "100": {
+   "page": 466,
+   "replace": "@100"
+  }
+ },
+ "seqs": [
+  [
+   [
+    "V",
+    "ote"
+   ],
+   [
+    "Vote"
+   ]
+  ],
+  [
+   [
+    "confer-'",
+    "ees"
+   ],
+   [
+    "conferees"
+   ]
+  ],
+  [
+   [
+    "do",
+    "SO."
+   ],
+   [
+    "do",
+    "so."
+   ]
+  ],
+  [
+   [
+    "also\"",
+    "Amendments"
+   ],
+   [
+    "also",
+    "\"Amendments"
+   ]
+  ],
+  [
+   [
+    "unani-",
+    ".",
+    "mous"
+   ],
+   [
+    "unani-",
+    "mous"
+   ]
+  ],
+  [
+   [
+    "official",
+    "papers.",
+    "are"
+   ],
+   [
+    "official",
+    "papers",
+    "are"
+   ]
+  ],
+  [
+   [
+    "Senate'",
+    "Agrees",
+    "to'"
+   ],
+   [
+    "Senate",
+    "'Agrees",
+    "to'"
+   ]
+  ],
+  [
+   [
+    "follows:",
+    "."
+   ],
+   [
+    "follows:"
+   ]
+  ],
+  [
+   [
+    "disagree-",
+    ".",
+    "ment"
+   ],
+   [
+    "disagree-",
+    "ment"
+   ]
+  ]
+ ],
+ "tokens": {
+  "appmved": "approved",
+  "Senate-Not": "Senate—Not",
+  "interest,'": "interest,",
+  "added),": "added).",
+  "matter-that": "matter—that",
+  "l(a),": "1(a),",
+  "of-that": "of—that",
+  "conference:-When": "conference. When",
+  "call-a": "call—a",
+  "Question-Appointment": "Question—Appointment",
+  "Modify-Not": "Modify—Not",
+  "Representatiyes": "Representatives",
+  "Houseor": "House- or",
+  "to--by": "to by",
+  "House-the": "House—the",
+  "reports-unless": "reports—unless"
+ },
+ "fn_replace": {
+  "65": [
+   [
+    "pp: 2931",
+    "pp. 2931"
+   ]
+  ],
+  "83": [
+   [
+    "Feb\\.n,",
+    "Feb. 11,"
+   ],
+   [
+    "176 3-79",
+    "1763-79"
+   ]
+  ],
+  "99": [
+   [
+    "192 2",
+    "1922"
+   ]
+  ],
+  "167": [
+   [
+    "10nO",
+    "10110"
+   ]
+  ],
+  "181": [
+   [
+    "Journa4p\\.",
+    "Journal, p."
+   ]
+  ],
+  "237": [
+   [
+    "Journa~p\\.",
+    "Journal, p."
+   ]
+  ],
+  "250": [
+   [
+    "p\\.·245",
+    "p. 245"
+   ]
+  ],
+  "253": [
+   [
+    "PI>\\.",
+    "pp."
+   ]
+  ],
+  "254": [
+   [
+    "Dec\\.n,",
+    "Dec. 11,"
+   ]
+  ],
+  "255": [
+   [
+    "; \\.Feb\\.",
+    "; Feb."
+   ]
+  ],
+  "281": [
+   [
+    "cJso",
+    "also"
+   ]
+  ],
+  "307": [
+   [
+    "ofS\\.",
+    "of S."
+   ]
+  ],
+  "311": [
+   [
+    "92-'2",
+    "92-2"
+   ]
+  ],
+  "317": [
+   [
+    "Sept:",
+    "Sept."
+   ]
+  ],
+  "152": [
+   [
+    "Apr; 22",
+    "Apr: 22"
+   ]
+  ]
+ },
+ "day_cites": {
+  "80": [
+   {
+    "span": "July 27, 1866, 39-1, Globe, pp. 4225-26, 4267",
+    "kind": "record",
+    "dates": "July 27, 1866",
+    "sess": "39-1",
+    "pages": "pp. 4225-26, 4267"
+   },
+   {
+    "span": "Journal, p. 765",
+    "kind": "journal",
+    "dates": "July 27, 1866",
+    "sess": "39-1",
+    "pages": "p. 765"
+   }
+  ],
+  "81": [
+   {
+    "span": "June 8, 1872, 42-3, Globe, pp. 396, 404, 608-09",
+    "kind": "record",
+    "dates": "June 8, 1872",
+    "sess": "42-3",
+    "pages": "pp. 396, 404, 608-09"
+   }
+  ],
+  "152": [
+   {
+    "span": "Apr: 22, 1914, 63-2, Record, p. 7068",
+    "kind": "record",
+    "dates": "Apr. 22, 1914",
+    "sess": "63-2",
+    "pages": "p. 7068"
+   }
+  ],
+  "200": [
+   {
+    "span": "Nov. 19; 1987, 100-1, Record, p. S 16493",
+    "kind": "record",
+    "dates": "Nov. 19, 1987",
+    "sess": "100-1",
+    "pages": "p. S 16493"
+   }
+  ],
+  "265": [
+   "January 6, 1973"
+  ],
+  "295": [
+   "June 30, 1972"
+  ]
+ },
+ "cite_fixes": {
+  "45.1": {
+   "dates": [
+    [
+     1900,
+     5,
+     14
+    ]
+   ],
+   "pages": [
+    [
+     5523,
+     5523
+    ]
+   ],
+   "note": "Riddick's prints “Record, p. 5223” for May 14, 1900, but p. 5223 is in the Senate's proceedings of May 7, 1900 and says nothing of conferees. Page 5523 is in the House's proceedings of May 14, 1900: there the message from the Senate announces “that Mr. Hansbrough had been excused from further service, on his own request, as a conferee” on H. R. 6250 and that the President pro tempore had appointed another Senator in his place, which is what the text describes. The digits 2 and 5 look swapped. Page 5523 is shown."
+  },
+  "48.0": {
+   "sess": "51-1",
+   "note": "Riddick's prints the session as “51-2.” September 10, 1890 fell in the 51st Congress's 1st session (December 1889 to October 1, 1890); the 2d session began in December 1890. The page shown is p. 515 of the 1st session's Journal."
+  },
+  "81.1": {
+   "dates": [
+    [
+     1886,
+     12,
+     9
+    ]
+   ],
+   "note": "Riddick's gives no date for “49-2, Record, pp. 67-68.” In the 49th Congress's 2d session these pages are in the Senate's proceedings of December 9, 1886 (pp. 54–68), shown here."
+  },
+  "81.2": {
+   "nofile": true,
+   "source": "Congressional Globe",
+   "note": "In 1872 and 1873 the Senate's debates were printed in the Congressional Globe; the Congressional Record began in 1873. govinfo.gov has the Record but not the Globe, so these pages cannot be shown here. The Library of Congress has the Globe online, in “A Century of Lawmaking for a New Nation.” Riddick's prints “June 8, 1872, 42-3”: June 8, 1872 fell in the 42d Congress's 2d session, which ended on June 10, 1872; the 3d session ran from December 1872 to March 1873. The cited pages could not be checked here.",
+   "check": "The Congressional Globe (1833–1873) is not on govinfo.gov.",
+   "copy": "Cong. Globe, 42d Cong., 3d Sess. 396, 404, 608–09 (1872)"
+  },
+  "80.2": {
+   "nofile": true,
+   "source": "Congressional Globe",
+   "note": "In 1866 the Senate's debates were printed in the Congressional Globe; the Congressional Record, which began in 1873, came later. govinfo.gov has the Record but not the Globe, so these pages cannot be shown here. The Library of Congress has the Globe online, in “A Century of Lawmaking for a New Nation.” The Senate Journal page of the same day (p. 765) is shown with the next citation.",
+   "check": "The Congressional Globe (1833–1873) is not on govinfo.gov.",
+   "copy": "Cong. Globe, 39th Cong., 1st Sess. 4225–26, 4267 (1866)"
+  },
+  "84.0": {
+   "dates": [
+    [
+     1968,
+     3,
+     4
+    ]
+   ],
+   "pages": [
+    [
+     4959,
+     4959
+    ]
+   ],
+   "note": "Riddick's prints “Mar. 4, 1968, 90-2, Record, p. 4559,” but p. 4559 is in the Senate's proceedings of February 28, 1968 (a speech on judicial reform) and has nothing on conferences. Page 4959, in the proceedings of March 4, 1968, has the ruling: Senator Dirksen asks whether titles II and III of the civil rights bill would be in conference, and the Presiding Officer answers, “If the titles were inserted by the Senate in the House bill, then the titles would be a matter for the conferees to handle in conference.” The digits 5 and 9 look swapped. Page 4959 is shown."
+  },
+  "103.1": {
+   "sess": "48-1",
+   "note": "Riddick's prints the session as “46-1.” May 13, 1884 fell in the 48th Congress's 1st session, as the footnote's first citation (May 8, 1884, 48-1) has it; the 46th Congress had ended in 1881. The pages shown are pp. 642–643 of the 48th Congress's 1st-session Journal."
+  },
+  "132.0": {
+   "pages": [
+    [
+     2277,
+     2277
+    ]
+   ],
+   "note": "Riddick's prints “p. 2279,” but p. 2279 of February 28, 1885 holds only reports of committees. The exchange the text describes is on p. 2277, at the start of that day: Senator Hale rises “to present a privileged report—the conference report upon the agricultural appropriation bill,” and the President pro tempore holds that “the higher privilege is the laying before the Senate bills from the House of Representatives and other formal matters on the table,” under Rule VII. Page 2277 is shown."
+  },
+  "159.0": {
+   "note": "Riddick's prints “Nov. 11, 1918,” but pp. 11580–11581 of the 1918 Record are in the Senate's proceedings of Monday, November 18, 1918 (pp. 11574–11599), where the Vice President reads the new rule on calling the calendar on Mondays. The pages shown are those of November 18."
+  },
+  "215.0": {
+   "dates": [
+    [
+     1868,
+     1,
+     22
+    ]
+   ],
+   "note": "Riddick's prints the year as “1968.” The 40th Congress's 2d session sat in 1867–68, and Cleaves' Manual, cited in the same footnote, gives this ruling as “40th Cong., 2d sess., S. Jour., p. 119.” The pages shown are pp. 119–120 of that Journal, January 22, 1868."
+  },
+  "237.11": {
+   "dates": [
+    [
+     1903,
+     2,
+     26
+    ]
+   ],
+   "note": "Riddick's prints the year as “1908.” The 57th Congress's 2d session sat in 1902–03; footnote 152 cites the same day correctly as “Feb. 26, 1903, 57-2.” The page shown is p. 219 of that session's Journal."
+  },
+  "237.12": {
+   "dates": [
+    [
+     1903,
+     2,
+     26
+    ]
+   ],
+   "note": "Riddick's prints the year as “1908.” The 57th Congress's 2d session sat in 1902–03; footnote 152 cites the same day correctly as “Feb. 26, 1903, 57-2, Record, p. 2702.” Page 2704 of February 26, 1903 has Senator Lodge's conference report on the naturalization bill being read; it is shown here. (Page 2704 of the 1908 Record, in the House's proceedings of February 29, 1908, has nothing on it.)"
+  },
+  "237.16": {
+   "pages": [
+    [
+     3103,
+     3103
+    ]
+   ],
+   "note": "Riddick's prints “Record, p. 3702,” but the Record of the 56th Congress's 2d session ends at p. 3606 (March 3, 1901), so there is no p. 3702. The Senate's proceedings of February 27, 1901, the date cited, are on pp. 3098–3155; on p. 3103 a conference report is presented and, at Senator Pettigrew's request, goes over and is ordered printed, which matches the text and the Journal page cited (p. 229). Page 3103 is shown."
+  },
+  "237.17": {
+   "dates": [
+    [
+     1890,
+     12,
+     20
+    ]
+   ],
+   "note": "Riddick's prints the year as “1891.” The 51st Congress's 2d session sat from December 1890 to March 1891, so its p. 41 falls in December 1890: the page shown is p. 41 of that session's Journal, December 20, 1890."
+  },
+  "273.16": {
+   "dates": [
+    [
+     1951,
+     1,
+     2
+    ]
+   ],
+   "pages": [
+    [
+     17132,
+     17132
+    ]
+   ],
+   "note": "Riddick's prints “p. 17135,” a page of the House's proceedings of January 2, 1951 that has only tributes to a Member. The ruling is three pages earlier, on p. 17132: Mr. Keating offers a motion to recommit a conference report, and the Speaker says “that the Senate has already acted upon this conference report, so a motion to recommit is not in order in the House.” This is a House precedent; page 17132 is shown."
+  },
+  "277.0": {
+   "sess": "77-2",
+   "note": "Riddick's prints the session as “72-2.” June 8, 1942 fell in the 77th Congress's 2d session; the 72d Congress sat in 1931–33. The date and page numbers are right, so these are the cited pages."
+  },
+  "298.1": {
+   "pages": [
+    [
+     3490,
+     3492
+    ],
+    [
+     3496,
+     3496
+    ]
+   ],
+   "note": "Riddick's prints “pp. 3490-92, 3496, 3705.” The Record of the 56th Congress's 2d session ends at p. 3606 (March 3, 1901), so there is no p. 3705; pages 3490–3492 and 3496 are shown. govinfo.gov files them with the Record of March 3, 1901: the Senate's session that began on Saturday, March 2 ran on into Sunday, March 3."
+  },
+  "317.1": {
+   "pages": [
+    [
+     10004,
+     10004
+    ]
+   ],
+   "note": "Riddick's prints “p. 1004.” Page 1004 of the 1890 Record is in the House's proceedings of January 31, 1890. The Senate's proceedings of September 12, 1890, the date cited, are on pp. 9975–10004, and their last page, p. 10004, is shown. A digit looks dropped."
+  },
+  "265.1": {
+   "pages": [
+    [
+     437,
+     437
+    ]
+   ],
+   "note": "Riddick's cites only “Record for January 6, 1973,” with no page. Page 437 of that day has the unanimous-consent order the text describes: that during the 93d Congress, notwithstanding the Legislative Reorganization Act, “conference reports and statements accompanying them not be printed as Senate reports when the House of Representatives acts first on such reports.” It is shown here."
+  },
+  "295.0": {
+   "pages": [
+    [
+     23572,
+     23572
+    ],
+    [
+     23716,
+     23716
+    ],
+    [
+     23725,
+     23725
+    ]
+   ],
+   "note": "Riddick's cites the “proceedings of the House and Senate on H.R. 15390 found in Record of June 30, 1972,” with no page. Three pages of that day are shown: p. 23572, where the Senate receives the House's message disagreeing to the Senate's amendments to H.R. 15390 (the public debt limit bill) and asking a conference; p. 23716, in the House's proceedings, the conference report (H. Rept. 92-1215), with both Senate amendments “reported in disagreement”; and p. 23725, where Mr. Mills moves “that the House recede and concur” in Senate amendment numbered 2."
+  },
+  "61.0": {
+   "nofile": true,
+   "source": "Congressional Record (daily edition)",
+   "copy": "135 Cong. Rec. S10964 (daily ed. Sept. 12, 1989)",
+   "check": "The daily edition of the Record for 1989 is not on govinfo.gov, and no matching passage was found in the permanent edition's Senate proceedings of September 12, 1989 (vol. 135, pp. 19974–20094).",
+   "note": "Riddick's cites the daily edition of the Record, page S 10964 of September 12, 1989. The daily edition is not online for 1989, so a citation like this one is normally shown through the same proceedings in the permanent edition, found by their wording. A search of the Senate's proceedings for that day in the permanent edition (vol. 135, pp. 19974–20094) found no passage in which conferees are appointed, so no page can be shown for this citation."
+  },
+  "152.2": {
+   "law": "rule-XXVIII",
+   "note": "Riddick's cites this rule twice by the number “XXVII.” Footnote 152 prints “Rule XXVII, par. 1,” the number the rule on conference reports had in the years of the rulings that footnote cites (1901–1914; the Record of February 28, 1885, p. 2277, has it read as Rule XXVII); the Senate's rules were later renumbered, and in the 1995 Manual shown here the same paragraph 1 is in Rule XXVIII. The text on p. 484 says “under Rule XXVII, paragraph 2” for a ruling of December 11, 1985 (footnote 254), but by then the rule was already numbered XXVIII: the Record of that day (p. 35870) speaks of “rule 28, paragraph 2 of the Standing Rules.” Both are linked to Rule XXVIII."
+  },
+  "105.1": {
+   "note": "govinfo.gov has the Senate Journal only up to 1946. A search of the Record's Senate proceedings for August 2, 1955 found no passage in which the Senate disagrees to a House amendment and agrees to a conference the House asked for; the nearest (p. 12839) has the Senate disagreeing to a House amendment and asking for the conference itself. So no page is shown for this citation."
+  },
+  "115.0": {
+   "note": "govinfo.gov has the Senate Journal only up to 1946. A search of the Record's Senate proceedings for July 22, 1955 found no passage in which the Senate disagrees to House amendments and asks a conference, so no page is shown for this citation."
+  },
+  "250.1": {
+   "dates": [
+    [
+     1930,
+     6,
+     4
+    ],
+    [
+     1930,
+     6,
+     5
+    ]
+   ],
+   "note": "Riddick's prints “June 21 and 22, 1930,” but pp. 421 and 425 of the Senate Journal of the 71st Congress, 2d session, are in the proceedings of June 4 and 5, 1930 (p. 421 opens the calendar day of Thursday, June 5, 1930). Footnote 253 cites these same two pages as “June 4 and 5, 1930.” The pages shown are pp. 421 and 425."
+  },
+  "107.1": {
+   "note": "Page 14 holds the end of the Senate's proceedings of December 3, 1902. Page 30 is in the proceedings of December 15, 1902 (its running head reads “December 15”); Riddick's gives no separate date for it. Both pages are shown as cited."
+  },
+  "303.2": {
+   "dates": [
+    [
+     1955,
+     7,
+     28
+    ]
+   ],
+   "note": "Riddick's dates this July 27, 1955, but the page is in the House's proceedings of July 28, 1955, where the conference report is printed with the conferees' signatures. The page number is as printed, so this is the cited page."
+  },
+  "303.3": {
+   "dates": [
+    [
+     1952,
+     6,
+     5
+    ]
+   ],
+   "note": "Riddick's dates this June 3, 1952, but the page is in the House's proceedings of June 5, 1952, where the conference report is printed with the conferees' signatures. The page number is as printed, so this is the cited page."
+  },
+  "303.4": {
+   "dates": [
+    [
+     1951,
+     10,
+     11
+    ]
+   ],
+   "note": "Riddick's dates this October 10, 1951, but the page is in the House's proceedings of October 11, 1951, where the conference report is printed with the conferees' signatures. The page number is as printed, so this is the cited page."
+  },
+  "303.5": {
+   "dates": [
+    [
+     1951,
+     8,
+     21
+    ]
+   ],
+   "note": "Riddick's dates this August 20, 1951, but the page is in the House's proceedings of August 21, 1951, where the conference report is printed with the conferees' signatures. The page number is as printed, so this is the cited page."
+  },
+  "92.2": {
+   "why": "govinfo.gov's U.S. Serial Set lists this session's Senate Journal under Serial No. 3724, but that volume's scan is the House Journal for the session"
+  },
+  "108.4": {
+   "why": "govinfo.gov's U.S. Serial Set lists this session's Senate Journal under Serial No. 3724, but that volume's scan is the House Journal for the session"
+  },
+  "104.0": {
+   "why": "govinfo.gov's U.S. Serial Set lists this session's Senate Journal under Serial No. 3724, but that volume's scan is the House Journal for the session"
+  },
+  "104.1": {
+   "why": "govinfo.gov's U.S. Serial Set lists this session's Senate Journal under Serial No. 3724, but that volume's scan is the House Journal for the session"
+  },
+  "269.0": {
+   "why": "govinfo.gov's U.S. Serial Set lists this session's Senate Journal under Serial No. 3724, but that volume's scan is the House Journal for the session"
+  }
+ },
+ "extra_notes": {
+  "61.1": "The date Riddick's gives, April 10, 1946, is the day the Senate insisted on its amendments to the veterans' emergency housing bill and asked for a conference; the President pro tempore said then that “the conferees will be appointed later” (p. 3434 of that day). The page cited, p. 3693, is in the proceedings of April 15, 1946, under the heading “Veterans' Emergency Housing Act of 1946—Appointment of Conferees,” where they were named."
+ },
+ "page_notes": {
+  "5523": "Page 5523 is in the House's proceedings of May 14, 1900: the House is told by message that the Senate had changed one of its conferees.",
+  "5668": "Page 5668 is in the House's proceedings of May 17, 1900: the House is told by message that the Senate had excused Mr. Sewell as a conferee on the Army appropriation bill and appointed Mr. Proctor in his place.",
+  "17132": "Page 17132 is in the House's proceedings of January 2, 1951: Riddick's cites a ruling of the Speaker.",
+  "23716": "Page 23716 is in the House's proceedings of June 30, 1972: Riddick's cites “the proceedings of the House and Senate” on H.R. 15390.",
+  "23725": "Page 23725 is in the House's proceedings of June 30, 1972: Riddick's cites “the proceedings of the House and Senate” on H.R. 15390.",
+  "rec/1940-08-22_p10763.pdf#10763": "A House page: the running head reads “Congressional Record — House.” It is in the House's proceedings of August 22, 1940. Riddick's cites it as a House precedent (footnote 7).",
+  "rec/1938-06-10_p8769.pdf#8769": "A House page: the running head reads “Congressional Record — House.” It is in the House's proceedings of June 10, 1938. Riddick's cites the House's ruling here: the Speaker holds that a Senate amendment reported in disagreement is not subject to a point of order that the conferees exceeded their authority (footnote 22).",
+  "rec/1906-05-29_p7591_7627.pdf#7627": "A House page: the running head reads “Congressional Record — House.” It is in the House's proceedings of May 29, 1906. It carries the message from the Senate about the Senate's conferees, which footnote 45 cites.",
+  "rec/1950-08-07_p11894-11895.pdf#11894": "A House page: the running head reads “Congressional Record — House.” It is in the House's proceedings of August 7, 1950. Here the House names its conferees on the 1951 general appropriation bill (H.R. 7786), a separate set for each chapter, which footnote 46 cites.",
+  "rec/1950-08-07_p11894-11895.pdf#11895": "A House page: the running head reads “Congressional Record — House.” It is in the House's proceedings of August 7, 1950. Here the House names its conferees on the 1951 general appropriation bill (H.R. 7786), a separate set for each chapter, which footnote 46 cites.",
+  "rec/1950-08-07_p11894-11895_11949-11950.pdf#11894": "A House page: the running head reads “Congressional Record — House.” It is in the House's proceedings of August 7, 1950. Here the House names its conferees on the 1951 general appropriation bill (H.R. 7786), a separate set for each chapter, which footnote 51 cites; the Senate's appointment follows on pp. 11949–11950.",
+  "rec/1950-08-07_p11894-11895_11949-11950.pdf#11895": "A House page: the running head reads “Congressional Record — House.” It is in the House's proceedings of August 7, 1950. Here the House names its conferees on the 1951 general appropriation bill (H.R. 7786), a separate set for each chapter, which footnote 51 cites; the Senate's appointment follows on pp. 11949–11950.",
+  "rec/1904-03-07_p2931-2932_2994.pdf#2931": "A House page: the running head reads “Congressional Record — House.” It is in the House's proceedings of March 7, 1904. Footnote 65 cites the House's proceedings on these pages, where a conference report is debated on a point of order; the Senate's page, p. 2994, follows.",
+  "rec/1904-03-07_p2931-2932_2994.pdf#2932": "A House page: the running head reads “Congressional Record — House.” It is in the House's proceedings of March 7, 1904. Footnote 65 cites the House's proceedings on these pages, where a conference report is debated on a point of order; the Senate's page, p. 2994, follows.",
+  "rec/1915-03-02_p5201-5208.pdf#5201": "A House page: the running head reads “Congressional Record — House.” It is in the House's proceedings of March 2, 1915. Riddick's cites these pages as a House precedent (footnote 66).",
+  "rec/1915-03-02_p5201-5208.pdf#5204": "A House page: the running head reads “Congressional Record — House.” It is in the House's proceedings of March 2, 1915. Riddick's cites these pages as a House precedent (footnote 66).",
+  "rec/1915-03-02_p5201-5208.pdf#5206": "A House page: the running head reads “Congressional Record — House.” It is in the House's proceedings of March 2, 1915. Riddick's cites these pages as a House precedent (footnote 66).",
+  "rec/1915-03-02_p5201-5208.pdf#5207": "A House page: the running head reads “Congressional Record — House.” It is in the House's proceedings of March 2, 1915. Riddick's cites these pages as a House precedent (footnote 66).",
+  "rec/1917-01-12_p1291-1294.pdf#1291": "A House page: the running head reads “Congressional Record — House.” It is in the House's proceedings of January 12, 1917. Riddick's cites these pages as a House precedent (footnote 66).",
+  "rec/1917-01-12_p1291-1294.pdf#1292": "A House page: the running head reads “Congressional Record — House.” It is in the House's proceedings of January 12, 1917. Riddick's cites these pages as a House precedent (footnote 66).",
+  "rec/1917-01-12_p1291-1294.pdf#1293": "A House page: the running head reads “Congressional Record — House.” It is in the House's proceedings of January 12, 1917. Riddick's cites these pages as a House precedent (footnote 66).",
+  "rec/1959-06-23_p11615.pdf#11615": "A House page: the running head reads “Congressional Record — House.” It is in the House's proceedings of June 23, 1959. Footnote 67 cites the House's debate here on the conferees' authority over the $500,000 scholarship item.",
+  "rec/1950-02-28_p2510.pdf#2510": "A House page: the running head reads “Congressional Record — House.” It is in the House's proceedings of February 28, 1950. Riddick's cites it as a House precedent (footnote 76).",
+  "rec/1947-06-04_p6381-6382.pdf#6381": "A House page: the running head reads “Congressional Record — House.” It is in the House's proceedings of June 4, 1947. Footnote 82 cites the House's ruling here on a conference report on a bill amended by a substitute.",
+  "rec/1947-06-04_p6381-6382.pdf#6382": "A House page: the running head reads “Congressional Record — House.” It is in the House's proceedings of June 4, 1947. Footnote 82 cites the House's ruling here on a conference report on a bill amended by a substitute.",
+  "rec/1940-08-12_p10174-10177.pdf#10174": "A House page: the running head reads “Congressional Record — House.” It is in the House's proceedings of August 12, 1940. Footnote 82 cites the House's ruling here on a conference substitute.",
+  "rec/1940-08-12_p10174-10177.pdf#10176": "A House page: the running head reads “Congressional Record — House.” It is in the House's proceedings of August 12, 1940. Footnote 82 cites the House's ruling here on a conference substitute.",
+  "rec/1940-08-12_p10174-10177.pdf#10177": "A House page: the running head reads “Congressional Record — House.” It is in the House's proceedings of August 12, 1940. Footnote 82 cites the House's ruling here on a conference substitute.",
+  "rec/1897-01-15_p833-834.pdf#833": "A House page: the running head reads “Congressional Record — House.” It is in the House's proceedings of January 15, 1897. Footnote 113 cites the House's debate here on a Senate request for a conference.",
+  "rec/1897-01-15_p833-834.pdf#834": "A House page: the running head reads “Congressional Record — House.” It is in the House's proceedings of January 15, 1897. Footnote 113 cites the House's debate here on a Senate request for a conference.",
+  "rec/1880-06-09_p4315_4346.pdf#4346": "A House page: the running head reads “Congressional Record — House.” It is in the House's proceedings of June 9, 1880. It carries the House's proceedings on the conference, which footnote 124 cites; the Senate's page, p. 4315, comes first.",
+  "rec/1961-04-20_p6496.pdf#6496": "A House page: the running head reads “Congressional Record — House.” It is in the House's proceedings of April 20, 1961. Footnote 125 cites it as the occasion when the House, which had asked for the conference, acted first on the report.",
+  "rec/1914-04-22_p7068_7076.pdf#7076": "The running head reads “Congressional Record — House.” The Senate's proceedings of that day end on this page, under a “House” running head, and the House's begin.",
+  "rec/1935-07-29_p12007-12013.pdf#12007": "A House page: the running head reads “Congressional Record — House.” It is in the House's proceedings of July 29, 1935. Riddick's cites these pages as a House precedent (footnotes 239 and 242).",
+  "rec/1935-07-29_p12007-12013.pdf#12008": "A House page: the running head reads “Congressional Record — House.” It is in the House's proceedings of July 29, 1935. Riddick's cites these pages as a House precedent (footnotes 239 and 242).",
+  "rec/1935-07-29_p12007-12013.pdf#12009": "A House page: the running head reads “Congressional Record — House.” It is in the House's proceedings of July 29, 1935. Riddick's cites these pages as a House precedent (footnotes 239 and 242).",
+  "rec/1935-07-29_p12007-12013.pdf#12010": "A House page: the running head reads “Congressional Record — House.” It is in the House's proceedings of July 29, 1935. Riddick's cites these pages as a House precedent (footnotes 239 and 242).",
+  "rec/1935-07-29_p12007-12013.pdf#12011": "A House page: the running head reads “Congressional Record — House.” It is in the House's proceedings of July 29, 1935. Riddick's cites these pages as a House precedent (footnotes 239 and 242).",
+  "rec/1935-07-29_p12007-12013.pdf#12012": "A House page: the running head reads “Congressional Record — House.” It is in the House's proceedings of July 29, 1935. Riddick's cites these pages as a House precedent (footnotes 239 and 242).",
+  "rec/1935-07-29_p12007-12013.pdf#12013": "A House page: the running head reads “Congressional Record — House.” It is in the House's proceedings of July 29, 1935. Riddick's cites these pages as a House precedent (footnotes 239 and 242).",
+  "rec/1899-03-03_p2823-2824_2842-2843_2923-2925.pdf#2923": "A House page: the running head reads “Congressional Record — House.” It is in the House's proceedings of March 3, 1899. Footnote 269 cites these House pages along with the Senate's for the same day.",
+  "rec/1899-03-03_p2823-2824_2842-2843_2923-2925.pdf#2924": "A House page: the running head reads “Congressional Record — House.” It is in the House's proceedings of March 3, 1899. Footnote 269 cites these House pages along with the Senate's for the same day.",
+  "rec/1899-03-03_p2823-2824_2842-2843_2923-2925.pdf#2925": "A House page: the running head reads “Congressional Record — House.” It is in the House's proceedings of March 3, 1899. Footnote 269 cites these House pages along with the Senate's for the same day.",
+  "rec/1935-07-31_p12237-12238.pdf#12237": "A House page: the running head reads “Congressional Record — House.” It is in the House's proceedings of July 31, 1935. Footnote 299 cites these pages: a report submitted to the House by its managers alone, not agreed to by the Senate conferees.",
+  "rec/1935-07-31_p12237-12238.pdf#12238": "A House page: the running head reads “Congressional Record — House.” It is in the House's proceedings of July 31, 1935. Footnote 299 cites these pages: a report submitted to the House by its managers alone, not agreed to by the Senate conferees.",
+  "rec/1955-07-28_p11853.pdf#11853": "A House page: the running head reads “Congressional Record — House.” It is in the House's proceedings of July 28, 1955. Conference reports were printed in the House's proceedings; this one shows the conferees' signatures, footnote 303's point.",
+  "rec/1952-06-05_p6628.pdf#6628": "A House page: the running head reads “Congressional Record — House.” It is in the House's proceedings of June 5, 1952. Conference reports were printed in the House's proceedings; this one shows conferees signing “except” as to certain amendments, footnote 303's point.",
+  "rec/1951-10-11_p12983-12984.pdf#12983": "A House page: the running head reads “Congressional Record — House.” It is in the House's proceedings of October 11, 1951. Conference reports were printed in the House's proceedings; footnote 303 cites this one for the conferees' signatures.",
+  "rec/1951-10-11_p12983-12984.pdf#12984": "A House page: the running head reads “Congressional Record — House.” It is in the House's proceedings of October 11, 1951. Conference reports were printed in the House's proceedings; footnote 303 cites this one for the conferees' signatures.",
+  "rec/1951-08-21_p10466.pdf#10466": "A House page: the running head reads “Congressional Record — House.” It is in the House's proceedings of August 21, 1951. Conference reports were printed in the House's proceedings; this one shows conferees signing “except as to” certain matters, footnote 303's point."
+ },
+ "daily_phrases": {
+  "72.0": {
+   "S": [
+    "is an amendment to the House amendment",
+    "make a parliamentary inquiry"
+   ]
+  },
+  "200.0": {
+   "S": "the original papers"
+  },
+  "201.0": {
+   "S": "the papers regarding"
+  },
+  "251.0": {
+   "S": "I raise a point of order"
+  },
+  "308.1": {
+   "S": "printed as Senate reports"
+  }
+ },
+ "daily_confidence": {
+  "72.0.S.0": "probable"
+ },
+ "jrn_search": {
+  "42.1": {
+   "pieces": [
+    {
+     "day": "1973-09-05",
+     "S": "S\\.\\s*1081",
+     "pick": 28477,
+     "span": [
+      28477,
+      28478
+     ]
+    },
+    {
+     "day": "1973-09-12",
+     "S": "CONFEREES ON S\\.\\s*1081",
+     "pick": 29476,
+     "span": [
+      29476,
+      29476
+     ]
+    }
+   ],
+   "note": "The footnote points to the proceedings on S. 1081 on September 5 and 12, 1973. On September 5 (pp. 28477–28478) the Presiding Officer lays before the Senate the House's amendments to S. 1081, the bill to grant rights-of-way across Federal lands (the Alaska pipeline); on September 12 (p. 29476), under the heading “Modification of order appointing ex officio conferees on S. 1081,” Mr. Jackson asks unanimous consent to change the order naming conferees from outside the committee. Riddick's prints a single date, Sept. 12, with both Journal pages."
+  },
+  "105.2": {
+   "S": "conference asked by",
+   "pick": 12036,
+   "span": [
+    12036,
+    12036
+   ],
+   "note": "On p. 12036 of the Record of July 29, 1955, Mr. Fulbright moves that the Senate disagree to the amendments of the House, agree to the conference asked by the House, and that the Chair appoint the conferees, the practice the text describes."
+  },
+  "106.0": {
+   "S": "H\\.\\s*R\\.\\s*3990",
+   "pick": 10410,
+   "span": [
+    10410,
+    10411
+   ],
+   "note": "On p. 10410 of the Record of July 13, 1955 the Presiding Officer lays before the Senate the House's message announcing its disagreement to the Senate's amendment to H. R. 3990 and asking a conference; the Senate's action on it follows."
+  },
+  "106.1": {
+   "S": "H\\.\\s*R\\.\\s*4048",
+   "pick": 12271,
+   "span": [
+    12271,
+    12272
+   ],
+   "note": "On p. 12271 of the Record of July 30, 1955 the Presiding Officer lays before the Senate the House's message announcing its disagreement to the Senate's amendment to H. R. 4048 and asking a conference; the Senate's action on it follows."
+  },
+  "115.1": {
+   "S": "disagree\\W+to the House amendment",
+   "pick": 9213,
+   "span": [
+    9213,
+    9213
+   ],
+   "note": "On p. 9213 of the Record of June 27, 1955 Mr. Johnson of Texas moves that the Senate disagree to the House amendment and request a conference with the House, the practice the text describes."
+  },
+  "265.0": {
+   "S": "not be printed as Senate reports",
+   "pick": 22797,
+   "span": [
+    22797,
+    22797
+   ],
+   "note": "On p. 22797 of the Record of June 28, 1972 the Senate orders, by unanimous consent, that for the rest of the session, notwithstanding the Legislative Reorganization Act, conference reports and statements accompanying them “not be printed as Senate reports when the House of Representatives acts first on such report and the conference report and statement have been printed as House reports.”"
+  },
+  "308.0": {
+   "S": "not be printed as Senate reports",
+   "pick": 22797,
+   "span": [
+    22797,
+    22797
+   ],
+   "note": "On p. 22797 of the Record of June 28, 1972 the Senate orders, by unanimous consent, that for the rest of the session, notwithstanding the Legislative Reorganization Act, conference reports and statements accompanying them “not be printed as Senate reports when the House of Representatives acts first on such report and the conference report and statement have been printed as House reports.”"
+  },
+  "92.2": {
+   "pieces": [
+    {
+     "day": "1899-01-06",
+     "S": "Senate\\s+request\\s+a\\s+conference",
+     "span": [
+      439,
+      440
+     ]
+    }
+   ],
+   "note": "On January 6, 1899 the Senate passes the House bill to extend the Fish Commission's powers to game and other wild birds (H.R. 3589) with amendments and, on a motion made at once, insists on its amendments and asks a conference with the House, pp. 439–440 of the Record."
+  },
+  "108.4": {
+   "pieces": [
+    {
+     "day": "1899-01-06",
+     "S": "Senate\\s+request\\s+a\\s+conference",
+     "span": [
+      439,
+      440
+     ]
+    }
+   ],
+   "note": "On January 6, 1899 the Senate passes the House bill to extend the Fish Commission's powers to game and other wild birds (H.R. 3589) with amendments and, on a motion made at once, insists on its amendments and asks a conference with the House, pp. 439–440 of the Record."
+  },
+  "104.0": {
+   "pieces": [
+    {
+     "day": "1899-01-06",
+     "S": "Senate\\s+request\\s+a\\s+conference",
+     "span": [
+      439,
+      440
+     ]
+    }
+   ],
+   "note": "On January 6, 1899 the Senate passes the House bill to extend the Fish Commission's powers to game and other wild birds (H.R. 3589) with amendments and, on a motion made at once, insists on its amendments and asks a conference with the House, pp. 439–440 of the Record."
+  },
+  "104.1": {
+   "pieces": [
+    {
+     "day": "1899-02-25",
+     "S": "ask\\s+for\\s+a\\s+committee",
+     "pick": 2362,
+     "span": [
+      2362,
+      2363
+     ]
+    },
+    {
+     "day": "1899-02-25",
+     "S": "re\\S{2,4}st\\s+a\\s+conference",
+     "pick": 2365,
+     "span": [
+      2365,
+      2365
+     ]
+    },
+    {
+     "day": "1899-02-25",
+     "S": "request\\s+a\\s+conferenc",
+     "pick": 2386,
+     "span": [
+      2386,
+      2387
+     ]
+    }
+   ],
+   "note": "On February 25, 1899 the Senate passes five House bills with amendments and, on a motion made at once, asks a conference on each: H.R. 11629 and H.R. 3589 (again, after the Senate reconsidered its vote) on p. 2362, H.R. 11597 on p. 2363, H.R. 631 on p. 2365 and H.R. 3293 on pp. 2386–2387. Which of the five the Journal's p. 154 records cannot be told without the Journal, so all are shown."
+  }
+ }
+}

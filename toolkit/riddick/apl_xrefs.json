@@ -1,0 +1,114 @@
+{
+"xrefs": [
+{
+"kind": "riddick",
+"title": "Appeals, Debate of",
+"pages": [
+{
+"pfx": null,
+"first": 724,
+"last": 726
+}
+],
+"block": 32,
+"text": "See \"Appeals, Debate of,\" pp. 724-726; \"Appeals,\" p. 300.",
+"span": [
+4,
+37
+],
+"pages_list": [
+724,
+725,
+726
+],
+"internal": false
+},
+{
+"kind": "riddick",
+"title": "Appeals",
+"pages": [
+{
+"pfx": null,
+"first": 300,
+"last": 300
+}
+],
+"block": 32,
+"text": "See \"Appeals, Debate of,\" pp. 724-726; \"Appeals,\" p. 300.",
+"span": [
+39,
+56
+],
+"pages_list": [
+300
+],
+"internal": false
+},
+{
+"kind": "riddick",
+"title": "Appeals, Debate of",
+"pages": [
+{
+"pfx": null,
+"first": 724,
+"last": 726
+}
+],
+"block": 34,
+"text": "See also \"Appeals, Debate of,\" pp. 724-726; \"Appeal, Under Unanimous Consent Agreement,\" p. 1328.",
+"span": [
+9,
+42
+],
+"pages_list": [
+724,
+725,
+726
+],
+"internal": false
+},
+{
+"kind": "riddick",
+"title": "Appeal, Under Unanimous Consent Agreement",
+"pages": [
+{
+"pfx": null,
+"first": 1328,
+"last": 1328
+}
+],
+"block": 34,
+"text": "See also \"Appeals, Debate of,\" pp. 724-726; \"Appeal, Under Unanimous Consent Agreement,\" p. 1328.",
+"span": [
+44,
+96
+],
+"pages_list": [
+1328
+],
+"internal": false
+},
+{
+"kind": "riddick",
+"title": "Appeals Relative to the Motion To Table",
+"pages": [
+{
+"pfx": null,
+"first": 1277,
+"last": 1277
+}
+],
+"block": 37,
+"text": "See also \"Appeals Relative to the Motion To Table,\" p. 1277.",
+"span": [
+9,
+59
+],
+"pages_list": [
+1277
+],
+"internal": false
+}
+],
+"files": {}
+}

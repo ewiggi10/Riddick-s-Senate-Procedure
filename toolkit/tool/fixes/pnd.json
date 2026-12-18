@@ -1,0 +1,35 @@
+{
+ "config": {
+  "running_head": [
+   "SENATE PROCEDURE",
+   "PENDING BUSINESS",
+   "PAY INCREASES"
+  ],
+  "part": 98,
+  "title": "Pending Business",
+  "kw_main": "pending business",
+  "keywords": [
+   [
+    "pending business",
+    "[Pp]ending\\s+business|PENDING BUSINESS|[Uu]nfinished\\s+business|[Pp]ending\\s+(bill|question|measure)"
+   ]
+  ],
+  "page_start": {
+   "983": 515
+  },
+  "page_cut": {
+   "983": [
+    [
+     630,
+     658
+    ]
+   ]
+  }
+ },
+ "tokens": {},
+ "seqs": [],
+ "cite_fixes": {},
+ "extra_notes": {
+  "1.0": "July 23, 1942: the Senate has taken up, on Mr. Mead’s request for its present consideration (p. 6523), the bill on changes in certain salaries and grades of Government employees (H. R. 6217, identical to S. 2150), and is debating Mr. Thomas of Oklahoma’s amendment. On this page Mr. Barkley obtains unanimous consent that when the Senate concludes its business it “stand in recess until 12 o’clock noon on Monday next,” and Mr. Thomas asks: “Under the Senate rule, will the bill remain the unfinished business before the Senate?” The Presiding Officer answers: “If the Senate takes a recess, the bill will be the unfinished business before the Senate.” The Chair’s words are “unfinished business”; Riddick’s states the ruling as the bill becoming the pending business."
+ }
+}

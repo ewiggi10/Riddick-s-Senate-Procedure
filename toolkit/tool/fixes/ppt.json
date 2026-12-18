@@ -1,0 +1,97 @@
+{
+ "config": {
+  "running_head": [
+   "SENATE PROCEDURE",
+   "PRESIDENT PRO TEMPORE"
+  ],
+  "part": 107,
+  "title": "President Pro Tempore",
+  "kw_main": "pro tempore",
+  "keywords": [
+   [
+    "pro tempore",
+    "[Pp]ro [Tt]empore|PRO TEMPORE|pro tem"
+   ]
+  ],
+  "toc_opening": [
+   "Article I",
+   "Rule "
+  ],
+  "text_links": [
+   [
+    "Article I, Section 3 of Constitution",
+    [
+     "doc-const-art1-s3c5"
+    ]
+   ]
+  ]
+ },
+ "tokens": {
+  "oftbe": "of the",
+  "Tbe": "The"
+ },
+ "seqs": [],
+ "cite_fixes": {
+  "25.2": {
+   "dates": [
+    [
+     1955,
+     7,
+     13
+    ]
+   ],
+   "note": "Riddick\u2019s prints \u201cJan. 13, 1955, 84-1, Record, p. 10414.\u201d Page 10414 of the 1955 Record is in the proceedings of July 13, 1955, not January 13 (the Record of January 13, 1955 fills only pp. 276\u2013330 and holds no Senate proceedings). On p. 10414 of July 13 the Senate first authorizes the Vice President and the President pro tempore to sign enrolled bills during the adjournment following that day\u2019s session; Mr. Smathers then asks that the order be rescinded \u201cand that the present Presiding Officer (Mr. Bible) be authorized to sign such bills as Acting President pro tempore,\u201d and it is so ordered. That page, of July 13, 1955, is shown."
+  }
+ },
+ "extra_notes": {
+  "24.0": "Riddick\u2019s footnote names the resolution without a date or page; the text gives the date, August 14, 1954. On p. 14472 of that day\u2019s Record, under the heading \u201cOfficial Seal of President Pro Tempore,\u201d Mr. Knowland submits S. Res. 314 (\u201cResolved, That the President pro tempore of the Senate is authorized to adopt and use an official seal of his office\u201d), and it is considered and agreed to."
+ },
+ "fn_text": {
+  "2": "Dec. 9, 1980, 96-2, Record, p. 33089. During the consideration of H.R. 8345, a bill to name the United States Customs House in Ogdensburg, New York, the \"Robert C. McEwen United States Custom House\", the Senator from West Virginia (Mr. Robert C. Byrd), who was the Majority Leader, proposed for himself and the Senator from Tennessee (Mr. Baker) an amendment which said in part that \"Any provision of law which provides . . . (for appointments) by the President Pro Tempore of the Senate shall be construed to require that the Leader of each party shall recommend to the President Pro Tempore appointments made on the basis of their respective political affiliation, and absent this requirement, that a joint recommendation of the Majority Leader and Minority Leader for such appointments is required.\"",
+  "8": "See Jan. 3, 1953, 83-1, Journal, p. 5; Jan. 5, 1955, 84-1, Journal, p. 5; Jan. 3, 1957, 85-1, Record, p. 9; Jan. 9, 1963, 88-1, Record, p. 9.",
+  "13": "Mar. 13, 1913, 63-Special Session, Record, pp. 8-9.",
+  "14": "Dec. 14, 1916, 64-2, Record, pp. 317-19.",
+  "17": "Jan. 14, 1884, 48-1, Record, pp. 373-74.",
+  "20": "May 11, 1911, 62-1, Journal, p. 62, Record, p. 1189.",
+  "24": "See S. Res. 314 of 83d Congress, 2d session.",
+  "30": "Dec. 6, 1915, 64-1, Journal, p. 3; Jan. 14, 1943, 78-1, Record, p. 144; Jan. 3, 1935, 74-1, Journal, p. 18."
+ },
+ "day_cites": {
+  "24": [
+   {
+    "span": "S. Res. 314 of 83d Congress, 2d session",
+    "kind": "record",
+    "dates": "Aug. 14, 1954",
+    "sess": "83-2",
+    "pages": "p. 14472"
+   }
+  ],
+  "26": [
+   {
+    "span": "286 U. S. 482",
+    "kind": "law",
+    "id": "doc-usrep-286-482"
+   }
+  ]
+ },
+ "jrn_search": {
+  "8.0": {
+   "S": "escort",
+   "pick": 9,
+   "span": [
+    9,
+    9
+   ],
+   "note": "The Senate Journal of the 83d Congress is not on govinfo.gov, so the Record of the same day is shown. On January 3, 1953, after Mr. Bridges is elected President pro tempore, the Chair appoints \u201cthe senior Senator from Georgia [Mr. George] as a committee of one to escort the newly elected President pro tempore to the rostrum to take the oath of office,\u201d and Mr. Bridges, escorted by Mr. George, advances to the desk and takes the oath (Record, p. 9)."
+  },
+  "8.1": {
+   "S": "escort",
+   "pick": 6,
+   "span": [
+    6,
+    6
+   ],
+   "note": "The Senate Journal of the 84th Congress is not on govinfo.gov, so the Record of the same day is shown. On January 5, 1955, after Mr. George is elected President pro tempore, \u201cThe Chair appoints the Senator from New Hampshire to escort the newly elected President pro tempore to the rostrum to take the oath of office,\u201d and Mr. George, escorted by Mr. Bridges, advances to the Vice President\u2019s desk (Record, p. 6)."
+  }
+ }
+}

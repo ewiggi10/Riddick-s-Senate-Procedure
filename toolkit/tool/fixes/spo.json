@@ -1,0 +1,285 @@
+{
+ "config": {
+  "running_head": [
+   "SENATE PROCEDURE",
+   "SPECIAL ORDERS"
+  ],
+  "part": 131,
+  "title": "Special Orders",
+  "kw_main": "special order",
+  "keywords": [
+   [
+    "special order",
+    "[Ss]pecial\\s+[Oo]rders?|SPECIAL\\s+ORDERS?|[Ss]pecial-\\s*[Oo]rder"
+   ]
+  ],
+  "page_cut": {
+   "1264": [
+    [
+     505,
+     640
+    ]
+   ]
+  },
+  "word_map": {
+   "twothirds": "two-thirds"
+  }
+ },
+ "tokens": {
+  "convened-1": "convened—1",
+  "bil1.": "bill.",
+  "Order-When": "Order—When"
+ },
+ "seqs": [
+  [
+   [
+    "not",
+    "he",
+    "laid"
+   ],
+   [
+    "not",
+    "be",
+    "laid"
+   ]
+  ],
+  [
+   [
+    "V",
+    "ote"
+   ],
+   [
+    "Vote"
+   ]
+  ]
+ ],
+ "cite_fixes": {
+  "25.1": {
+   "pages": [
+    [
+     10296,
+     10296
+    ]
+   ],
+   "note": "Riddick’s prints p. 10286, but that page of June 12, 1914 says nothing of a special order (it holds the end of a speech and the start of a debate on the labor troubles in Colorado). The passage is ten pages on, on p. 10296: with the legislative appropriation bill before the Senate, Mr. Kenyon moves that Senate bill 392 be made a special order for June 15, and the Vice President rules that “the motion can be entertained only by unanimous consent.” So 10286 is a misprint for 10296, and p. 10296 is shown."
+  }
+ },
+ "extra_notes": {
+  "3.0": "February 20, 1885: when the unfinished business is laid before the Senate at 1 o’clock, Mr. Morrill moves to proceed to the trade-dollar bill; Senators may speak to the motion only by unanimous consent, and Mr. Hale gives notice that he will seek to call up the appropriation bills instead. The talk of special orders under Rule X goes on over the page (p. 1936, not cited).",
+  "27.0": "The Journal heads this page July 8: the Senate met on Saturday, July 9, 1932 in the legislative day of Friday, July 8, and the Journal goes by the legislative day. The passage (Mr. Watson’s motion to make H.R. 11499 a special order, held not in order while the unfinished business was pending) is in the right-hand column."
+ },
+ "page_notes": {
+  "6613": "The Senate’s proceedings of April 13, 1914 end on this page under the House’s running head; the House’s begin lower on the page.",
+  "1004": "The Senate’s proceedings of January 25, 1887 end on this page under the House’s running head; the House’s begin lower on the page."
+ },
+ "footnote_pages": {
+  "1258": [
+   [
+    1,
+    "Mar. 15, 1940, 76-3, Record, p. 2932-34."
+   ],
+   [
+    2,
+    "Ibid."
+   ],
+   [
+    3,
+    "Feb. 20, 1885, 48-2, Record, p. 1935."
+   ]
+  ],
+  "1259": [
+   [
+    4,
+    "Jan. 7, 1897, 54-2, Journal, p. 45, Record, pp. 535-37."
+   ],
+   [
+    5,
+    "May 27, 29, and June 2, 3, 1924, 68-1, Journal, pp. 393, 411, 417, Record, pp. 9600, 9858, 10142, 10288."
+   ],
+   [
+    6,
+    "Apr. 10, 13, 14, 15, 16, and 20, 1914, 63-2, Journal, pp. 223, 226, Record, pp. 6523, 6612-13, 6669, 6728-33, 6788-92, 6900-02."
+   ],
+   [
+    7,
+    "Dec. 8, 1913, 63-2, Record, pp. 423-26, 443-44; see also Dec. 17, 1884, 48-2, Record, p. 304."
+   ],
+   [
+    8,
+    "Feb. 19 and 25, 1884, 48-1, Record, p. 1341."
+   ],
+   [
+    9,
+    "May 26, 29, and June 2 and 4, 1924, 68-1, Record, pp. 9858, 10142, 10503."
+   ],
+   [
+    10,
+    "Feb. 23, 1901, 56-2, Journal, p. 205, Record, pp. 2879-87."
+   ]
+  ],
+  "1260": [
+   [
+    11,
+    "Jan. 29 and 30, 1917, 64-2, Record, pp. 2162-64, 2221."
+   ],
+   [
+    12,
+    "Dec. 20, 1913, 63-2, Record, p. 1289."
+   ],
+   [
+    13,
+    "Apr. 7 and 8, 1884, 48-1, Record, pp. 2724, 2754; see also Mar. 12, 1884, 48-1, Record, p. 1791."
+   ],
+   [
+    14,
+    "See Dec. 15, 1932, 72-2, Record, p. 480."
+   ],
+   [
+    15,
+    "Jan. 16, 1925, 68-2, Record, p. 1945."
+   ],
+   [
+    16,
+    "Aug. 19, 1912, 62-2, Record, p. 11271."
+   ]
+  ],
+  "1261": [
+   [
+    17,
+    "Dec. 8, 1913, 63-2, Record, pp. 423-26."
+   ],
+   [
+    18,
+    "Dec. 14, 1926, 69-2, Journal, p. 37."
+   ],
+   [
+    19,
+    "Dec. 14, 1926, 69-2, Journal, p. 37, Record, pp. 427-28."
+   ],
+   [
+    20,
+    "Feb. 23, 1901, 56-2, Journal, p. 205, Record, pp. 2879-87."
+   ],
+   [
+    21,
+    "See Mar. 12, 1884, 48-1, Record, p. 1795."
+   ],
+   [
+    22,
+    "Feb. 12, 1885, 48-2, Record, p. 1549."
+   ]
+  ],
+  "1262": [
+   [
+    23,
+    "See July 22, 1946, 79-2, Record, pp. 9644-46."
+   ],
+   [
+    24,
+    "Dec. 9, 1884, 48-2, Record, p. 102."
+   ],
+   [
+    25,
+    "Mar. 12, 1884, 48-1, Record, p. 1796; June 12, 1914, 63-2, Record, p. 10286."
+   ],
+   [
+    26,
+    "Dec. 17, 1908, 60-2, Record, p. 370."
+   ],
+   [
+    27,
+    "July 9, 1932, 72-1, Journal, p. 698; Jan. 18, 1950, 81-2, Record, pp. 549-50."
+   ],
+   [
+    28,
+    "See July 22, 1946, 79-2, Record, pp. 9644-46."
+   ],
+   [
+    29,
+    "Ibid."
+   ],
+   [
+    30,
+    "Jan. 31, 1927, 69-2, Journal, pp. 125-26, Record, pp. 2608-14."
+   ],
+   [
+    31,
+    "Sept. 5, 1914, 63-2, Record, p. 14762."
+   ],
+   [
+    32,
+    "July 19, 1892, 52-1, Record, p. 6390."
+   ],
+   [
+    33,
+    "See June 28, 1921, 67-1, Record, p. 3155."
+   ],
+   [
+    34,
+    "Mar. 27, 1934, 73-2, Record, p. 5511."
+   ],
+   [
+    35,
+    "Apr. 2, 1930, 71-2, Journal, p. 250, Record, p. 6354."
+   ]
+  ],
+  "1263": [
+   [
+    36,
+    "See June 28, 1921, 67-1, Record, p. 3155."
+   ],
+   [
+    37,
+    "See Jan. 25, 1887, 49-2, Record, p. 1004."
+   ],
+   [
+    38,
+    "Jan. 28, 1920, 66-2, Record, p. 2151; Feb. 13, 1884, 48-1, Record, p. 1080; see also July 11 and 12, 1932, 72-1, Record, pp. 15028, 15031, 15078-79; Dec. 21, 1932, 72-2, Record, pp. 822-23."
+   ],
+   [
+    39,
+    "Dec. 8, 1913, 63-2, Record, pp. 423-26."
+   ],
+   [
+    40,
+    "Aug. 14, 1912, 62-2, Record, p. 10889; Jan. 29, 1917, 64-2, Record, pp. 2162-64; see also June 28, 1921, 67-1, Record, p. 3155."
+   ],
+   [
+    41,
+    "Jan. 29 and 30, 1917, 64-2, Record, pp. 2162-64, 2221."
+   ],
+   [
+    42,
+    "See Apr. 12, 1886, 49-1, Record, p. 3382."
+   ],
+   [
+    43,
+    "Nov. 16, 1937, 75-2, Journal, p. 10, Record, p. 38; see also Nov. 23, 1937, 75-2, Record, p. 266."
+   ],
+   [
+    44,
+    "Aug. 12, 1937, 75-1, Record, pp. 8758-59."
+   ]
+  ],
+  "1264": [
+   [
+    45,
+    "Mar. 15, 1940, 76-3, Record, pp. 2932-34; see also Jan. 16, 1925, 68-2, Record, pp. 1945-46; Apr. 1, 1884, 48-1, Record, p. 2456."
+   ],
+   [
+    46,
+    "See May 28, 1920, 66-2, Record, p. 7782."
+   ]
+  ]
+ },
+ "markers": {
+  "1": {
+   "page": 1258,
+   "replace": "l"
+  },
+  "2": {
+   "page": 1258,
+   "replace": "2"
+  }
+ }
+}

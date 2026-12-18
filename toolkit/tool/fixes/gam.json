@@ -1,0 +1,206 @@
+{
+ "config": {
+  "running_head": [
+   "SENATE PROCEDURE",
+   "GERMANENESS OF AMENDMENTS"
+  ],
+  "part": 66,
+  "title": "Germaneness of Amendments",
+  "kw_main": "germane",
+  "keywords": [
+   [
+    "germane",
+    "[Gg]erman|GERMAN|relevan"
+   ]
+  ],
+  "page_end": {
+   "862": 210
+  },
+  "word_fixes": {
+   "855": [
+    [
+     "to.l",
+     "to.1",
+     null
+    ]
+   ]
+  },
+  "force": {
+   "See also \"Germaneness,\" pp. 62-63; \"Germaneness of Amend-": "see",
+   "ments Under Cloture,\" pp. 289-295; \"Germaneness of Amend-": "see",
+   "ments to General Appropriation Bills,\" pp. 161-171; \"Not Ger-": "see",
+   "mane,\" p. 211; \"Germane to Concurrent Resolution,\" pp. 592-": "see",
+   "593; \"Reconciliation Bills, Germaneness,\" pp. 626-627; \"Ger-": "see",
+   "maneness of Debate,\" pp. 742-745, 862-863; \"Germaneness of": "see",
+   "Amendments Under Unanimous Consent Agreements,\" pp.": "see",
+   "1344-1353.": "see"
+  },
+  "text_links": [
+   [
+    "rule XXII",
+    [
+     "rule-XXII"
+    ]
+   ]
+  ]
+ },
+ "tokens": {
+  "reqUIring": "requiring",
+  "hill": "bill",
+  "hill.\"": "bill.\"",
+  "in.": "in"
+ },
+ "seqs": [
+  [
+   [
+    "germane",
+    "ness"
+   ],
+   [
+    "germaneness"
+   ]
+  ],
+  [
+   [
+    "nonger~",
+    "mane"
+   ],
+   [
+    "nongermane"
+   ]
+  ],
+  [
+   [
+    "A-I",
+    "0"
+   ],
+   [
+    "A-10"
+   ]
+  ]
+ ],
+ "joins": [
+  [
+   "592-",
+   "593"
+  ]
+ ],
+ "fn_replace": {
+  "36": [
+   [
+    "JuJy",
+    "July"
+   ]
+  ]
+ },
+ "cite_fixes": {
+  "25.0": {
+   "pages": [
+    [
+     14606,
+     14611
+    ]
+   ],
+   "note": "Riddick\u2019s prints pp. 15606\u201311, but in the bound Record those pages fall on September 22, 1950 (House proceedings). The ruling is in the Senate\u2019s proceedings of the cited day, September 12, 1950, on pp. 14606\u201314611: Mr. Wherry calls up his amendment to the internal security bill barring aid under the Economic Cooperation Act of 1948 to countries that ship strategic goods to the Soviet bloc, Mr. Anderson makes the point of order that it is not germane, and on p. 14610 the Vice President sustains it, noting that the bill deals with people within the United States and \u201cwould not go to the conduct of people in foreign countries.\u201d \u201c15606\u201d is evidently a slip for 14606. Pages 14606\u201314611 are shown."
+  },
+  "40.0": {
+   "pages": [
+    [
+     23146,
+     23147
+    ]
+   ],
+   "note": "Riddick\u2019s prints pp. 22039\u201340, but in the bound Record of 1963 those pages fall on November 18 (House proceedings). The exchange is in the Senate\u2019s proceedings of the cited day, December 3, 1963, on pp. 23146\u201323147: Mr. Scott offers his Buy-American amendment to the river basin authorization bill, and on p. 23147 the Presiding Officer (Mr. McIntyre), answering Mr. Dirksen\u2019s parliamentary inquiries, says the amendment \u201cis not germane to any provision of the bill,\u201d and that an amendment \u201cdealing with the bill alone\u201d would also be out of order as \u201cintroducing new material into the bill, not related to any provision in the bill\u201d (Riddick\u2019s quotation has \u201cof the bill\u201d). Pages 23146\u201323147 are shown."
+  },
+  "45.0": {
+   "pages": [
+    [
+     11154,
+     11157
+    ]
+   ],
+   "note": "Riddick\u2019s prints pp. 1154\u201357; the pages are 11154\u201311157 of April 5, 1973 (a digit dropped). On p. 11157 the Chair rules: \u201cSince the amendment of the Senator from Virginia does not mention Cambodia, Laos, or South Vietnam, the amendment is not germane.\u201d Riddick\u2019s quotation has \u201cnongermane\u201d where the Record prints \u201cnot germane.\u201d Pages 11154\u201311157 are shown."
+  },
+  "4.0": {
+   "pages": [
+    [
+     22560,
+     22566
+    ]
+   ],
+   "note": "Riddick\u2019s cites pp. 22560\u201361. On July 14, 1975, pp. 22560\u201361 hold the vote on the Bartlett amendment and the start of the Tunney\u2013Cranston gasoline-rationing amendment, where Mr. Jackson only reserves a point of order; there is no ruling there. The ruling is a few pages on, the same day: on p. 22565 the Presiding Officer says \u201cThe amendment is required to be germane to the bill before the Senate rather than the underlying law that the bill would amend,\u201d and holds the point of order well taken: \u201cThe amendment introduces new subject matter and, therefore, is not germane under the unanimous-consent agreement in the usual form.\u201d Pages 22560\u201322566 are shown."
+  },
+  "15.0": {
+   "pages": [
+    [
+     22560,
+     22566
+    ]
+   ],
+   "note": "Riddick\u2019s cites pp. 22560\u201361. On July 14, 1975, pp. 22560\u201361 hold the vote on the Bartlett amendment and the start of the Tunney\u2013Cranston gasoline-rationing amendment, where Mr. Jackson only reserves a point of order; there is no ruling there. The ruling is a few pages on, the same day: on p. 22565 the Presiding Officer says \u201cThe amendment is required to be germane to the bill before the Senate rather than the underlying law that the bill would amend,\u201d and holds the point of order well taken: \u201cThe amendment introduces new subject matter and, therefore, is not germane under the unanimous-consent agreement in the usual form.\u201d Mr. Tunney appeals and Mr. Jackson moves to table the appeal; on p. 22566 the Presiding Officer (Mr. Stone) announces that the motion to table is agreed to and \u201cThe decision of the Chair stands as the judgment of the Senate.\u201d So the Senate upheld the ruling by tabling the appeal, not by a vote on the appeal itself. Pages 22560\u201322566 are shown."
+  },
+  "19.1": {
+   "note": "On p. 23670 (July 23, 1976) there is no ruling. The Presiding Officer (Mr. Haskell) says the Percy amendment is within \u201cthe jurisdiction of another committee\u201d and \u201calso introduces a subject not in the bill,\u201d so \u201cthe Chair would rule the Senator from Illinois\u2019 amendment is not germane if a point of order is raised.\u201d No point of order is made, and Mr. Percy withdraws the amendment. The page shows the Chair\u2019s view, not an amendment \u201cruled out of order.\u201d"
+  },
+  "30.0": {
+   "note": "The Record differs slightly from Riddick\u2019s quotation. On p. 1941 (February 23, 1955) the Presiding Officer says: \u201cThe Chair thinks it is a rather close question, but the amendment does deal with the amount, directly and indirectly, which Senators receive.\u201d Riddick\u2019s has \u201cdirectly or indirectly.\u201d Otherwise the page holds the ruling: the point of order is overruled."
+  },
+  "42.0": {
+   "note": "Riddick\u2019s shortens the Chair\u2019s words without marking it. On p. 8826 (March 20, 1973) the ruling reads: \u201cThe Chair rules that the amendment is not germane, because besides dealing with impoundment, it deals with another subject matter, which is a budget limitation, and is not included in the committee bill.\u201d Riddick\u2019s quotes it as \u201cdeals with another subject matter, and it is not included in the committee bill.\u201d"
+  },
+  "49.0": {
+   "note": "The Record differs slightly from Riddick\u2019s quotation. On p. 15656 (May 26, 1976) the Presiding Officer says Senator Tower\u2019s second-degree amendment \u201cintroduces a new subject, the A-7 aircraft,\u201d whereas the basic amendment deals only with the A-10; Riddick\u2019s has \u201cintroduces new subject matter.\u201d The ruling on Senator Hart\u2019s point of order is on p. 15657, where Mr. Byrd\u2019s motion to table Mr. Tower\u2019s appeal carries, 50 yeas to 30 nays."
+  }
+ },
+ "daily_phrases": {
+  "5.0": {
+   "S": "case for germaneness"
+  }
+ },
+ "extra_notes": {
+  "1.0": "Feb. 28, 1956. On p. 3457 Senator Knowland (the Minority Leader) says the germaneness provision of the unanimous-consent request \u201cis inserted for the purpose of preventing a wide-open field day after the agreement has been entered into.\u201d",
+  "2.0": "May 18, 1961. On p. 8354 Majority Leader Mansfield answers the proposed definition of germaneness, saying \u201cit covers the rainbow, and goes a little beyond\u201d; on p. 8355 he adds that \u201cthis is a wide-ranging bill and it would take something away out in left field to be ruled ungermane.\u201d",
+  "3.0": "March 20, 1973. On p. 8829 the Presiding Officer (Mr. Clark) rules the McIntyre interest-rate amendment \u201cnot germane, there being nothing in the bill with respect to control of interest rates\u201d; Senator Taft, though against the amendment, says \u201cThe germaneness rule should be sensible and one that is broadly construed and not narrowly construed.\u201d On p. 8830 the Chair is overturned, \u201cthe yeas are 43 and the nays are 44,\u201d and Bennett\u2019s motion to table the amendment is then agreed to, 45 to 41.",
+  "5.0": "May 16, 1988 (daily p. S 5920 = bound p. 11129). On p. 11129, answering Senator Levin\u2019s parliamentary inquiry, the Presiding Officer says that if a germaneness question arises it would be \u201cup to the proponent of the amendment to make the case for germaneness.\u201d",
+  "6.0": "Dec. 2, 1954. On p. 16382, answering Senator Holland\u2019s parliamentary inquiry on the censure resolution, the Vice President says a new section \u201cmust relate to the subject matter of the resolution.\u201d",
+  "7.0": "Oct. 9, 1978. On p. 34784 Senator Proxmire makes the point of order against the Hatch investment-annuity amendment, and the Presiding Officer rules: \u201cThere being nothing in the bill dealing with investment annuity contracts, the Chair sustains the point of order.\u201d",
+  "8.0": "Oct. 9, 1978. On p. 34784, on Senator Metzenbaum\u2019s point of order, the Presiding Officer rules that although the bill deals with fringe benefits in another regard, \u201cthis amendment would add new subject matter and therefore is not germane, and the point of order is sustained.\u201d",
+  "9.0": "Dec. 17, 1979. On p. 36442, on Senator Dole\u2019s point of order against the Jackson second-degree amendment, the Presiding Officer rules: \u201cThe amendment contains new subject matter which is not in the committee substitute or the bill and is, therefore, not germane.\u201d",
+  "10.0": "Dec. 17, 1979. On p. 36454 the Presiding Officer sustains the Senator from Texas\u2019s point of order against the Hart amendment, \u201csince sections (b) and (c) both inject new material.\u201d",
+  "11.0": "Dec. 17, 1979. On p. 36485 the Presiding Officer says the amendment \u201cadds a new element, hardship,\u201d and \u201ctherefore, a new element and is not germane\u201d; when Senator Muskie makes the point of order, the Chair \u201csustains the point of order for the reasons stated.\u201d",
+  "12.0": "Dec. 17, 1979. On p. 36486, on the point of order by the Senator from Kansas, the Chair rules \u201cthat since the amendment adds a new subject matter to the bill, it is not germane\u201d; Senator Bumpers appeals, and the vote follows on p. 36487.",
+  "13.0": "June 14, 1965. On p. 13538 the Presiding Officer holds the Dirksen amendment out of order \u201cbecause it brings in new subject matter not in order under the unanimous-consent agreement,\u201d there being \u201cnothing in the bill relating to the regulation of floating new security issues\u201d by the World Bank or the Inter-American Development Bank (p. 13537 holds the preceding debate).",
+  "13.1": "June 26, 1963. The Tower antidiscrimination amendment to the area redevelopment bill is read on p. 11692; on p. 11694, on Senator Mansfield\u2019s point of order, the Chair rules \u201cthat there is no provision of the bill dealing with the question of civil rights, and therefore holds that the amendment is not germane.\u201d",
+  "14.0": "June 27, 1973. Senator Dominick calls up his amendment No. 250 on the closing time of polling places on p. 21615; on p. 21617, on Senator Mansfield\u2019s point of order, the Presiding Officer rules that \u201cthe amendment introduces a new subject \u2026 the time for the vote in various sections of the country,\u201d and so \u201cis not germane as required by the unanimous-consent agreement.\u201d (Same ruling as fn 46: the amendment touches the bill\u2019s election-day subject but adds new matter.)",
+  "16.0": "Jan. 30, 1980. On p. 1201 the Chair sustains Senator Long\u2019s point of order against the Bayh amendment waiving the waiting period for terminally ill persons, and Bayh appeals; on p. 1203 the Chair is overturned, \u201cyeas 37, nays 55,\u201d on the question \u201cShall the ruling of the Chair stand as the judgment of the Senate?\u201d",
+  "17.0": "May 15, 1980. On p. 11352 the Presiding Officer, on the advice of the Parliamentarian, rules Senator Metzenbaum\u2019s amendment No. 1759 not germane, saying that an amendment \u201cnongermane on its face\u201d must be ruled out \u201ceven before it is read.\u201d (The page gives no reason in terms of \u201cnew subject matter.\u201d)",
+  "18.0": "March 8, 1968. Senator Ervin\u2019s amendment No. 504 amending the National Labor Relations Act is read on p. 5838; on p. 5839 the Acting President pro tempore sustains Senator Morse\u2019s point of order, saying the amendment \u201cwould be referred to another committee other than the committee that originated the pending measure. If it were originally introduced, the Chair would refer it to the Committee on Labor and Public Welfare.\u201d",
+  "19.0": "July 31, 1975. On p. 26375 the Acting President pro tempore rules on Senator Fannin\u2019s point of order: \u201cThe amendment introduces new subject matter in the jurisdiction of another committee and, therefore, is not germane\u201d; Senator Moss appeals, and on p. 26376 the ruling is sustained, 70 yeas to 25 nays.",
+  "20.0": "June 2, 1980. The Tsongas sense-of-the-Senate amendment (UP 1118), urging the Banking Committee to report legislation revising the Credit Control Act, is offered on p. 12946; on p. 12950, on Senator Armstrong\u2019s point of order, the Presiding Officer rules: \u201cThe amendment of the Senator from Massachusetts does introduce new subject matter and therefore is not germane.\u201d",
+  "21.0": "April 2, 1951. The Watkins amendment on renegotiating the Italian peace treaty is debated on pp. 3085\u20133086 on Senator Connally\u2019s point of order; on p. 3087 the Vice President \u201coverrules the point of order\u2014with a good deal of reservation.\u201d",
+  "22.0": "April 4, 1951. On p. 3254 Senator Connally makes the point of order against the Case amendment on German defense contributions and a volunteer corps of German nationals; on p. 3255 the Vice President rules: \u201cTherefore, the Chair overrules the point of order.\u201d",
+  "23.0": "April 5, 1950. On pp. 4774\u20134775, on Senator Donnell\u2019s point of order against the Cain amendment to the naturalization oath of the Nationality Act of 1940, the Vice President holds that it is an amendment \u201cto the general immigration law, not to the displaced-persons law\u201d and \u201csustains the point of order\u201d (p. 4775).",
+  "24.0": "April 5, 1950. On p. 4781 the Vice President says the Humphrey amendment \u201cis an extension of the provisions contained in subsection (f), but the Chair does not think the extension makes it ungermane. Therefore, the Chair overrules the point of order.\u201d",
+  "26.0": "Dec. 11, 1950. The Knowland amendment (\u201cThis act shall not become effective until at least $38,000,000 \u2026 has been expended or obligated for expenditure for assistance to the Republic of China\u201d) is read on p. 16397; Senator Connally makes the point of order on p. 16398 (Mr. Stennis in the chair); on p. 16399 the Presiding Officer rules: \u201cthe Chair thinks the point of order is well taken; and the Chair so rules.\u201d",
+  "27.0": "Nov. 29, 1954. On p. 16156, answering Senator Jenner, the President pro tempore says \u201can amendment of censure affecting any Senator other than the junior Senator from Wisconsin would not be germane.\u201d On p. 16169 he repeats that such an amendment \u201cwould not be germane,\u201d and the proposed consent agreement read there makes an exception for \u201cany amendment relating to censure of another Senator.\u201d",
+  "28.0": "Dec. 2, 1954. The amendment of Senator Johnson of Colorado (the Communist Party is part of an international conspiracy; committees should investigate it) is read on p. 16381, and on Senator Jenner\u2019s point of order the Vice President \u201crules that the amendment \u2026 is not germane and, therefore, is not in order\u201d; on p. 16382 he repeats that \u201cthe point of order is well taken.\u201d On p. 16385 he answers Senator Dirksen that the amendment as modified \u201cwould not be germane.\u201d",
+  "29.0": "Dec. 2, 1954. On p. 16382 Senator Daniel\u2019s amendment (\u201cNothing contained in this resolution shall be construed as a precedent \u2026 to limit the investigative powers\u201d \u2026 committees \u201cshould continue diligently and vigorously to investigate, expose, and combat this conspiracy\u201d) is read; on Senator Jenner\u2019s point of order \u201cThe Chair sustains the point of order.\u201d",
+  "31.0": "Feb. 23, 1955. On p. 1944, on the point of order against the Morse amendment requiring publication of the name, position and salary of each employee of the Senate and House, the Presiding Officer rules: \u201cThe point of order is sustained.\u201d",
+  "32.0": "March 15, 1955. The Gore amendment repealing the dividend tax credit is debated on pp. 2910\u20132911; on p. 2912 the Vice President rules that \u201cthere is nothing dealing with the subject matter of the amendment of the Senator from Tennessee,\u201d and sustains the point of order.",
+  "33.0": "March 15, 1955. On p. 2917, on the point of order against the North Dakota Senator\u2019s amendments raising the personal exemption from $800 to $1,000, the Presiding Officer says the \u201cChair sustains the point of order.\u201d",
+  "34.0": "May 29, 1956. The Fulbright amendment adjusting corporate normal tax and surtax rates is printed on p. 9242; on p. 9246, on Senator Knowland\u2019s point of order, the Presiding Officer (Mr. Frear) rules that the amendment \u201cdoes not relate to any provision in the pending bill, is not germane, and therefore is not in order under the unanimous-consent agreement.\u201d",
+  "35.0": "June 1, 1955. On p. 7341 Senator Knowland makes the point of order against the Butler amendment raising the pay of classified employees; on p. 7342 the Presiding Officer (Mr. Barkley) notes the bill \u201cdoes not apply to any other class of Government employees,\u201d \u201csustains the point of order,\u201d and has a fuller statement of the ruling printed.",
+  "36.0": "July 23, 1959. On p. 14080, answering Senator Keating\u2019s inquiry, the Presiding Officer says \u201cany amendment directed to persons beyond the confines of this Act would not be germane.\u201d (The bill concerns the loyalty-affidavit provisions of the National Defense Education Act of 1958, not a \u201cNational Education Act of 1959.\u201d)",
+  "37.0": "June 26, 1963. On p. 11694, on Senator Mansfield\u2019s point of order against the Tower amendment, the Chair rules \u201cthat there is no provision of the bill dealing with the question of civil rights, and therefore holds that the amendment is not germane.\u201d",
+  "38.0": "June 11, 1964. Senator McClellan argues for his labor amendment on p. 13448 (Mr. Stennis in the chair); on p. 13456 the Chair holds \u201cthat the amendment is germane. The Chair so rules\u201d; on p. 13457 the Chair announces \u201c33 yeas and 48 nays; and the amendment of the Senator from Arkansas is declared to be nongermane by the Senate.\u201d",
+  "39.0": "March 8, 1968. On p. 5839 the Acting President pro tempore rules the Ervin labor amendment not germane, saying \u201cIt would be referred to another committee other than the committee that originated the pending measure\u201d; Ervin agrees and does not appeal.",
+  "41.0": "March 20, 1973. On p. 8801, on Senator Taft\u2019s point of order, \u201cThe Chair rules that the amendment is germane, subject to the provision in the bill relating to impoundment.\u201d",
+  "43.0": "March 20, 1973. The rent-control amendment is debated on pp. 8804\u20138808; on p. 8806, on Senator Bennett\u2019s point of order, the Presiding Officer (Mr. Helms) rules: \u201cThe amendment introduces new subject matter not covered in the bill and, therefore, is not germane.\u201d",
+  "44.0": "March 20, 1973. On p. 8826 the McIntyre amendment requiring the President to issue an order \u201cstabilizing interest rates\u201d is offered; on p. 8829 the Presiding Officer (Mr. Clark) rules it \u201cnot germane\u201d; on p. 8830 the Chair is overturned, \u201cthe yeas are 43 and the nays are 44,\u201d and the amendment is then tabled, 45 to 41.",
+  "45.1": "April 4, 1973. On p. 11080 the Presiding Officer agrees with Senator Robert C. Byrd that under the agreement, although the Harry F. Byrd, Jr. amendment on aid to North Vietnam may come in though nongermane, \u201can amendment not germane to the Byrd amendment would not be in order.\u201d",
+  "46.0": "June 27, 1973. Senator Dominick calls up amendment No. 250 on p. 21615, setting the \u201cclosing time of the polling places\u201d on national election days; on p. 21617, on Senator Mansfield\u2019s point of order, the Presiding Officer rules that \u201cthe amendment introduces a new subject \u2026 the time for the vote in various sections of the country\u201d and \u201cis not germane as required by the unanimous-consent agreement.\u201d",
+  "47.0": "June 7, 1973. On p. 18659, on Senator Talmadge\u2019s point of order against the Moss amendment, the Presiding Officer says the amendment \u201cdoes introduce completely new subject matter in regard to food packaging and labeling, and that there is no such subject matter in the bill,\u201d and sustains the point of order; Moss appeals.",
+  "48.0": "March 21, 1978. On p. 7783, on Senator Talmadge\u2019s point of order against the Hathaway \u201c1978 potato set-aside program\u201d amendment (\u201cNotwithstanding any other provision \u2026\u201d), the Presiding Officer rules: \u201cThe point of order is well taken, and the amendment is ruled to be out of order.\u201d",
+  "51.0": "June 28, 1951. On p. 7372 the Chair (the President pro tempore, who took the point of order on p. 7370) holds that, \u201cit being a Defense Production Act, and it having to do with edibles in our country,\u201d the amendment is in order, and \u201coverrules the point of order\u201d; the Magnuson amendment is then agreed to."
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "config": {
+  "running_head": [
+   "SENATE PROCEDURE",
+   "SUBSTITUTE AMENDMENTS"
+  ],
+  "part": 132,
+  "title": "Subpoena",
+  "kw_main": "subpoena",
+  "keywords": [
+   [
+    "subpoena",
+    "[Ss]ubpoena|SUBPOENA|[Ss]ubpena|SUBPENA|[Tt]estimony|[Dd]uces"
+   ]
+  ],
+  "page_start": {
+   "1264": 510
+  },
+  "page_cut": {
+   "1264": [
+    [
+     640,
+     700
+    ]
+   ],
+   "1265": [
+    [
+     200,
+     578
+    ],
+    [
+     620,
+     700
+    ]
+   ]
+  }
+ },
+ "tokens": {},
+ "seqs": [],
+ "cite_fixes": {
+  "1.0": {
+   "note": "Riddick’s dates pp. 16051–52 November 15, 1954, but those two pages are in the proceedings of the next day, Tuesday, November 16, 1954 (the footnote’s next citation is that day’s p. 16052). On November 15 (pp. 16028–30) Mr. McCarthy brings up the subpenas served on employees of the Committee on Government Operations and submits a resolution; on November 16 (pp. 16051–52) Mr. Dirksen calls up that resolution, S. Res. 329, “which was submitted yesterday,” and it is considered and agreed to. All the pages Riddick’s gives are shown: pp. 16028–30 of November 15 and pp. 16051–52 of November 16."
+  }
+ },
+ "extra_notes": {}
+}

@@ -1,0 +1,1794 @@
+{
+ "config": {
+  "running_head": [
+   "DEBATE",
+   "SENATE PROCEDURE"
+  ],
+  "part": 46,
+  "kw_main": "debate",
+  "keywords": [
+   [
+    "debate",
+    "[Dd]ebat"
+   ],
+   [
+    "floor",
+    "[Ff]loor"
+   ]
+  ],
+  "page_end": {
+   "798": 240
+  },
+  "restyle": {
+   "717": {
+    "fn": "intro"
+   }
+  },
+  "subhead_h": [
+   9.4,
+   9.8
+  ],
+  "force": {
+   "Journal, Debate of:": "topic",
+   "List of Speakers:": "topic",
+   "Loses Floor:": "topic",
+   "Speeches Allowed in Same Legislative Day:": "topic",
+   "Motion To Consider Not Debatable:": "subhead",
+   "To Adopt, Debatable:": "subhead"
+  },
+  "toc_opening": [
+   "Rule "
+  ],
+  "word_fixes": {
+   "727": [
+    [
+     ",Jan.",
+     "48 Jan.",
+     null,
+     663.01
+    ]
+   ],
+   "732": [
+    [
+     ",9",
+     "79",
+     null,
+     608.79,
+     3.96
+    ],
+    [
+     ",8",
+     "78",
+     null,
+     603.39
+    ],
+    [
+     "1(b).79",
+     "1(b). @79",
+     null,
+     220.93
+    ]
+   ],
+   "777": [
+    [
+     "\u2022",
+     "511",
+     null,
+     656.04,
+     4.23
+    ],
+    [
+     "\"",
+     "",
+     null,
+     656.04
+    ]
+   ],
+   "735": [
+    [
+     "XXII.I07",
+     "XXII. @107",
+     null,
+     308.87
+    ]
+   ],
+   "736": [
+    [
+     "tain'",
+     "tain;",
+     null,
+     453.9
+    ],
+    [
+     ";.25",
+     "@125",
+     null,
+     457.24
+    ]
+   ],
+   "737": [
+    [
+     "lS2",
+     "@132",
+     null,
+     261.26
+    ],
+    [
+     "lS4",
+     "@134",
+     null,
+     296.3
+    ],
+    [
+     "1S",
+     "@139",
+     null,
+     431.72
+    ],
+    [
+     "9",
+     "",
+     null,
+     434.82
+    ]
+   ],
+   "741": [
+    [
+     "2.171",
+     "2. @171",
+     null,
+     468.3
+    ]
+   ],
+   "747": [
+    [
+     "1923,215",
+     "1923, @215",
+     null,
+     226.49
+    ]
+   ],
+   "751": [
+    [
+     "258(4)",
+     "@258",
+     null,
+     343.96
+    ],
+    [
+     "presenting",
+     "(4) presenting",
+     null,
+     340.68
+    ]
+   ],
+   "762": [
+    [
+     "3",
+     "@366",
+     null,
+     358.8
+    ],
+    [
+     "6",
+     "",
+     null,
+     358.8
+    ],
+    [
+     "6",
+     "",
+     null,
+     358.8
+    ]
+   ],
+   "781": [
+    [
+     "548_thus",
+     "@548 \u2014thus",
+     null,
+     478.14
+    ]
+   ],
+   "794": [
+    [
+     "tion,i576",
+     "tion, @676",
+     null,
+     458.52
+    ]
+   ],
+   "783": [
+    [
+     "'",
+     "",
+     null,
+     373.83
+    ],
+    [
+     ".",
+     "",
+     null,
+     562.72
+    ]
+   ]
+  },
+  "law_targets": {
+   "2": [],
+   "565": []
+  },
+  "law_notes": {
+   "rule-IV": "Footnote 541 cites \u201cRule IV, Standing Rules of the Senate, Apr. 16, 1789\u201d: the fourth of the Senate\u2019s first rules, adopted on April 16, 1789, which the text quotes (\u201cNo member shall speak more than twice in any one debate on the same day, without leave of the Senate\u201d). That rule is not today\u2019s Rule IV, which is about the daily sessions and is shown here only because it bears the same number. The 1789 rules are printed in the Senate Journal of that day, page 13, which govinfo does not have. The two-speech limit is now in Rule XIX, paragraph 1(a).",
+   "rule-VII": "Footnote 318 cites \u201cRule VII, clause 7\u201d for the rule that a motion to lay before the Senate a message from the President or the House is decided without debate. Rule VII has no clause 7: that provision is paragraph 3 of Rule VII (\u201cThe Presiding Officer may at any time lay, and it shall be in order at any time for a Senator to move to lay, before the Senate, any bill or other matter sent to the Senate by the President or the House of Representatives \u2026 Any motion so made shall be determined without debate\u201d), which the Senate Manual numbers as section 7.3. The whole rule is shown."
+  }
+ },
+ "tokens": {
+  "xvn~": "XVII,",
+  "ifhe": "if he",
+  "l(a)": "1(a)"
+ },
+ "seqs": [
+  [
+   [
+    "nor",
+    "maya"
+   ],
+   [
+    "nor",
+    "may",
+    "a"
+   ]
+  ],
+  [
+   [
+    "upon",
+    "anyone"
+   ],
+   [
+    "upon",
+    "any",
+    "one"
+   ]
+  ],
+  [
+   [
+    "[Morning",
+    "Business-No"
+   ],
+   [
+    "[Morning",
+    "Business\u2014No"
+   ]
+  ],
+  [
+   [
+    "[Special",
+    "Order-Changes"
+   ],
+   [
+    "[Special",
+    "Order\u2014Changes"
+   ]
+  ],
+  [
+   [
+    "To",
+    "Vote-Determined"
+   ],
+   [
+    "To",
+    "Vote\u2014Determined"
+   ]
+  ],
+  [
+   [
+    "[Reconsideration-Return",
+    "of"
+   ],
+   [
+    "[Reconsideration\u2014Return",
+    "of"
+   ]
+  ],
+  [
+   [
+    "Reading-Debate",
+    "on]"
+   ],
+   [
+    "Reading\u2014Debate",
+    "on]"
+   ]
+  ],
+  [
+   [
+    "by",
+    "unanimolls",
+    "consent,"
+   ],
+   [
+    "by",
+    "unanimous",
+    "consent."
+   ]
+  ],
+  [
+   [
+    "same",
+    "sha.ll"
+   ],
+   [
+    "same",
+    "shall"
+   ]
+  ],
+  [
+   [
+    "Bills-Decided",
+    "Without"
+   ],
+   [
+    "Bills\u2014Decided",
+    "Without"
+   ]
+  ],
+  [
+   [
+    "received",
+    "\"\"hich"
+   ],
+   [
+    "received",
+    "which"
+   ]
+  ],
+  [
+   [
+    "by",
+    "Chair-Without"
+   ],
+   [
+    "by",
+    "Chair\u2014Without"
+   ]
+  ],
+  [
+   [
+    "subject",
+    "matte':"
+   ],
+   [
+    "subject",
+    "matter"
+   ]
+  ],
+  [
+   [
+    "Without",
+    "Debate-"
+   ],
+   [
+    "Without",
+    "Debate\u2014"
+   ]
+  ],
+  [
+   [
+    "Cloture-Debate",
+    "Under:"
+   ],
+   [
+    "Cloture\u2014Debate",
+    "Under:"
+   ]
+  ],
+  [
+   [
+    "Morning",
+    "Business-Under"
+   ],
+   [
+    "Morning",
+    "Business\u2014Under"
+   ]
+  ],
+  [
+   [
+    "Desk-Speak",
+    "From:"
+   ],
+   [
+    "Desk\u2014Speak",
+    "From:"
+   ]
+  ],
+  [
+   [
+    "the",
+    "Calendar,"
+   ],
+   [
+    "the",
+    "Calendar."
+   ]
+  ],
+  [
+   [
+    "taken",
+    "Up,"
+   ],
+   [
+    "taken",
+    "up,"
+   ]
+  ],
+  [
+   [
+    "the",
+    "U",
+    "nion."
+   ],
+   [
+    "the",
+    "Union."
+   ]
+  ],
+  [
+   [
+    "Executive-Legislative",
+    "Business:"
+   ],
+   [
+    "Executive\u2014Legislative",
+    "Business:"
+   ]
+  ],
+  [
+   [
+    "See",
+    "\"Legislative-Executive"
+   ],
+   [
+    "See",
+    "\"Legislative\u2014Executive"
+   ]
+  ],
+  [
+   [
+    "Not",
+    "Allowed-Except"
+   ],
+   [
+    "Not",
+    "Allowed\u2014Except"
+   ]
+  ],
+  [
+   [
+    "also",
+    "\"Germane",
+    "ness"
+   ],
+   [
+    "also",
+    "\"Germaneness"
+   ]
+  ],
+  [
+   [
+    "paragraph",
+    "l(b),"
+   ],
+   [
+    "paragraph",
+    "1(b),"
+   ]
+  ],
+  [
+   [
+    "decision",
+    "oHhe"
+   ],
+   [
+    "decision",
+    "of",
+    "the"
+   ]
+  ],
+  [
+   [
+    "to",
+    "cri",
+    "ticize"
+   ],
+   [
+    "to",
+    "criticize"
+   ]
+  ],
+  [
+   [
+    "House-passed",
+    "resolution-the"
+   ],
+   [
+    "House-passed",
+    "resolution\u2014the"
+   ]
+  ],
+  [
+   [
+    "Not",
+    "Allowed-Except"
+   ],
+   [
+    "Not",
+    "Allowed\u2014Except"
+   ]
+  ],
+  [
+   [
+    "opinions",
+    "that-"
+   ],
+   [
+    "opinions",
+    "that\u2014"
+   ]
+  ],
+  [
+   [
+    "of",
+    "thefloor."
+   ],
+   [
+    "of",
+    "the",
+    "floor."
+   ]
+  ],
+  [
+   [
+    "the",
+    "Hou.se"
+   ],
+   [
+    "the",
+    "House"
+   ]
+  ],
+  [
+   [
+    "Jefferson",
+    "'",
+    "8",
+    "Manual"
+   ],
+   [
+    "Jefferson's",
+    "Manual"
+   ]
+  ],
+  [
+   [
+    "Leaders-Leader",
+    "Time"
+   ],
+   [
+    "Leaders\u2014Leader",
+    "Time"
+   ]
+  ],
+  [
+   [
+    "Leaders-Preferential",
+    "Recognition:"
+   ],
+   [
+    "Leaders\u2014Preferential",
+    "Recognition:"
+   ]
+  ],
+  [
+   [
+    "also",
+    "\"Leaders-Preferential"
+   ],
+   [
+    "also",
+    "\"Leaders\u2014Preferential"
+   ]
+  ],
+  [
+   [
+    "Legislative-Executive",
+    "Business:"
+   ],
+   [
+    "Legislative\u2014Executive",
+    "Business:"
+   ]
+  ],
+  [
+   [
+    "order",
+    "i'or"
+   ],
+   [
+    "order",
+    "for"
+   ]
+  ],
+  [
+   [
+    "also",
+    "\"3peeches"
+   ],
+   [
+    "also",
+    "\"Speeches"
+   ]
+  ],
+  [
+   [
+    "pp.",
+    "781-",
+    "785;"
+   ],
+   [
+    "pp.",
+    "781-785;"
+   ]
+  ],
+  [
+   [
+    "matter",
+    "un,"
+   ],
+   [
+    "matter",
+    "on,"
+   ]
+  ],
+  [
+   [
+    "of",
+    "app~als,"
+   ],
+   [
+    "of",
+    "appeals,"
+   ]
+  ],
+  [
+   [
+    "To",
+    "Speak-Not"
+   ],
+   [
+    "To",
+    "Speak\u2014Not"
+   ]
+  ],
+  [
+   [
+    "pp.",
+    "1099-",
+    "1100."
+   ],
+   [
+    "pp.",
+    "1099-1100."
+   ]
+  ],
+  [
+   [
+    "748-749.",
+    "'"
+   ],
+   [
+    "748-749."
+   ]
+  ],
+  [
+   [
+    "pp.",
+    "780-78l."
+   ],
+   [
+    "pp.",
+    "780-781."
+   ]
+  ],
+  [
+   [
+    "\"Quorum",
+    "Call-Terminates"
+   ],
+   [
+    "\"Quorum",
+    "Call\u2014Terminates"
+   ]
+  ],
+  [
+   [
+    "of",
+    "recognition-"
+   ],
+   [
+    "of",
+    "recognition\u2014"
+   ]
+  ],
+  [
+   [
+    "Not",
+    "Allowed-",
+    "Except"
+   ],
+   [
+    "Not",
+    "Allowed\u2014Except"
+   ]
+  ],
+  [
+   [
+    "in",
+    "anyone"
+   ],
+   [
+    "in",
+    "any",
+    "one"
+   ]
+  ],
+  [
+   [
+    "paragraph",
+    "lea)"
+   ],
+   [
+    "paragraph",
+    "1(a)"
+   ]
+  ],
+  [
+   [
+    "to",
+    "apply,"
+   ],
+   [
+    "to",
+    "apply."
+   ]
+  ],
+  [
+   [
+    "Not",
+    "Allowed-Except"
+   ],
+   [
+    "Not",
+    "Allowed\u2014Except"
+   ]
+  ],
+  [
+   [
+    "that",
+    "purpose,"
+   ],
+   [
+    "that",
+    "purpose."
+   ]
+  ],
+  [
+   [
+    "particUlarly",
+    "when"
+   ],
+   [
+    "particularly",
+    "when"
+   ]
+  ],
+  [
+   [
+    "of",
+    "'another"
+   ],
+   [
+    "of",
+    "another"
+   ]
+  ],
+  [
+   [
+    "speech",
+    "III"
+   ],
+   [
+    "speech",
+    "in"
+   ]
+  ],
+  [
+   [
+    "a",
+    "meas-",
+    "ure,"
+   ],
+   [
+    "a",
+    "meas-",
+    "ure."
+   ]
+  ]
+ ],
+ "cite_fixes": {
+  "64.1": {
+   "nofile": true,
+   "check": "govinfo\u2019s scan of the 1942 Record (volume 88, part 7) is missing pages 8837 to 8868: after page 8836 it repeats earlier pages and then goes on with page 8869, so this page cannot be shown.",
+   "note": "Riddick\u2019s cites page 8857 of November 1942. govinfo\u2019s scan of the 1942 Record (volume 88, part 7) is missing pages 8837 to 8868: after page 8836 it repeats earlier pages and then goes on with page 8869, so this page cannot be shown."
+  },
+  "100.2": {
+   "nofile": true,
+   "check": "govinfo\u2019s scan of the 1942 Record (volume 88, part 7) is missing pages 8837 to 8868: after page 8836 it repeats earlier pages and then goes on with page 8869, so this page cannot be shown.",
+   "note": "Riddick\u2019s cites page 8857 of November 1942. govinfo\u2019s scan of the 1942 Record (volume 88, part 7) is missing pages 8837 to 8868: after page 8836 it repeats earlier pages and then goes on with page 8869, so this page cannot be shown."
+  },
+  "412.4": {
+   "nofile": true,
+   "check": "govinfo\u2019s scan of the 1942 Record (volume 88, part 7) is missing pages 8837 to 8868: after page 8836 it repeats earlier pages and then goes on with page 8869, so this page cannot be shown.",
+   "note": "Riddick\u2019s cites \u201cNov. 14, 1942, \u2026 pp. 8838-39.\u201d The Senate did not meet on November 14, 1942; pages 8838\u20138839 fall in the Senate\u2019s proceedings of November 13. In any case, govinfo\u2019s scan of the 1942 Record (volume 88, part 7) is missing pages 8837 to 8868: after page 8836 it repeats earlier pages and then goes on with page 8869, so this page cannot be shown."
+  },
+  "190.14": {
+   "nofile": true,
+   "source": "Congressional Globe",
+   "copy": "Cong. Globe, 41st Cong., 2d Sess. 5566 (1870)",
+   "check": "Before 1873 the debates of Congress were printed in the Congressional Globe, which govinfo does not have.",
+   "note": "This 1870 citation is to the Congressional Globe (the Congressional Record began in 1873), which is not on govinfo, so the page cannot be shown."
+  },
+  "190.18": {
+   "nofile": true,
+   "source": "Congressional Globe",
+   "copy": "Cong. Globe, 42d Cong., 2d Sess. 1292-1294 (1872)",
+   "check": "Before 1873 the debates of Congress were printed in the Congressional Globe, which govinfo does not have.",
+   "note": "This 1872 citation is to the Congressional Globe (the Congressional Record began in 1873), which is not on govinfo, so the pages cannot be shown."
+  },
+  "44.10": {
+   "sess": "62-3",
+   "note": "Riddick\u2019s prints the session as \u201c63-1,\u201d but February 24, 1913 fell in the third session of the 62d Congress (62-3); the 63d Congress first met in April 1913. This page is from the 62d Congress\u2019s third-session Journal (the Record pages of the same day are cited with it)."
+  },
+  "474.0": {
+   "nofile": true,
+   "check": "govinfo\u2019s Serial Set has no Senate Journal for 1981, and the passage could not be found by searching the Senate\u2019s proceedings of July 21, 1981 in the bound Record.",
+   "note": "The Senate\u2019s proceedings of July 21, 1981 in the bound Record (pages 16542\u201316630) were searched for the Chair\u2019s reminder that Senators address each other in the third person, through the Chair, but no such passage was found, so no Record page can be shown in place of this Journal page either."
+  },
+  "403.3": {
+   "pages": [
+    [
+     918,
+     919
+    ]
+   ],
+   "note": "Riddick\u2019s prints Sept. 18, 1967, p. 919, but that day's Senate pages are 25791-25881 and hold no such ruling. Page 919 is in the Senate of January 18, 1967: Dirksen makes a point of order against the motion to change Rule XXII, and the Vice President submits it to the Senate, saying 'That question is debatable.' Pages 918-919 of January 18, 1967 are shown.",
+   "dates": [
+    [
+     1967,
+     1,
+     18
+    ]
+   ]
+  },
+  "496.4": {
+   "pages": [
+    [
+     2270,
+     2270
+    ]
+   ],
+   "note": "Riddick\u2019s prints Jan. 25, 1922, 68-2, but the 68th Congress, 2nd session, met in 1925, and page 2270 that session is in the Senate of January 22, 1925. On it the Chair tells Moses, who had kept the floor and yielded to Sterling, that he 'can not maintain his right to the floor while amendments are being considered', and the committee amendments are then put to a vote. Page 2270 of January 22, 1925 is shown.",
+   "dates": [
+    [
+     1925,
+     1,
+     22
+    ]
+   ]
+  },
+  "606.0": {
+   "pages": [
+    [
+     2270,
+     2270
+    ]
+   ],
+   "note": "Riddick\u2019s prints Jan. 25, 1922, 68-2, but the 68th Congress, 2nd session, met in 1925, and page 2270 that session is in the Senate of January 22, 1925. On it Moses, in charge of the postal salary bill, says he will keep the floor, and the Chair rules that 'the Senator can not maintain his right to the floor while amendments are being considered.' Page 2270 of January 22, 1925 is shown.",
+   "dates": [
+    [
+     1925,
+     1,
+     22
+    ]
+   ]
+  },
+  "500.1": {
+   "pages": [
+    [
+     2562,
+     2562
+    ]
+   ],
+   "note": "Riddick\u2019s prints Apr. 17, 1933, but that day's Senate pages are 1806-1846. Page 2562 is in the Senate of April 28, 1933, and footnote 612 cites the Journal for that same day. On it Robinson of Arkansas yields to Fletcher to move to proceed to another matter, and Norris's point of order that he 'cannot yield to the Senator from Florida to make a motion' is held well taken. The page is about yielding to another Senator to make a motion, not about amendments, but it is the page cited. Page 2562 of April 28, 1933 is shown.",
+   "dates": [
+    [
+     1933,
+     4,
+     28
+    ]
+   ]
+  },
+  "612.5": {
+   "pages": [
+    [
+     2562,
+     2562
+    ]
+   ],
+   "note": "Riddick\u2019s prints Apr. 17, 1933, but that day's Senate pages are 1806-1846. Page 2562 is in the Senate of April 28, 1933 (the date this footnote also gives for the Journal). On it Norris makes the point of order that Robinson of Arkansas 'cannot yield to the Senator from Florida to make a motion to proceed to the consideration of anything', and the Vice President holds it well taken. Page 2562 of April 28, 1933 is shown.",
+   "dates": [
+    [
+     1933,
+     4,
+     28
+    ]
+   ]
+  },
+  "630.0": {
+   "nofile": true,
+   "check": "No page fitting the footnote was found: page 21833 is not in the proceedings of September 22, 1964, and searches of that month and neighbouring years found nothing.",
+   "note": "Riddick\u2019s prints Sept. 22, 1964, p. 21833, but that day's Senate pages are 22472-22526, and p. 21833 of 1964 is a House page of September 10 (a tribute to a Member). No such ruling was found on September 22, 1964 or on nearby September days, including the Proxmire floor-yielding exchanges of September 21-22 (pp. 22390, 22489, 22496). We also checked the swapped page 21933 and p. 21833 in neighbouring years. No page is shown."
+  },
+  "298.1": {
+   "note": "Riddick\u2019s gives these pages without a date (\u201cAlso see Record, pp. 4408, 4482-83\u201d). In the 1983 volume they fall in the Senate\u2019s proceedings of March 9, 1983, which are shown."
+  },
+  "538.0": {
+   "nofile": true,
+   "check": "Riddick\u2019s gives only the date. The Senate\u2019s proceedings of that day (pages 2859\u20132930) were searched, but the reading of Senator Potter\u2019s speech by the clerk was not found, so no page is shown.",
+   "note": "Riddick\u2019s names only the day (\u201cSenator Potter on Mar. 15, 1955\u201d) with no page. The Senate\u2019s proceedings of March 15, 1955 in the bound Record (pages 2859\u20132930) were searched for the clerk\u2019s reading of Senator Potter\u2019s speech, but it was not found, so no page can be shown."
+  },
+  "538.1": {
+   "nofile": true,
+   "check": "Riddick\u2019s gives only the date. The Senate\u2019s proceedings of that day (pages 5707\u20135763) were searched, but the reading of Senator Millikin\u2019s speech by the clerk was not found, so no page is shown.",
+   "note": "Riddick\u2019s names only the day (\u201cSenator Millikin on Mar. 28, 1956\u201d) with no page. The Senate\u2019s proceedings of March 28, 1956 in the bound Record (pages 5707\u20135763) were searched for the clerk\u2019s reading of Senator Millikin\u2019s speech, but it was not found, so no page can be shown."
+  },
+  "35.0": {
+   "pages": [
+    [
+     1826,
+     1827
+    ]
+   ],
+   "note": "Riddick\u2019s cites p. 1826, which holds only routine morning business and, at the foot of the right-hand column, the Chair laying before the Senate Mr. Morgan's joint resolution to abrogate the Clayton-Bulwer treaty. The exchange itself is on the next page, 1827: Mr. Morgan appeals from the Chair's ruling that the resolution must be taken up on a motion decided without debate, and the Vice President holds that \"the appeal from the decision of the Chair in this case is not debatable.\" Pages 1826-1827 are shown."
+  },
+  "283.5": {
+   "pages": [
+    [
+     1859,
+     1859
+    ]
+   ],
+   "note": "Riddick\u2019s cites p. 1858, which is all part of Senator Swanson's speech on the Fourteenth and Fifteenth Amendments. The interruption is printed at the end of the speech on p. 1859: \"During the delivery of Mr. Swanson's speech ... The hour of 2 o'clock having arrived, the Chair lays before the Senate the unfinished business,\" followed by \"After the conclusion of Mr. Swanson's speech\". So Swanson kept the floor. Page 1859 is shown."
+  },
+  "318.1": {
+   "pages": [
+    [
+     7896,
+     7897
+    ]
+   ],
+   "note": "Riddick\u2019s cites p. 7896, which ends with Mr. Robinson moving to take up House Concurrent Resolution 22 (the joint session to hear the President's veto message) and a quorum call. The point Riddick\u2019s makes comes on the next page, 7897: the Vice President lays the House resolution before the Senate himself because it is privileged, and says this \"vacated\" the motion to proceed. Pages 7896-7897 are shown."
+  },
+  "412.16": {
+   "pages": [
+    [
+     2444,
+     2445
+    ]
+   ],
+   "note": "Riddick\u2019s cites p. 2444, where Mr. Cockrell raises the point that no quorum is present and the Chair orders the roll called. The exchange carries over to p. 2445: Mr. Pasco's interjection about the hour is cut off (\"The roll will be called\"), and Mr. Harris later reviews the uncompleted roll call. Pages 2444-2445 are shown."
+  },
+  "468.0": {
+   "pages": [
+    [
+     6116,
+     6117
+    ],
+    [
+     6119,
+     6120
+    ]
+   ],
+   "note": "Riddick\u2019s cites \"Apr. 24 and 26, 1920, p. 6116\". Page 6116 has the April 24 vote of 24 to 20 on Mr. Reed's amendment, which is not a quorum. On p. 6117, after a quorum call, the vote is retaken (25 to 21, again no quorum) and the Senate adjourns. On April 26 (pp. 6119-6120) the amendment is stated again and the roll is called on it at once, without debate. April 24, pp. 6116-6117, and April 26, pp. 6119-6120, are shown."
+  },
+  "575.1": {
+   "pages": [
+    [
+     7484,
+     7484
+    ]
+   ],
+   "note": "Riddick\u2019s cites p. 7474 (and prints the session as \"61-7\" for 67-1). That page holds only a roll call and the text of an amendment. The ruling is ten pages on, at p. 7484, a likely digit slip. There the Vice President rules that Mr. Trammell, \"having spoken once on his amendment, he is not now in order,\" and rejects changing the amendment as a way to get another 10 minutes. Page 7484 is shown."
+  },
+  "668.3": {
+   "pages": [
+    [
+     22931,
+     22931
+    ]
+   ],
+   "note": "Riddick\u2019s cites p. 22930, which is part of Senator Gurney's speech reading constituents' letters on busing. The ruling is on the next page, 22931: Senator Byrd objects to Gurney yielding to Senator Griffin to modify an amendment and demands the regular order. The Chair rules: \"The Senator from Florida can yield only for a question.\" Page 22931 is shown."
+  },
+  "494.1": {
+   "pages": [
+    [
+     7505,
+     7505
+    ]
+   ],
+   "note": "Riddick\u2019s prints p. 7305, but that page belongs to the House proceedings of April 26, 1928 (a speech on farm relief), which is why it carries the House running head. The Senate passage is on May 1, 1928, at p. 7505. Mr. Reed of Pennsylvania asks, \"Does not a Senator lose the floor when he presents a motion which is put to a vote?\", the Vice President agrees, and Mr. Dale loses the floor. Page 7505 is shown."
+  },
+  "580.2": {
+   "pages": [
+    [
+     9971,
+     9974
+    ]
+   ],
+   "note": "Riddick\u2019s prints July 24, 1947, p. 10209, but that page is in the House proceedings of July 25 (hence its House running head) and has nothing on the point. On July 24 the Senate debated Mr. Ives's motion to suspend paragraph 4 of Rule XVI so he could offer an amendment to the War Department civil functions bill. The Chair held the motion in order and needing two-thirds, and it was voted on after debate. Pages 9971-9974 of July 24 are shown."
+  },
+  "277.0": {
+   "pages": [
+    [
+     16983,
+     16983
+    ],
+    [
+     18168,
+     18169
+    ]
+   ],
+   "note": "Riddick\u2019s cites pp. 16983 and 18168-69 under July 9, 1985. Pages 18168-69 are the July 9 ruling. Page 16983 is in the Senate of June 24, 1985. It holds the unanimous-consent agreement for taking up S. 49 on July 9, which allows an 'Amendment offered by Senator Metzenbaum or Senator Symms modifying the preemption provisions'. That is the agreement the Chair relies on at p. 18168 when it tells Symms he is out of order. Page 16983 of June 24, 1985 is shown, alongside the July 9 pages.",
+   "dates": [
+    [
+     1985,
+     6,
+     24
+    ],
+    [
+     1985,
+     7,
+     9
+    ]
+   ]
+  },
+  "524.0": {
+   "pages": [
+    [
+     16983,
+     16983
+    ],
+    [
+     18168,
+     18169
+    ]
+   ],
+   "note": "Riddick\u2019s cites pp. 16983 and 18168-69 under July 9, 1985. Pages 18168-69 are the July 9 ruling. Page 16983 is in the Senate of June 24, 1985. It holds the unanimous-consent agreement for taking up S. 49 on July 9, which allows an 'Amendment offered by Senator Metzenbaum or Senator Symms modifying the preemption provisions'. That is the agreement the Chair relies on at p. 18168 when it tells Symms he is out of order. Page 16983 of June 24, 1985 is shown, alongside the July 9 pages.",
+   "dates": [
+    [
+     1985,
+     6,
+     24
+    ],
+    [
+     1985,
+     7,
+     9
+    ]
+   ]
+  },
+  "23.13": {
+   "pages": [
+    [
+     226,
+     231
+    ]
+   ],
+   "note": "Riddick\u2019s prints May 26, 1919, Record, pp. 326-31. The pages found, 326-331 of May 28, 1919, hold only the lists of committee members. On the printed day, May 26, 1919, pp. 226-231 hold the passage: the Vice President rules on whether the motion to discharge is debatable, and Smith of Georgia and Jones of New Mexico appeal from his rulings. The page number seems misprinted (326 for 226), so pp. 226-231 of May 26, 1919 are shown."
+  },
+  "272.0": {
+   "pages": [
+    [
+     15358,
+     15358
+    ]
+   ],
+   "note": "Riddick\u2019s prints Sept. 18, 1914, p. 15258. Page 15258 (September 17, 1914) is about Bryan's point of order against Kenyon yielding for interruptions, not about a motion to table. On the printed day, September 18, 1914, p. 15358 holds the ruling: Swanson moves to lay Burton's motion on the table, and the Chair holds that he 'can not take the Senator from Ohio from the floor without his consent.' The page number seems misprinted (2 for 3), so p. 15358 of September 18, 1914 is shown."
+  },
+  "440.0": {
+   "pages": [
+    [
+     24641,
+     24642
+    ]
+   ],
+   "note": "Riddick\u2019s prints Aug. 7, 1978, pp. 26641-42. Pages 26641-42 (August 17, 1978) are about aircraft carriers and climate legislation and have nothing about reconsideration. On the printed day, August 7, 1978, pp. 24641-42 hold the ruling: after the vote on Proxmire's amendment is reconsidered, the Chair says the question 'is not subject to debate' because 'the time on the amendment had expired.' The page number seems misprinted (26641 for 24641), so pp. 24641-42 of August 7, 1978 are shown."
+  }
+ },
+ "markers": {
+  "79": {
+   "page": 732,
+   "replace": "@79"
+  },
+  "107": {
+   "page": 735,
+   "replace": "@107"
+  },
+  "125": {
+   "page": 736,
+   "replace": "@125"
+  },
+  "132": {
+   "page": 737,
+   "replace": "@132"
+  },
+  "134": {
+   "page": 737,
+   "replace": "@134"
+  },
+  "139": {
+   "page": 737,
+   "replace": "@139"
+  },
+  "171": {
+   "page": 741,
+   "replace": "@171"
+  },
+  "215": {
+   "page": 747,
+   "replace": "@215"
+  },
+  "258": {
+   "page": 751,
+   "replace": "@258"
+  },
+  "366": {
+   "page": 762,
+   "replace": "@366"
+  },
+  "548": {
+   "page": 781,
+   "replace": "@548"
+  },
+  "676": {
+   "page": 794,
+   "replace": "@676"
+  },
+  "101": {
+   "page": 734,
+   "replace": "lOl"
+  },
+  "130": {
+   "page": 737,
+   "replace": "ISO"
+  },
+  "131": {
+   "page": 737,
+   "replace": "lSI"
+  },
+  "133": {
+   "page": 737,
+   "replace": "ISS"
+  },
+  "135": {
+   "page": 737,
+   "replace": [
+    "IS",
+    "5"
+   ]
+  },
+  "136": {
+   "page": 737,
+   "replace": [
+    "IS",
+    "6"
+   ]
+  },
+  "137": {
+   "page": 737,
+   "replace": "ls7"
+  },
+  "138": {
+   "page": 737,
+   "replace": "ls8"
+  },
+  "367": {
+   "page": 762,
+   "replace": "367"
+  }
+ },
+ "fn_replace": {
+  "25": [
+   [
+    "^22, 1921",
+    "Nov. 22, 1921"
+   ]
+  ],
+  "121": [
+   [
+    "^1-1 See",
+    "See"
+   ]
+  ],
+  "123": [
+   [
+    "^28, 1922",
+    "Nov. 28, 1922"
+   ]
+  ],
+  "119": [
+   [
+    "723\u00b7-724",
+    "723-724"
+   ]
+  ],
+  "452": [
+   [
+    "^Stat\\. 35",
+    "91 Stat. 35"
+   ],
+   [
+    "se[ec]s?\\. 912",
+    "sec. 912"
+   ],
+   [
+    "\\(a\u00bb",
+    "(a))"
+   ],
+   [
+    "\\(d\u00bb",
+    "(d))"
+   ],
+   [
+    "\\(b\u00bb",
+    "(b))"
+   ]
+  ],
+  "453": [
+   [
+    "^Stat\\. 35",
+    "91 Stat. 35"
+   ],
+   [
+    "se[ec]s?\\. 912",
+    "sec. 912"
+   ],
+   [
+    "\\(a\u00bb",
+    "(a))"
+   ],
+   [
+    "\\(d\u00bb",
+    "(d))"
+   ],
+   [
+    "\\(b\u00bb",
+    "(b))"
+   ]
+  ],
+  "454": [
+   [
+    "^Stat\\. 35",
+    "91 Stat. 35"
+   ],
+   [
+    "se[ec]s?\\. 912",
+    "sec. 912"
+   ],
+   [
+    "\\(a\u00bb",
+    "(a))"
+   ],
+   [
+    "\\(d\u00bb",
+    "(d))"
+   ],
+   [
+    "\\(b\u00bb",
+    "(b))"
+   ]
+  ],
+  "457": [
+   [
+    "^Stat\\. 35",
+    "91 Stat. 35"
+   ],
+   [
+    "sees\\. 912",
+    "secs. 912"
+   ],
+   [
+    "\\(a\u00bb",
+    "(a))"
+   ],
+   [
+    "\\(d\u00bb",
+    "(d))"
+   ],
+   [
+    "\\(b\u00bb",
+    "(b))"
+   ]
+  ],
+  "458": [
+   [
+    "^Stat\\. 35",
+    "91 Stat. 35"
+   ],
+   [
+    "se[ec]s?\\. 912",
+    "sec. 912"
+   ],
+   [
+    "\\(a\u00bb",
+    "(a))"
+   ],
+   [
+    "\\(d\u00bb",
+    "(d))"
+   ],
+   [
+    "\\(b\u00bb",
+    "(b))"
+   ]
+  ],
+  "9": [
+   [
+    "JuJy",
+    "July"
+   ]
+  ],
+  "11": [
+   [
+    "Jour\u00b7 nal",
+    "Journal"
+   ]
+  ],
+  "35": [
+   [
+    "1897>",
+    "1897,"
+   ]
+  ],
+  "44": [
+   [
+    "319-20\\. Record",
+    "319-20, Record"
+   ]
+  ],
+  "50": [
+   [
+    "76-\u00b71",
+    "76-1"
+   ]
+  ],
+  "72": [
+   [
+    "95-2, ~J\\?eco; ?\"dJ ppo 37429-30",
+    "95-2, Record, pp. 37429-30."
+   ]
+  ],
+  "105": [
+   [
+    "Jollrnal",
+    "Journal"
+   ]
+  ],
+  "122": [
+   [
+    "71-:3",
+    "71-3"
+   ]
+  ],
+  "148": [
+   [
+    "81-2; Reccrd",
+    "81-2, Record"
+   ],
+   [
+    "par\\.\\ 4,\\ in\\ 1962;\\ Oct\\.\\ 13,",
+    "par. 4, in 1962: Oct. 13,"
+   ],
+   [
+    "80\\-2,\\ Record,\\ p\\.\\ 8993;",
+    "80-2, Record, p. 8995;"
+   ]
+  ],
+  "161": [
+   [
+    "71-2, , Tournai",
+    "71-2, Journal"
+   ],
+   [
+    "69 Special Session",
+    "69-Special Session"
+   ]
+  ],
+  "175": [
+   [
+    "Mar\\. IS,",
+    "Mar. 18,"
+   ]
+  ],
+  "177": [
+   [
+    "oct\\. 12",
+    "Oct. 12"
+   ]
+  ],
+  "190": [
+   [
+    "F0~\\. 4",
+    "Feb. 4"
+   ]
+  ],
+  "303": [
+   [
+    "p\\.n9",
+    "p. 119"
+   ]
+  ],
+  "365": [
+   [
+    "~uorum",
+    "Quorum"
+   ],
+   [
+    "Debate,' p",
+    "Debate,\" p"
+   ]
+  ],
+  "449": [
+   [
+    "68:\\.\\.2",
+    "68-2"
+   ]
+  ],
+  "450": [
+   [
+    "^&eDec\\.12",
+    "See Dec. 12"
+   ]
+  ],
+  "526": [
+   [
+    "Recordp\\.",
+    "Record, p."
+   ]
+  ],
+  "539": [
+   [
+    "8\\. 1958",
+    "8, 1958"
+   ]
+  ],
+  "570": [
+   [
+    "69\u00b7-2",
+    "69-2"
+   ]
+  ],
+  "581": [
+   [
+    "May I,",
+    "May 1,"
+   ]
+  ],
+  "603": [
+   [
+    "79-\\]",
+    "79-1"
+   ]
+  ],
+  "608": [
+   [
+    "Jan\\. IS,",
+    "Jan. 18,"
+   ]
+  ],
+  "613": [
+   [
+    "Jan\\. IS,",
+    "Jan. 18,"
+   ]
+  ],
+  "611": [
+   [
+    "5S-3",
+    "58-3"
+   ],
+   [
+    "4S-2",
+    "48-2"
+   ],
+   [
+    "Jan\\.\\ 26,\\ 1935,\\ 75\\-3",
+    "Jan. 26, 1938, 75-3"
+   ]
+  ],
+  "612": [
+   [
+    "SO-I",
+    "80-1"
+   ]
+  ],
+  "618": [
+   [
+    "Nov\\. S,",
+    "Nov. 8,"
+   ]
+  ],
+  "644": [
+   [
+    "75- 3",
+    "75-3"
+   ]
+  ],
+  "661": [
+   [
+    "63\u00b7\u00b72",
+    "63-2"
+   ]
+  ],
+  "140": [
+   [
+    "16\u00b7477",
+    "16477"
+   ]
+  ],
+  "159": [
+   [
+    "pp\\. 7, 518-19",
+    "pp. 7518-19"
+   ]
+  ],
+  "203": [
+   [
+    "90-1\\. pp\\.",
+    "90-1, pp."
+   ]
+  ],
+  "116": [
+   [
+    "Jan\\ 13,\\ 1953",
+    "Jan. 13, 1953"
+   ]
+  ],
+  "129": [
+   [
+    "\"Reconsideration,\\ Debate\\ of\\.\"\\ pp\\.\\ 770\\-771\\.",
+    "\"Reconsideration, Debate of,\" pp. 770-771."
+   ]
+  ],
+  "160": [
+   [
+    "Feb\\.\\ 11,\\ 1926,\\ 59\\-1,\\ Journal",
+    "Feb. 11, 1926, 69-1, Journal"
+   ],
+   [
+    "Record,\\ pp\\.\\ 3759\\-70\\.",
+    "Record, pp. 3769-70."
+   ]
+  ],
+  "188": [
+   [
+    "See\\ ,\\ Jan\\.\\ 27,\\ 1964",
+    "See Jan. 27, 1964"
+   ]
+  ],
+  "204": [
+   [
+    "Record,\\ pp\\.\\ 1692\\-94,",
+    "Record, pp. 1692-94."
+   ]
+  ],
+  "589": [
+   [
+    "Record,\\ pp\\.\\ 3752,\\ 3757,",
+    "Record, pp. 3752, 3757."
+   ]
+  ],
+  "591": [
+   [
+    "Ibid,",
+    "Ibid."
+   ]
+  ],
+  "600": [
+   [
+    "Sept\\ 16,\\ 1982",
+    "Sept. 16, 1982"
+   ]
+  ],
+  "620": [
+   [
+    "81\\-1,\\ Record,\\ p\\.\\ 3562\\.",
+    "81-1, Record, p. 3662."
+   ]
+  ]
+ },
+ "day_cites": {
+  "203": [
+   {
+    "span": "Mar. 21, 1967, 90-1, pp. 7518-19",
+    "kind": "record",
+    "dates": "Mar. 21, 1967",
+    "sess": "90-1",
+    "pages": "pp. 7518-19"
+   }
+  ],
+  "429": [
+   {
+    "span": "Apr. 26, 1968, 90-2, p. 10809",
+    "kind": "record",
+    "dates": "Apr. 26, 1968",
+    "sess": "90-2",
+    "pages": "p. 10809"
+   }
+  ],
+  "574": [
+   {
+    "span": "Feb. 4, 1944, 78-11, Record, p. 1246",
+    "kind": "record",
+    "dates": "Feb. 4, 1944",
+    "sess": "78-11",
+    "pages": "p. 1246"
+   }
+  ],
+  "298": [
+   {
+    "span": "Record, pp. 4408, 4482-83",
+    "kind": "record",
+    "dates": "Mar. 9, 1983",
+    "sess": "98-1",
+    "pages": "pp. 4408, 4482-83"
+   }
+  ],
+  "538": [
+   {
+    "span": "Mar. 15, 1955",
+    "kind": "record",
+    "dates": "Mar. 15, 1955",
+    "sess": "84-1",
+    "pages": ""
+   },
+   {
+    "span": "Mar. 28, 1956",
+    "kind": "record",
+    "dates": "Mar. 28, 1956",
+    "sess": "84-2",
+    "pages": ""
+   }
+  ]
+ },
+ "joins": [
+  [
+   "Representati",
+   "ves"
+  ]
+ ],
+ "daily_phrases": {
+  "172.0": {
+   "S": "confine his comments"
+  },
+  "179.0": {
+   "S": "speak to the bill"
+  },
+  "185.0": {
+   "S": "Pastore rule"
+  },
+  "186.1": {
+   "S": "no requirement at this hour"
+  },
+  "233.0": {
+   "S": "cannot ask a question"
+  },
+  "293.0": {
+   "S": [
+    "Only at the expiration",
+    "reserved 6 minutes",
+    "which I did not use"
+   ]
+  },
+  "294.0": {
+   "S": [
+    "out of my leader time",
+    "All leader time having"
+   ]
+  },
+  "295.0": {
+   "S": "leader.s time remai"
+  },
+  "296.0": {
+   "S": [
+    "reserve the time for the distinguished",
+    "how much of my leader time"
+   ]
+  },
+  "297.0": {
+   "S": [
+    "leaders this morning reserved",
+    "time of the Democratic leader has expired"
+   ]
+  },
+  "344.6": {
+   "S": "motion would not be debatable"
+  },
+  "385.0": {
+   "S": "Is it not the responsi"
+  },
+  "477.0": {
+   "S": "he loses the floor"
+  },
+  "478.0": {
+   "S": "yields the floor when he sends"
+  },
+  "509.0": {
+   "S": "withdraws the request for the yeas"
+  },
+  "517.0": {
+   "S": "The Senator from Wyoming has the"
+  },
+  "528.0": {
+   "S": "be brought before the Senate"
+  },
+  "551.0": {
+   "S": "two-speech rule does not apply"
+  },
+  "553.0": {
+   "S": "two-speech rule does not apply"
+  },
+  "653.0": {
+   "S": "presentation of a message"
+  },
+  "685.0": {
+   "S": "though the Senator had sat down"
+  }
+ },
+ "daily_pick": {
+  "528.0.S": 3742
+ },
+ "daily_confidence": {
+  "653.0.S": "probable",
+  "685.0.S": "probable"
+ },
+ "extra_notes": {
+  "653.0": "Byrd yields for a message from the House without losing his right to the floor, and the Chair says he keeps the floor while the message is received. This is near the end of the Apr. 1 pages, but other page references put daily S 4440 on Apr. 2, which has no such passage, so the page number may be misprinted.",
+  "685.0": "During the Persian Gulf debate the Chair says Warner still has the floor although he sat down, and that he may yield to Hatfield and will still be recognized. No explicit warning that the rules will be enforced was found that day, and this is about 25 pages past where S 9529 is estimated to fall.",
+  "41.0": "This Journal page is headed \u201cNovember 23\u201d because the Senate was still in the legislative day of November 23, which ran on over later calendar days by recesses; the proceedings on it took place on Monday, November 22, 1937, the date Riddick\u2019s gives.",
+  "161.32": "This Journal page is headed \u201cMarch 28\u201d because the Senate was still in the legislative day of March 28, which ran on over later calendar days by recesses; the proceedings on it took place on April 5, 1934, the date Riddick\u2019s gives.",
+  "169.0": "This Journal page is headed \u201cMarch 28\u201d because the Senate was still in the legislative day of March 28, which ran on over later calendar days by recesses; the proceedings on it took place on April 5, 1934, the date Riddick\u2019s gives.",
+  "161.34": "This Journal page is headed \u201cJune 6\u201d because the Senate was still in the legislative day of June 6, which ran on over later calendar days by recesses; the proceedings on it took place on June 16, 1934, the date Riddick\u2019s gives.",
+  "633.0": "This Journal page is headed \u201cJune 6\u201d because the Senate was still in the legislative day of June 6, which ran on over later calendar days by recesses; the proceedings on it took place on June 18, 1934, the date Riddick\u2019s gives.",
+  "306.0": "This Journal page is headed \u201cJuly 8\u201d because the Senate was still in the legislative day of July 8, which ran on over later calendar days by recesses; the proceedings on it took place on July 9, 1932, the date Riddick\u2019s gives.",
+  "309.0": "This Journal page is headed \u201cJuly 8\u201d because the Senate was still in the legislative day of July 8, which ran on over later calendar days by recesses; the proceedings on it took place on July 9, 1932, the date Riddick\u2019s gives.",
+  "533.0": "This Journal page is headed \u201cJuly 8\u201d because the Senate was still in the legislative day of July 8, which ran on over later calendar days by recesses; the proceedings on it took place on July 9, 1932, the date Riddick\u2019s gives."
+ },
+ "page_notes": {
+  "rec/1951-09-26_p12096-12097_12269-12270.pdf#12269": "Pages 12269-12270 carry the House running head because the resolution complaining of Senator Moody's words was offered and adopted in the House on September 27, 1951; the Senate pages before them hold the remarks complained of.",
+  "rec/1951-09-26_p12096-12097_12269-12270.pdf#12270": "Pages 12269-12270 carry the House running head because the resolution complaining of Senator Moody's words was offered and adopted in the House on September 27, 1951; the Senate pages before them hold the remarks complained of.",
+  "rec/1919-06-28_p2016-2018.pdf#2016": "These pages carry the House running head because what Riddick\u2019s describes here happened in the House: on June 28, 1919 the House returned the Senate's resolution as itself a breach of privilege and then struck Representative Johnson's remarks from the permanent Record.",
+  "rec/1919-06-28_p2016-2018.pdf#2017": "These pages carry the House running head because what Riddick\u2019s describes here happened in the House: on June 28, 1919 the House returned the Senate's resolution as itself a breach of privilege and then struck Representative Johnson's remarks from the permanent Record.",
+  "rec/1919-06-28_p2016-2018.pdf#2018": "These pages carry the House running head because what Riddick\u2019s describes here happened in the House: on June 28, 1919 the House returned the Senate's resolution as itself a breach of privilege and then struck Representative Johnson's remarks from the permanent Record."
+ }
+}

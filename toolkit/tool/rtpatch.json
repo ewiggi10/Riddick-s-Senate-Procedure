@@ -1,0 +1,441 @@
+{
+ "made_from": [
+  "chapter_template_before_rt.html",
+  "chapter_template.html"
+ ],
+ "hunks": [
+  {
+   "before": [
+    "let D = null, pending = null, cur = null, zoom = false, downloads = null, view = null, backEl = null, curSec = null;",
+    "let rtoken = 0, io = null;"
+   ],
+   "old": [],
+   "new": [
+    "let scan = recall('riddick-scan') === '1';     /* true: show the original scans, not the retyped copies of Record pages */"
+   ],
+   "after": [
+    "if (window.pdfjsLib) pdfjsLib.GlobalWorkerOptions.workerSrc = 'lib/pdf.worker.min.js';",
+    ""
+   ],
+   "new_before": [
+    "let D = null, pending = null, cur = null, zoom = false, downloads = null, view = null, backEl = null, curSec = null;",
+    "let rtoken = 0, io = null;"
+   ],
+   "new_after": [
+    "if (window.pdfjsLib) pdfjsLib.GlobalWorkerOptions.workerSrc = 'lib/pdf.worker.min.js';",
+    ""
+   ]
+  },
+  {
+   "before": [
+    "}",
+    "function citeHtml(c) {"
+   ],
+   "old": [],
+   "new": [
+    "  const rt = hasRt(c), all = rt && c.rt.every(Boolean), many = c.cap.length > 1;",
+    "  const rtnote = rt && !scan ? `<p class=\"infonote\">${all ? (many ? 'These pages are' : 'This page is') : 'The pages marked “retyped” are'} retyped for easier reading: typed afresh from the scan, line for line, and checked word for word against it. The scan is the official copy: “Show original scan” switches to it${all ? '' : '. The other pages are shown as scanned'}.</p>` : '';"
+   ],
+   "after": [
+    "  return `<h2>${esc(c.h)}</h2><p class=\"sub\">${esc(c.sub)}</p>",
+    "  ${c.notes.map(n => `<p class=\"${n.w ? 'flagnote' : 'infonote'}\">${esc(n.t)}</p>`).join('')}"
+   ],
+   "new_before": [
+    "}",
+    "function citeHtml(c) {"
+   ],
+   "new_after": [
+    "  return `<h2>${esc(c.h)}</h2><p class=\"sub\">${esc(c.sub)}</p>",
+    "  ${c.notes.map(n => `<p class=\"${n.w ? 'flagnote' : 'infonote'}\">${esc(n.t)}</p>`).join('')}${rtnote}"
+   ]
+  },
+  {
+   "before": [
+    "function citeHtml(c) {",
+    "  return `<h2>${esc(c.h)}</h2><p class=\"sub\">${esc(c.sub)}</p>"
+   ],
+   "old": [
+    "  ${c.notes.map(n => `<p class=\"${n.w ? 'flagnote' : 'infonote'}\">${esc(n.t)}</p>`).join('')}"
+   ],
+   "new": [
+    "  ${c.notes.map(n => `<p class=\"${n.w ? 'flagnote' : 'infonote'}\">${esc(n.t)}</p>`).join('')}${rtnote}"
+   ],
+   "after": [
+    "  <div class=\"acts\">${c.file ? '<button id=\"save\" class=\"primary\" hidden>Save PDF</button>' : ''}<button id=\"copy\">Copy citation</button>",
+    "  ${c.links.filter(l => /^https:\\/\\//.test(l.href)).map(l => `<a href=\"${esc(l.href)}\" target=\"_blank\" rel=\"noopener\">${esc(l.t)}</a>`).join('')}"
+   ],
+   "new_before": [
+    "  const rtnote = rt && !scan ? `<p class=\"infonote\">${all ? (many ? 'These pages are' : 'This page is') : 'The pages marked “retyped” are'} retyped for easier reading: typed afresh from the scan, line for line, and checked word for word against it. The scan is the official copy: “Show original scan” switches to it${all ? '' : '. The other pages are shown as scanned'}.</p>` : '';",
+    "  return `<h2>${esc(c.h)}</h2><p class=\"sub\">${esc(c.sub)}</p>"
+   ],
+   "new_after": [
+    "  <div class=\"acts\">${c.file ? '<button id=\"save\" class=\"primary\" hidden>Save PDF</button>' : ''}<button id=\"copy\">Copy citation</button>",
+    "  ${c.links.filter(l => /^https:\\/\\//.test(l.href)).map(l => `<a href=\"${esc(l.href)}\" target=\"_blank\" rel=\"noopener\">${esc(l.t)}</a>`).join('')}"
+   ]
+  },
+  {
+   "before": [
+    "  <div class=\"acts\">${c.file ? '<button id=\"save\" class=\"primary\" hidden>Save PDF</button>' : ''}<button id=\"copy\">Copy citation</button>",
+    "  ${c.links.filter(l => /^https:\\/\\//.test(l.href)).map(l => `<a href=\"${esc(l.href)}\" target=\"_blank\" rel=\"noopener\">${esc(l.t)}</a>`).join('')}"
+   ],
+   "old": [],
+   "new": [
+    "  ${rt ? `<button id=\"rtmode\">${scan ? (c.rt.filter(Boolean).length > 1 ? 'Show retyped pages' : 'Show retyped page') : 'Show original scan'}</button>` : ''}"
+   ],
+   "after": [
+    "  ${c.file ? `<button id=\"zoom\" aria-pressed=\"${zoom}\">${zoom ? 'Fit to width' : 'Enlarge'}</button>` : ''}</div>",
+    "  <p class=\"said\" id=\"said\" role=\"status\"></p>"
+   ],
+   "new_before": [
+    "  <div class=\"acts\">${c.file ? '<button id=\"save\" class=\"primary\" hidden>Save PDF</button>' : ''}<button id=\"copy\">Copy citation</button>",
+    "  ${c.links.filter(l => /^https:\\/\\//.test(l.href)).map(l => `<a href=\"${esc(l.href)}\" target=\"_blank\" rel=\"noopener\">${esc(l.t)}</a>`).join('')}"
+   ],
+   "new_after": [
+    "  ${c.file ? `<button id=\"zoom\" aria-pressed=\"${zoom}\">${zoom ? 'Fit to width' : 'Enlarge'}</button>` : ''}</div>",
+    "  <p class=\"said\" id=\"said\" role=\"status\"></p>"
+   ]
+  },
+  {
+   "before": [
+    "  <p class=\"said\" id=\"said\" role=\"status\"></p>",
+    "  ${c.file ? '<p class=\"pstate\" id=\"pstate\" role=\"status\">Loading the PDF…</p><div class=\"pages\" id=\"pages\"></div>' : ''}"
+   ],
+   "old": [
+    "  <details><summary>How this link was checked</summary><ul class=\"checks\">${c.checks.map(k => `<li class=\"${k.ok ? 'y' : 'n'}\">${esc(k.t)}</li>`).join('')}</ul>"
+   ],
+   "new": [
+    "  <details><summary>How this link was checked</summary><ul class=\"checks\">${c.checks.map(k => `<li class=\"${k.ok ? 'y' : 'n'}\">${esc(k.t)}</li>`).join('')}${rt ? `<li class=\"y\">${all && !many ? 'The retyped page' : 'Each retyped page'}: every line read three ways (by eye, and by two reading programs); wherever the eye reading and govinfo’s text did not agree exactly, and for any number all three did not agree on, the word looked at again in the enlarged scan; the new page then checked by machine for any word left out, and its text checked word for word against that reading.</li>` : ''}</ul>"
+   ],
+   "after": [
+    "  <p class=\"flaghint\">Spot a wrong link? Leave a comment on this page that names the footnote.</p></details>`;",
+    "}"
+   ],
+   "new_before": [
+    "  <p class=\"said\" id=\"said\" role=\"status\"></p>",
+    "  ${c.file ? '<p class=\"pstate\" id=\"pstate\" role=\"status\">Loading the PDF…</p><div class=\"pages\" id=\"pages\"></div>' : ''}"
+   ],
+   "new_after": [
+    "  <p class=\"flaghint\">Spot a wrong link? Leave a comment on this page that names the footnote.</p></details>`;",
+    "}"
+   ]
+  },
+  {
+   "before": [
+    "",
+    "/* ---------- PDF pages ---------- */"
+   ],
+   "old": [],
+   "new": [
+    "/* A Record page that has been retyped has a clean new copy: \"rt\" lists, beside the captions, [file, page] of each",
+    "   page's retyped copy (or null). The retyped copies are shown unless the reader chose the original scans. */",
+    "function hasRt(c) { return !!(c.file && c.rt && c.rt.some(Boolean)); }",
+    "function shown(c) {",
+    "  const idx = c.pg || c.cap.map((_, i) => i);",
+    "  return idx.map((p, i) => !scan && c.rt && c.rt[i] ? { file: c.rt[i][0], p: c.rt[i][1], rt: true } : { file: c.file, p, rt: false });",
+    "}",
+    "function capOf(c, i, s) {",
+    "  const base = c.cap[i] || `Page ${i + 1} of ${c.cap.length}`;",
+    "  if (scan || !hasRt(c)) return base;",
+    "  return base + (s.rt ? ' · retyped from the scan' : ' · original scan (not retyped yet)');",
+    "}"
+   ],
+   "after": [
+    "const pdfCache = new Map();",
+    "function loadPdf(file, onProg) {"
+   ],
+   "new_before": [
+    "",
+    "/* ---------- PDF pages ---------- */"
+   ],
+   "new_after": [
+    "const pdfCache = new Map();",
+    "function loadPdf(file, onProg) {"
+   ]
+  },
+  {
+   "before": [
+    "  if (io) { io.disconnect(); io = null; }",
+    "  if (!window.pdfjsLib) { st.textContent = 'The page viewer did not load. Reload the page to try again.'; return; }"
+   ],
+   "old": [
+    "  let o;"
+   ],
+   "new": [
+    "  const list = shown(c), files = [...new Set(list.map(s => s.file))], got = {};",
+    "  const prog = () => {",
+    "    if (tok !== rtoken) return;",
+    "    let g = 0, t = 0, whole = true;",
+    "    for (const f of files) { const q = got[f]; g += q ? q[0] : 0; if (q && q[1]) t += q[1]; else whole = false; }",
+    "    st.textContent = `Loading the PDF… ${kb(g)}${whole ? ' of ' + kb(t) : ''}`;",
+    "  };",
+    "  let docs;"
+   ],
+   "after": [
+    "  try {",
+    "    o = await loadPdf(c.file, (got, total) => { if (tok === rtoken) st.textContent = `Loading the PDF… ${kb(got)}${total ? ' of ' + kb(total) : ''}`; });"
+   ],
+   "new_before": [
+    "  if (io) { io.disconnect(); io = null; }",
+    "  if (!window.pdfjsLib) { st.textContent = 'The page viewer did not load. Reload the page to try again.'; return; }"
+   ],
+   "new_after": [
+    "  try {",
+    "    docs = await Promise.all(files.map(f => loadPdf(f, (g, t) => { got[f] = [g, t]; prog(); })));"
+   ]
+  },
+  {
+   "before": [
+    "  let o;",
+    "  try {"
+   ],
+   "old": [
+    "    o = await loadPdf(c.file, (got, total) => { if (tok === rtoken) st.textContent = `Loading the PDF… ${kb(got)}${total ? ' of ' + kb(total) : ''}`; });"
+   ],
+   "new": [
+    "    docs = await Promise.all(files.map(f => loadPdf(f, (g, t) => { got[f] = [g, t]; prog(); })));"
+   ],
+   "after": [
+    "  } catch (e) {",
+    "    if (tok === rtoken) st.textContent = 'This PDF could not be loaded. Check the connection, then click the citation again.';"
+   ],
+   "new_before": [
+    "  let docs;",
+    "  try {"
+   ],
+   "new_after": [
+    "  } catch (e) {",
+    "    if (tok === rtoken) st.textContent = 'This PDF could not be loaded. Check the connection, then click the citation again.';"
+   ]
+  },
+  {
+   "before": [
+    "  }",
+    "  if (tok !== rtoken) return;"
+   ],
+   "old": [],
+   "new": [
+    "  const docOf = new Map(files.map((f, i) => [f, docs[i].doc]));"
+   ],
+   "after": [
+    "  st.hidden = true;",
+    "  const sb = $('#save');"
+   ],
+   "new_before": [
+    "  }",
+    "  if (tok !== rtoken) return;"
+   ],
+   "new_after": [
+    "  st.hidden = true;",
+    "  const sb = $('#save');"
+   ]
+  },
+  {
+   "before": [
+    "  const sb = $('#save');",
+    "  if (downloads && sb) sb.hidden = false;"
+   ],
+   "old": [
+    "  if (downloads && c.pg) pdfLib().catch(() => {});",
+    "  const idx = c.pg || Array.from({ length: o.doc.numPages }, (_, i) => i), n = idx.length;",
+    "  box.innerHTML = idx.map((p, i) => `<figure><div class=\"sheet\" data-p=\"${p}\"><canvas></canvas></div><figcaption>${esc(c.cap[i] || `Page ${i + 1} of ${n}`)}</figcaption></figure>`).join('');"
+   ],
+   "new": [
+    "  if (downloads && (c.pg || list.some(s => s.rt))) pdfLib().catch(() => {});",
+    "  box.innerHTML = list.map((s, i) => `<figure><div class=\"sheet\" data-p=\"${s.p}\"${s.rt ? ' data-rt=\"1\"' : ''}><canvas></canvas></div><figcaption>${esc(capOf(c, i, s))}</figcaption></figure>`).join('');"
+   ],
+   "after": [
+    "  const sheets = $$('.sheet', box);",
+    "  for (const sh of sheets) {"
+   ],
+   "new_before": [
+    "  const sb = $('#save');",
+    "  if (downloads && sb) sb.hidden = false;"
+   ],
+   "new_after": [
+    "  const sheets = $$('.sheet', box);",
+    "  for (const [i, sh] of sheets.entries()) {"
+   ]
+  },
+  {
+   "before": [
+    "  box.innerHTML = idx.map((p, i) => `<figure><div class=\"sheet\" data-p=\"${p}\"><canvas></canvas></div><figcaption>${esc(c.cap[i] || `Page ${i + 1} of ${n}`)}</figcaption></figure>`).join('');",
+    "  const sheets = $$('.sheet', box);"
+   ],
+   "old": [
+    "  for (const sh of sheets) {",
+    "    const pg = await o.doc.getPage(+sh.dataset.p + 1);"
+   ],
+   "new": [
+    "  for (const [i, sh] of sheets.entries()) {",
+    "    const pg = await docOf.get(list[i].file).getPage(list[i].p + 1);"
+   ],
+   "after": [
+    "    if (tok !== rtoken) return;",
+    "    const vp = pg.getViewport({ scale: 1 });"
+   ],
+   "new_before": [
+    "  box.innerHTML = list.map((s, i) => `<figure><div class=\"sheet\" data-p=\"${s.p}\"${s.rt ? ' data-rt=\"1\"' : ''}><canvas></canvas></div><figcaption>${esc(capOf(c, i, s))}</figcaption></figure>`).join('');",
+    "  const sheets = $$('.sheet', box);"
+   ],
+   "new_after": [
+    "    if (tok !== rtoken) return;",
+    "    const vp = pg.getViewport({ scale: 1 });"
+   ]
+  },
+  {
+   "before": [
+    "  return pdfLibP;",
+    "}"
+   ],
+   "old": [],
+   "new": [
+    "/* Save PDF saves the pages as shown: a citation's own whole file as it is, otherwise its pages (or their retyped",
+    "   copies) cut out with pdf-lib, in order. */"
+   ],
+   "after": [
+    "async function citeBytes(c) {",
+    "  const o = await loadPdf(c.file);"
+   ],
+   "new_before": [
+    "  return pdfLibP;",
+    "}"
+   ],
+   "new_after": [
+    "async function citeBytes(c) {",
+    "  const list = shown(c);"
+   ]
+  },
+  {
+   "before": [
+    "}",
+    "async function citeBytes(c) {"
+   ],
+   "old": [
+    "  const o = await loadPdf(c.file);",
+    "  if (!c.pg) return o.bytes;"
+   ],
+   "new": [
+    "  const list = shown(c);",
+    "  if (!c.pg && !list.some(s => s.rt)) return (await loadPdf(c.file)).bytes;"
+   ],
+   "after": [
+    "  const L = await pdfLib();",
+    "  const src = await L.PDFDocument.load(o.bytes);"
+   ],
+   "new_before": [
+    "   copies) cut out with pdf-lib, in order. */",
+    "async function citeBytes(c) {"
+   ],
+   "new_after": [
+    "  const L = await pdfLib();",
+    "  const doc = await L.PDFDocument.create(), copies = new Map();"
+   ]
+  },
+  {
+   "before": [
+    "  if (!c.pg) return o.bytes;",
+    "  const L = await pdfLib();"
+   ],
+   "old": [
+    "  const src = await L.PDFDocument.load(o.bytes);",
+    "  const doc = await L.PDFDocument.create();",
+    "  for (const p of await doc.copyPages(src, c.pg)) doc.addPage(p);"
+   ],
+   "new": [
+    "  const doc = await L.PDFDocument.create(), copies = new Map();",
+    "  for (const f of new Set(list.map(s => s.file))) {",
+    "    const src = await L.PDFDocument.load((await loadPdf(f)).bytes);",
+    "    copies.set(f, await doc.copyPages(src, list.filter(s => s.file === f).map(s => s.p)));",
+    "  }",
+    "  for (const s of list) doc.addPage(copies.get(s.file).shift());"
+   ],
+   "after": [
+    "  return doc.save();",
+    "}"
+   ],
+   "new_before": [
+    "  if (!c.pg && !list.some(s => s.rt)) return (await loadPdf(c.file)).bytes;",
+    "  const L = await pdfLib();"
+   ],
+   "new_after": [
+    "  return doc.save();",
+    "}"
+   ]
+  },
+  {
+   "before": [
+    "  return doc.save();",
+    "}"
+   ],
+   "old": [],
+   "new": [
+    "function saveName(c) { return shown(c).some(s => s.rt) ? c.save.replace(/\\.pdf$/i, '-retyped.pdf') : c.save; }"
+   ],
+   "after": [
+    "async function savePdf() {",
+    "  const c = D.cites.get(cur.c), out = $('#said');"
+   ],
+   "new_before": [
+    "  return doc.save();",
+    "}"
+   ],
+   "new_after": [
+    "async function savePdf() {",
+    "  const c = D.cites.get(cur.c), out = $('#said');"
+   ]
+  },
+  {
+   "before": [
+    "  catch (e) { out.textContent = 'This PDF could not be prepared for saving. Check the connection, then try again.'; return; }",
+    "  try {"
+   ],
+   "old": [
+    "    const res = await downloads.save({ filename: c.save, data: new Blob([bytes], { type: 'application/pdf' }) });",
+    "    out.textContent = res && res.status === 'saved' ? 'Saved ' + c.save : '';"
+   ],
+   "new": [
+    "    const name = saveName(c);",
+    "    const res = await downloads.save({ filename: name, data: new Blob([bytes], { type: 'application/pdf' }) });",
+    "    out.textContent = res && res.status === 'saved' ? 'Saved ' + name : '';"
+   ],
+   "after": [
+    "  } catch (err) {",
+    "    const code = err && err.code;"
+   ],
+   "new_before": [
+    "  catch (e) { out.textContent = 'This PDF could not be prepared for saving. Check the connection, then try again.'; return; }",
+    "  try {"
+   ],
+   "new_after": [
+    "  } catch (err) {",
+    "    const code = err && err.code;"
+   ]
+  },
+  {
+   "before": [
+    "  if (r && r.dataset.jump) { e.preventDefault(); setBack(cur.el && TXT.contains(cur.el) ? cur.el : null); closeSheet(); goTo(r.getAttribute('href').slice(1)); return; }",
+    "  if (e.target.closest('#zoom')) { zoom = !zoom; draw(false); return; }"
+   ],
+   "old": [],
+   "new": [
+    "  if (e.target.closest('#rtmode')) {",
+    "    scan = !scan; store('riddick-scan', scan ? '1' : '0'); draw(false);",
+    "    const b = $('#rtmode'); if (b) b.focus({ preventScroll: true });",
+    "    return;",
+    "  }"
+   ],
+   "after": [
+    "  if (e.target.closest('#close')) { closeSheet(); return; }",
+    "  if (e.target.closest('#copy')) { copyCite(); return; }"
+   ],
+   "new_before": [
+    "  if (r && r.dataset.jump) { e.preventDefault(); setBack(cur.el && TXT.contains(cur.el) ? cur.el : null); closeSheet(); goTo(r.getAttribute('href').slice(1)); return; }",
+    "  if (e.target.closest('#zoom')) { zoom = !zoom; draw(false); return; }"
+   ],
+   "new_after": [
+    "  if (e.target.closest('#close')) { closeSheet(); return; }",
+    "  if (e.target.closest('#copy')) { copyCite(); return; }"
+   ]
+  }
+ ]
+}

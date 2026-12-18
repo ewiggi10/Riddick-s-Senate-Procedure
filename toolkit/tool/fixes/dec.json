@@ -1,0 +1,90 @@
+{
+ "config": {
+  "running_head": [
+   "SENATE PROCEDURE",
+   "DEPARTMENTAL INQUIRIES"
+  ],
+  "part": 47,
+  "kw_main": "decorum",
+  "keywords": [
+   [
+    "decorum",
+    "[Dd]ecorum|[Oo]rder|[Cc]hamber|[Gg]aller"
+   ]
+  ],
+  "page_start": {
+   "798": 240
+  },
+  "page_cut": {
+   "799": [
+    [
+     355,
+     600
+    ],
+    [
+     638,
+     700
+    ]
+   ]
+  },
+  "law_infos": {
+   "rule-XIX": "The passage the text describes is paragraph 6 of Rule XIX (Senate Manual § 19.6), on the 2nd of these 2 pages: “Whenever confusion arises in the Chamber or the galleries, or demonstrations of approval or disapproval are indulged in by the occupants of the galleries, it shall be the duty of the Chair to enforce order on his own initiative and without any point of order being made by a Senator.”"
+  }
+ },
+ "tokens": {},
+ "seqs": [
+  [
+   [
+    "Civil",
+    "~Eghts"
+   ],
+   [
+    "Civil",
+    "Rights"
+   ]
+  ],
+  [
+   [
+    "1025-",
+    "1033."
+   ],
+   [
+    "1025-1033."
+   ]
+  ]
+ ],
+ "cite_fixes": {
+  "1.8": {
+   "pages": [
+    [
+     36444,
+     36444
+    ],
+    [
+     36446,
+     36446
+    ]
+   ],
+   "note": "Riddick’s gives only the day, December 2, 1969, with no page. That day, during the debate on the tax bill, the Chair, on its own initiative, told Senators’ staff to take seats or leave the Chamber and instructed the Sergeant at Arms to question staff personnel (p. 36444), and later said: “Under rule XIX the Chair is required to maintain decorum in the Senate on his own initiative” (p. 36446). These are the same pages footnote 3 cites for that day; they are shown here."
+  },
+  "1.2": {
+   "pages": [
+    [
+     34033,
+     34034
+    ]
+   ],
+   "note": "Riddick’s cites p. 34033, where the Senate, under the cloture rule, begins the quorum call before the vote on cloture on the electoral college amendment (S.J. Res. 1); nothing on that page concerns order in the galleries. The passage this footnote points to follows on the next page, p. 34034: the Presiding Officer cautions “the occupants of the galleries that there will be no display of approval or disapproval at the announcement of the vote,” and, asked to caution them “with respect to rule XIX,” says they “are guests of the Senate and are cautioned to refrain from making displays.” Both pages are shown."
+  }
+ },
+ "markers": {},
+ "extra_notes": {
+  "1.4": "This page is from the debate on extending the time for ratifying the equal rights amendment. The word “decorum” is not on it; near the foot of the page the Presiding Officer “will remind all those in the gallery that they are guests of the Senate, and asks that there not be any disruption.”",
+  "1.0": "On this page the Chair, in a dispute over clerks on the floor, says it “is not challenging the right of anyone to be in the Chamber, but if there is not better behavior, the Chair will let some of those concerned come to the bar of the Senate and state their official business.”"
+ },
+ "day_cites": {
+  "1": [
+   "Dec. 2, 1969"
+  ]
+ }
+}

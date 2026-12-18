@@ -1,0 +1,294 @@
+{
+ "config": {
+  "running_head": [
+   "CONGRESSIONAL APPROVALS AND DISAPPROVALS"
+  ],
+  "kw_main": "resolution",
+  "keywords": [
+   [
+    "resolution",
+    "[Rr]esolution"
+   ],
+   [
+    "disapprov",
+    "[Dd]isapprov"
+   ]
+  ],
+  "part": 33,
+  "word_fixes": {
+   "501": [
+    [
+     ".",
+     "",
+     null,
+     505.0116
+    ]
+   ]
+  },
+  "text_links": [
+   [
+    "(?<=Resolution, 1973 \\()Pub\\. L\\. 93-148",
+    [
+     "stat-87-556"
+    ]
+   ],
+   [
+    "(?<=Resolution of 1973 \\()Pub\\. L\\. 93-148",
+    [
+     "stat-87-557"
+    ]
+   ],
+   [
+    "(?<=Congress amended this \\()Pub\\. L\\. 99-64",
+    [
+     "stat-99-160"
+    ]
+   ],
+   [
+    "(?<=amended this law \\()Pub\\. L\\. 99-64",
+    [
+     "stat-99-139"
+    ]
+   ],
+   [
+    "Pub\\. L\\. 93-365(?!\\d)",
+    [
+     "stat-88-408"
+    ]
+   ],
+   [
+    "Pub\\. L\\. 94-161(?!\\d)",
+    [
+     "stat-89-860"
+    ]
+   ],
+   [
+    "Pub\\. L\\. 94-329(?!\\d)",
+    [
+     "stat-90-741"
+    ]
+   ],
+   [
+    "Pub\\. L\\. 99-247(?!\\d)",
+    [
+     "stat-100-9"
+    ]
+   ],
+   [
+    "Pub\\. L\\. 94-412(?!\\d)",
+    [
+     "stat-90-1255"
+    ]
+   ],
+   [
+    "Pub\\. L\\. 99-93(?!\\d)",
+    [
+     "stat-99-448"
+    ]
+   ],
+   [
+    "Pub\\. L\\. 95-75(?!\\d)",
+    [
+     "stat-91-308"
+    ]
+   ],
+   [
+    "Pub\\. L\\. 95-223(?!\\d)",
+    [
+     "stat-91-1628"
+    ]
+   ],
+   [
+    "Pub\\. L\\. 95-242(?!\\d)",
+    [
+     "stat-92-139"
+    ]
+   ],
+   [
+    "Pub\\. L\\. 95-561(?!\\d)",
+    [
+     "stat-92-2341"
+    ]
+   ],
+   [
+    "Pub\\. L\\. 96-252(?!\\d)",
+    [
+     "stat-94-393"
+    ]
+   ],
+   [
+    "Pub\\. L\\. 96-364(?!\\d)",
+    [
+     "stat-94-1213"
+    ]
+   ],
+   [
+    "Pub\\. L\\. 99-272(?!\\d)",
+    [
+     "stat-100-242"
+    ]
+   ],
+   [
+    "Pub\\. L\\. 95-372(?!\\d)",
+    [
+     "stat-92-641"
+    ]
+   ],
+   [
+    "Pub\\. L\\. 95-621(?!\\d)",
+    [
+     "stat-92-3370"
+    ]
+   ],
+   [
+    "Pub\\. L\\. 96-72(?!\\d)",
+    [
+     "stat-93-518"
+    ]
+   ],
+   [
+    "Pub\\. L\\. 87-794(?!\\d)",
+    [
+     "stat-76-899"
+    ]
+   ],
+   [
+    "Pub\\. L\\. 94-579(?!\\d)",
+    [
+     "stat-90-2750"
+    ]
+   ],
+   [
+    "Pub\\. L\\. 85-568(?!\\d)",
+    [
+     "stat-72-433"
+    ]
+   ],
+   [
+    "Pub\\. L\\. 95-19(?!\\d)",
+    [
+     "stat-91-45"
+    ]
+   ],
+   [
+    "Pub\\. L\\. 99-190(?!\\d)",
+    [
+     "stat-99-1322"
+    ]
+   ],
+   [
+    "Pub\\. L\\. 93-380(?!\\d)",
+    [
+     "stat-88-566"
+    ]
+   ],
+   [
+    "Pub\\. L\\. 95-504(?!\\d)",
+    [
+     "stat-92-1752"
+    ]
+   ],
+   [
+    "1974 budget act",
+    [
+     "stat-88-334"
+    ]
+   ],
+   [
+    "Immigration and Naturalization Service v\\. Chadha",
+    [
+     "doc-usrep-462-919"
+    ]
+   ],
+   [
+    "The Supreme Court on July 6, 1983, affirmed an appeals court (?:ruling|decision)",
+    [
+     "doc-usrep-463-1216"
+    ]
+   ],
+   [
+    "Alaska Airlines v\\. Brock",
+    [
+     "doc-usrep-480-678"
+    ]
+   ],
+   [
+    "The Supreme Court unanimously ruled",
+    [
+     "doc-usrep-480-678"
+    ]
+   ],
+   [
+    "wrote Justice Harry A\\. Blackmun",
+    [
+     "doc-usrep-480-678"
+    ]
+   ],
+   [
+    "The court made clear",
+    [
+     "doc-usrep-480-678"
+    ]
+   ],
+   [
+    "City of New Haven v\\. United States",
+    [
+     "doc-newhaven-809-f2d-900"
+    ]
+   ]
+  ]
+ },
+ "tokens": {
+  "statute-to": "statute—to",
+  "changes-if": "changes—if",
+  "any-that": "any—that",
+  "case-in": "case—in",
+  "courts-is": "courts—is",
+  "Presidertt's": "President's",
+  "Presidertt’s": "President’s"
+ },
+ "day_cites": {
+  "3": [
+   {
+    "span": "Sept. 24, 1987, 100-1, p. S 12725",
+    "kind": "record",
+    "dates": "Sept. 24, 1987",
+    "sess": "100-1",
+    "pages": "p. S 12725"
+   }
+  ]
+ },
+ "cite_fixes": {
+  "4.0": {
+   "sess": "100-1",
+   "note": "Riddick’s labels this day “100-2,” but April 2, 1987 fell in the 1st session of the 100th Congress (the 2d session began in January 1988). The page shown is from the 1st session, April 2, 1987."
+  }
+ },
+ "daily_phrases": {
+  "2.0": {
+   "S": "Today is the fifth day"
+  },
+  "3.0": {
+   "S": "the Senate temporarily postpon"
+  },
+  "4.0": {
+   "S": "does not permit amend"
+  },
+  "5.0": {
+   "S": "Mr\\. HELMS"
+  },
+  "7.0": {
+   "S": "Senate Joint Resolution 217, discharged"
+  },
+  "8.0": {
+   "S": "4 hours of debate, equally divided"
+  },
+  "9.0": {
+   "S": "FOR CONTINUED USE OF U\\.S\\. ARMED FORCES"
+  }
+ },
+ "daily_pick": {
+  "5.0.S": 7673,
+  "9.0.S": 13425
+ }
+}

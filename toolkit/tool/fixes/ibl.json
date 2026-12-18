@@ -1,0 +1,28 @@
+{
+ "config": {
+  "running_head": [
+   "SENATE PROCEDURE",
+   "IMPEACHMENT"
+  ],
+  "part": 70,
+  "title": "Interpretation of Bills",
+  "kw_main": "bill",
+  "keywords": [
+   [
+    "bill",
+    "[Bb]ill|BILL|[Pp]assage|PASSAGE"
+   ]
+  ],
+  "page_start": {
+   "880": 500
+  }
+ },
+ "tokens": {},
+ "seqs": [],
+ "cite_fixes": {},
+ "markers": {},
+ "extra_notes": {
+  "1.0": "August 31, 1922, the soldiers’ adjusted compensation (bonus) bill, on the question of its passage. The roll call has begun when Mr. Watson of Georgia, in a parliamentary inquiry, asks the Chair “to state the exact status of the bill, and what is before us, whether it is the McCumber bill pure and simple, or whether it is the McCumber bill with amendments; and if so, what amendment, so that Senators may vote intelligently?” The President pro tempore (foot of the left column and top of the right): “The Chair is of the opinion that under the rule of the Senate it is quite out of order for the Chair to attempt to analyze the bill or describe its provisions. The Secretary will proceed with the calling of the roll.”"
+ },
+ "page_notes": {}
+}

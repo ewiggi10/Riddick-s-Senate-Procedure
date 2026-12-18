@@ -1,0 +1,931 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Riddick's: Appropriations (part 2 of 2)</title>
+<meta name="claude:search" content="A reading edition of the Appropriations (part 2 of 2) chapter of Riddick's Senate Procedure (1992). It opens on a contents page of the chapter's 16 topics; picking one starts the text there, and it runs on from topic to topic. Clicking any sentence shows what its footnote cites (Congressional Record and Senate Journal pages, Senate rules) as PDF pages beside the text. It also has a chapter search, a citation index and copy-ready citations.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121418);--ink:light-dark(#17191e,#e8e8e5);--mute:light-dark(#5c616a,#a4a9b0);--line:light-dark(#e4e6ea,#2a2e35);--line2:light-dark(#cdd1d8,#3b4049);--panel:light-dark(#f5f6f8,#1a1d22);--acc:light-dark(#1e44c0,#9cb1ff);--accink:light-dark(#ffffff,#0c1230);--hov:light-dark(#f1f4fc,#1c2234);--sel:light-dark(#e0e8fc,#283359);--warn:light-dark(#9a3412,#fdba74);--warnbg:light-dark(#fdf1e7,#2c1f15);--infobg:light-dark(#eef2fc,#1a2033);--ok:light-dark(#166534,#86efac);--flash:light-dark(#fff0a3,#5a4a00);--serif:"Source Serif 4",Georgia,"Times New Roman",serif;--sans:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;--gut:max(2.2vw,16px)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html{scroll-padding-top:68px;-webkit-text-size-adjust:100%}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 var(--sans);overflow-x:clip}
+button,input{font:inherit;color:inherit}
+a{color:var(--acc)}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+h1{font:600 clamp(34px,5.2vw,52px)/1.05 var(--serif);letter-spacing:-.012em;margin:0 0 20px;text-wrap:balance}
+.src{font:500 15px/1.4 var(--sans);color:var(--mute);margin:0 0 12px}
+.nw{white-space:nowrap}
+.lead{font:17px/1.6 var(--sans);color:var(--mute);max-width:62ch;margin:0 0 28px}
+.lead b{color:var(--ink);font-weight:600}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:8px 20px;border-radius:10px;border:1px solid var(--line2);background:var(--bg);color:var(--ink);font:500 16px/1.25 var(--sans);text-decoration:none;cursor:pointer;text-align:left}
+.btn:hover{background:var(--hov)}
+.btn.primary{background:var(--acc);border-color:var(--acc);color:var(--accink)}
+.btn.primary:hover{filter:brightness(1.1)}
+
+/* top bar */
+.bar{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
+.bar .in{max-width:1480px;margin:0 auto;padding:0 var(--gut);min-height:58px;display:flex;align-items:center;gap:16px}
+.bt{flex:1;display:flex;flex-direction:column;line-height:1.25;overflow:hidden}
+.bt span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#bk{font:500 13px var(--sans);color:var(--mute)}
+#tp{font:600 16px var(--serif)}
+.tabs{display:flex;gap:4px;flex:none}
+.tabs button{position:relative;min-height:44px;padding:0 14px;border:0;border-radius:8px;background:none;color:var(--mute);font:500 15px var(--sans);cursor:pointer;white-space:nowrap}
+.tabs button:hover{color:var(--ink);background:var(--hov)}
+.tabs button[aria-current=true]{color:var(--ink);font-weight:600}
+.tabs button[aria-current=true]::after{content:"";position:absolute;left:12px;right:12px;bottom:-7px;height:2px;border-radius:2px;background:var(--acc)}
+.tabs .sm{display:none}
+.homebtn{flex:none;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 12px 0 10px;margin-left:-10px;border-radius:8px;color:var(--ink);text-decoration:none;font:500 15px var(--sans);white-space:nowrap}
+.homebtn:hover{background:var(--hov)}
+.homebtn svg{width:20px;height:20px;flex:none}
+.homebtn + .bt{border-left:1px solid var(--line);padding-left:16px}
+@media(max-width:639px){.bt{display:none}.tabs{flex:1}.tabs button{flex:1;padding:0 6px}.tabs .lg{display:none}.tabs .sm{display:inline}}
+@media(max-width:639px){.bar .in{gap:6px}.homebtn{padding:0 12px;margin-left:-6px}.homebtn .hl{display:none}}
+
+/* views */
+body[data-view=home] .layout{display:none}
+body:not([data-view=home]) #home{display:none}
+body[data-view=index] #read{display:none}
+body[data-view=read] #ixview{display:none}
+body:not([data-view=read]) #back{display:none}
+
+/* contents page */
+#home{max-width:1000px;margin:0 auto;padding:clamp(32px,6vw,72px) var(--gut) 8px}
+.ctas{display:flex;flex-wrap:wrap;gap:10px;align-items:stretch}
+#cont{flex-direction:column;align-items:flex-start;max-width:100%}
+#cont .k{font-weight:600}
+#cont .v{font-size:14px;font-weight:400;opacity:.9;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#loadstate{font-size:14px;color:var(--mute);margin:12px 0 0}
+.stats{display:flex;flex-wrap:wrap;gap:8px 28px;list-style:none;margin:28px 0 0;padding:20px 0 0;border-top:1px solid var(--line);color:var(--mute);font-size:15px}
+.stats b{font:600 21px var(--serif);color:var(--ink);margin-right:6px}
+.find{margin:44px 0 0}
+.find label{display:block;font:600 16px var(--sans);margin:0 0 8px}
+.qwrap{position:relative}
+.qwrap svg{position:absolute;left:16px;top:50%;width:20px;height:20px;margin-top:-10px;color:var(--mute);pointer-events:none}
+#q{width:100%;min-height:52px;padding:10px 16px 10px 48px;font-size:17px;border:1px solid var(--line2);border-radius:12px;background:var(--bg)}
+#q:focus{border-color:var(--acc)}
+.lh{font:600 clamp(24px,2.6vw,28px)/1.2 var(--serif);margin:48px 0 0;padding:0 0 12px;border-bottom:1px solid var(--ink)}
+#nomatch{color:var(--mute);margin:14px 0 0}
+.az{columns:2 360px;column-gap:56px}
+.grp{break-inside:avoid;padding-top:20px}
+.grp.opening{padding-top:12px}
+.grp h3{font:600 24px/1 var(--serif);margin:0 0 6px;padding:0 0 8px;border-bottom:1px solid var(--line)}
+.tl{list-style:none;margin:0;padding:0}
+.tl a{display:flex;align-items:baseline;gap:16px;min-height:44px;padding:10px;margin:0 -10px;border-radius:8px;text-decoration:none;color:var(--ink)}
+.tl a:hover{background:var(--hov)}
+.tl .t{flex:1;font:17px/1.35 var(--serif)}
+.tl .pg{flex:none;font:500 14px var(--sans);color:var(--mute);font-variant-numeric:tabular-nums}
+.tl a[aria-current=true]{background:var(--sel)}
+.tl a[aria-current=true] .t{font-weight:600}
+.hd .tl li.mj{border-bottom:1px solid var(--line);margin:0 0 6px}
+.hd .tl li.mj .t{font:600 22px/1.25 var(--serif)}
+.tl li.sh a{padding-left:34px}
+.tl li.sh .t{font-size:16px}
+#results{margin:0 0 8px}
+#results .rc{font-size:15px;color:var(--mute);margin:12px 0 4px}
+#results ol{list-style:none;margin:0;padding:0}
+#results li button{display:block;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);padding:12px 8px;cursor:pointer;font:16px/1.5 var(--serif);color:var(--ink)}
+#results li button:hover{background:var(--hov)}
+#results .w{display:block;font:600 13px/1.4 var(--sans);color:var(--mute);margin-bottom:3px}
+mark{background:var(--flash);color:inherit;border-radius:2px;padding:0 1px}
+
+/* reading page and citation index */
+.layout{max-width:1480px;margin:0 auto;padding:0 var(--gut) 56px;display:grid;grid-template-columns:minmax(0,1fr);gap:clamp(28px,4vw,64px);align-items:start}
+@media(min-width:900px){.layout{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}#viewer{position:sticky;top:74px;max-height:calc(100vh - 90px);overflow:auto;margin-top:clamp(24px,4vw,48px)}}
+.chead{padding:clamp(24px,4vw,48px) 0 0;max-width:34em;font-size:18px}
+.chead h1{margin-bottom:32px}
+#text{max-width:34em;font-size:18px}
+#text section.sec+section.sec{margin-top:52px;padding-top:40px;border-top:1px solid var(--line)}
+#text h2{font:600 clamp(23px,2.1vw,27px)/1.2 var(--serif);margin:0 0 .8em;text-wrap:balance}
+#text p{font:1em/1.72 var(--serif);margin:0 0 1em;text-indent:1.5em}
+#text h2+p{text-indent:0}
+#text p.item{text-indent:-1em;padding-left:2.5em;margin-bottom:.5em}
+#text p.see{text-indent:0;font-size:.92em;font-style:italic;color:var(--mute)}
+p.cont{font-style:italic;color:var(--mute);margin:0 0 1em}p.cont a{color:var(--acc)}
+#text p.form{text-indent:0;padding-left:1.2em;border-left:2px solid var(--line2);font-size:.95em}
+#text p.form.ctr{text-align:center;padding-left:0;border-left:0;font-style:italic;color:var(--mute)}
+#text p.lab{text-indent:0;text-align:center;font-style:italic;color:var(--mute);margin:1.4em 0 .7em}
+#text p.lab.date{text-align:left;font-style:normal;font-weight:600;color:var(--ink);margin:1.3em 0 .5em}
+#text h2.major{font-size:clamp(27px,2.6vw,33px)}
+#text h2.sh{font-size:clamp(20px,1.8vw,22px)}
+#text section.sec+section.lv3{margin-top:2.4em;padding-top:0;border-top:0}
+#text section.gh+section.sec{margin-top:0;padding-top:0;border-top:0}
+#text figure.chart{margin:2em 0 2.2em;text-align:center}
+#text figure.chart img{display:block;width:100%;max-width:520px;height:auto;margin:0 auto;background:#fff;border-radius:6px;box-shadow:0 1px 2px rgba(0,0,0,.08),0 4px 16px rgba(0,0,0,.08)}
+#text figure.chart figcaption{font:500 15px/1.4 var(--sans);color:var(--mute);margin:12px 0 0}
+#text figure.chart .fp{white-space:nowrap}
+hr.formrule{border:0;border-top:1px solid var(--line);margin:1.5em 30%}
+@media(max-width:600px){#text,.chead{font-size:17px}#text p{line-height:1.68}}
+.cl{cursor:pointer;border-radius:3px;padding:1px 0;box-decoration-break:clone;-webkit-box-decoration-break:clone;transition:background-color .12s}
+.cl:hover{background:var(--hov)}
+.cl[aria-pressed=true]{background:var(--sel);box-shadow:0 2px 0 var(--acc)}
+.cl sup{font:500 13px var(--sans);color:var(--mute);padding-left:2px;vertical-align:super;line-height:0}
+.pb{display:inline-block;font:500 13px/1 var(--sans);font-style:normal;color:var(--mute);border:1px solid var(--line2);border-radius:4px;padding:2px 5px;margin:0 4px;vertical-align:2px;text-indent:0}
+h2 .pb{margin:0 10px 0 0;vertical-align:4px}
+.law,.xref{font:inherit;color:var(--acc);background:none;border:0;padding:0;margin:0;cursor:pointer;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px;text-indent:0}
+.law[aria-pressed=true],.xref[aria-pressed=true]{background:var(--sel);color:var(--ink);text-decoration:none;border-radius:3px}
+#text h2 .law{color:inherit;text-decoration-color:var(--acc);text-decoration-thickness:2px;text-underline-offset:6px}
+#text h2 .law:hover{color:var(--acc)}
+a.xref{font-style:normal}
+.flash{animation:fl 2.2s ease-out}
+@keyframes fl{0%,40%{background:var(--flash)}100%{background:transparent}}
+
+/* sources panel */
+#viewer{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px 22px 24px}
+.vtop{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+.quote{font:italic 16px/1.5 var(--serif);margin:0 0 12px;color:var(--mute)}
+.close{flex:none;min-height:44px;padding:0 16px;border-radius:10px;border:1px solid var(--line2);background:var(--bg);font-weight:500;cursor:pointer}
+.fnlabel{font:600 14px var(--sans);color:var(--mute);margin:0 0 6px}
+.mq{font:italic 16px/1.5 var(--serif);margin:0 0 8px}
+.fntext{font:17px/1.85 var(--serif);margin:0 0 18px;padding-bottom:18px;border-bottom:1px solid var(--line2)}
+.ref{font:inherit;color:var(--acc);background:none;border:0;padding:3px 2px;margin:0;cursor:pointer;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px;text-align:left}
+.ref[aria-pressed=true]{color:var(--ink);background:var(--sel);border-radius:3px;text-decoration:none;box-shadow:0 2px 0 var(--acc)}
+.ibid{color:var(--mute)}
+#viewer h2{font:600 24px/1.2 var(--serif);margin:0 0 4px}
+.sub{color:var(--mute);margin:0 0 14px;font-size:15px}
+.flagnote,.infonote{font-size:15px;line-height:1.5;border-radius:8px;padding:10px 14px;margin:0 0 10px}
+.flagnote{color:var(--warn);background:var(--warnbg)}
+.infonote{background:var(--infobg)}
+.acts{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 8px}
+.acts a,.acts button{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:10px;font:500 15px var(--sans);text-decoration:none;border:1px solid var(--line2);color:var(--ink);background:var(--bg);cursor:pointer}
+.acts a:hover,.acts button:hover{background:var(--hov)}
+.acts .primary,.acts .primary:hover{background:var(--acc);border-color:var(--acc);color:var(--accink)}
+.said{font-size:14px;color:var(--mute);margin:0 0 8px;min-height:1.2em;overflow-wrap:anywhere}
+.said .sel{user-select:all;color:var(--ink);background:var(--bg);padding:2px 4px;border-radius:4px}
+.pstate{font-size:14px;color:var(--mute);margin:6px 0}
+.pages{display:grid;gap:16px}
+.pages figure{margin:0;overflow:auto;background:#fff;border-radius:6px;box-shadow:0 1px 2px rgba(0,0,0,.08),0 4px 16px rgba(0,0,0,.08)}
+.sheet{background:#fff;aspect-ratio:8.5/11;width:100%}
+.zoom .sheet{width:220%}
+.sheet canvas{display:block;width:100%;height:100%}
+.pages figcaption{font-size:13px;color:#5b5f66;padding:7px 12px;background:#fff;border-top:1px solid #e6e7ea;position:sticky;left:0}
+details{margin-top:16px;font-size:15px}
+summary{cursor:pointer;min-height:44px;display:flex;align-items:center;color:var(--mute);font-weight:500}
+ul.checks{list-style:none;padding:0;margin:4px 0 0}
+.checks li{padding:3px 0 3px 26px;position:relative}
+.checks li::before{position:absolute;left:0;font-weight:700}
+.checks .y::before{content:"✓";color:var(--ok)}
+.checks .n::before{content:"!";color:var(--warn);left:6px}
+.flaghint{color:var(--mute);margin:10px 0 0}
+.empty{color:var(--mute);margin:0}
+.scrim{display:none}
+@media(max-width:899px){
+ #viewer{position:fixed;left:0;right:0;bottom:0;height:88vh;height:88dvh;overflow:auto;z-index:30;border:0;border-radius:18px 18px 0 0;padding:12px 18px 28px;box-shadow:0 -12px 32px rgba(0,0,0,.25);transform:translateY(105%);transition:transform .25s ease;visibility:hidden}
+ #viewer.open{transform:none;visibility:visible}
+ #viewer::before{content:"";display:block;width:40px;height:4px;border-radius:2px;background:var(--line2);margin:0 auto 12px}
+}
+.scrim.open{display:block;position:fixed;inset:0;background:rgba(0,0,0,.35);z-index:29}
+@media(min-width:900px){.close,.quote{display:none}}
+
+/* back button */
+#back{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);z-index:25;min-height:46px;padding:0 20px;border-radius:23px;border:0;background:var(--ink);color:var(--bg);font:500 15px var(--sans);box-shadow:0 8px 24px rgba(0,0,0,.25);cursor:pointer;max-width:calc(100vw - 32px);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+
+/* citation index */
+#ixview{padding-top:clamp(24px,4vw,48px)}
+#ixview h2{font:600 clamp(32px,4vw,44px)/1.05 var(--serif);margin:0 0 14px}
+.ixfind{display:block;max-width:520px;margin:0 0 16px}
+.ixfind span{display:block;font:600 15px var(--sans);margin:0 0 6px}
+#ixq{width:100%;min-height:48px;font-size:16px;padding:8px 14px;border-radius:10px;border:1px solid var(--line2);background:var(--bg)}
+#ixq:focus{border-color:var(--acc)}
+.ixnav{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 8px;padding:0;list-style:none}
+.ixnav a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:1px solid var(--line2);border-radius:22px;text-decoration:none;color:var(--ink);font-size:15px}
+.ixnav a:hover{background:var(--hov)}
+#ixview h3{font:600 23px/1.2 var(--serif);margin:36px 0 8px;scroll-margin-top:72px}
+#ixview h3 span{color:var(--mute);font:500 14px var(--sans);margin-left:8px}
+table.ix{border-collapse:collapse;width:100%;font-size:15px}
+.ix th{text-align:left;font-size:13px;color:var(--mute);font-weight:600;border-bottom:1px solid var(--ink);padding:8px}
+.ix td{border-bottom:1px solid var(--line);padding:4px 8px;vertical-align:top}
+.ix td.d{white-space:nowrap;color:var(--mute);font-variant-numeric:tabular-nums;padding-top:10px}
+.ix .ixc{font:inherit;color:var(--acc);background:none;border:0;padding:6px 0;text-align:left;cursor:pointer;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px;min-height:36px}
+.ix .ixc[aria-pressed=true]{color:var(--ink);background:var(--sel);text-decoration:none}
+.ix .by a{display:inline-block;padding:6px 3px;min-width:24px}
+.ix tr[hidden]{display:none}
+@media(max-width:600px){.ix td.d{white-space:normal}table.ix{font-size:14px}}
+
+footer{max-width:1480px;margin:48px auto 0;padding:28px var(--gut) 72px;border-top:1px solid var(--line);color:var(--mute);font-size:14px;line-height:1.6}
+body[data-view=home] footer{max-width:1000px}
+footer p{margin:0 0 10px;max-width:90ch}
+footer a{color:inherit}
+.src a{color:inherit;text-decoration-color:var(--line2);text-underline-offset:3px}
+.src a:hover{color:var(--acc);text-decoration-color:currentColor}
+.endnav{max-width:34em;margin:64px 0 0;padding:28px 0 0;border-top:1px solid var(--line)}
+.endnav p{margin:0 0 16px;font:18px/1.5 var(--serif);color:var(--mute)}
+.endnav p b{color:var(--ink);font-weight:600}
+@media(prefers-reduced-motion:reduce){#viewer,.cl{transition:none}.flash{animation:none;outline:3px solid var(--acc)}}
+</style>
+</head>
+<body data-view="home">
+<header class="bar"><div class="in">
+ <a class="homebtn" href="https://claude.ai/artifact/87hiW6ARzYdRLaLfUNR2H1" aria-label="All chapters" title="All chapters of Riddick's Senate Procedure"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5.5 9v11h4.5v-6h4v6h4.5V9"/></svg><span class="hl">All chapters</span></a>
+ <div class="bt"><span id="bk">Riddick's Senate Procedure (1992)</span><span id="tp">Appropriations (part 2 of 2)</span></div>
+ <nav class="tabs" aria-label="Views"><button id="tab-home" aria-current="true">Contents</button><button id="tab-read" aria-current="false">Read</button><button id="tab-index" aria-current="false"><span class="lg">Citation index</span><span class="sm">Index</span></button></nav>
+</div></header>
+
+<section id="home" aria-label="Contents">
+ <p class="src"><a href="https://claude.ai/artifact/87hiW6ARzYdRLaLfUNR2H1">Riddick's Senate Procedure (1992)</a> · <span class="nw">pages 197–213</span></p>
+ <h1>Appropriations (part 2 of 2)</h1>
+ <p class="lead">Pick a topic to start reading there. The chapter runs on from one topic to the next, so you can keep scrolling. <b>Click any sentence</b> to see what its footnote cites, shown as the original printed pages beside the text.</p>
+ <div class="ctas"><button id="cont" class="btn primary" hidden><span class="k">Continue reading</span><span class="v" id="contv"></span></button><button id="start" class="btn primary">Start reading</button></div>
+ <p id="loadstate" role="status">Loading citations…</p>
+ <ul class="stats"><li><b>16</b>topics</li><li><b>126</b>footnotes</li><li><b>820</b>citations</li><li><b>776</b>source PDFs</li></ul>
+ <div class="find">
+  <label for="q">Search the chapter</label>
+  <div class="qwrap"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg><input id="q" type="search" placeholder="Words in the text or the footnotes" autocomplete="off" spellcheck="false"></div>
+ </div>
+ <h2 class="lh">Topics</h2>
+ <p id="nomatch" hidden>No topic titles match.</p>
+ <div id="toclist">
+<p class="see cont">This chapter is in two parts. This is part 2; part 1 (pages 150–197) is <a href="https://claude.ai/artifact/EX7W7RRCy4vSf7bKoepY9K" target="_blank" rel="noopener">on its own page</a>.</p>
+<div class="az hd">
+<section class="grp" aria-label="Amendments to General Appropriation Bills—When Not in Order"><ol class="tl"><li class="mj"><a href="https://claude.ai/artifact/EX7W7RRCy4vSf7bKoepY9K#amendments-to-general-appropriation-bills-when-not-in-order" target="_blank" rel="noopener" data-full="Amendments to General Appropriation Bills—When Not in Order"><span class="t">Amendments to General Appropriation Bills—When Not in Order (starts in part 1)</span><span class="pg">190</span></a></li><li><a href="#legislation-on-a-general-appropriation-bill-not-in-order" data-id="legislation-on-a-general-appropriation-bill-not-in-order" data-full="Amendments to General Appropriation Bills—When Not in Order — Legislation on a General Appropriation Bill Not in Order"><span class="t">Legislation on a General Appropriation Bill Not in Order</span><span class="pg">197</span></a></li><li class="sh"><a href="#chair-overturned-on-question-of-legislation-on-appropriations" data-id="chair-overturned-on-question-of-legislation-on-appropriations" data-full="Legislation on a General Appropriation Bill Not in Order — Chair Overturned on Question of Legislation on Appropriations"><span class="t">Chair Overturned on Question of Legislation on Appropriations</span><span class="pg">208</span></a></li><li><a href="#line-item-amended-not-open-to-further-amendment" data-id="line-item-amended-not-open-to-further-amendment" data-full="Amendments to General Appropriation Bills—When Not in Order — Line Item Amended, Not Open to Further Amendment"><span class="t">Line Item Amended, Not Open to Further Amendment</span><span class="pg">210</span></a></li><li><a href="#new-item-of-appropriation-not-estimated-for-not-reported-by" data-id="new-item-of-appropriation-not-estimated-for-not-reported-by" data-full="Amendments to General Appropriation Bills—When Not in Order — New Item of Appropriation, Not Estimated for, Not Reported by Committee Nor Passed by Senate That Session"><span class="t">New Item of Appropriation, Not Estimated for, Not Reported by Committee Nor Passed by Senate That Session</span><span class="pg">210</span></a></li><li><a href="#not-authorized-by-law" data-id="not-authorized-by-law" data-full="Amendments to General Appropriation Bills—When Not in Order — Not Authorized by Law"><span class="t">Not Authorized by Law</span><span class="pg">210</span></a></li><li><a href="#not-authorized-by-law-but-budget-estimates-therefor" data-id="not-authorized-by-law-but-budget-estimates-therefor" data-full="Amendments to General Appropriation Bills—When Not in Order — Not Authorized by Law But Budget Estimates Therefor"><span class="t">Not Authorized by Law But Budget Estimates Therefor</span><span class="pg">210</span></a></li><li><a href="#not-authorized-by-law-or-reported-by-committee" data-id="not-authorized-by-law-or-reported-by-committee" data-full="Amendments to General Appropriation Bills—When Not in Order — Not Authorized by Law or Reported by Committee"><span class="t">Not Authorized by Law or Reported by Committee</span><span class="pg">211</span></a></li><li><a href="#not-germane" data-id="not-germane" data-full="Amendments to General Appropriation Bills—When Not in Order — Not Germane"><span class="t">Not Germane</span><span class="pg">211</span></a></li><li><a href="#private-claims-not-in-order" data-id="private-claims-not-in-order" data-full="Amendments to General Appropriation Bills—When Not in Order — Private Claims Not in Order"><span class="t">Private Claims Not in Order</span><span class="pg">211</span></a></li><li><a href="#remain-available" data-id="remain-available" data-full="Amendments to General Appropriation Bills—When Not in Order — Remain Available"><span class="t">Remain Available</span><span class="pg">212</span></a></li><li><a href="#resolutions-to-not-in-order" data-id="resolutions-to-not-in-order" data-full="Amendments to General Appropriation Bills—When Not in Order — Resolutions to, Not in Order"><span class="t">Resolutions to, Not in Order</span><span class="pg">212</span></a></li><li><a href="#rule-xvi-paragraph-1" data-id="rule-xvi-paragraph-1" data-full="Amendments to General Appropriation Bills—When Not in Order — Rule XVI, Paragraph 1"><span class="t">Rule XVI, Paragraph 1</span><span class="pg">212</span></a></li><li><a href="#suspension-of-rule-xvi-to-offer-legislation" data-id="suspension-of-rule-xvi-to-offer-legislation" data-full="Amendments to General Appropriation Bills—When Not in Order — Suspension of Rule XVI, to Offer Legislation"><span class="t">Suspension of Rule XVI, to Offer Legislation</span><span class="pg">212</span></a></li><li><a href="#unexpended-balances" data-id="unexpended-balances" data-full="Amendments to General Appropriation Bills—When Not in Order — Unexpended Balances"><span class="t">Unexpended Balances</span><span class="pg">213</span></a></li></ol></section>
+<section class="grp" aria-label="Amendments to Special Appropriation Bills"><ol class="tl"><li class="mj"><a href="#amendments-to-special-appropriation-bills" data-id="amendments-to-special-appropriation-bills" data-full="Amendments to Special Appropriation Bills"><span class="t">Amendments to Special Appropriation Bills</span><span class="pg">213</span></a></li></ol></section>
+<section class="grp" aria-label="Legislative Measures May Carry Appropriations"><ol class="tl"><li class="mj"><a href="#legislative-measures-may-carry-appropriations" data-id="legislative-measures-may-carry-appropriations" data-full="Legislative Measures May Carry Appropriations"><span class="t">Legislative Measures May Carry Appropriations</span><span class="pg">213</span></a></li></ol></section>
+</div>
+ </div>
+ <div id="results" hidden></div>
+</section>
+
+<div class="layout">
+<div id="read">
+ <header class="chead"><p class="src"><a href="https://claude.ai/artifact/87hiW6ARzYdRLaLfUNR2H1">Riddick's Senate Procedure (1992)</a> · <span class="nw">pages 197–213</span></p><h1>Appropriations (part 2 of 2)</h1></header>
+ <article id="text">
+<section class="sec" id="legislation-on-a-general-appropriation-bill-not-in-order">
+<p class="see cont">This is part 2 of the chapter (pages 197–213). Part 1 (pages 150–197) has the <a class="xref" href="https://claude.ai/artifact/EX7W7RRCy4vSf7bKoepY9K#introduction" target="_blank" rel="noopener">Introduction</a> and the topics before this one. The topics at the start of this part come under the heading “Amendments to General Appropriation Bills—When Not in Order,” which starts in part 1 at <a class="xref" href="https://claude.ai/artifact/EX7W7RRCy4vSf7bKoepY9K#amendments-to-general-appropriation-bills-when-not-in-order" target="_blank" rel="noopener">page 190</a>.</p>
+<h2>Legislation on a General Appropriation Bill Not in Order</h2>
+<p class="see">See also “Procedure on Suspension to Add Legislation to Appropriations,” pp. 1270-1271; <a class="xref" href="https://claude.ai/artifact/EX7W7RRCy4vSf7bKoepY9K#application-of-rule-xvi" target="_blank" rel="noopener">“Application of Rule XVI,” p. 153</a>; <a class="xref" href="https://claude.ai/artifact/EX7W7RRCy4vSf7bKoepY9K#contract-authority" target="_blank" rel="noopener">“Contract Authority,” p. 193</a>; and <a class="xref" href="https://claude.ai/artifact/EX7W7RRCy4vSf7bKoepY9K#amends-existing-law" target="_blank" rel="noopener">“Amends Existing Law,” pp. 190-191</a>.</p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="249" data-i="248">Any legislative amendment to a general appropriation bill, under </span><button class="law" data-x="t65">Rule XVI, paragraph 4</button><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="249" data-i="248">, is not in order, and therefore is subject to a point of order, which, if sustained, rules the amendment out of order.<sup>249</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="250" data-i="249">No Senate committee <span class="pb" title="Page 198 of Riddick's begins here">198</span> has authority to report, to a general appropriation bill, an amendment proposing general legislation, even though a bill in identical language has been favorably reported from a standing committee,<sup>250</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="251" data-i="250">nor is any committee empowered to report an amendment legislative in character to a general appropriation bill.<sup>251</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="252" data-i="251">No amendment which proposes general legislation shall be received to any general appropriation bill<sup>252</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="253" data-i="252">— even if covered by a budget estimate,<sup>253</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="254" data-i="253">or reported from a committee and referred to the Committee on Appropriations,<sup>254</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="255" data-i="254">or reported by the Committee on Appropriations,<sup>255</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="256" data-i="255">or offered from the floor,<sup>256</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="257" data-i="256">as ruled by the Chair,<sup>257</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="258" data-i="257">as voted by the Senate,<sup>258</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="259" data-i="258">and as determined by the Senate on an appeal from a decision of the Chair<sup>259</sup></span> in numerous instances.</p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="260" data-i="259"><span class="pb" title="Page 201 of Riddick's begins here">201</span> On various occasions, when the Chair has submitted to the Senate the question of whether an amendment was legislative in nature, the Senate has voted such amendments out of order as adding legislation to an appropriation bill.<sup>260</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="261" data-i="260">On the other hand, the Senate, on different occasions, has overruled the decision of the Chair holding an amendment to an appropriation bill to be legislation.<sup>261</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="262" data-i="261"><span class="pb" title="Page 202 of Riddick's begins here">202</span> The Chair has ruled various amendments of such nature out of order on the grounds of repealing or changing the law,<sup>262</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="263" data-i="262">proposing to extend the provisions of an act,<sup>263</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="264" data-i="263">or suspending provisions of existing law.<sup>264</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="265" data-i="264">The Senate has also voted amendments out of order on the grounds of changing<sup>265</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="266" data-i="265">existing law or repealing existing law.<sup>266</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="267" data-i="266">Such an amendment authorizing construction of a drydock and making initial appropriation therefor was ruled out of order by the Chair.<sup>267</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="268" data-i="267">Likewise, an amendment increasing a salary which had not been estimated for and the law for the position had been repealed was held not to be in order by the Chair.<sup>268</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="269" data-i="268">In order to give some idea of the nature, scope, and extent of the definition of what is legislation on an appropriation bill, numerous examples of amendments of varying nature offered to various general appropriation bills, which have been ruled out of order, have been selected and are set forth below in brief. These include proposals to: (1) transfer the Botanic Gardens, together with the records and personnel, to the Department of Agriculture;<sup>269</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="270" data-i="269">(2) allocate for a specific purpose a portion of a proposed appropriation to carry on certain scientific and research activities;<sup>270</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="271" data-i="270">(3) increase the limit of cost for the construction of an annex to the Library of Congress;<sup>271</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="272" data-i="271">(4) provide that certain military personnel should be credited with certain service in computing their activity or retirement pay;<sup>272</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="273" data-i="272">(5) provide an equitable wage scale in <span class="pb" title="Page 203 of Riddick's begins here">203</span> government arsenals and adjusting pay of employees therein;<sup>273</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="274" data-i="273">(6) prohibit payments on foreign mail contracts found to be invalid or illegal;<sup>274</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="275" data-i="274">(7) prohibit the use of appropriations made by an act under consideration or by later acts for payment to certain contractors of the Navy Department;<sup>275</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="276" data-i="275">(8) provide for building a certain percentage of naval airplanes in Government-owned factories or facilities;<sup>276</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="277" data-i="276">(9) construe the provisions of a law providing for development of navy yards and other facilities;<sup>277</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="278" data-i="277">(10) prohibit, under certain conditions, the use of funds for expenses of naval maneuvers outside the United States;<sup>278</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="279" data-i="278">(11) prohibit, under certain conditions, the use of funds for payment of salaries of any naval officer or employee of the Navy Department who makes a public statement concerning the foreign policy of the United States;<sup>279</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="280" data-i="279">(12) provide for loans to farmers on cotton stored in warehouses;<sup>280</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="281" data-i="280">(13) provide for the auditing of claims of certain States;<sup>281</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="282" data-i="281">(14) prohibit the use of funds in a pending bill or any other act for the payment of certain enlisted men notwithstanding provisions of existing law;<sup>282</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="283" data-i="282">(15) authorize a certain sum appropriated to be available for paying 10 percent of the approved schedules of prices for salvaged timber products purchased or to be purchased from the owners thereof by the Federal Surplus Commodities Corporation, including additional definitive language;<sup>283</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="284" data-i="283">(16) fix rates of pay for persons on projects financed by the Federal Government or to fix compensation for the position of the Administrator of the Bonneville Power Administration;<sup>284</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="285" data-i="284">(17) increase authorizations of appropriations and to extend the time during which the public building program would be in order;<sup>285</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="286" data-i="285">(18) appropriate for expenses of participation by the United States in an Inter-American conference, and to waive certain statutes in connection therewith;<sup>286</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="287" data-i="286">(19) <span class="pb" title="Page 204 of Riddick's begins here">204</span> make certain appropriations available for refunds of processing taxes, under certain regulations, in cases of hogs raised or produced and marketed for slaughter;<sup>287</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="288" data-i="287">(20) provide for the use of part of an appropriation for expansion of flying facilities of the Navy for certain specified purposes, there being no authorization therefor;<sup>288</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="289" data-i="288">(21) change the existing law by increasing the limit of costs of a public building at Minneapolis, Minnesota;<sup>289</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="290" data-i="289">(22) provide that no charge should be made for transportation to coinage mints against a person depositing bullion therein for coinage—changing existing law;<sup>290</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="291" data-i="290">(23) authorize the Secretary of War to institute condemnation proceedings for the acquirement of land or material needed in connection with river or harbor improvements reported by the Committee on Commerce;<sup>291</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="292" data-i="291">(24) authorize the extension of certain contracts contained in an amendment reported by the Committee on Appropriations;<sup>292</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="293" data-i="292">(25) pay interest to certain individuals for whom appropriations were made therein and appropriating sums in payment of such interest;<sup>293</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="294" data-i="293">(26) effect a raise in the rank of Minister Resident in Portugal to that of an envoy extraordinary;<sup>294</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="295" data-i="294">(27) provide that sums for the Fish Commission should be expended under the supervision of the Department of Agriculture;<sup>295</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="296" data-i="295">(28) insert, in lieu of an item for salaries of certain judges, a provision fixing their annual salaries thereafter;<sup>296</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="297" data-i="296">(29) authorize a change in the method of expenditure of funds for the improvement of the harbor at Oswego, N.Y.;<sup>297</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="298" data-i="297">(30) change the designation of the Chief of the Bureau of Immigration;<sup>298</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="299" data-i="298">(31) increase the limit of cost of a public building in New York City, and authorizing contracts for the construction of such building;<sup>299</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="300" data-i="299">(32) fix a minimum sum for pensionable disability;<sup>300</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="301" data-i="300">(33) authorize the continuation of work on <span class="pb" title="Page 205 of Riddick's begins here">205</span> the sewer and flood control systems in the District of Columbia;<sup>301</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="302" data-i="301">(34) provide that an appropriation shall be expended under the direction and in the discretion of the Postmaster General;<sup>302</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="303" data-i="302">(35) define the term “Indian”;<sup>303</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="304" data-i="303">(36) pay cash instead of furnishing clothing to certain Indians;<sup>304</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="305" data-i="304">(37) authorize the payment of subsidy to sheep owners;<sup>305</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="306" data-i="305">(38) authorize the President to appoint, by and with the advice and consent of the Senate, an officer at the Military Academy at West Point, at a certain salary;<sup>306</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="307" data-i="306">(39) increase the scope of the authority of the commissioners of the five civilized tribes, investing them, among other things, with judicial powers;<sup>307</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="308" data-i="307">(40) prohibit the payment of pensions to certain persons having a certain separate income;<sup>308</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="309" data-i="308">(41) provide for the restoration of forfeited annuities to certain Indian tribes;<sup>309</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="310" data-i="309">(42) prohibit the payment of pensions to certain widows and minor children;<sup>310</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="311" data-i="310">(43) give to the Adjutant General the rank, pay, and allowances of a major general;<sup>311</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="312" data-i="311">(44) make an additional appropriation for additional pay for regular Government employees for extra services performed by them;<sup>312</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="313" data-i="312">(45) confer jurisdiction upon the Court of Claims to adjudicate the claim of John W. West against the Cherokee Indians;<sup>313</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="314" data-i="313">(46) make an appropriation for the resumption of work on reclamation projects, and to give certain employment preference;<sup>314</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="315" data-i="314">(47) provide for a reduction in certain appropriations as adding new duties to the head of an executive agency (after modification in form of a limitation it was held in order)<sup>315</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="316" data-i="315">(48) propose to increase the salary of the chief forester of the Department of Agriculture;<sup>316</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="317" data-i="316">(49) set up the F.E.P.C. with enumeration of scope of activity, stipulation of certain salaries, etc.;<sup>317</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="318" data-i="317">(50) provide funds for socalled <span class="pb" title="Page 206 of Riddick's begins here">206</span> Watch Dog Committee under E.C.A. Act of 1948, which provides for payment of per diem and subsistence expenses without regard to the Travel Expense Act of 1949;<sup>318</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="319" data-i="318">(51) set the amount of annual leave for Government employees;<sup>319</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="320" data-i="319">(52) establish a so-called Watch Dog Committee in connection with the operation of the National Defense Program;<sup>320</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="321" data-i="320">(53) limit appropriations for certain purposes to budget estimates and provide for apportionment of certain reductions by the Director of the Bureau of the Budget;<sup>321</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="322" data-i="321">(54) provide that payments received from Federal funds for certain fellowships shall not constitute duplication of benefits under the Veterans’ Readjustment Assistance Act in certain cases;<sup>322</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="323" data-i="322">(55) provide that none of the funds in a pending bill or any other act should be used for certain purposes;<sup>323</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="324" data-i="323">(56) reduce permanent indefinite appropriations by an amount collected by the Treasury for interest on Federal deposits in commercial banks;<sup>324</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="325" data-i="324">(57) authorize and direct the Secretary of Defense to reduce the appropriations in the Defense Appropriation Bill for 1958;<sup>325</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="326" data-i="325">(58) prohibit further construction work at the Capitol unless certain conditions were complied with;<sup>326</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="327" data-i="326">(59) fix price supports for dairy products;<sup>327</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="328" data-i="327">(60) provide that unobligated balance of funds with respect to strategic funds should remain available until December 31, 1958;<sup>328</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="329" data-i="328">(61) extend the life of the Civil Rights Commission for a period of 2 years;<sup>329</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="330" data-i="329">(62) authorize the Postmaster General to take an action “in his discretion”;<sup>330</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="331" data-i="330">(63) prohibit the use of funds contained in a pending bill or appropriated by any other act for the enforcement of the steel plants seizure order, proposed to the Third Supplemental Appropriation Act for 1952 as well as a provision to prohibit use of funds for a certain purpose in a pending appropriation bill or any other act;<sup>331</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="332" data-i="331">(64) provide that none of the <span class="pb" title="Page 207 of Riddick's begins here">207</span> funds in a pending bill or any other act should be used for certain purposes, proposed to the Mutual Security Appropriation Act for 1957 (this last amendment was then modified to include only the funds covered in the bill under consideration so as to be in order, and was then adopted)<sup>332</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="333" data-i="332">(65) amend the law with reference to annual leave payments;<sup>333</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="334" data-i="333">(66) prohibit use of “funds heretofore appropriated”;<sup>334</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="335" data-i="334">(67) extend the temporary provisions of two Public Laws of the 81st Congress providing financial assistance to impacted school areas;<sup>335</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="336" data-i="335">(68) provide funds for assistance to the State of South Dakota for enforcement of State civil or criminal laws in certain sections of the State;<sup>336</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="337" data-i="336">(69) provide funds for the education of certain Indian children in the States of New Mexico and North Dakota, since there was no authority for such appropriations, it having been offered from the floor;<sup>337</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="338" data-i="337">(70) emergency school assistance to remain available until spent under conditions;<sup>338</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="339" data-i="338">(71) place restrictions and prohibit expenditures for price support for cigarettes;<sup>339</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="340" data-i="339">and (72) “Except such abortions as are necessary to save the life of the mother;”<sup>340</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="341" data-i="340">Note also that the following proposals have been ruled out of order: (73) an amendment providing that no funds may be made available for implementing requirements imposed under a provision of the Social Security Act;<sup>341</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="342" data-i="341">(74) an amendment offered by an individual Senator to a general appropriation bill (such as a continuing resolution) which proposed a rescission of budget authority;<sup>342</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="343" data-i="342">(75) an amendment which incorporates by reference the provisions of another measure;<sup>343</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="344" data-i="343">(76) an amendment which authorized the Secretary of the Interior to charge entrance fees at national parks;<sup>344</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="345" data-i="344">(77) an amendment proposing to countermand a directive to an officer of the Legislative Branch;<sup>345</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="346" data-i="345">and (78) an amendment which directs <span class="pb" title="Page 208 of Riddick's begins here">208</span> the Government of the District of Columbia to erect certain road signs.<sup>346</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="347" data-i="346">The Chair also held an amendment to a general appropriations bill which proposed to amend existing law to change the honoraria limit from 40 percent to 30 percent was, in response to a point of order, legislation which the Chair ruled out of order—the Chair’s ruling was sustained when an appeal thereof was tabled.<sup>347</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="348" data-i="347">An amendment to a general appropriation bill which proposes the enactment of new contract authority constitutes legislation on a general appropriation bill and is therefore out of order.<sup>348</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="349" data-i="348">An amendment proposed to a general appropriations bill which prohibits the application of a Federal statute until the Senate passes a joint resolution requiring a rollcall vote on a separate matter is legislation on an appropriations bill and therefore is not in order.<sup>349</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="350" data-i="349">An amendment to a general appropriations bill that would provide funds for drug treatment if it was determined that the drugs would prolong life, would constitute legislation on an appropriations bill and be subject to a point of order.<sup>350</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="351" data-i="350">In 1956, the Senate also held out of order as legislation on an appropriation bill an amendment requiring persons expending funds appropriated in the said bill, to furnish to certain committees of Congress any information which they might request.<sup>351</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="352" data-i="351">A sense of the Senate resolution in the form of an amendment to a general appropriations bill is not subject to a point of order that it constitutes legislation, since such “sense of the Senate” language is not binding.<sup>352</sup></span></p>
+</section>
+<section class="sec lv3" id="chair-overturned-on-question-of-legislation-on-appropriations">
+<h2 class="sh">Chair Overturned on Question of Legislation on Appropriations</h2>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="353" data-i="352">On November 25, 1980, the Senate overruled the Chair in its decision that an amendment to an appropriations bill which amended existing law by transferring funds <span class="pb" title="Page 209 of Riddick's begins here">209</span> made available in another appropriations act was legislation on an appropriations bill and not in order.<sup>353</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="354" data-i="353">In another instance the Senate overturned the ruling of the Chair that a committee amendment was legislation when the amendment prohibited the use of funds in the instant bill and any appropriations bill to implement certain water allocations, and prohibited the Secretary of Interior from entering into any contracts relating to water allocations.<sup>354</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="355" data-i="354">Again on September 24, 1981, the Chair was overturned when it first held that an amendment to the Internal Revenue Code offered as an amendment to a continuing resolution was legislation on an appropriations bill, and then disallowed the defense of germaneness. However, several months later the Senate reversed itself when the issue was once again raised.<sup>355</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="356" data-i="355">On another occasion the Chair was overturned when it sustained a point of order against an amendment to a general appropriations bill that authorized the Secretary of Housing and Urban Development to make reductions in certain mortgage interest payments, and making such authority contingent on certain future factors, on the ground that it constituted legislation on appropriations.<sup>356</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="357" data-i="356">On August 3, 1983, the Chair was overturned when it ruled that a committee amendment to an appropriation bill, which authorized the administrator of a self-financed Federal power marketing agency to enter into contractual agreements to pay or secure payment of certain costs associated with resources acquired by net billings, was out of order as legislation on an appropriations bill.<sup>357</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="358" data-i="357">On another occasion the Chair was overturned when it sustained a point of order against a committee amendment to a general appropriations bill which prohibited the use of funds appropriated in that bill until the appropriations committees of the two Houses received a certain notification.<sup>358</sup></span></p>
+</section>
+<section class="sec" id="line-item-amended-not-open-to-further-amendment">
+<h2><span class="pb" title="Page 210 of Riddick's begins here">210</span>Line Item Amended, Not Open to Further Amendment</h2>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="359" data-i="358">A line item in an appropriation bill that has been amended is not open to further amendment except on reconsideration of the vote or by unanimous consent;<sup>359</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="360" data-i="359">it is not in order to amend a figure in an appropriation bill already approved by the Senate.<sup>360</sup></span></p>
+</section>
+<section class="sec" id="new-item-of-appropriation-not-estimated-for-not-reported-by">
+<h2>New Item of Appropriation, Not Estimated for, Not Reported by Committee Nor Passed by Senate That Session</h2>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="361" data-i="360">An amendment offered from the floor by a Senator in his individual capacity to a general appropriation bill proposing a new item of appropriation may be ruled out of order on the grounds that the item had not been estimated for, that it had not been recommended by a standing committee, and that it did not propose to carry out the provisions of any bill passed by the Senate during that session of Congress,<sup>361</sup></span> in the absence of complying with any of the other exceptions of <button class="law" data-x="t66">Rule XVI, paragraph 1</button>.</p>
+</section>
+<section class="sec" id="not-authorized-by-law">
+<h2>Not Authorized by Law</h2>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="362" data-i="361">A point of order will lie against an amendment offered from the floor by a Senator in his individual capacity to a general appropriation bill on the ground that it had not been authorized by existing law, unless one of the other conditions under </span><button class="law" data-x="t67">Rule XVI</button><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="362" data-i="361"> is met.<sup>362</sup></span></p>
+</section>
+<section class="sec" id="not-authorized-by-law-but-budget-estimates-therefor">
+<h2>Not Authorized by Law But Budget Estimates Therefor</h2>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="363" data-i="362">Under </span><button class="law" data-x="t68">Rule XVI</button><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="363" data-i="362">, an amendment from the floor proposing the appropriation of funds in excess of a specified authorization, even though there is a budget estimate for <span class="pb" title="Page 211 of Riddick's begins here">211</span> that amount, particularly when the budget message acknowledges the need for additional legislative authority in the amount to equal the sum of the budget estimate, but not pursuant to law, is not in order as voted by the Senate sustaining the Chair on an appeal.<sup>363</sup></span></p>
+</section>
+<section class="sec" id="not-authorized-by-law-or-reported-by-committee">
+<h2>Not Authorized by Law or Reported by Committee</h2>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="364" data-i="363">An amendment from the floor making an appropriation to assist in meeting the expenses of the American group of the Interparliamentary Union, proposed to a deficiency appropriation bill for 1936,<sup>364</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="365" data-i="364">as well as an amendment increasing the number of additional clerks to Senators,<sup>365</sup></span> was held not to be in order, on the ground that it was not authorized by law or reported by a committee.</p>
+</section>
+<section class="sec" id="not-germane">
+<h2>Not Germane</h2>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="366" data-i="365">No amendment legislative in nature shall be received which is not germane or relevant to the subject matter contained in the bill,<sup>366</sup></span> and amendments legislative in nature must be germane if a point of order is made.</p>
+</section>
+<section class="sec" id="private-claims-not-in-order">
+<h2>Private Claims Not in Order</h2>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="367" data-i="366">Amendments to general appropriation bills proposing funds for private claims are subject to a point of order unless they be “to carry out the provisions of an existing law or treaty stipulation, which shall be cited on the face of the amendment.”<sup>367</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="368" data-i="367"><span class="pb" title="Page 212 of Riddick's begins here">212</span> An amendment to reimburse the State of California for certain expenditures made during the Civil War, proposed to a deficiency appropriation bill for 1935, was held not to be a private claim and therefore in order.<sup>368</sup></span></p>
+</section>
+<section class="sec" id="remain-available">
+<h2>Remain Available</h2>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="369" data-i="368">An amendment by the Appropriations Committee to a general appropriations bill which provides that funds carried in the bill should remain available until expended is subject to a point of order against the use of the language to remain available until expended,<sup>369</sup></span> unless it is specifically authorized by law.</p>
+</section>
+<section class="sec" id="resolutions-to-not-in-order">
+<h2>Resolutions to, Not in Order</h2>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="370" data-i="369">An amendment, in the form of a Senate resolution, requesting the President to furnish certain information to the Senate, is not in order on a general appropriation bill.<sup>370</sup></span></p>
+</section>
+<section class="sec" id="rule-xvi-paragraph-1">
+<h2><button class="law" data-x="t69">Rule XVI, Paragraph 1</button></h2>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="371" data-i="370">The Chair has ruled various amendments out of order simply as in violation of </span><button class="law" data-x="t70">Rule XVI, paragraph 1</button><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="371" data-i="370">.<sup>371</sup></span></p>
+</section>
+<section class="sec" id="suspension-of-rule-xvi-to-offer-legislation">
+<h2>Suspension of <button class="law" data-x="t71">Rule XVI</button>, to Offer Legislation</h2>
+<p class="see">See “Procedure on Suspension To Add Legislation to Appropriations,” pp. 1270-1271.</p>
+</section>
+<section class="sec" id="unexpended-balances">
+<h2><span class="pb" title="Page 213 of Riddick's begins here">213</span>Unexpended Balances</h2>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="372" data-i="371">An amendment providing for the reappropriation of an unexpended balance of an appropriation bill is subject to a point of order.<sup>372</sup></span></p>
+</section>
+<section class="sec" id="amendments-to-special-appropriation-bills">
+<h2 class="major">Amendments to Special Appropriation Bills</h2>
+<p class="see">See also <a class="xref" href="https://claude.ai/artifact/EX7W7RRCy4vSf7bKoepY9K#definition-of-special-appropriation-bills" target="_blank" rel="noopener">“Definition of Special Appropriation Bills,” p. 160</a>.</p>
+<p class="body"><button class="law" data-x="t72">Rule XVI</button><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="373" data-i="372"> applies to general appropriation bills only and not to special appropriation bills, and amendments legislative in nature are in order to any special appropriation bill.<sup>373</sup></span></p>
+</section>
+<section class="sec" id="legislative-measures-may-carry-appropriations">
+<h2 class="major">Legislative Measures May Carry Appropriations</h2>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="374" data-i="373">An amendment making an appropriation for the purchase of a site and the erection of a building thereon, proposed to an omnibus public buildings bill, is in order, inasmuch as the bill is not an appropriation bill.<sup>374</sup></span></p>
+</section>
+ </article>
+ <nav class="endnav" aria-label="End of the chapter"><p>This is the end of the chapter <b>Appropriations (part 2 of 2)</b>.</p><div class="ctas"><a class="btn" href="#contents">Back to the contents</a><a class="btn" href="https://claude.ai/artifact/87hiW6ARzYdRLaLfUNR2H1">All chapters</a></div></nav>
+</div>
+
+<section id="ixview" aria-label="Citation index"></section>
+
+<aside id="viewer" aria-live="polite" aria-label="Sources"><p class="empty">Click any sentence in the text to see what its footnote cites. The cited pages appear here.</p></aside>
+</div>
+<div class="scrim" id="scrim"></div>
+<button id="back" hidden></button>
+
+<footer>
+<p>Text of Riddick's Senate Procedure, S. Doc. 101-28 (1992), from the scan on <a href="https://www.govinfo.gov/app/details/GPO-RIDDICK-1992" rel="noopener">govinfo.gov</a>, with scanning errors corrected. Boxed numbers mark where each of the book's pages begins; small raised numbers are its footnote numbers.</p>
+<p>Congressional Record and Senate Journal pages are cut from the U.S. Government Publishing Office's scans on govinfo.gov (Congressional Record, permanent edition; U.S. Serial Set). The cut-out PDFs are plain copies; the signed originals are behind each “on govinfo.gov” link. Citations to the daily edition of the Record, which is not online for those years, open the same proceedings in the permanent edition, found by matching the passage's words. Where an earlier Senate Journal is missing from govinfo.gov, the link shows the Record's pages for the same days, and says why.</p>
+<p>Senate rules from the 1995 Senate Manual: the closest editions on govinfo.gov to the 1992 book. Where Riddick's misprints a date, page or session, the citation's panel says so in orange and explains which pages the link opens.</p>
+<p>Spot a wrong link? Leave a comment on this page that names the footnote.</p>
+</footer>
+
+<script src="lib/pdf.min.js"></script>
+<script id="blobs" type="application/json">{"jrn/48-2_51-2.pdf":"/_blob/304daee4ca0776ffaf35048ed02c2dba","jrn/51-2_53-3.pdf":"/_blob/55435718dac41417edd180fa2716059e","jrn/53-3_54-1.pdf":"/_blob/bff92b990cfaa57d785f896516d3113d","jrn/54-1_54-2.pdf":"/_blob/55bc5bb9c8488048e5f965fb17552737","jrn/55-1_56-2.pdf":"/_blob/941c4521c193ec4d11be6c23d8ed36c3","jrn/56-2_58-2.pdf":"/_blob/08f5df44a79905506f2cc5602d35b387","jrn/58-3_60-2.pdf":"/_blob/6e84784eb8ecf2de70c623280297d361","jrn/60-2_61-3.pdf":"/_blob/8836ced77f2a153df58f08158fb0a065","jrn/62-2_63-1.pdf":"/_blob/3015d5f716be8a7819777d29d4f44cfd","jrn/63-2_63-3.pdf":"/_blob/a3fcbb60defc2108220376080fe1eada","jrn/64-1_65-2.pdf":"/_blob/1e95ad666c8de3b5aaf8b5c049551961","jrn/65-2_66-2.pdf":"/_blob/bd6dcc687f30c3f04bed90859ba25b09","jrn/66-2_67-1.pdf":"/_blob/26f7d54b016202d3de64313c25b14e24","jrn/67-1_67-2.pdf":"/_blob/3e7b9340b6bb82e642ea489a14e41753","jrn/67-4_68-1.pdf":"/_blob/173357441d52741a011420ce660833ca","jrn/68-1_68-2.pdf":"/_blob/9e18badd5c391d2ca519673ddca0f3ee","jrn/68-2_69-1.pdf":"/_blob/964d2058e944db8aacb0895763f7ae56","jrn/69-2_70-1.pdf":"/_blob/3d724a1acf2f71f53e21d1d5c0f86d13","jrn/70-1_70-2.pdf":"/_blob/fcc185c3a7dcf39f2119a43613f68aa1","jrn/71-2_71-3.pdf":"/_blob/459e485ac68e967d8ae8635090eb23a0","jrn/71-3_71-3.pdf":"/_blob/d5bbb7469b1769b05fd504461775725e","jrn/71-3_72-1.pdf":"/_blob/452ccd9fffb61fd431851c13f15b018f","jrn/72-1_72-1.pdf":"/_blob/4451ebcd20a49593a29f66d15ee4b63d","jrn/72-1_72-2.pdf":"/_blob/0186b6594977ff60f14471440697c8a9","jrn/72-2_73-2.pdf":"/_blob/1a547ad1b34377a8d0c408a442226090","jrn/73-2_74-1.pdf":"/_blob/097a73fca8688778fe784c336cfc2f4f","jrn/74-1_74-2.pdf":"/_blob/668893fa2fc9e13ab22650547b4091d7","jrn/74-2_75-1.pdf":"/_blob/8b7b50521e3d3461d305fc7a054b7271","jrn/75-1_75-3.pdf":"/_blob/091149a32d37ed40293300b0e54cc637","jrn/75-3_75-3.pdf":"/_blob/e67897c4149a952837ad04cdf3c3d4d6","jrn/75-3_76-1.pdf":"/_blob/3ccef249c0586fe1692bda946c43e1e7","jrn/76-3_76-3.pdf":"/_blob/c8136c524b9e77cfbfbb6076e2c51394","rec/1884-05-13.pdf":"/_blob/0c309a309029766756bd7f959562ab63","rec/1884-05-29.pdf":"/_blob/14ef880ad2f2604708b26aa983ec118f","rec/1884-06-25.pdf":"/_blob/a37808c49988f8216652d69309abb097","rec/1884-06-28.pdf":"/_blob/530662ef9f120b4b20efc0f86153070f","rec/1884-06-30.pdf":"/_blob/d116e0731104b69ce679c7cb90e0544a","rec/1884-07-02_1885-02-09.pdf":"/_blob/42244b21180a931370d59f572bf7c31b","rec/1885-02-16.pdf":"/_blob/2cb73d916c854301c8ea83814ef3bafd","rec/1885-02-23.pdf":"/_blob/1f943ea9c8a1ab326b46fc043040768e","rec/1885-02-26.pdf":"/_blob/f69651f98005ef4c092b0fa1faeb3a98","rec/1885-03-02.pdf":"/_blob/fab16b7effc1f36b8b392c97556a0748","rec/1885-03-03.pdf":"/_blob/a9706954f80c27222022b142be7b2d75","rec/1886-04-12.pdf":"/_blob/9c31e80fff4cf6467223a43e6261d8b0","rec/1886-05-04.pdf":"/_blob/fe11bd4b09b76f6410d642c012b7bd09","rec/1886-07-07_1886-07-15.pdf":"/_blob/5163417658342eaf3d713d82f2ab6804","rec/1886-07-23.pdf":"/_blob/7a1fc48957288afc2803a1146175ec19","rec/1886-07-24.pdf":"/_blob/c59b774823ded85def1e55c27b19ea67","rec/1887-01-31.pdf":"/_blob/5c9696367d3c03cb6b14a20cc0443442","rec/1887-02-18.pdf":"/_blob/72f8ef7e3ed01fb177a2eff524a51043","rec/1887-03-03.pdf":"/_blob/13fa1eb5f7b9e27a787ac550729accbc","rec/1888-01-25_1888-07-31.pdf":"/_blob/e51dd505c8404acdba6d74a41d21ea11","rec/1888-08-01.pdf":"/_blob/3588e77bc6a23fa991949f0771ecdcd4","rec/1888-09-21_1888-09-24.pdf":"/_blob/e3d764711b1db2bcd22ec1ca753c0a34","rec/1889-01-29_1889-03-02.pdf":"/_blob/5a6a021ae0b3f73c16d1ae5e21396974","rec/1890-08-15.pdf":"/_blob/af21dfcb81373d55f3985c7cccae6962","rec/1890-08-18.pdf":"/_blob/f478286e29de34292e33b1980ac76eeb","rec/1891-02-17.pdf":"/_blob/4678c5204498484decc1c6cb66a86082","rec/1891-02-24.pdf":"/_blob/1c4edb6fbd88197558c88af069335d2c","rec/1891-02-26.pdf":"/_blob/3695690c36d1ea922edd6ff17f791ab2","rec/1891-02-28.pdf":"/_blob/e248a562ed1f6f89458a5f159da72634","rec/1891-03-02.pdf":"/_blob/5a60eb4cc3e0c787f92b01d787226eed","rec/1892-04-01_1892-04-08.pdf":"/_blob/af69d68e8a97eb9d3b7031773e13aba9","rec/1892-05-19_1892-07-16.pdf":"/_blob/79ae3222b71b237959ef47790c92b377","rec/1893-02-21.pdf":"/_blob/ac5c278ef70153498fe23bb90d1657d6","rec/1893-02-23.pdf":"/_blob/7ab62e0d24f71e462f906257c2ab101b","rec/1893-02-24.pdf":"/_blob/35731245cec0a99ba7be89c67a1e6b26","rec/1893-02-28.pdf":"/_blob/48372f2a8f6fe8a36d8a8a986462ae85","rec/1893-03-02.pdf":"/_blob/3f2e719c58f63c2c38952008a2d39fa8","rec/1894-07-14.pdf":"/_blob/eaae5542d628d7c2e67d4bb2597176cc","rec/1894-07-19_1894-08-02.pdf":"/_blob/c2ef46113f736d9d04ff9c06daab896e","rec/1894-08-03.pdf":"/_blob/42f248a6bec61005f3472300c932a9e7","rec/1895-01-10.pdf":"/_blob/6b686c325acb06840c81a92e6347fdfe","rec/1895-01-17.pdf":"/_blob/e0a21518f2cb3b6e06b9d4450d19d671","rec/1895-02-04.pdf":"/_blob/4233996f830f13ad9ba2a6f97ccefb2c","rec/1895-02-05.pdf":"/_blob/51ef441e72ce97f71aea37d32e8c99dc","rec/1895-02-09.pdf":"/_blob/cf258706fe76695004965694a05b45b1","rec/1895-02-11.pdf":"/_blob/373098bbd7077fbeb9f895e0dcff6eb0","rec/1895-02-14_1895-02-22.pdf":"/_blob/7fa702d26b7b8a31913fa5a6cd8d6167","rec/1895-02-23.pdf":"/_blob/4cc5ee97d5537dff18dcda4cb58303e0","rec/1895-02-26.pdf":"/_blob/c10c6eb3771d690667803dfd44391d61","rec/1895-02-27.pdf":"/_blob/d765d66d4a86c38e1e1ca1890686e3d9","rec/1895-02-28.pdf":"/_blob/eb528028925add76cf1dd675f644ef45","rec/1895-03-01_1896-02-18.pdf":"/_blob/942318ad0d5c60096d9c288d3d01d79e","rec/1896-03-24_1896-04-07.pdf":"/_blob/71e7a1a50919df9f43087a3b965977fb","rec/1896-04-10.pdf":"/_blob/8c91211f48f46acc7fd9c8e21e762d8e","rec/1896-04-22.pdf":"/_blob/823745258034168e5f0b636104ab2d75","rec/1896-04-23.pdf":"/_blob/7323f7721702720305aa076b99330a62","rec/1896-04-25.pdf":"/_blob/d00698b2ad60ab533b36678523622c8f","rec/1896-05-02.pdf":"/_blob/3d1a5a88c4ddee83ba48cae6954a9b67","rec/1896-05-19.pdf":"/_blob/27369260cc74626d917bcfa8a2daae84","rec/1896-05-25.pdf":"/_blob/c93d41d594ca7e1c71cc8d42227eff13","rec/1896-06-08_1897-02-22.pdf":"/_blob/b698e657d8409c7d3a81bf89a2ce5838","rec/1897-02-25.pdf":"/_blob/a0dcbfac9ac9a5a0ccc65bbd5b594da8","rec/1897-02-26.pdf":"/_blob/c9298ffe48cc48b7f935395ace3661f4","rec/1897-02-27.pdf":"/_blob/981affc5fdc006b274de5a51d05af693","rec/1897-02-28.pdf":"/_blob/ebb4920327f80dfcfe1f4879fc2e6daf","rec/1897-03-01_1897-03-02.pdf":"/_blob/4ed02abe33dae1e8fc5c908f7460857c","rec/1897-05-06.pdf":"/_blob/50ee45dd448feec3a701813c4639c5f5","rec/1897-07-08.pdf":"/_blob/492523eb507e38e7c77dbe31c8a5331e","rec/1898-01-24.pdf":"/_blob/175e4f1c71e00d3689002ff8b64205a8","rec/1898-02-10.pdf":"/_blob/dff0d0024cc387497338d502de70e1ab","rec/1898-02-11_1898-02-23.pdf":"/_blob/7f7f489e3e2253d89b9965b91b0a97d4","rec/1898-03-08_1898-04-06.pdf":"/_blob/edd97b270c5c2d983fbe8c38177cc15e","rec/1898-04-18.pdf":"/_blob/404726167e3eefdb88795d954d06e655","rec/1898-05-05_1898-06-29.pdf":"/_blob/7271c6c5b2f4d65b19129af74cc6f773","rec/1899-01-26.pdf":"/_blob/f71e4821814195cdf05da672dc695d73","rec/1899-02-08.pdf":"/_blob/21076a6cdee0a3d7b8bb094baf0d440b","rec/1899-02-28.pdf":"/_blob/ebe249e8f7d02a65644a883a0f954759","rec/1899-03-03.pdf":"/_blob/10fb0c8641e2e8e2e36dd4be59386f04","rec/1900-04-06.pdf":"/_blob/fee465678536fd3dc0482b73c501209f","rec/1900-04-09.pdf":"/_blob/039b796a9851b4aca5f749f3c8d44927","rec/1900-05-29.pdf":"/_blob/5f090a236db85f3257ce5878defa049d","rec/1900-05-31.pdf":"/_blob/7566b005f14e01930610a495b3f1235f","rec/1901-01-29_1901-02-05.pdf":"/_blob/8ae7704fef1e554bb6ab344e5988e095","rec/1901-02-18.pdf":"/_blob/ca6941a0fc2c73cabac8e985ac95c4f3","rec/1901-03-01.pdf":"/_blob/f43cb6f1543f48b39991fd76b68f92c4","rec/1901-03-02.pdf":"/_blob/c9c6af358dbdd3a3c0c19b4cbfeaf20a","rec/1902-04-05.pdf":"/_blob/315af702e590098d25e392becc088bd6","rec/1902-05-05.pdf":"/_blob/9f040d9432c3d4b3eb7f24ca8fb72af0","rec/1902-06-18.pdf":"/_blob/691f94595f605274fc628162c7b8a109","rec/1903-01-26.pdf":"/_blob/e72862373f7e0d4f43b7e985a695958f","rec/1903-02-13.pdf":"/_blob/712798d3dbf6d96da84a0476d905bb6c","rec/1903-02-14.pdf":"/_blob/89e8e90fabd6c6fb32bbcc868f6e4ba4","rec/1903-02-25.pdf":"/_blob/ea6aab3583e953f909ffde598ae3df8f","rec/1903-02-26.pdf":"/_blob/0626f352077aecb687bd675858df42fe","rec/1903-03-02.pdf":"/_blob/6d91dc6c6507abf189153ca23f2b8e15","rec/1904-02-24.pdf":"/_blob/050ce444101ef1c2d68d16fbcb81a287","rec/1904-03-07_1904-03-08.pdf":"/_blob/7f85722375373c9aeb411aa4800bb6d6","rec/1904-03-22.pdf":"/_blob/4aae6e4987e1a8b2cef202777f148925","rec/1904-03-28.pdf":"/_blob/124b45d5e6084b98ac98d80be46aef17","rec/1904-04-05.pdf":"/_blob/847cb0ac924de5299be6983b5aa3524e","rec/1904-04-06.pdf":"/_blob/67520ce2fbb33047a9c013e94500fce4","rec/1904-04-23.pdf":"/_blob/d7cc1c50fb6ce58681cfc4a91792ff19","rec/1904-04-25.pdf":"/_blob/63c771af92d5ad1e09d2bdb853bd3cbb","rec/1904-04-26.pdf":"/_blob/65251042042d8e1bafe84dfeeeddf716","rec/1905-01-12.pdf":"/_blob/7db672d9e3f1a069b370571bcaa12771","rec/1905-02-09_1905-02-21.pdf":"/_blob/e1875747bf4855b2d45485605e662fc1","rec/1905-02-27.pdf":"/_blob/0c4ae234dbb75b1ee1028f4d28f1ce29","rec/1905-02-28.pdf":"/_blob/15b2c7927b1b9145903f38ba0239edef","rec/1905-03-01.pdf":"/_blob/a4fa604e4de17e8e2997aa67ac469918","rec/1905-03-02.pdf":"/_blob/4187846d2b48cb43f5269d3c0317e5fd","rec/1906-04-24.pdf":"/_blob/b979b186d08d3e9afcb9fc8dfbc77fc5","rec/1906-04-28.pdf":"/_blob/e1b1689714c622676253cb472519e2d0","rec/1906-06-28.pdf":"/_blob/244a7a0a6f7cb240a11cc9d308668953","rec/1907-02-02.pdf":"/_blob/e614c20f88b35e75ac87483837b0bf39","rec/1907-02-05.pdf":"/_blob/f908cef0ffc612d8d773ee92c94fb089","rec/1907-02-06.pdf":"/_blob/ffee4bacfbe826826106b41992f4c8a8","rec/1907-02-07.pdf":"/_blob/5157b3ec70f63019fff7be7c0e99c5c6","rec/1907-02-08.pdf":"/_blob/fd42df44c877ce219e95841343d74829","rec/1907-02-25.pdf":"/_blob/66eb36295f7df4be2865ec8954080bbe","rec/1907-03-02.pdf":"/_blob/be851be388c7ac707f4634c44f821c2a","rec/1908-03-21.pdf":"/_blob/862763fd2c56f1943d7473f3ca4c765c","rec/1908-04-23.pdf":"/_blob/457727f2abc2f26ba6d2e9d7dbcca039","rec/1908-04-27.pdf":"/_blob/19e864a62e3e5709316c7b381b80bcf1","rec/1908-04-28.pdf":"/_blob/fb3d25c672bc887cc3fa55863b06b874","rec/1908-04-30.pdf":"/_blob/895a341fc257807e29fa92092ff97f86","rec/1908-05-02.pdf":"/_blob/a104958a5b19000442511a7b54d2226d","rec/1908-05-05.pdf":"/_blob/77a597ff544c4bc55d71d0ef261f6713","rec/1908-05-11.pdf":"/_blob/6339650606e26a7ada14d66aceac5f04","rec/1908-05-14.pdf":"/_blob/84b714cef4c6da68e3bc61774ef03ded","rec/1908-05-20.pdf":"/_blob/512614099e9e8d368f9a40fc0785b020","rec/1909-02-15.pdf":"/_blob/50975ecdc7e45eeb39afa1e1c7a1e94d","rec/1909-02-17.pdf":"/_blob/d44b9a28b7676ccb230055c9adba0894","rec/1909-02-18.pdf":"/_blob/d3faf29307b58de6230263230c6c0829","rec/1909-02-20.pdf":"/_blob/f00b7acea1d0be4bc0758e5eda53171b","rec/1909-02-23.pdf":"/_blob/0c31bab1b06ef63a56c97a2f8dd3d61e","rec/1909-02-25.pdf":"/_blob/fe603506cf25cf155d27e8cd941bebcb","rec/1909-02-26.pdf":"/_blob/fd6497b47572cdebdcf0ed766eaae92d","rec/1909-03-01.pdf":"/_blob/30e819e46439da31f9c12aa41b4db11c","rec/1909-03-02.pdf":"/_blob/1e9a1ad0078167415017b6a65a2bad30","rec/1909-07-31.pdf":"/_blob/e0717e4741c25ddd6b4dbf5fb133e08e","rec/1910-05-06.pdf":"/_blob/e0ab7706b06fa1d704eb2fa8c1129b60","rec/1910-05-23.pdf":"/_blob/4f722f36765abe04a69ed0ff5f1f1ffc","rec/1910-06-09.pdf":"/_blob/e64e02e26637b90422d487913c7c6317","rec/1910-06-10.pdf":"/_blob/2b8e92f6000063dcbe4cf7976a7a7f43","rec/1910-06-11.pdf":"/_blob/4934cdb7cf2b08507c6be3e33a072bec","rec/1910-06-13.pdf":"/_blob/4de1a47f6856101a98e899ff0152f74f","rec/1910-06-21.pdf":"/_blob/21bf424c52f92da231f4a5a421fdc5d9","rec/1911-01-23.pdf":"/_blob/480c00ce89313918807beb49d036abaf","rec/1911-01-25.pdf":"/_blob/2c6b3851cfc204bbcd1b64ed0aebc825","rec/1911-02-13.pdf":"/_blob/0c64779776e62708f553eeef68d11aae","rec/1911-03-01.pdf":"/_blob/103181501fe5255c0c77da0ce59dba29","rec/1911-03-02.pdf":"/_blob/c3a0d42c3d1a5ca13a1477b3cd988ef2","rec/1911-03-03.pdf":"/_blob/186321a3504c4600d9487f7eb5506ac1","rec/1911-07-07.pdf":"/_blob/9da98b696aaf11c538491efca4b9afe7","rec/1912-03-19.pdf":"/_blob/07ca5a51d450bdc731d2c06a2bd153ae","rec/1912-04-12.pdf":"/_blob/8a6b4b89c9f5e408d60dc8587e84f8fd","rec/1912-05-15.pdf":"/_blob/08d5b2b9dad86b699532584ee921b914","rec/1912-05-16.pdf":"/_blob/78698ca8f667546930855a4e4b5a0c72","rec/1912-07-01.pdf":"/_blob/1c2d33876bdaa63fd07147805ba0efc1","rec/1912-07-03.pdf":"/_blob/e4cf3323c721ec0588a6e26f3bd6e24f","rec/1912-07-05.pdf":"/_blob/97eb65b7cf5aef2fb6c9c6d6a1d453e4","rec/1912-07-19_1912-07-22.pdf":"/_blob/f833ce2f222ad39674410edb110a1ed9","rec/1912-07-24.pdf":"/_blob/2fd1320767ee1da3fe173cffa9036146","rec/1912-08-14.pdf":"/_blob/221bde8a937d00b3316ef9cced9077cf","rec/1912-08-23.pdf":"/_blob/f75721a7a63b9cb5ba87fb3687666501","rec/1913-01-15.pdf":"/_blob/00ce802c289391b4e71543f0dc705de9","rec/1913-02-17.pdf":"/_blob/0ef971091a11cb1ec62d82445a310aa0","rec/1913-02-19.pdf":"/_blob/e2c4f8639f98860363cccec682980c04","rec/1913-02-22.pdf":"/_blob/7688e56222c59871758af750268ac071","rec/1913-02-24.pdf":"/_blob/f09254218ef9074d4dee30e5267c9e1a","rec/1913-02-25.pdf":"/_blob/c1ca2685acbe96f8c684318ac8e33133","rec/1913-02-26.pdf":"/_blob/2d1afef0e60566883ad974e30fbfc9a7","rec/1913-02-27.pdf":"/_blob/ca835bc32856962d09a4afb4a9e49d8a","rec/1913-02-28.pdf":"/_blob/16f64210f0ebcb30830f0086773633a1","rec/1913-03-01.pdf":"/_blob/99cf22c5840ccea9543ea2568e48e459","rec/1913-05-06_1913-05-07.pdf":"/_blob/d31b033ee000909a2d2b5d437f91201e","rec/1913-05-19.pdf":"/_blob/2024dc138174d9b9ba35afb193410733","rec/1913-06-17.pdf":"/_blob/d9a83c4d89299098f48917fe0f23552d","rec/1913-06-18.pdf":"/_blob/465359cb7d69e4d1b87185eb6c9ac069","rec/1914-02-24.pdf":"/_blob/f98f6bd841b490865fa22c2ab199ca6e","rec/1914-02-27.pdf":"/_blob/dbf31a97c2e9306997f88f874962bda7","rec/1914-02-28.pdf":"/_blob/c5e8e75da318574dcd5a1ddfed5fb509","rec/1914-03-18.pdf":"/_blob/e3339ad5d33b6331379d06094b1fd855","rec/1914-05-05.pdf":"/_blob/8bc84fc2607dc862eeeb6eb79e6ce361","rec/1914-05-14.pdf":"/_blob/854ae1564a4e815853492e4409c3d0cd","rec/1914-05-15.pdf":"/_blob/9038ed0e41fc514568ba9e4ad774df3e","rec/1914-05-19.pdf":"/_blob/6b088c7a1758477a30b219b02300b7e6","rec/1914-05-27.pdf":"/_blob/4b1c6cff2448c827b2cc4d3e01418153","rec/1914-06-01.pdf":"/_blob/e57c7e1ce08282f57e532b47fe5bb111","rec/1914-06-02.pdf":"/_blob/fbce44da08d84cb5e61a0b2df846d1e0","rec/1914-06-12_1914-06-13.pdf":"/_blob/77a8a6ba9b1ccb59806447e253f13509","rec/1914-06-16.pdf":"/_blob/0b0fcfbf6e06b7ae9823b07633449f47","rec/1914-06-18.pdf":"/_blob/ee674a0c7373faee40b38d93007417ce","rec/1914-06-20.pdf":"/_blob/881f2c20e660cf4c21c9c14eb4aac93f","rec/1914-06-23.pdf":"/_blob/1031997e04df3e91de319c438a518793","rec/1914-06-24.pdf":"/_blob/ca8c86a4fcd3495d0fdaa507065faae3","rec/1914-07-08.pdf":"/_blob/cad1d618c7c830a4fa2abce276dfb2eb","rec/1914-07-18.pdf":"/_blob/2a950ac79c4ecdd72acbbfc9eae49c48","rec/1915-01-12.pdf":"/_blob/94efef6bc2d63e1394ea31b58fa9550b","rec/1915-01-14.pdf":"/_blob/5f9dfc89da68880ccb101bc73e28fa71","rec/1915-01-18.pdf":"/_blob/c1f09e8970936228a6ef22424dd4d6ec","rec/1915-02-20.pdf":"/_blob/b55c04e3f06b7ec939b9523218eb4fc0","rec/1915-02-22.pdf":"/_blob/01209aa103322f64feb3e25a83ddbbaa","rec/1915-02-24_1915-02-27.pdf":"/_blob/4ca011345c37d9055891a6db4f048599","rec/1915-03-02.pdf":"/_blob/56522ebf2b2dab56b088b914fc13425e","rec/1916-06-29.pdf":"/_blob/ebbaecbddadbaa6c2301df7469cba7f3","rec/1916-07-06.pdf":"/_blob/d81734d44f9bb1fbdb72dde6f0164f00","rec/1916-07-25.pdf":"/_blob/d362b543695ea2d91c2b7edec1f7bc7c","rec/1916-08-01.pdf":"/_blob/08e10a34af58b78980784cf1eb386659","rec/1917-01-16.pdf":"/_blob/a2cd44d1d930bcee164fdea7721e11e9","rec/1917-02-14.pdf":"/_blob/0467ef79254fadf4db454849f937487c","rec/1918-03-15.pdf":"/_blob/4340c14ad8f9d91bf99d29532d9c9e1f","rec/1918-07-10.pdf":"/_blob/5935b5c173300df88b9aed1360ee3dd0","rec/1919-06-18.pdf":"/_blob/ffa76f89f92a82715ccd3e46635b5bb5","rec/1919-06-23.pdf":"/_blob/4a3d89e444363f57dfc272c4507e9c6a","rec/1919-06-24.pdf":"/_blob/587754478a5b061105fafb99a21c6d53","rec/1919-06-28.pdf":"/_blob/6700b6d79abcdede8970158935227493","rec/1919-10-21.pdf":"/_blob/d5f56841090fc8149631646a9a7e85a7","rec/1920-02-19.pdf":"/_blob/abeabd96b360f1f7c0bd35311d22d077","rec/1920-03-27.pdf":"/_blob/3a5967f5c55eb1bbe28248d32cd01b7f","rec/1920-05-26.pdf":"/_blob/cc6bd41962a9b0c3910708d50e31b80c","rec/1920-06-03.pdf":"/_blob/3d7254f540d760e746afc2ee8e2a6270","rec/1921-02-12.pdf":"/_blob/a1ba9272108c6d99f66bb1f9ec5c9090","rec/1921-05-14.pdf":"/_blob/0f4f7622f87d40796ef972a5caab3deb","rec/1921-05-27.pdf":"/_blob/e6a80f6f9f855a56545b8e6e3f7e6c2c","rec/1921-06-01.pdf":"/_blob/83da9b59d9cfc2bb3bdeeea799fcad1e","rec/1921-06-03.pdf":"/_blob/0fdb55de946ae6269843f9a9e667700c","rec/1921-06-08.pdf":"/_blob/7ce567858580ccd45e83b9a1d5e7895d","rec/1921-08-22.pdf":"/_blob/eff436b3ae7d4e21219f7fc1e60c5d71","rec/1921-12-12.pdf":"/_blob/64de8008d97755fe568b079a81e05ecf","rec/1922-03-20.pdf":"/_blob/45bc2585132816cc072a36672c68b49a","rec/1922-06-17.pdf":"/_blob/9c5135e298241eafbc2b0d3ea36abb05","rec/1922-06-19.pdf":"/_blob/c3590e2a92238f66b3dd8091b5783869","rec/1922-06-29.pdf":"/_blob/5a42d8e896956055ee20682fdfc98418","rec/1922-12-15.pdf":"/_blob/802e009312ff4e1007420497fd94a31f","rec/1923-01-05.pdf":"/_blob/6048385480da0db5d4bc36d553aca5f9","rec/1923-01-24.pdf":"/_blob/361f88b2ebf8c4038d27c1fdeaa573b5","rec/1923-03-01.pdf":"/_blob/8cecdc249024d84e9f608c377ccc03a5","rec/1924-02-25.pdf":"/_blob/5ff33c3db74fa252459de6fb9878fe07","rec/1924-03-07.pdf":"/_blob/9012266f544113b41e890987d5c552ed","rec/1924-05-12.pdf":"/_blob/e1174537878a0538599a3dc97d815d37","rec/1924-05-17.pdf":"/_blob/eecbd5fe248edffa787941d5d4472d3b","rec/1924-05-28_1924-05-29.pdf":"/_blob/519eab90db907f0826598471590bf4ba","rec/1924-06-05_1925-01-19.pdf":"/_blob/70a2ae3d9a51711533e059338f032140","rec/1925-01-21.pdf":"/_blob/ed28cc4a8d0c77b7c75d4b689cd0c186","rec/1925-02-13.pdf":"/_blob/07ace5a50ecceac7762441d2dacec55b","rec/1925-02-14.pdf":"/_blob/a98a94429f080f4dcbc5c6d7d10ad7c9","rec/1925-02-28.pdf":"/_blob/984432790f44b2d69caebde98a1b58be","rec/1926-02-15.pdf":"/_blob/d2397dd9525d31199e7cbace3334dd47","rec/1926-03-16.pdf":"/_blob/5c757199e31e223acb11d6198c8e059b","rec/1926-03-20.pdf":"/_blob/750c7f006860faf6f283761f027e598b","rec/1926-12-15.pdf":"/_blob/4c5da11e36445677558d71821ba05655","rec/1927-01-04.pdf":"/_blob/71e7abc83671ce439edc16f31ecd6ad7","rec/1927-01-26.pdf":"/_blob/333753ad83a2a7de490c61e22dfdafe0","rec/1927-01-28.pdf":"/_blob/95a935879a304cf061e80e9b3254b3e5","rec/1927-02-01.pdf":"/_blob/c9527ce85e5c9f6a9e8b223b4b37d834","rec/1927-12-13.pdf":"/_blob/3ddc495eb72714918a510b126aa9bcc1","rec/1928-02-01_1928-05-24.pdf":"/_blob/7a07c627f8f4d90ef98797378735a551","rec/1928-12-13_1929-01-03.pdf":"/_blob/4fcc8a20e5f0a8c5394476dca4ef2e1b","rec/1929-01-22.pdf":"/_blob/723b623b707f8adb65c53e25c790b5f6","rec/1929-02-28.pdf":"/_blob/02d39cb36a6fd27796213bfdb69cc3c4","rec/1930-04-04.pdf":"/_blob/46a0635e3333cc4982bc857b526f1c45","rec/1930-04-10.pdf":"/_blob/715898a4a1861c5c7dabdb94b15c8e01","rec/1930-05-08.pdf":"/_blob/eb62c72a2cc9719ae89244471fa92406","rec/1930-05-28.pdf":"/_blob/eeb9371d263d94958e6c25bfb1b3d658","rec/1930-06-27.pdf":"/_blob/49a195a7bed92a38cbd4723f7ee6aec5","rec/1931-01-05.pdf":"/_blob/2898159498fe15bfabdeb9cce7b5e967","rec/1931-01-21_1931-01-28.pdf":"/_blob/9fca1d1ff936f2c1140db78a8342045a","rec/1931-01-29_1931-02-09.pdf":"/_blob/763648589ceb3ea2fdddd58800562bf3","rec/1931-02-13_1931-02-17.pdf":"/_blob/b9d0c0446cfbdfbf7fce8d34ad8ecce4","rec/1931-02-25.pdf":"/_blob/618134758a151a56ef22036c89f2d094","rec/1931-02-26.pdf":"/_blob/4ac72ce4aa4bb66ae51587e42c7d8850","rec/1932-01-25.pdf":"/_blob/e984daf54abe9d329259ee4eca2ab120","rec/1932-03-02.pdf":"/_blob/e7ce0cfbed8a044e9f9d125ac6c62e3f","rec/1932-06-09_1932-06-11.pdf":"/_blob/4a76561f13d185395c6d038455938a29","rec/1932-06-16.pdf":"/_blob/7c9c01696f770f64aef399f58a8814c2","rec/1932-06-27_1932-06-28.pdf":"/_blob/efa010c2f61d956be8afd3859279c703","rec/1933-01-10_1933-01-12.pdf":"/_blob/f94ba201f4d65f4bf921c16af9f8d056","rec/1933-02-01.pdf":"/_blob/e09aee24b1283b10cf7087e16e7e7f34","rec/1933-02-04.pdf":"/_blob/66fdd3574fdb2352059f1081d3850a10","rec/1933-02-09.pdf":"/_blob/81ca28ad591b9fbe0c44d8908330f6ba","rec/1933-05-31_1933-06-13.pdf":"/_blob/89d6f2bc513a09de6f3ea7d1481bb82e","rec/1934-04-06.pdf":"/_blob/3e3fe2fa9bed06cd9020ba469add4c2f","rec/1934-06-15.pdf":"/_blob/b9f723796ee5d0bc394249a9a234b5bb","rec/1935-03-06_1935-03-08.pdf":"/_blob/760ad60e12a0b8e7e5b90dbe0b625922","rec/1935-03-19.pdf":"/_blob/8120401616b4b9f24e293f128809f31e","rec/1935-03-26.pdf":"/_blob/7172fd4058fca2cd027154960db02756","rec/1935-05-23.pdf":"/_blob/4d357160288db0160880ce1e1ebe6d26","rec/1935-07-24_1935-08-24.pdf":"/_blob/56e338f44ad075e3c016b1229195688b","rec/1936-03-16.pdf":"/_blob/3d74926cfea92992ce6a4ad5c4ae8c13","rec/1936-03-18.pdf":"/_blob/44711792fa29d099329a19c0634a703f","rec/1937-02-02.pdf":"/_blob/3f78a6d67066f91852c8656e1117ff97","rec/1937-04-15.pdf":"/_blob/d67696f5418b8f35d600a8eee351b4c2","rec/1937-05-21_1937-06-08.pdf":"/_blob/1da193f901634d66947778d8501ec60d","rec/1937-07-26.pdf":"/_blob/b8a29161f01758bc643014768636d060","rec/1937-08-20.pdf":"/_blob/1862945262929551d6a793c6b63fab1a","rec/1938-02-25_1938-03-04.pdf":"/_blob/fea2205bc0304af11f99fdfe0e4bbe98","rec/1938-03-29_1938-04-05.pdf":"/_blob/0a9346290c002e387a9c6f756136d06d","rec/1938-04-19.pdf":"/_blob/d5a4137909ca6d7ecc517167eaf62e40","rec/1938-05-03.pdf":"/_blob/a21d5e781cc79d81e9363f810ddd650e","rec/1938-06-14.pdf":"/_blob/bc6944f061eb9431de1bd818560d4b14","rec/1939-02-06.pdf":"/_blob/5211d79bc0e98522e69fbab7d41ef630","rec/1939-02-21.pdf":"/_blob/b9a1e0bbbeeac99059e5773eef4f7b1a","rec/1939-04-17_1939-05-09.pdf":"/_blob/1bde03adddf3def363fe8df4cf353911","rec/1939-05-12.pdf":"/_blob/bf1030b06797d7971a52878eace32297","rec/1939-06-27.pdf":"/_blob/4be3850d66e33f6f57a09d934ec21fdd","rec/1939-08-04.pdf":"/_blob/631afe2163250d064e142c34d1d10d7c","rec/1940-03-11_1940-04-18.pdf":"/_blob/febc1dab9e85ff6daa8929de0a84f6cd","rec/1940-08-29_1941-04-29.pdf":"/_blob/aad5358597903fbb22b785587f79b167","rec/1941-06-12.pdf":"/_blob/9f7aecda52237c4b7cf9923ebf050aae","rec/1942-04-07.pdf":"/_blob/6fe70a02d9989419431700c147cdc035","rec/1943-06-08.pdf":"/_blob/a8876130434d5756a77525faf91384d1","rec/1943-06-11.pdf":"/_blob/4aefde4938584675fa208683767ba442","rec/1943-06-15.pdf":"/_blob/1d2236a576b0512a86c46c7f300e7000","rec/1943-06-18.pdf":"/_blob/ee5fb5e6742eaafcab9b4cf9faaa1c45","rec/1943-06-28.pdf":"/_blob/a0e3ccc1e773811860d496def5ffc03c","rec/1943-06-29.pdf":"/_blob/5aaa58612d4df4e75fb22b245136f617","rec/1943-06-30.pdf":"/_blob/43456792945454816bd02c5fd52d90c9","rec/1943-12-07.pdf":"/_blob/ead1adfc2eb22ee3cb18b2f323ea9e26","rec/1944-05-17_1945-03-13.pdf":"/_blob/12338d7ec035933201e6d4c08243fbd9","rec/1945-05-28.pdf":"/_blob/8f2f477b79a2d999f6aef9db56c30d60","rec/1945-06-26.pdf":"/_blob/5a99d81c50d0c94cc51a175c8fb62838","rec/1945-06-30.pdf":"/_blob/b73649038b137c59ad9ebb361421e0d9","rec/1946-06-01.pdf":"/_blob/ba841805238e230ab9cbc2e8b83e2389","rec/1946-06-14_1946-06-19.pdf":"/_blob/6a5d5aae5fe08ef90e042e2a505c4350","rec/1946-06-20.pdf":"/_blob/b622cf618344e21c57f1466b90be87ee","rec/1946-06-21.pdf":"/_blob/8d0884a8ed466b111d2a016a200dc301","rec/1946-07-16_1947-04-24.pdf":"/_blob/07321b400079b3cc2fca45f8cb804e2b","rec/1947-07-15_1947-07-24.pdf":"/_blob/416a9d4f47ceea3bebac71f03d419f33","rec/1948-06-15.pdf":"/_blob/fb3df3852b3d17cf9a2d547d1b0344fb","rec/1948-08-07_1949-04-13.pdf":"/_blob/358ac6727dcca41a4cf26b657fcab03e","rec/1949-04-28_1949-05-19.pdf":"/_blob/0e2ab6401b682796e22a8f7154ad7aea","rec/1949-05-20.pdf":"/_blob/5fbae7ed652a24aeb5132367d80959c8","rec/1949-06-30.pdf":"/_blob/f24940fe1d914b78d28e2bf89334ea41","rec/1949-07-25.pdf":"/_blob/32462f123c8569fd3ad5cf73805782fe","rec/1949-08-03.pdf":"/_blob/41d5bed04f7b51ffa8aaa7fe01002fdf","rec/1949-08-04.pdf":"/_blob/31a622be119c81469c429a8834aaf884","rec/1949-10-18.pdf":"/_blob/bdeb48d10a2e4edfd2ecdabed34c1485","rec/1950-03-09.pdf":"/_blob/e4c23da420049c2afe0351260259cd07","rec/1950-07-24_1950-07-28.pdf":"/_blob/5e9b540382c07c35587f0de6de3b695c","rec/1950-07-31.pdf":"/_blob/9d7fd9e10acefbb9ca6b2fb150d2d18a","rec/1950-08-03.pdf":"/_blob/7d41c52b90383cf416140c98f274e4a6","rec/1950-08-04.pdf":"/_blob/22b83c7bfa9c4d8ae606061e24953af8","rec/1950-09-14.pdf":"/_blob/10c1d5944e7120e3ab01e301929a715f","rec/1950-12-21.pdf":"/_blob/e8668906a117335bf77cfdac7b201ee9","rec/1951-05-09.pdf":"/_blob/4c2b92c1deadd96d1e9d6f4472dfb709","rec/1951-06-13.pdf":"/_blob/c968cf6807532f6efb922fa316a10eb5","rec/1951-06-19.pdf":"/_blob/3b2cdadcaa78aa6e646c7dad298dc98b","rec/1951-07-13.pdf":"/_blob/e379eb18f5423e4a54ae2eb04913b832","rec/1951-07-27.pdf":"/_blob/684ba84cdb16f42a483855d457ae3fa1","rec/1951-08-15.pdf":"/_blob/ae6218968b6e752e86b96bb0a5bdd523","rec/1951-09-12.pdf":"/_blob/5c857ec0abcf1c21821edc2ccf84a9bf","rec/1951-09-13.pdf":"/_blob/d8fe59e59207164503063b8492c6b366","rec/1951-10-08.pdf":"/_blob/bda37675db0d14e10ceb8db23f37bd8e","rec/1951-10-17.pdf":"/_blob/5e76a9977f93facee501863717861d5c","rec/1952-04-22.pdf":"/_blob/e4399cf26146296b4a61ef2ba9918ff4","rec/1952-04-28.pdf":"/_blob/5c5f8b62a5f4693fc81c8e85dcbaf04a","rec/1952-06-19.pdf":"/_blob/6449bfe21e7b2fa40f23f526835482d4","rec/1952-06-25.pdf":"/_blob/63b277c3d4fd3198e7f7a557a62344dc","rec/1953-05-06.pdf":"/_blob/e37a9bc88aef66e122a451e258018a05","rec/1953-06-01.pdf":"/_blob/be2195049d5f269b7e81ed29edd3c37c","rec/1953-06-03.pdf":"/_blob/8fe025f76f3a77553989a09766f13dc9","rec/1953-06-15.pdf":"/_blob/2b84144f5c4f0d7a5f5f0873250bade0","rec/1953-06-26.pdf":"/_blob/30aabb1f6d2bb049d39215fdbd176c1c","rec/1953-07-24.pdf":"/_blob/4579a97f6ab055b1a6a8bf1c46a967b2","rec/1953-07-30.pdf":"/_blob/6619241618484c95cba77be13c60cc66","rec/1954-03-15.pdf":"/_blob/41abb20060557d677c5b1e09b41c761c","rec/1954-06-17.pdf":"/_blob/b24a61e1335d9f48fcd8955e95a9c99c","rec/1954-08-03.pdf":"/_blob/0c2f228fa1b3cbb01b992fe624f2742c","rec/1955-07-29_1956-02-10.pdf":"/_blob/842273de233be4abc9c175ea15ff8b5c","rec/1956-06-06.pdf":"/_blob/cebc57553c3de319310ccb0f743d65ad","rec/1956-07-24.pdf":"/_blob/7c5b9d27be95d5017d30072535aa1245","rec/1957-05-20_1957-07-02.pdf":"/_blob/57dbb6f56f5a435aa90e00317113f835","rec/1958-03-10.pdf":"/_blob/381bbb6eb66b07fd5a2abcd72866aad6","rec/1958-03-11.pdf":"/_blob/c69afaa27b4ea920643e712106e3c081","rec/1958-04-21.pdf":"/_blob/ed2ea13df78858ae53a33c62d6cc3cf0","rec/1958-04-30.pdf":"/_blob/951eeeec6c2e37e87847120d8ea50b4c","rec/1958-08-23.pdf":"/_blob/184e1da0594b8db00b8972f9e04397c7","rec/1959-06-03.pdf":"/_blob/5cf8e43e7cafe7282fcef889c5f91d92","rec/1959-06-24.pdf":"/_blob/1397242cc4148f93ac8bb7ae81638ded","rec/1959-07-14.pdf":"/_blob/ff2c80ec87bbbc288ebeda778d8143b1","rec/1959-09-12.pdf":"/_blob/307fd5012dd39d3f313c71d7b99cae61","rec/1960-06-13.pdf":"/_blob/ae0658cc94a8b2c8add0b89d69335076","rec/1960-06-15.pdf":"/_blob/e331f1b0ccf5b024e69d70661669dcbe","rec/1961-03-27_1961-08-02.pdf":"/_blob/e5f1f7c257408d1bb06d868d5f276e1d","rec/1961-08-03_1961-08-04.pdf":"/_blob/809198e6d10c59c518e3efb644c7dc1b","rec/1961-09-23.pdf":"/_blob/e31a587aa4bf5388bf33c10aab715f0b","rec/1962-03-29.pdf":"/_blob/01171c6501fb44a8688ca4031b24adb2","rec/1962-06-12.pdf":"/_blob/f4b7b94cf2b337be59ddd23605ca3def","rec/1962-09-29_1962-10-01.pdf":"/_blob/1420b10845aeda43e2c500d33b16588f","rec/1963-05-28.pdf":"/_blob/ab3ab5f2999eaefac49b86551048ebad","rec/1965-02-03_1967-07-10.pdf":"/_blob/eb042023213b09eac9d3f0199daa64a2","rec/1967-08-21.pdf":"/_blob/f0b23edbd52398c4dd840e1c52d10bfc","rec/1967-09-19.pdf":"/_blob/753a6b7cb9b67a1c68c475e2f110aaae","rec/1967-11-14.pdf":"/_blob/2d8b96729eaaee5a2fc9b23b3a2bb2b3","rec/1968-05-29.pdf":"/_blob/55dfb25ce296429264dac45205946a4b","rec/1968-07-23.pdf":"/_blob/d4a7b6ad3d83223971d923dd44785e29","rec/1968-09-04.pdf":"/_blob/de8a981f2066f8f993302693d2865cf0","rec/1969-06-30.pdf":"/_blob/69229c32f639258557848d6e698f3d61","rec/1969-07-07.pdf":"/_blob/74cafae509b26fa7d5b27cac77f050a1","rec/1969-11-04.pdf":"/_blob/a47b45e3e14a776fd2f31ef12debdf6b","rec/1969-12-15.pdf":"/_blob/d2572a523971f547bab4cef732028325","rec/1969-12-17.pdf":"/_blob/3de80886e43d5478b05dfb0ec74e4ab7","rec/1969-12-18.pdf":"/_blob/db98da5d4af0522305ae95b78cbcf980","rec/1970-06-22.pdf":"/_blob/22a00a321e2920afa39529fb7bf7c387","rec/1970-06-24.pdf":"/_blob/ebb7a6d32434618f34dcabb01f8c141a","rec/1970-07-08.pdf":"/_blob/60cc074ad2f073aa1e4512471c90c532","rec/1970-12-14.pdf":"/_blob/eaaafe1560befa0eaa484fc6ddf90582","rec/1971-07-19.pdf":"/_blob/20b8068b6675dd5aff8b57e8e54eee96","rec/1971-07-30.pdf":"/_blob/1ffd762f1e8e8bcce309371d49728733","rec/1971-07-31.pdf":"/_blob/99b3d7907d601f2493750a12245f705d","rec/1971-11-23.pdf":"/_blob/c38a3559f0ee1ceada59fd4337ef543c","rec/1971-12-03.pdf":"/_blob/d4287490a36abe7d153fb8b6871ce205","rec/1972-05-01.pdf":"/_blob/de1437e3879e39662416a75ad65ffb36","rec/1972-06-27.pdf":"/_blob/7dd854d42b4535a3aade3666f5bb9181","rec/1974-05-07.pdf":"/_blob/c1025e62d2fee19a871955bd70b09e30","rec/1975-03-19.pdf":"/_blob/92dddc6b1d77b4b6aea419089c8d2423","rec/1975-05-20.pdf":"/_blob/60711a68e48e4b080db3c1cef5bfcf8f","rec/1975-09-18.pdf":"/_blob/1df06afd82fb86378b75700674541d38","rec/1975-09-25.pdf":"/_blob/8a2f8f255dcc741515892ee8d3c60edf","rec/1976-06-23.pdf":"/_blob/77e832bd40b852541950ee6699deae4f","rec/1976-06-26.pdf":"/_blob/473b74a4eb1649bcf7b660491fd699e5","rec/1976-06-28.pdf":"/_blob/367c5f34e20bf12597b8e4ec576b0e3b","rec/1977-06-24.pdf":"/_blob/74a54f7ae17f5a923c1f6472b09b70d7","rec/1977-06-28.pdf":"/_blob/7163a28ed5cc7dbb481128bac2e97aa6","rec/1978-08-09.pdf":"/_blob/e75d9aa67feb4f848f6e16e2d5dfa8fa","rec/1978-08-10.pdf":"/_blob/f4e67d7ffa3f5628a77e2a6c1d40282c","rec/1979-07-20.pdf":"/_blob/e441cf5da96b4c98317ede2c9fb8307e","rec/1979-07-27.pdf":"/_blob/db27c294adb048a3e1c73fed19b770e9","rec/1979-11-09-part1.pdf":"/_blob/34ff4130866d6e345901c5873d59d863","rec/1979-11-09-part2.pdf":"/_blob/732baf5c942c3f7527b111464852d713","rec/1980-06-27.pdf":"/_blob/63536ea855a4c49dfe18741a5717a635","rec/1980-06-28.pdf":"/_blob/6c33950a226f8ec92a534bf844e18c25","rec/1980-09-26.pdf":"/_blob/596a71f7bb30b045e5183f4837806974","rec/1980-11-25.pdf":"/_blob/48f8cc4a49605959ba2af828167a1caa","rec/1980-12-11.pdf":"/_blob/a76b281088e63ba116e5a3caf926c180","rec/1980-12-15_1981-09-24.pdf":"/_blob/e735f7064300b0ed6bf287e65f46ffe7","rec/1982-03-31.pdf":"/_blob/f4e1aaa9c231152a6eeb68a0f81005d3","rec/1982-06-23.pdf":"/_blob/bb7c11ef30c71576d69ed5aaf0690acd","rec/1982-08-10.pdf":"/_blob/36e2d77a7d7082080becd2be1f38bd62","rec/1983-08-03.pdf":"/_blob/6b8784e7d3030d5bde2c68949b0a27fd","rec/1984-06-28.pdf":"/_blob/37fabfe55e5b6acdd7656c66a2cf0b8d","rec/1984-09-27.pdf":"/_blob/c08c105fbd832bc3caeeb42c222afd4e","rec/1985-11-07.pdf":"/_blob/f9673cbc10bd926316f7b7da201aea0d","rec/1985-12-04.pdf":"/_blob/38521d6778e4774e5c163efa154fa3ae","rec/1986-06-05.pdf":"/_blob/c418ed5c48ba8e465d2e5b32953075ba","rec/1986-06-06.pdf":"/_blob/4721a2eafd815af5d6f6f8d89301fa6a","rec/1987-05-21.pdf":"/_blob/2b16b712da1ce56398ba7ab02941c7a6","rec/1988-06-22.pdf":"/_blob/e8dcc36a7bc3fae01716db025a799f67"}</script>
+<script>
+{
+// PDFs kept as the artifact's stored files (assets) when the chapter is too big for its own files: path -> /_blob/ url
+const BLOB = (() => { try { return JSON.parse(document.getElementById('blobs').textContent || '{}'); } catch (e) { return {}; } })();
+const $ = (s, el = document) => el.querySelector(s);
+const $$ = (s, el = document) => [...el.querySelectorAll(s)];
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const V = $('#viewer'), S = $('#scrim'), TXT = $('#text'), BACK = $('#back'), IX = $('#ixview'), BK = $('#bk'), TP = $('#tp');
+const wide = () => matchMedia('(min-width: 900px)').matches;
+const LS = "riddick-apr2-last-section";
+const CH = "Appropriations";
+const kb = n => n < 1024 * 1024 ? Math.max(1, Math.round(n / 1024)) + ' KB' : (n / 1048576).toFixed(1) + ' MB';
+const secTitle = Object.create(null);
+for (const a of $$('#toclist a[data-id]')) secTitle[a.dataset.id] = a.dataset.full || a.querySelector('.t').textContent;
+const secEls = $$('section.sec', TXT);
+let D = null, pending = null, cur = null, zoom = false, downloads = null, view = null, backEl = null, curSec = null;
+let rtoken = 0, io = null;
+let scan = recall('riddick-scan') === '1';     /* true: show the original scans, not the retyped copies of Record pages */
+if (window.pdfjsLib) pdfjsLib.GlobalWorkerOptions.workerSrc = 'lib/pdf.worker.min.js';
+
+function store(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+function recall(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
+
+async function readAll(r, onProg) {
+  const total = +r.headers.get('Content-Length') || 0;
+  if (!r.body || !r.body.getReader) return new Uint8Array(await r.arrayBuffer());
+  const rd = r.body.getReader(), chunks = [];
+  let got = 0;
+  for (;;) {
+    const { done, value } = await rd.read();
+    if (done) break;
+    chunks.push(value); got += value.length;
+    if (onProg) onProg(got, total);
+  }
+  return new Uint8Array(await new Blob(chunks).arrayBuffer());
+}
+
+/* ---------- data ---------- */
+const LABEL = {};
+async function loadData() {
+  const st = $('#loadstate');
+  try {
+    const r = await fetch('data.json');
+    if (!r.ok) throw new Error(r.status);
+    const bytes = await readAll(r, got => { st.textContent = `Loading citations… ${kb(got)}`; });
+    const arr = JSON.parse(new TextDecoder().decode(bytes));
+    D = { fns: new Map(), ctx: new Map(), cites: new Map() };
+    for (const x of arr) {
+      if (x.type === 'fn') D.fns.set(x.n, x);
+      else if (x.type === 'ctx') D.ctx.set(x.id, x);
+      else if (x.type === 'cite') D.cites.set(x.id, x);
+    }
+    for (const x of [...D.fns.values(), ...D.ctx.values()])
+      for (const p of x.parts) if (p.c && !LABEL[p.c]) LABEL[p.c] = p.t;
+    st.hidden = true;
+    if (pending) { const f = pending; pending = null; f(); }
+    else if (wide() && !cur && view === 'read') autoSelect();
+    if (view === 'index') renderIndex();
+    if ($('#q').value.trim()) runSearch();
+  } catch (e) {
+    st.textContent = 'The citations could not be loaded. Reload the page to try again.';
+    if (pending) { pending = null; V.innerHTML = '<p class="empty">The citations could not be loaded. Reload the page to try again.</p>'; }
+  }
+}
+
+/* ---------- viewer ---------- */
+function ctxRec(c) { return !c ? null : c.type === 'fn' ? D.fns.get(c.n) : D.ctx.get(c.id); }
+function firstCite(parts) { for (const p of parts) { if (p.c) return p.c; if (p.cs && p.cs.length) return p.cs[0]; } return null; }
+function quoteOf(el) {
+  if (!el) return '';
+  let t;
+  if (el.classList.contains('cl')) t = $$(`.cl[data-i="${el.dataset.i}"]`, TXT).map(textOf).join(' ');
+  else t = el.textContent;
+  t = t.replace(/\s+/g, ' ').trim();
+  const w = t.split(' ');
+  return w.length <= 22 ? t : w.slice(0, 9).join(' ') + ' … ' + w.slice(-9).join(' ');
+}
+function textOf(el) {
+  let s = '';
+  const tw = document.createTreeWalker(el, NodeFilter.SHOW_TEXT, { acceptNode: n => n.parentElement.closest('sup, .pb') ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT });
+  while (tw.nextNode()) s += tw.currentNode.nodeValue;
+  return s;
+}
+
+function openCtx(ctx, citeId, el) {
+  if (!D) {
+    pending = () => openCtx(ctx, citeId, el);
+    V.innerHTML = '<p class="empty">Loading citations…</p>';
+    showSheet(); return;
+  }
+  const x = ctxRec(ctx);
+  cur = { ctx, c: citeId || (x ? firstCite(x.parts) : null), el };
+  draw(true);
+  showSheet();
+}
+function partHtml(p) {
+  if (p.c) return `<button class="ref" data-c="${esc(p.c)}" aria-pressed="${p.c === cur.c}">${esc(p.t)}</button>`;
+  if (p.url) return `<a class="ref" href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.t)}</a>`;   // the chapter's other part (a chapter in two halves)
+  if (p.sec) return `<a class="ref" href="#${esc(p.sec)}" data-jump="1">${esc(p.t)}</a>`;
+  if (p.ibid) return `${esc(p.t)} <span class="ibid">(the same source as footnote ${esc(p.ibid)}: ${p.cs.map(c => `<button class="ref" data-c="${esc(c)}" aria-pressed="${c === cur.c}">${esc(LABEL[c] || c)}</button>`).join('; ')})</span>`;
+  if (p.fns) return `${esc(p.t)} <span class="ibid">(${p.fns.length > 1 ? `footnotes ${esc(p.fns[0])}–${esc(p.fns[p.fns.length - 1])} cite` : `footnote ${esc(p.fns[0])} cites`}: ${p.cs.map(c => `<button class="ref" data-c="${esc(c)}" aria-pressed="${c === cur.c}">${esc(LABEL[c] || c)}</button>`).join('; ')})</span>`;
+  return esc(p.t);
+}
+function draw(top) {
+  const x = ctxRec(cur.ctx), c = cur.c ? D.cites.get(cur.c) : null;
+  const quote = cur.el && !wide() ? quoteOf(cur.el) : '';
+  let head = '';
+  if (x && cur.ctx.type === 'fn') head = `<p class="fnlabel">Riddick's footnote ${esc(x.n)} · page ${esc(x.page)}</p><p class="fntext">${x.parts.map(partHtml).join('')}</p>`;
+  else if (x) head = `<p class="fnlabel">${esc(x.label)}</p>${x.quote ? `<p class="mq">“${esc(x.quote)}”</p>` : ''}<p class="fntext">${x.parts.map(partHtml).join('')}</p>`;
+  const only = !c && x && x.parts.some(p => p.sec) ? '<p class="infonote">This footnote points to another part of this chapter. Click the link to go there; a Back button will bring you back.</p>' : '';
+  V.innerHTML = `<div class="vtop">${quote ? `<p class="quote">“${esc(quote)}”</p>` : '<span></span>'}<button class="close" id="close">Close</button></div>${head}${c ? citeHtml(c) : only}`;
+  V.classList.toggle('zoom', zoom);
+  if (c && c.file) renderPdf(c);
+  else { ++rtoken; if (io) { io.disconnect(); io = null; } }      /* stop a PDF still loading for the last citation */
+  if (top) V.scrollTop = 0;
+}
+function citeHtml(c) {
+  const rt = hasRt(c), all = rt && c.rt.every(Boolean), many = c.cap.length > 1;
+  const rtnote = rt && !scan ? `<p class="infonote">${all ? (many ? 'These pages are' : 'This page is') : 'The pages marked “retyped” are'} retyped for easier reading: typed afresh from the scan, line for line, and checked word for word against it. The scan is the official copy: “Show original scan” switches to it${all ? '' : '. The other pages are shown as scanned'}.</p>` : '';
+  return `<h2>${esc(c.h)}</h2><p class="sub">${esc(c.sub)}</p>
+  ${c.notes.map(n => `<p class="${n.w ? 'flagnote' : 'infonote'}">${esc(n.t)}</p>`).join('')}${rtnote}
+  <div class="acts">${c.file ? '<button id="save" class="primary" hidden>Save PDF</button>' : ''}<button id="copy">Copy citation</button>
+  ${c.links.filter(l => /^https:\/\//.test(l.href)).map(l => `<a href="${esc(l.href)}" target="_blank" rel="noopener">${esc(l.t)}</a>`).join('')}
+  ${rt ? `<button id="rtmode">${scan ? (c.rt.filter(Boolean).length > 1 ? 'Show retyped pages' : 'Show retyped page') : 'Show original scan'}</button>` : ''}
+  ${c.file ? `<button id="zoom" aria-pressed="${zoom}">${zoom ? 'Fit to width' : 'Enlarge'}</button>` : ''}</div>
+  <p class="said" id="said" role="status"></p>
+  ${c.file ? '<p class="pstate" id="pstate" role="status">Loading the PDF…</p><div class="pages" id="pages"></div>' : ''}
+  <details><summary>How this link was checked</summary><ul class="checks">${c.checks.map(k => `<li class="${k.ok ? 'y' : 'n'}">${esc(k.t)}</li>`).join('')}${rt ? `<li class="y">${all && !many ? 'The retyped page' : 'Each retyped page'}: every line read three ways (by eye, and by two reading programs); wherever the eye reading and govinfo’s text did not agree exactly, and for any number all three did not agree on, the word looked at again in the enlarged scan; the new page then checked by machine for any word left out, and its text checked word for word against that reading.</li>` : ''}</ul>
+  <p class="flaghint">Spot a wrong link? Leave a comment on this page that names the footnote.</p></details>`;
+}
+
+/* ---------- PDF pages ---------- */
+/* A Record page that has been retyped has a clean new copy: "rt" lists, beside the captions, [file, page] of each
+   page's retyped copy (or null). The retyped copies are shown unless the reader chose the original scans. */
+function hasRt(c) { return !!(c.file && c.rt && c.rt.some(Boolean)); }
+function shown(c) {
+  if (c.fp) return c.fp.map(([file, p]) => ({ file, p, rt: false }));   // a citation too long for one file (pack.py)
+  const idx = c.pg || c.cap.map((_, i) => i);
+  return idx.map((p, i) => !scan && c.rt && c.rt[i] ? { file: c.rt[i][0], p: c.rt[i][1], rt: true } : { file: c.file, p, rt: false });
+}
+function capOf(c, i, s) {
+  const base = c.cap[i] || `Page ${i + 1} of ${c.cap.length}`;
+  if (scan || !hasRt(c)) return base;
+  return base + (s.rt ? ' · retyped from the scan' : ' · original scan (not retyped yet)');
+}
+const pdfCache = new Map();
+function loadPdf(file, onProg) {
+  if (pdfCache.has(file)) { const p = pdfCache.get(file); pdfCache.delete(file); pdfCache.set(file, p); return p; }
+  const p = (async () => {
+    const r = await fetch(BLOB[file] || file);
+    if (!r.ok) throw new Error('HTTP ' + r.status);
+    const bytes = await readAll(r, onProg);
+    const doc = await pdfjsLib.getDocument({ data: bytes.slice(), isEvalSupported: false }).promise;
+    return { bytes, doc };
+  })();
+  pdfCache.set(file, p);
+  p.catch(() => pdfCache.delete(file));
+  while (pdfCache.size > 6) {
+    const k = pdfCache.keys().next().value, old = pdfCache.get(k);
+    pdfCache.delete(k);
+    old.then(o => o.doc.destroy()).catch(() => {});
+  }
+  return p;
+}
+async function renderPdf(c) {
+  const tok = ++rtoken, st = $('#pstate'), box = $('#pages');
+  if (io) { io.disconnect(); io = null; }
+  if (!window.pdfjsLib) { st.textContent = 'The page viewer did not load. Reload the page to try again.'; return; }
+  const list = shown(c), files = [...new Set(list.map(s => s.file))], got = {};
+  const prog = () => {
+    if (tok !== rtoken) return;
+    let g = 0, t = 0, whole = true;
+    for (const f of files) { const q = got[f]; g += q ? q[0] : 0; if (q && q[1]) t += q[1]; else whole = false; }
+    st.textContent = `Loading the PDF… ${kb(g)}${whole ? ' of ' + kb(t) : ''}`;
+  };
+  let docs;
+  try {
+    docs = await Promise.all(files.map(f => loadPdf(f, (g, t) => { got[f] = [g, t]; prog(); })));
+  } catch (e) {
+    if (tok === rtoken) st.textContent = 'This PDF could not be loaded. Check the connection, then click the citation again.';
+    return;
+  }
+  if (tok !== rtoken) return;
+  const docOf = new Map(files.map((f, i) => [f, docs[i].doc]));
+  st.hidden = true;
+  const sb = $('#save');
+  if (downloads && sb) sb.hidden = false;
+  if (downloads && (c.pg || list.some(s => s.rt))) pdfLib().catch(() => {});
+  box.innerHTML = list.map((s, i) => `<figure><div class="sheet" data-p="${s.p}"${s.rt ? ' data-rt="1"' : ''}><canvas></canvas></div><figcaption>${esc(capOf(c, i, s))}</figcaption></figure>`).join('');
+  const sheets = $$('.sheet', box);
+  for (const [i, sh] of sheets.entries()) {
+    const pg = await docOf.get(list[i].file).getPage(list[i].p + 1);
+    if (tok !== rtoken) return;
+    const vp = pg.getViewport({ scale: 1 });
+    sh.style.aspectRatio = `${vp.width} / ${vp.height}`;
+    sh._pg = pg;
+  }
+  io = new IntersectionObserver(es => {
+    for (const e of es) if (e.isIntersecting) { io.unobserve(e.target); paint(e.target, tok); }
+  }, { root: V, rootMargin: '800px 0px' });
+  sheets.forEach(sh => io.observe(sh));
+}
+async function paint(sh, tok) {
+  if (tok !== rtoken || !sh._pg) return;
+  const w = sh.clientWidth;
+  if (!w) return;
+  const pg = sh._pg, cv = $('canvas', sh);
+  const dpr = Math.min(window.devicePixelRatio || 1, 2);
+  const vp = pg.getViewport({ scale: w * dpr / pg.getViewport({ scale: 1 }).width });
+  cv.width = Math.round(vp.width); cv.height = Math.round(vp.height);
+  try { await pg.render({ canvasContext: cv.getContext('2d'), viewport: vp }).promise; } catch (e) {}
+}
+
+/* ---------- copy and save ---------- */
+async function copyCite() {
+  const c = D.cites.get(cur.c), out = $('#said');
+  try { await navigator.clipboard.writeText(c.copy); out.textContent = 'Copied: ' + c.copy; }
+  catch (e) {
+    out.innerHTML = `Copy this text: <span class="sel">${esc(c.copy)}</span>`;
+    const r = document.createRange(); r.selectNodeContents($('.sel', out));
+    const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+  }
+}
+/* Several citations can share one PDF file; "pg" lists the pages that are this citation's. */
+let pdfLibP = null;
+function pdfLib() {
+  if (window.PDFLib) return Promise.resolve(window.PDFLib);
+  if (!pdfLibP) pdfLibP = new Promise((res, rej) => {
+    const s = document.createElement('script');
+    s.src = 'lib/pdf-lib.min.js';
+    s.onload = () => (window.PDFLib ? res(window.PDFLib) : rej(new Error('pdf-lib missing')));
+    s.onerror = () => { pdfLibP = null; s.remove(); rej(new Error('pdf-lib did not load')); };
+    document.head.appendChild(s);
+  });
+  return pdfLibP;
+}
+/* Save PDF saves the pages as shown: a citation's own whole file as it is, otherwise its pages (or their retyped
+   copies) cut out with pdf-lib, in order. */
+async function citeBytes(c) {
+  const list = shown(c);
+  if (!c.pg && !c.fp && !list.some(s => s.rt)) return (await loadPdf(c.file)).bytes;
+  const L = await pdfLib();
+  const doc = await L.PDFDocument.create(), copies = new Map();
+  for (const f of new Set(list.map(s => s.file))) {
+    const src = await L.PDFDocument.load((await loadPdf(f)).bytes);
+    copies.set(f, await doc.copyPages(src, list.filter(s => s.file === f).map(s => s.p)));
+  }
+  for (const s of list) doc.addPage(copies.get(s.file).shift());
+  return doc.save();
+}
+function saveName(c) { return shown(c).some(s => s.rt) ? c.save.replace(/\.pdf$/i, '-retyped.pdf') : c.save; }
+async function savePdf() {
+  const c = D.cites.get(cur.c), out = $('#said');
+  if (!downloads) return;
+  let bytes;
+  try { bytes = await citeBytes(c); }
+  catch (e) { out.textContent = 'This PDF could not be prepared for saving. Check the connection, then try again.'; return; }
+  try {
+    const name = saveName(c);
+    const res = await downloads.save({ filename: name, data: new Blob([bytes], { type: 'application/pdf' }) });
+    out.textContent = res && res.status === 'saved' ? 'Saved ' + name : '';
+  } catch (err) {
+    const code = err && err.code;
+    if (code === 'declined') out.textContent = 'Not saved.';
+    else if (code === 'rate_limited') out.textContent = 'A save is already waiting for an answer.';
+    else if (code === 'host_unavailable') { out.textContent = 'This app cannot save files. Open the page in a browser or on a computer to save it.'; }
+    else { out.textContent = 'Saving is not available here.'; }
+    if (['unavailable', 'not_granted', 'capability_disabled', 'capability_removed', 'host_unavailable'].includes(code)) { downloads = null; const b = $('#save'); if (b) b.hidden = true; }
+  }
+}
+(async () => {
+  try {
+    if (window.claude && typeof window.claude.use === 'function') {
+      downloads = await window.claude.use('downloads');
+      const b = $('#save');
+      if (downloads && b && $('#pstate') && $('#pstate').hidden) b.hidden = false;
+    }
+  } catch (e) { downloads = null; }
+})();
+
+/* ---------- sheet and back ---------- */
+function showSheet() { if (!wide()) { V.classList.add('open'); S.classList.add('open'); const b = $('#close'); if (b) b.focus({ preventScroll: true }); } }
+function closeSheet() { V.classList.remove('open'); S.classList.remove('open'); }
+function flash(el) { el.classList.remove('flash'); void el.offsetWidth; el.classList.add('flash'); }
+function setBack(el) {
+  if (!el) return;
+  backEl = el;
+  const fn = el.closest('.cl') ? el.closest('.cl').dataset.fn : null;
+  const sec = el.closest('section.sec');
+  BACK.textContent = '← Back to ' + (fn ? `footnote ${fn}` : sec ? `“${secTitle[sec.id] || 'the text'}”` : 'where you were');
+  BACK.hidden = false;
+}
+function press(el) {
+  for (const x of $$('[aria-pressed="true"]', TXT)) x.setAttribute('aria-pressed', 'false');
+  if (!el) return;
+  if (el.classList.contains('cl')) for (const x of $$(`.cl[data-i="${el.dataset.i}"]`, TXT)) x.setAttribute('aria-pressed', 'true');
+  else el.setAttribute('aria-pressed', 'true');
+}
+function selectClause(el, sheet = true) {
+  press(el);
+  if (sheet) openCtx({ type: 'fn', n: +el.dataset.fn }, null, el);
+  else if (D) { const x = D.fns.get(+el.dataset.fn); cur = { ctx: { type: 'fn', n: x.n }, c: firstCite(x.parts), el }; draw(true); }
+}
+function firstClauseIn(id) { const s = id && document.getElementById(id); return s ? $('.cl', s) : null; }
+function autoSelect() { const el = firstClauseIn(curSec) || $('.cl', TXT); if (el) selectClause(el, false); }
+
+TXT.addEventListener('click', e => {
+  const law = e.target.closest('.law');
+  if (law) { press(law); openCtx({ type: 'ctx', id: law.dataset.x }, null, law); return; }
+  const xr = e.target.closest('.xref');
+  if (xr) {
+    if (xr.dataset.c) { press(xr); openCtx({ type: 'ctx', id: xr.dataset.x }, xr.dataset.c, xr); }
+    else setBack(xr);
+    return;
+  }
+  const cl = e.target.closest('.cl');
+  if (cl) selectClause(cl);
+});
+TXT.addEventListener('keydown', e => {
+  const el = e.target.closest && e.target.closest('.cl');
+  if (el && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); selectClause(el); }
+});
+V.addEventListener('click', e => {
+  const r = e.target.closest('.ref');
+  if (r && r.dataset.c) { cur.c = r.dataset.c; draw(true); return; }
+  if (r && r.dataset.jump) { e.preventDefault(); setBack(cur.el && TXT.contains(cur.el) ? cur.el : null); closeSheet(); goTo(r.getAttribute('href').slice(1)); return; }
+  if (e.target.closest('#zoom')) { zoom = !zoom; draw(false); return; }
+  if (e.target.closest('#rtmode')) {
+    scan = !scan; store('riddick-scan', scan ? '1' : '0'); draw(false);
+    const b = $('#rtmode'); if (b) b.focus({ preventScroll: true });
+    return;
+  }
+  if (e.target.closest('#close')) { closeSheet(); return; }
+  if (e.target.closest('#copy')) { copyCite(); return; }
+  if (e.target.closest('#save')) { savePdf(); return; }
+});
+S.addEventListener('click', closeSheet);
+document.addEventListener('keydown', e => { if (e.key === 'Escape') closeSheet(); });
+BACK.addEventListener('click', () => {
+  const el = backEl;
+  BACK.hidden = true; backEl = null;
+  if (el) goTo(el.closest('section.sec').id, () => { el.scrollIntoView({ block: 'center' }); flash(el); });
+});
+
+/* ---------- views: contents page, reading, citation index ----------
+   #contents (or no hash) is the contents page, #index the citation index,
+   and a topic's id is the reading page, scrolled to that topic. */
+const pos = { home: 0, read: 0, index: 0 };
+let readHash = null, readPos = null, after = null;
+function show(v) {
+  const from = view;
+  if (from === v) return from;
+  if (from) pos[from] = scrollY;
+  if (from === 'read') readPos = { hash: readHash, y: scrollY };
+  view = v;
+  document.body.dataset.view = v;
+  $('#tab-home').setAttribute('aria-current', v === 'home');
+  $('#tab-read').setAttribute('aria-current', v === 'read');
+  $('#tab-index').setAttribute('aria-current', v === 'index');
+  closeSheet();
+  TP.dataset.id = '';
+  if (v === 'home') { BK.textContent = "Riddick's Senate Procedure (1992)"; TP.textContent = CH; }
+  else if (v === 'index') { BK.textContent = CH; TP.textContent = 'Citation index'; }
+  else BK.textContent = CH;
+  return from;
+}
+function toSection(t) { if (t === secEls[0]) scrollTo(0, 0); else t.scrollIntoView(); }
+function route() {
+  const h = decodeURIComponent(location.hash.slice(1));
+  const t = h && document.getElementById(h);
+  if (t && t.classList.contains('sec')) {
+    const from = show('read'), f = after;
+    after = null;
+    readHash = h;
+    if (f) f();
+    else if (from !== 'read' && readPos && readPos.hash === h) scrollTo(0, readPos.y);
+    else toSection(t);
+    trackSection();
+    if (D && wide() && !cur) autoSelect();
+    return;
+  }
+  after = null;
+  if (h === 'index') {
+    if (show('index') !== 'index') { if (D) renderIndex(); scrollTo(0, pos.index); }
+    return;
+  }
+  if (h && h !== 'contents' && view) return;
+  const from = show('home');
+  if (from !== 'home') { refreshHome(); scrollTo(0, pos.home); if (from) keepRowInView(); }
+}
+addEventListener('hashchange', route);
+/* Open the reading page at a topic; fn, if given, does the scrolling instead. */
+function goTo(id, fn) {
+  const t = document.getElementById(id);
+  if (!t) return;
+  after = fn || (() => toSection(t));
+  if (decodeURIComponent(location.hash.slice(1)) === id) route(); else location.hash = id;
+}
+/* Back to the exact spot last read, or the topic remembered from an earlier visit. */
+function resume() {
+  if (view === 'read') return;
+  if (readPos) { location.hash = readPos.hash; return; }
+  const s = recall(LS);
+  goTo(s && secTitle[s] ? s : secEls[0].id);
+}
+function refreshHome() {
+  const id = curSec || recall(LS), ok = !!(id && secTitle[id]);
+  for (const a of $$('#toclist a[aria-current]')) a.removeAttribute('aria-current');
+  if (ok) $(`#toclist a[data-id="${id}"]`).setAttribute('aria-current', 'true');
+  const more = ok && (!!readPos || id !== secEls[0].id), s = $('#start');
+  $('#cont').hidden = !more;
+  if (more) $('#contv').textContent = secTitle[id];
+  s.textContent = more ? 'Start from the beginning' : 'Start reading';
+  s.classList.toggle('primary', !more);
+}
+function keepRowInView() {
+  if ($('#q').value.trim()) return;
+  const a = $('#toclist a[aria-current="true"]');
+  if (!a) return;
+  const r = a.getBoundingClientRect();
+  if (r.top < 80 || r.bottom > innerHeight - 24) a.scrollIntoView({ block: 'center' });
+}
+$('#tab-home').addEventListener('click', () => { if (view === 'home') scrollTo(0, 0); else location.hash = 'contents'; });
+$('#tab-read').addEventListener('click', resume);
+$('#tab-index').addEventListener('click', () => { if (view === 'index') scrollTo(0, 0); else location.hash = 'index'; });
+$('#cont').addEventListener('click', resume);
+$('#start').addEventListener('click', () => goTo(secEls[0].id));
+$('#toclist').addEventListener('click', e => { const a = e.target.closest('a[data-id]'); if (!a) return; e.preventDefault(); goTo(a.dataset.id); });
+
+let ticking = false;
+function trackSection() {
+  ticking = false;
+  if (view !== 'read') return;
+  let id = secEls[0].id;
+  for (const s of secEls) { if (s.getBoundingClientRect().top <= 140) id = s.id; else break; }
+  if (TP.dataset.id !== id) { TP.dataset.id = id; TP.textContent = secTitle[id] || CH; }
+  if (id === curSec) return;
+  curSec = id;
+  store(LS, id);
+}
+addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(trackSection); } }, { passive: true });
+
+/* ---------- search ---------- */
+let paras = null;
+const norm = s => s.toLowerCase().replace(/[­]/g, '').replace(/[’‘]/g, "'").replace(/[“”]/g, '"').replace(/\s+/g, ' ');
+function fnText(f) { return f.parts.map(p => p.t + (p.ibid ? ` (footnote ${p.ibid})` : '')).join(''); }
+function snippet(raw, words) {
+  const low = norm(raw);
+  let i = low.indexOf(words[0]);
+  if (i < 0) i = 0;
+  const a = Math.max(0, i - 70), b = Math.min(raw.length, i + 130);
+  let s = esc((a > 0 ? '…' : '') + raw.slice(a, b) + (b < raw.length ? '…' : ''));
+  for (const w of words) {
+    if (w.length < 2) continue;
+    const re = new RegExp(esc(w).replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'gi');
+    s = s.replace(re, m => `<mark>${m}</mark>`);
+  }
+  return s;
+}
+function runSearch() {
+  const q = $('#q').value, words = norm(q).trim().split(' ').filter(Boolean), res = $('#results');
+  let shown = 0;
+  for (const li of $$('#toclist li')) {
+    const a = $('a', li), t = norm((a && a.dataset.full ? a.dataset.full + ' ' : '') + li.textContent);
+    li.hidden = words.length > 0 && !words.every(w => t.includes(w));
+    if (!li.hidden) shown++;
+  }
+  /* a matching subheading keeps its topic in view, and any match its group's main heading */
+  let topic = null;
+  for (const li of $$('#toclist li')) {
+    if (li.classList.contains('mj')) topic = null;
+    else if (!li.classList.contains('sh')) topic = li;
+    else if (!li.hidden && topic) topic.hidden = false;
+  }
+  for (const g of $$('#toclist .grp')) {
+    const any = $('li:not([hidden])', g), mj = $('li.mj', g);
+    g.hidden = !any;
+    if (mj && any) mj.hidden = false;
+  }
+  $('#nomatch').hidden = shown > 0;
+  if (q.trim().length < 2) { res.hidden = true; res.innerHTML = ''; return; }
+  if (!paras) paras = $$('#text p, #text h2').map(el => { const raw = textOf(el).replace(/\s+/g, ' ').trim(); return { el, raw, t: norm(raw), sec: el.closest('section.sec').id }; });
+  const hits = [];
+  for (const p of paras) if (words.every(w => p.t.includes(w))) hits.push(p);
+  const fh = [];
+  if (D) for (const f of D.fns.values()) { const raw = fnText(f), t = norm(raw); if (words.every(w => t.includes(w))) fh.push({ f, raw }); }
+  const total = hits.length + fh.length, cut = hits.length > 60 || fh.length > 40;
+  const li = [];
+  for (const p of hits.slice(0, 60)) li.push(`<li><button data-p="${paras.indexOf(p)}"><span class="w">${esc(secTitle[p.sec] || '')}</span>${snippet(p.raw, words)}</button></li>`);
+  for (const h of fh.slice(0, 40)) li.push(`<li><button data-f="${h.f.n}"><span class="w">Footnote ${h.f.n} · ${esc(secTitle[h.f.sec] || '')}</span>${snippet(h.raw, words)}</button></li>`);
+  res.innerHTML = `<h2 class="lh">In the text and footnotes</h2><p class="rc">${total ? `${hits.length} in the text, ${fh.length} in footnotes${cut ? ' (the first ones are listed)' : ''}` : 'No matches in the text or footnotes'}${!D ? ' (footnotes still loading)' : ''}</p><ol>${li.join('')}</ol>`;
+  res.hidden = false;
+}
+let st;
+$('#q').addEventListener('input', () => { clearTimeout(st); st = setTimeout(runSearch, 160); });
+$('#results').addEventListener('click', e => {
+  const b = e.target.closest('button');
+  if (!b) return;
+  if (b.dataset.p) { const p = paras[+b.dataset.p]; goTo(p.sec, () => { p.el.scrollIntoView({ block: 'center' }); flash(p.el); }); }
+  else if (b.dataset.f) goFootnote(+b.dataset.f);
+});
+function goFootnote(n) {
+  const el = $(`.cl[data-fn="${n}"]`, TXT);
+  if (!el) return;
+  goTo(el.closest('section.sec').id, () => { el.scrollIntoView({ block: 'center' }); flash(el); selectClause(el); });
+}
+
+/* ---------- citation index ---------- */
+let ixDone = false;
+const GROUPS = [["rec", "Congressional Record"], ["jrn", "Senate Journal"], ["rule", "Senate rules"]];
+function renderIndex() {
+  if (ixDone) return;
+  ixDone = true;
+  const rows = new Map();
+  for (const c of D.cites.values()) {
+    const g = c.ix.g;
+    const key = g + '|' + (c.file ? c.file + '#' + (c.pg ? c.pg.join(',') : '') : c.id);
+    if (!rows.has(key)) rows.set(key, { c, g, by: [] });
+    const r = rows.get(key);
+    for (const b of c.by) if (!r.by.includes(b)) r.by.push(b);
+  }
+  const all = [...rows.values()];
+  const byLink = b => typeof b === 'number' ? `<a href="#" data-fn="${b}">${b}</a>` : `<a href="#" data-x="${esc(b)}">text</a>`;
+  let html = `<h2>Citation index</h2><p class="lead">Every source this chapter cites, oldest first within each kind. Click a citation to see its pages; the numbers on the right are the footnotes that cite it, and jump to the text.</p>
+  <label class="ixfind" for="ixq"><span>Filter the index</span><input id="ixq" type="search" placeholder="A year, a page, a rule…" autocomplete="off"></label>
+  <ul class="ixnav">${GROUPS.map(([g, t]) => `<li><a href="#" data-g="${g}">${esc(t)} (${all.filter(r => r.g === g).length})</a></li>`).join('')}</ul>`;
+  for (const [g, title] of GROUPS) {
+    const rs = all.filter(r => r.g === g).sort((a, b) => a.c.ix.sort < b.c.ix.sort ? -1 : 1);
+    if (!rs.length) continue;
+    const dated = g === 'rec' || g === 'jrn';
+    html += `<h3 id="ix-${g}">${esc(title)}<span>${rs.length}</span></h3><table class="ix"><thead><tr>${dated ? '<th>Date</th>' : ''}<th>Citation</th><th>Footnotes</th></tr></thead><tbody>`;
+    for (const r of rs) html += `<tr>${dated ? `<td class="d">${esc(r.c.ix.date)}</td>` : ''}<td><button class="ixc" data-c="${esc(r.c.id)}">${esc(r.c.ix.c)}</button></td><td class="by">${r.by.map(byLink).join(' ')}</td></tr>`;
+    html += '</tbody></table>';
+  }
+  IX.innerHTML = html;
+  $('#ixq').addEventListener('input', e => {
+    const q = norm(e.target.value).trim().split(' ').filter(Boolean);
+    for (const tr of $$('tbody tr', IX)) { const t = norm(tr.textContent); tr.hidden = q.length > 0 && !q.every(w => t.includes(w)); }
+  });
+}
+IX.addEventListener('click', e => {
+  const g = e.target.closest('[data-g]');
+  if (g) { e.preventDefault(); const h = $('#ix-' + g.dataset.g); if (h) h.scrollIntoView(); return; }
+  const b = e.target.closest('.ixc');
+  if (b) {
+    for (const x of $$('.ixc[aria-pressed="true"]', IX)) x.setAttribute('aria-pressed', 'false');
+    b.setAttribute('aria-pressed', 'true');
+    const c = D.cites.get(b.dataset.c), first = c.by[0];
+    const ctx = typeof first === 'number' ? { type: 'fn', n: first } : first ? { type: 'ctx', id: first } : null;
+    openCtx(ctx, c.id, null);
+    return;
+  }
+  const a = e.target.closest('.by a');
+  if (a) {
+    e.preventDefault();
+    if (a.dataset.fn) goFootnote(+a.dataset.fn);
+    else {
+      const el = $(`[data-x="${a.dataset.x}"]`, TXT);
+      if (el) goTo(el.closest('section.sec').id, () => { el.scrollIntoView({ block: 'center' }); flash(el); press(el); openCtx({ type: 'ctx', id: a.dataset.x }, null, el); });
+    }
+  }
+});
+
+/* ---------- start ---------- */
+route();
+loadData();
+}
+</script>
+</body>
+</html>

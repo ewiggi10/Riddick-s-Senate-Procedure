@@ -1,0 +1,219 @@
+{
+ "config": {
+  "running_head": [
+   "SENATE PROCEDURE",
+   "EXECUTIVE BUSINESS AND EXECUTIVE SESSIONS"
+  ],
+  "part": 58,
+  "title": "Executive Business and Executive Sessions",
+  "kw_main": "executive",
+  "keywords": [
+   [
+    "executive",
+    "[Ee]xecutive|EXECUTIVE"
+   ]
+  ],
+  "toc_opening": [
+   "Rule "
+  ],
+  "page_cut": {
+   "842": [
+    [
+     560,
+     630
+    ],
+    [
+     659,
+     700
+    ]
+   ]
+  },
+  "force": {
+   "[When President Meets With Senate; Special Sessions": "label",
+   "of Senate, and Procedure When Acting on Confiden-": "label",
+   "tial and Executive Business]": "label",
+   "&e \"Open Sessions,\" p. 839.": "see",
+   "For definition of, see \"Executive Day,\" p. 714.": "see"
+  }
+ },
+ "tokens": {
+  "separateJournal": "separate Journal",
+  "expUlsion": "expulsion",
+  "&e": "See",
+  "84l": "841",
+  "\"Recess-Business": "\"Recess—Business",
+  "Recess-Business": "Recess—Business",
+  "lowed-Except": "lowed—Except",
+  "\"Legislative-Executive": "\"Legislative—Executive",
+  "Day-Resolution": "Day—Resolution",
+  "Ratification-Lie": "Ratification—Lie",
+  "nomination·": "nomination",
+  "session.\"": "session,\"",
+  "but--": "but—"
+ },
+ "seqs": [
+  [
+   [
+    "inj",
+    "unction"
+   ],
+   [
+    "injunction"
+   ]
+  ],
+  [
+   [
+    "U",
+    "n-",
+    "finished"
+   ],
+   [
+    "Unfinished"
+   ]
+  ],
+  [
+   [
+    "907",
+    "-908;"
+   ],
+   [
+    "907-908;"
+   ]
+  ],
+  [
+   [
+    "report",
+    "in",
+    "order,"
+   ],
+   [
+    "report",
+    "in",
+    "order."
+   ]
+  ]
+ ],
+ "joins": [
+  [
+   "938-",
+   "953"
+  ],
+  [
+   "943-",
+   "944"
+  ]
+ ],
+ "day_cites": {
+  "9": [
+   {
+    "span": "53-Special Session, Record, pp. 48-49",
+    "kind": "record",
+    "dates": "Mar. 29, 1893",
+    "sess": "53-S",
+    "pages": "pp. 48-49"
+   }
+  ]
+ },
+ "cite_fixes": {
+  "30.3": {
+   "sess": "84-1",
+   "note": "Riddick’s prints the session as “84-4”; the 84th Congress had no fourth session. Aug. 1, 1955 is in the 84th Congress, 1st session, and that is the volume shown."
+  },
+  "15.0": {
+   "pages": [
+    [
+     1639,
+     1640
+    ]
+   ],
+   "note": "Riddick’s cites p. 1639, which shows only the lead-up: Mr. Voorhees moves to lay the pending amendment on the table and asks for the yeas and nays, and Mr. Jones moves to adjourn. The ruling is on the next page, p. 1640 (“The Chair is of the opinion that under the rules the motion of the Senator from South Carolina to proceed to the consideration of executive business is in order”), so both pages are shown."
+  },
+  "38.0": {
+   "pages": [
+    [
+     2658,
+     2659
+    ]
+   ],
+   "note": "Riddick’s cites p. 2658, where Senator Reed of Missouri moves to adopt S. Res. 125 (asking the Secretary of State for the World Court documents) and Senators Lenroot and Walsh make the point that it must go over a day. Reed concedes the point at the top of the next page, p. 2659 (“I think the Senator is correct”), so both pages are shown."
+  },
+  "1.0": {
+   "note": "Riddick’s dates this May 31, 1972, the day of the adjournment. Page 19408 is right, but what it shows is the next day: the top of the page ends the May 31 Extensions of Remarks, and its foot opens the Senate’s proceedings of June 1, 1972, where “The Senate met in executive session” and the President pro tempore says “The Senate adjourned in executive session last night; hence it is convening in executive session today.”"
+  },
+  "2.0": {
+   "note": "Riddick’s cites only p. 9899 (July 25, 1939), where the Vice President rules that the Senate is in executive session because it adjourned in executive session the evening before. That page does not show that the adjournment was taken in the absence of a quorum; that is on p. 9846 of July 24, 1939 (“A quorum is not present”, followed by Mr. Barkley’s motion to adjourn), which is not shown here."
+  }
+ },
+ "daily_phrases": {
+  "26.0": {
+   "S": "executive journal of the"
+  },
+  "49.0": {
+   "S": "spread upon the Journal ?, at which"
+  }
+ },
+ "extra_notes": {
+  "1.0": "The foot of the page opens the Senate's proceedings of June 1, 1972: \"The Senate met in executive session at 11 a.m.\" and the President pro tempore says \"The Senate adjourned in executive session last night; hence it is convening in executive session today\".",
+  "1.1": "July 25, 1939: Mr. Barkley asks \"The Senate adjourned last evening in executive session. Are we now automatically in executive session?\" and the Vice President answers \"The Senate having met this morning following an adjournment in executive session last evening is, therefore, now in executive session.\" The adjournment of July 24, the evening before, is on p. 9846 of that day, not on p. 9899.",
+  "2.0": "July 25, 1939, p. 9899: the Vice President rules the Senate \"is, therefore, now in executive session\" because it adjourned in executive session the evening before. The absence of a quorum at that adjournment is shown on p. 9846 (July 24): \"Thirty-seven Senators have answered to their names. A quorum is not present.\" then Mr. Barkley moves to adjourn.",
+  "3.0": "Mr. Lodge moves to proceed in open executive session to the Yap treaty; Mr. France offers a substitute motion to recommit; Mr. Brandegee says \"a motion to proceed to the consideration of executive business is not amendable by a substitute and is not debatable\" and the President pro tempore: \"The Chair is of the opinion that the point of order is well taken.\"",
+  "4.1": "Mr. Reed moves that the report of the hearings on the appointment of Secundino Romero be made a public document; Mr. Heyburn's point of order is sustained: \"The motion relates to a matter belonging to the executive business of the Senate and manifestly can not be considered in open session when objection is made.\" On Reed's appeal, \"The decision of the Chair is sustained.\"",
+  "4.0": "Journal entry \"SECUNDINO ROMERO\": Mr. Heyburn's question of order; \"The President pro tempore sustained the point of order\" with the same words; Mr. Reed appealed and, on the question \"Shall the decision of the Chair stand as the judgment of the Senate?\", \"It was determined in the affirmative.\"",
+  "5.0": "Long debate (Lodge, Heyburn, Culberson, Gallinger) on taking up the arbitration treaties in open executive session; on p. 945 Mr. Gallinger: once the Senate goes into open executive session \"it is open to that open executive session to proceed as it sees proper\".",
+  "6.0": "The President pro tempore states he would hold \"that to proceed to the consideration of a matter in open executive session will require a specific motion\" and that \"the matter would not come up automatically\"; Lodge: \"a motion for an open executive session must be made on each day\".",
+  "7.0": "Mr. Hill: \"I move that the Senate proceed to the consideration of executive business.\" After morning business is closed, \"The motion was agreed to; and the Senate proceeded to the consideration of executive business.\"",
+  "8.0": "Mr. Lodge: \"A motion to proceed to the consideration of executive business is in order at any time.\" The Vice President: \"A motion to proceed to the consideration of executive business is always in order.\"",
+  "9.1": "Pending the resolution on the Montana Senator's right to a seat, Mr. Gorman moves to proceed to executive business; Mr. Manderson's point of order follows; on p. 49 \"The VICE-PRESIDENT. The Chair overrules the point of order, and will entertain the motion of the Senator from Maryland\" and the motion is agreed to.",
+  "9.0": "Journal of the Senate—Special Session, Mar. 29, 1893: on Mr. Gorman's motion, Mr. Manderson raised a question of order that, pending the resolution for the admission of a Senator, no other business could intervene; \"The Vice-President overruled the point of order\" and the motion was agreed to.",
+  "10.0": "Mr. Cummins says the unanimous-consent agreement on S. 6099 is in force; Mr. Cullom moves to proceed to executive business; on p. 11082 the President pro tempore: \"The Chair is of opinion that a motion to adjourn or to proceed to the consideration of executive business would be in order.\"",
+  "11.0": "Mr. Cullom moves to proceed to executive business, then Mr. Blackburn moves to take up House bill 17; Cullom: \"the motion to go into executive session takes precedence\"; the Presiding Officer: \"pending the motion to proceed to the consideration of executive business, the motion of the Senator from Kentucky ... can not be entertained.\"",
+  "12.0": "Mr. Robert C. Byrd moves \"that the Senate go into executive session to consider the nomination of Mr. Woodcock\"; Mr. Mathias asks for the yeas and nays; \"The yeas and nays were ordered\" and the motion is agreed to, yeas 56, nays 29 (Rollcall Vote No. 8 Ex.). These pages show the vote; that the motion is not debatable comes from Rule XXII (paragraph 1, quoted at the top of this chapter).",
+  "13.0": "Mr. Helms moves to table the motion to proceed to executive session; Mr. Byrd: \"A motion to go into executive session cannot be tabled.\" The Presiding Officer: \"Under rule XXII, paragraph 1, the motion to proceed to executive business takes precedence over a motion to lay on the table. Therefore, the motion is not in order.\"",
+  "14.0": "Pending Mr. Poindexter's motion to take up Senate resolution 231, Mr. Lodge moves \"that the Senate proceed to the consideration of the general arbitration treaties as in open executive session\"; the Vice President agrees it is privileged and says \"the motion which the Senator from Massachusetts makes takes precedence.\"",
+  "16.0": "Mr. Conger's motion for an executive session is rejected; the President pro tempore then receives a message from the President of the United States; Conger: \"Has intervening business occurred so that I may renew the motion to go into executive session?\" The President pro tempore: \"It is in order to make that motion.\"",
+  "17.0": "After a quorum appears, pending a roll call on Mr. Smoot's motion, Mr. Nelson moves to proceed to executive business; Mr. La Follette's point of order is overruled: \"The Chair is of opinion that a motion to proceed to the consideration of executive business is in order at any stage of the proceedings\".",
+  "18.0": "With a quorum not voting on the tabling motion, a roll call is ordered; Mr. Kern moves to proceed to executive business and the Vice President: \"The Chair is unable to entertain that motion. The roll call is proceeding.\"",
+  "19.0": "After a quorum develops during the vote on the motion to go into executive session, the Presiding Officer asks to lay a short message from the President before the Senate; objection is made and he says \"without consent the message could not be read\" and \"The regular order is called for and objection is made. The Secretary will call the roll upon the motion that the Senate shall proceed to the consideration of executive business.\"",
+  "20.0": "\"The hour of 2 o'clock having arrived, in accordance with the unanimous-consent agreement\", the Chair lays the German treaty before the Senate; Mr. Brandegee asks if the Senate is in open executive session \"although no motion to that effect has been made\"; the President pro tempore: \"entering upon the execution of the unanimous-consent agreement necessarily passes the Senate into open executive session.\"",
+  "21.0": "The Vice President: \"Under the unanimous-consent agreement, the Senate automatically goes into executive session.\" On p. 5220: \"The order was entered last Saturday. The Senate is in executive session.\" Here the agreement set the executive session to follow the Muscle Shoals resolution (Mr. Watson: “at the conclusion of the consideration of the concurrent resolution dealing with Muscle Shoals”), not a clock hour.",
+  "22.0": "Mr. McNary moves to proceed to executive business; Mr. Robinson of Arkansas then moves a recess; on p. 394 the Vice President: \"The motion to take a recess has precedence.\"",
+  "23.0": "The Senate meets in executive session on the Fortas nomination; the Acting President pro tempore: \"the rule of germaneness is in effect during the first 3 hours\"; Mr. Russell: after that period \"If a Senator gets recognition, he can speak on any subject.\"",
+  "25.0": "Mr. Bush asks whether an executive session forecloses discussion of other business; the Acting President pro tempore: \"The Senate can debate another proposition, but not take any action.\" and \"Germaneness of debate is not required.\"",
+  "26.0": "During consideration of the Melissa Wells nomination, Mr. Helms offers an amendment to the Executive Journal; on p. 23531 the Presiding Officer: \"the Executive Journal is now not before the body. An amendment to the Executive Journal would only be appropriate when the Journal is before the body. So the amendment is out of order.\" Helms appeals; Mr. Byrd (p. 23540): once \"other matters are taken up before the Senate-in this case, the Wells nomination\" the journal is not before the Senate; the Chair is sustained, yeas 59, nays 28.",
+  "27.0": "Mr. Gillette asks consent \"as in executive session\" to submit nomination reports; Mr. White asks \"Would that constitute an executive session of the Senate?\" The Vice President: \"No; it would not.\"",
+  "28.1": "P. 6109 (Apr. 1) shows the Senate going into executive session and, after the doors \"were reopened\", the Richardson death resolutions being adopted; p. 6139 (Apr. 2) has the Vice President's ruling that \"when a motion is made as in legislative session that that is action upon the part of the Senate of the United States to return to legislative business.\"",
+  "28.0": "Journal p. 211 records the April 1 executive session (\"After the consideration of executive business the doors were reopened\") followed by the Richardson death resolutions laid before the Senate; the Chair's ruling itself is in the Record, p. 6139.",
+  "29.0": "Metzenbaum asks whether going into executive session on the Swimmer nomination would affect the pending business \"when we go back to legislative session\"; the Presiding Officer: \"The Senator is correct.\"",
+  "30.0": "During executive session Phelan offers a resolution; Sterling objects and makes a point of order; the President pro tempore: \"The resolution is out of order and the point of order is sustained.\" The Senate then \"returned to legislative session.\"",
+  "30.1": "The Vice President: \"The Senate is in executive session. It has no business to consider anything but executive business, except by unanimous consent\" and \"legislative business can not be taken up in executive session.\"",
+  "30.2": "On a parliamentary inquiry the Acting President pro tempore: \"only by unanimous consent can the Senate transact legislative business while the Senate is in executive session.\"",
+  "30.3": "The Presiding Officer advises that during the next day's executive session only nominations will be considered; Clements: \"only executive reports will then be in order, but not reports in legislative session\" - \"That is correct, so long as the Senate remains in executive session.\"",
+  "31.0": "With the Senate going into executive session under a unanimous-consent agreement, Gooding moves to proceed to S. 575; on p. 5220 the Vice President: \"The motion is out of order.\" ... \"The Senate is in executive session.\"",
+  "32.0": "Warren presents a conference report during executive session; on Norris's inquiry the President pro tempore: \"the report must be considered in legislative session.\"",
+  "32.1": "Morse asks whether he may take up two privileged conference reports during the Fortas debate; the Acting President pro tempore: \"the Senator does not have that right in executive session\" (he could move to return to legislative business).",
+  "33.0": "Exon is given leave \"to proceed briefly as in morning business\" during the Meese nomination; Byrd cites the 1914 precedent; on p. 2600 the Chair answers that the precedent dates from when \"executive session\" meant closed doors, and earlier says \"That is not the understanding\" that the Senate went back to legislative business.",
+  "34.0": "Douglas asks whether a civil-rights bill coming from the House could be brought up \"for the first and second readings while the Senate is in executive session\"; the Vice President: \"It will not be in order.\" The message would be held at the desk \"until the Senate is in legislative session.\"",
+  "35.0": "Asked whether he could offer a sense-of-the-Senate resolution, the Presiding Officer: \"the Senate is now in executive session and no legislative business may be conducted except by unanimous consent.\"",
+  "36.0": "Myers moves \"that the Senate proceed to the consideration of executive business this day at 4 o'clock p. m.\"; Gallinger's point of order that such a motion \"is not in order\" - \"The Chair sustains the point of order.\"",
+  "37.0": "Harris moves that after the vote on the Warren nomination the Senate take up the World Court question (pending before the Foreign Relations Committee); the President pro tempore: \"The motion of the Senator from Georgia to establish a special order is not in order at the moment.\"",
+  "39.1": "The resolution amending paragraph 2 of Rule XXXVIII is agreed to: \"Hereafter all business in the Senate shall be transacted in open session unless the Senate in closed session, by a majority vote, shall determine...\"",
+  "39.0": "Journal p. 121 records S. Res. 19 amending Rule XXXVIII, the Robinson amendment \"Hereafter all business in the Senate shall be transacted in open session...\", and the vote on it.",
+  "40.0": "Morgan presents a petition on the Mexican reciprocity treaty; the Presiding Officer: \"It is the opinion of the Chair that the petition should be presented in executive session.\"",
+  "41.0": "Byrd's request \"that for the remainder of this Congress it be in order to refer treaties and nominations on the days when they are received from the President even when the Senate has no executive session that day\" - \"Without objection, it is so ordered.\" (The page's running head reads \"Extensions of Remarks\" because that section starts lower on the page; the request is in the Senate proceedings above it.)",
+  "42.0": "P. 28111: \"The Senate met in executive session at 10 a.m., on the expiration of the recess\"; p. 28112: \"The pending business is the motion to proceed to consider the nomination of Justice Fortas.\"",
+  "43.0": "Barkley asks: \"If the Senate takes a recess today, as in executive session, that motion will be the pending business before the Senate when it reconvenes, will it not?\" The Presiding Officer: \"the motion will be the pending business when the Senate reconvenes\" (runs onto p. 2349, where the Senate takes the recess in executive session).",
+  "44.0": "Journal pp. 18-19: \"Ordered, as in executive session, That on calendar days ... when no executive session is held, nominations or treaties received from the President ... may, where no objection is interposed, be referred, as in executive session\"; then \"As in executive session, and by unanimous consent,\" messages are referred.",
+  "45.0": "Helms moves to table the motion to proceed to executive session on the Zimmerman nomination; the Presiding Officer: \"Under rule XXII, paragraph 1, the motion to proceed to executive business takes precedence over a motion to lay on the table. Therefore, the motion is not in order.\"",
+  "46.0": "Humphrey asks that the Senate proceed to the Executive Calendar; Long objects; the Vice President: \"he can make that motion, without requiring unanimous consent.\"",
+  "47.0": "Debate on whether a treaty can be made the unfinished business in executive session (Heyburn: \"There can not be unfinished executive business\"; Culberson: unfinished business \"means unfinished legislative business\"); on p. 945 the President pro tempore states that a matter in open executive session needs a specific motion each day and \"would not come up automatically at the expiration of the morning hour.\"",
+  "48.0": "Sterling seeks to have the prohibition veto message laid before the Senate while in executive session; on p. 7620 the Chair rules Rule VII applies \"whether in executive or legislative session, and such a motion is, therefore, in order. The Chair does not pass upon the question of whether the business can be disposed of by the Senate without returning to legislative session.\" (The return to legislative session and laying the message before the Senate are on p. 7632 of the same day.) The Senate’s return to legislative session and the laying of the veto message before it are on p. 7632 of the same day (cited in footnote 30).",
+  "49.0": "Byrd says \"in every way that I can I will continue this Senate in executive session\" to keep the H.R. 3 veto message off the floor during the INF Treaty; then \"the Senate will now receive a message from the House of Representatives\" announcing H.R. 3 passed over the President's objections.",
+  "50.0": "Black asks that the executive-session roll call on the Lenroot nomination be printed in the Record; the Vice President: \"The Chair will hold that such a motion can only be made in executive session.\""
+ },
+ "page_notes": {
+  "1954": "The running head reads “House” by a printer’s error: the page holds the Senate’s proceedings of Feb. 20, 1885 (Mr. Conger’s motions for an executive session, the President pro tempore in the chair).",
+  "5220": "A page headed “House”: its top half ends the Senate’s proceedings of Mar. 8, 1926 (the Vice President: “The Senate is in executive session”), and the House’s proceedings begin below.",
+  "394": "A page headed “House”: its top ends the Senate’s proceedings of Dec. 13, 1932 (the Vice President: “The motion to take a recess has precedence”), and the House’s proceedings begin below.",
+  "5591": "The running head reads “Extensions of Remarks” because that section starts lower on the page; Senator Byrd’s request and the order are in the Senate’s proceedings at its top."
+ }
+}

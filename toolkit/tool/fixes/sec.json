@@ -1,0 +1,544 @@
+{
+ "config": {
+  "running_head": [
+   "SENATE PROCEDURE",
+   "SECRETARY OF THE SENATE",
+   "SELECT COMMITTEES",
+   "SELEGr COMMI'ITEES"
+  ],
+  "part": 123,
+  "title": "Secretary of the Senate",
+  "kw_main": "secretary",
+  "keywords": [
+   [
+    "secretary",
+    "[Ss]ecretary|SECRETARY"
+   ]
+  ],
+  "toc_opening": [
+   "Rule ",
+   "Senate Resolution, Adopted in 1886"
+  ],
+  "page_cut": {
+   "1233": [
+    [
+     290,
+     630
+    ],
+    [
+     638,
+     700
+    ]
+   ]
+  },
+  "force": {
+   "[Certificates of Election and Appointments-Keeps": "label",
+   "Records and Distributes]": "label",
+   "[Secretary Examines Bills, Amendments, and Joint": "label",
+   "Resolutions and Supervises Enrollments]": "label",
+   "[Papers-Withdrawal, Printing, Reading of, and": "label",
+   "Reference]": "label"
+  }
+ },
+ "cite_fixes": {
+  "4.0": {
+   "sess": "52-1",
+   "note": "Riddick’s prints the session as “51-1,” but May 19, 1892 fell in the first session of the 52d Congress (52-1); the 51st Congress ended in March 1891. This page is from the Journal of the 52d Congress, 1st session. (The second scan of the book, in govinfo’s Serial Set, prints “51-1” too.)"
+  },
+  "7.2": {
+   "nofile": true,
+   "source": "Congressional Globe",
+   "copy": "Cong. Globe, 37th Cong., 1st Sess. 177 (1861)",
+   "note": "Riddick’s cites “Record, p. 177” for July 17, 1861, but the Congressional Record began only in 1873; the Senate’s debates of 1861 were printed in the Congressional Globe, which govinfo.gov does not have. The Senate Journal of the next day, July 18, 1861, which the same footnote cites (p. 55), is shown with that citation.",
+   "check": "The Congressional Globe of 1861 is not on govinfo.gov."
+  },
+  "7.3": {
+   "nofile": true,
+   "source": "Congressional Globe",
+   "copy": "Cong. Globe, 37th Cong., 3d Sess. 1553 (1863)",
+   "note": "Riddick’s cites “Record, p. 1553” for March 4, 1863, but the Congressional Record began only in 1873; the Senate’s debates of 1863 were printed in the Congressional Globe, which govinfo.gov does not have. The Senate Journal of the same day, which the same footnote cites (p. 448), is shown with that citation.",
+   "check": "The Congressional Globe of 1863 is not on govinfo.gov."
+  },
+  "7.8": {
+   "pages": [
+    [
+     13651,
+     13652
+    ]
+   ],
+   "note": "Riddick’s prints “p. 20935,” a page the Record of 1940 does not have (the Senate’s proceedings of November 19, 1940 are on pp. 13651–13681). On p. 13651 “The Senate was called to order by the Secretary, Edwin A. Halsey,” who says that the Vice President being absent and the office of President pro tempore vacant by the death of Senator Key Pittman, the Secretary takes the chair under rule I; on p. 13652 Mr. Barkley’s resolution electing William H. King President pro tempore is agreed to. Pages 13651–13652 are shown."
+  },
+  "7.9": {
+   "pages": [
+    [
+     5525,
+     5525
+    ]
+   ],
+   "note": "Riddick’s prints “pp. 5635-55,” but those pages are the House’s proceedings of June 27, 1941 and the Senate’s of June 28 and say nothing of the Secretary in the chair. The Senate’s proceedings of June 26, 1941 begin on p. 5525, where, under “Presiding Officer for the Day,” the Secretary (Edwin A. Halsey) announces that the Vice President being out of the city and the office of President pro tempore vacant by the death of Senator Harrison, “under paragraph 2 of rule I, the duties of the Chair fall upon the Secretary of the Senate.” Page 5525 is shown."
+  },
+  "7.10": {
+   "pages": [
+    [
+     3,
+     3
+    ],
+    [
+     70,
+     70
+    ],
+    [
+     110,
+     110
+    ]
+   ],
+   "note": "Riddick’s prints “pp. 1, 105.” The Senate’s proceedings of January 3, 1947 begin on p. 3 of the bound Record (pp. 1–2 are not Senate proceedings): there Leslie L. Biffle, the Secretary, calls the Senate to order. Page 105 is in the middle of a committee report on Senator Bilbo printed on January 4 and says nothing about the chair. On January 4 the Secretary “resumed the chair” when the Senate met (p. 70), and the Senate elected Arthur H. Vandenberg President pro tempore (S. Res. 7, p. 110). Pages 3, 70 and 110 are shown."
+  }
+ },
+ "extra_notes": {
+  "2.0": "On p. 28148 (October 22, 1965), under “Administration of Oath of Office as Secretary to Hon. Emery L. Frazier,” Mr. Mansfield says that “the Secretary of the Senate cannot assume the full responsibilities of his office until he has been duly sworn before the Senate” and asks that the oath be administered now; Mr. Frazier advances to the desk and the President pro tempore administers the oath of office.",
+  "3.0": "On p. 28148 (October 22, 1965) the Senate agrees to S. Res. 156, “That the House of Representatives be notified of the election of Emery L. Frazier, of Kentucky, as Secretary of the Senate, effective January 1, 1966,” and, under the heading that follows, to a resolution notifying the President.",
+  "4.0": "On Journal p. 272 (May 19, 1892), under “Senate clerical force,” the Senate agrees by unanimous consent to Mr. Aldrich’s resolutions: “That the office of principal executive clerk of the Senate is hereby abolished,” the Secretary to appoint an additional clerk, and “the entire clerical force of the Senate in the Secretary’s office, including the chief clerk, be under the control and direction and subject to appointment” of the Secretary.",
+  "4.1": "On p. 4417 (May 19, 1892), under “Senate Clerical Force,” Mr. Aldrich submits the resolutions abolishing the office of principal executive clerk and placing the clerical force of the Secretary’s office, including the chief clerk, under the Secretary; they are agreed to.",
+  "5.0": "On pp. 12725–12726 (July 25, 1914) the Chair explains that, having examined Rule VII, it was convinced that bills, petitions and memorials “could be left with the Secretary of the Senate, indorsing upon them the names of the Senators introducing them and the reference or disposition to be made thereof,” and the Senate discusses the practice.",
+  "5.1": "On p. 752 (January 19, 1938), during the debate on the anti-lynching bill, the Vice President says that “petitions, memorials, and private bills can be introduced by being presented at the desk,” but a public measure needs unanimous consent. The page’s number was checked by eye.",
+  "7.0": "On Journal p. 161, at “Wednesday, January 19, 1859”: “The Vice President being absent,” the Senate resolves “That Mr. Fitzpatrick be President of the Senate pro tempore.”",
+  "7.1": "On Journal p. 181: “Tuesday, January 25, 1859. The Vice President being absent, The Secretary called the Senate to order,” and Benjamin Fitzpatrick is appointed President pro tempore.",
+  "7.4": "On Journal p. 1004: “Saturday, June 8, 1872. The Secretary called the Senate to order and read the following letter” from the Vice President, and Henry B. Anthony is chosen President pro tempore.",
+  "7.5": "On Journal p. 6 (December 7, 1885): “The Secretary, Mr. Anson G. McCook, called the Senate to order,” and John Sherman is chosen President pro tempore.",
+  "7.6": "On Journal p. 117, under “Election of President pro tempore” (February 7, 1896): “The Vice-President being absent, the Secretary called the Senate to order,” and William P. Frye is elected President pro tempore.",
+  "7.7": "On Journal p. 3, the first page of the session (December 6, 1915; the page carries no printed number, and its place was checked by eye): “The Vice President being absent, the Secretary called the Senate to order,” and the Senate resolves to elect a President pro tempore. The election of James P. Clarke runs onto p. 4, which is shown too.",
+  "7.11": "At the foot of Journal p. 55: “Thursday, July 18, 1861. The Secretary called the Senate to order and read the following letter” from the Vice President, who intends to be absent from the Senate for the rest of the session. (The letter continues on the next page.)",
+  "7.12": "On Journal p. 448 (March 4, 1863) Solomon Foot is chosen President of the Senate pro tempore and takes the chair.",
+  "7.13": "The Journal of the special session of March 1933 is bound with that of the 73d Congress, 1st session. On its p. 5: “The Vice President being absent, and the office of President pro tempore being vacant by reason of the expiration of the term of service of Hon. George H. Moses, the Secretary, under Rule I, paragraph 2, called the Senate to order,” and on Mr. Pittman’s motion a President pro tempore is chosen.",
+  "8.0": "On p. 71 (March 21, 1885) Mr. Frye, for the Committee on Rules, offers a resolution “That the Committee on Rules be directed to prepare an official seal for the Senate of the United States”; it lies over. On p. 96 (March 31), under “Senate Seal,” he calls it up and it is agreed to. The number of p. 71 was checked by eye.",
+  "9.0": "On Journal p. 194 (January 20, 1886) the Senate considers the resolution reported by Mr. Ingalls from the Committee on Rules “relative to the seal of the Senate,” amends it, and agrees to it: “Resolved, That the Secretary shall have the custody of the seal …”",
+  "9.1": "On p. 769 (January 20, 1886) Mr. Ingalls moves to strike out “Great” before “Seal” and to add the words allowing the Secretary to authenticate copies of papers in his office; the resolution as amended is agreed to.",
+  "10.0": "On pp. 33478–33480 (November 23, 1985) Mr. Dole asks unanimous consent “that the Secretary of the Senate be permitted to make such changes in the engrossment of the Senate amendment to H.R. 2100, the House farm bill, as will reflect the actions contained in the statement just sent to the desk,” and Senators discuss it before it is agreed to. (The Record prints “the Secretary of the Senator.”)"
+ },
+ "footnote_pages": {
+  "1231": [
+   [
+    1,
+    "See Jan. 4, 1977, 95-1, Journal, p. 15."
+   ],
+   [
+    2,
+    "Oct. 22, 1965, 89-1, Record, p. 28148."
+   ],
+   [
+    3,
+    "Oct. 22, 1965, 89-1, Record, p. 28148. In 1965, the Senate administered the oath of office to Mr. Frazier on Oct. 22, to be effective on Jan. 1, 1966."
+   ],
+   [
+    4,
+    "May 19, 1892, 51-1, Journal, p. 272, Record, p. 4417."
+   ]
+  ]
+ },
+ "markers": {
+  "1": {
+   "page": 1231,
+   "replace": "l"
+  },
+  "2": {
+   "page": 1231,
+   "replace": "2"
+  },
+  "3": {
+   "page": 1231,
+   "replace": "3"
+  },
+  "4": {
+   "page": 1231,
+   "replace": "4"
+  }
+ },
+ "seqs": [
+  [
+   [
+    "the",
+    "day",
+    "of",
+    ",",
+    "19_~,",
+    "~",
+    "B",
+    "_",
+    "_",
+    "~",
+    "was"
+   ],
+   [
+    "the",
+    "________",
+    "day",
+    "of",
+    "________,",
+    "19__,",
+    "A________",
+    "B________",
+    "was"
+   ]
+  ],
+  [
+   [
+    "the",
+    "day",
+    "of",
+    ",",
+    "19~~,",
+    "~",
+    "B",
+    "_",
+    "_",
+    "~",
+    "was"
+   ],
+   [
+    "the",
+    "________",
+    "day",
+    "of",
+    "________,",
+    "19__,",
+    "A________",
+    "B________",
+    "was"
+   ]
+  ],
+  [
+   [
+    "State",
+    "of",
+    "a",
+    "Senator"
+   ],
+   [
+    "State",
+    "of",
+    "________",
+    "a",
+    "Senator"
+   ]
+  ],
+  [
+   [
+    "January,",
+    "19_~."
+   ],
+   [
+    "January,",
+    "19__."
+   ]
+  ],
+  [
+   [
+    "January,",
+    "19~~,"
+   ],
+   [
+    "January,",
+    "19__,"
+   ]
+  ],
+  [
+   [
+    "governor",
+    "_",
+    "_",
+    "~,"
+   ],
+   [
+    "governor",
+    "________,"
+   ]
+  ],
+  [
+   [
+    "at",
+    "this",
+    "_",
+    "_",
+    "~",
+    "day",
+    "of",
+    ","
+   ],
+   [
+    "at",
+    "________",
+    "this",
+    "________",
+    "day",
+    "of",
+    "________,"
+   ]
+  ],
+  [
+   [
+    "Lord",
+    "19_~."
+   ],
+   [
+    "Lord",
+    "19__."
+   ]
+  ],
+  [
+   [
+    "Lord",
+    "19~~."
+   ],
+   [
+    "Lord",
+    "19__."
+   ]
+  ],
+  [
+   [
+    "\"C",
+    "_",
+    "_",
+    "_",
+    "_",
+    "D",
+    "___",
+    "_"
+   ],
+   [
+    "\"C________",
+    "D________,"
+   ]
+  ],
+  [
+   [
+    "\"E",
+    "_",
+    "_",
+    "~F",
+    "_",
+    "_",
+    "~,"
+   ],
+   [
+    "\"E________",
+    "F________,"
+   ]
+  ],
+  [
+   [
+    "the",
+    "______",
+    "~ofC",
+    "D",
+    "."
+   ],
+   [
+    "the",
+    "________",
+    "of",
+    "C________",
+    "D________."
+   ]
+  ],
+  [
+   [
+    "\"E",
+    "_",
+    "_",
+    "_",
+    "_",
+    "F",
+    "_",
+    "_",
+    "_",
+    "~"
+   ],
+   [
+    "\"E________",
+    "F________,"
+   ]
+  ],
+  [
+   [
+    "\"G",
+    "_",
+    "_",
+    "~H",
+    "___",
+    ","
+   ],
+   [
+    "\"G________",
+    "H________,"
+   ]
+  ],
+  [
+   [
+    "of",
+    "_",
+    "_",
+    "_",
+    "_",
+    ",",
+    "I,",
+    "A",
+    "B",
+    ",",
+    "the"
+   ],
+   [
+    "of",
+    "________,",
+    "I,",
+    "A________",
+    "B________,",
+    "the"
+   ]
+  ],
+  [
+   [
+    "appoint",
+    "C",
+    "D",
+    "a"
+   ],
+   [
+    "appoint",
+    "C________",
+    "D________",
+    "a"
+   ]
+  ],
+  [
+   [
+    "the",
+    "of",
+    "E",
+    "F",
+    "_",
+    "_",
+    "_",
+    "_",
+    ",",
+    "is"
+   ],
+   [
+    "the",
+    "________",
+    "of",
+    "E________",
+    "F________,",
+    "is"
+   ]
+  ],
+  [
+   [
+    "\"G",
+    "_",
+    "_",
+    "_",
+    "_",
+    "H",
+    "_",
+    "_",
+    "_",
+    "~"
+   ],
+   [
+    "\"G________",
+    "H________,"
+   ]
+  ],
+  [
+   [
+    "\"I",
+    "___",
+    "J",
+    "_",
+    "_",
+    "~,"
+   ],
+   [
+    "\"I________",
+    "J________,"
+   ]
+  ],
+  [
+   [
+    "of",
+    "State,\""
+   ],
+   [
+    "of",
+    "State.\""
+   ]
+  ],
+  [
+   [
+    "well-",
+    "bound"
+   ],
+   [
+    "well-bound"
+   ]
+  ]
+ ],
+ "tokens": {
+  "Appointments-Keeps": "Appointments—Keeps",
+  "[Papers-Withdrawal,": "[Papers—Withdrawal,",
+  "ifthey": "if they"
+ },
+ "fn_replace": {
+  "5": [
+   [
+    "par, 6",
+    "par. 6"
+   ],
+   [
+    "752,$",
+    "752."
+   ]
+  ],
+  "6": [
+   [
+    "2,$",
+    "2."
+   ]
+  ],
+  "7": [
+   [
+    "elected; Jan",
+    "elected: Jan"
+   ]
+  ],
+  "8": [
+   [
+    "SpeciaJ",
+    "Special"
+   ],
+   [
+    "96,$",
+    "96."
+   ]
+  ],
+  "9": [
+   [
+    "769,$",
+    "769."
+   ]
+  ]
+ },
+ "jrn_search": {
+  "1.0": {
+   "S": "Kimmitt",
+   "pick": 42,
+   "span": [
+    42,
+    42
+   ],
+   "note": "The Senate Journal of the 95th Congress is not on govinfo.gov, so the Record of the same day is shown. On January 4, 1977, under “Senate Resolution 13—Election of Joseph Stanley Kimmitt as Secretary of the Senate,” Mr. Robert C. Byrd sends to the desk a resolution: “Resolved, That Joseph Stanley Kimmitt, of Montana, be, and he is hereby, elected Secretary of the Senate, beginning April 1, 1977,” and it is agreed to (Record, p. 42)."
+  }
+ }
+}

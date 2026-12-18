@@ -1,0 +1,17 @@
+{
+ "config": {
+  "running_head": ["SENATE AMENDMENTS TO HOUSE BILL"],
+  "part": 125,
+  "title": "Senate Chamber, Use of Chamber",
+  "kw_main": "chamber",
+  "keywords": [["chamber", "[Cc]hamber|CHAMBER"]],
+  "page_start": {"1235": 245},
+  "page_cut": {"1235": [[360, 500], [645, 700]]},
+  "word_fixes": {"1235": [["Address.!", "Address.1", null]]}
+ },
+ "tokens": {"ofthe": "of the"},
+ "daily_phrases": {"1.0": {"S": "WAIVER OF CERTAIN SENATE"}},
+ "daily_span": {"1.0.S": [3, 4]},
+ "cite_fixes": {},
+ "extra_notes": {"1.0": "The daily edition’s pp. S 1–2 are pp. 3–4 of the bound Record (the first pages of the second session of the 100th Congress), shown here. On p. 3, under the heading “Waiver of Certain Senate Rules,” Mr. Byrd asks unanimous consent that rule III and rule IV, paragraph 1, of the Rules for the Regulation of the Senate Wing, and rule XXXIII, paragraph 1, of the Standing Rules of the Senate “be suspended for the purpose of the response by the majority leader to the State of the Union Address today”; his letter to Mr. Dole setting the conditions is printed beside it. On p. 4 the Acting President pro tempore: “Without objection, the request of the majority leader is granted.”"}
+}

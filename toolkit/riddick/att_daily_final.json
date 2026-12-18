@@ -1,0 +1,56 @@
+{
+ "3.0": {
+  "label": "Feb. 23, 1988, 100-2, Record, pp. S 1153-55",
+  "date": "1988-02-23",
+  "began": null,
+  "pieces": [
+   {
+    "pfx": "S",
+    "s_first": 1153,
+    "s_last": 1155,
+    "match_page": 2040,
+    "rpos": 0.42,
+    "first": 2039,
+    "last": 2042,
+    "phrase": "to arrest the absent Senators",
+    "context": "bsent Senators. Mr. BYRD. Madam President, I move that the Sergeant at Arms be instructed to arrest the absent Senators and bring them to the Chamber, and I ask for the yeas and nays on the motion. The PRESIDING OFFICER. Is there a sufficient second? There is a suffici",
+    "confidence": "matched",
+    "gid": "GPO-CRECB-1988-pt2-5-2",
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1988-pt2/pdf/GPO-CRECB-1988-pt2-5-2.pdf",
+    "gfirst": 1976,
+    "glast": 2414,
+    "gdate": "1988-02-23",
+    "gtitle": "Senate: February 23, 1988",
+    "volume": 134,
+    "part": "GPO-CRECB-1988-pt2"
+   }
+  ]
+ },
+ "23.0": {
+  "label": "Feb. 23, 1988, 100-2, Record, pp. S 1153-55",
+  "date": "1988-02-23",
+  "began": null,
+  "pieces": [
+   {
+    "pfx": "S",
+    "s_first": 1153,
+    "s_last": 1155,
+    "match_page": 2040,
+    "rpos": 0.42,
+    "first": 2039,
+    "last": 2042,
+    "phrase": "to arrest the absent Senators",
+    "context": "bsent Senators. Mr. BYRD. Madam President, I move that the Sergeant at Arms be instructed to arrest the absent Senators and bring them to the Chamber, and I ask for the yeas and nays on the motion. The PRESIDING OFFICER. Is there a sufficient second? There is a suffici",
+    "confidence": "matched",
+    "gid": "GPO-CRECB-1988-pt2-5-2",
+    "pdf": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1988-pt2/pdf/GPO-CRECB-1988-pt2-5-2.pdf",
+    "gfirst": 1976,
+    "glast": 2414,
+    "gdate": "1988-02-23",
+    "gtitle": "Senate: February 23, 1988",
+    "volume": 134,
+    "part": "GPO-CRECB-1988-pt2"
+   }
+  ]
+ }
+}

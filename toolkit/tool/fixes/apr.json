@@ -1,0 +1,1176 @@
+{
+ "config": {
+  "running_head": [
+   "APPROPRIATIONS"
+  ],
+  "kw_main": "appropriation",
+  "keywords": [
+   [
+    "appropriation",
+    "[Aa]ppropriation"
+   ],
+   [
+    "legislation",
+    "[Ll]egislat"
+   ],
+   [
+    "point of order",
+    "point of order"
+   ]
+  ],
+  "restyle": {
+   "150": {
+    "fn": "intro"
+   },
+   "151": {
+    "fn": "intro"
+   }
+  },
+  "toc_opening": [
+   "Rule "
+  ],
+  "word_fixes": {
+   "160": [
+    [
+     "1940,45",
+     "1940, 45",
+     null
+    ]
+   ],
+   "182": [
+    [
+     "1922).163",
+     "1922). 163",
+     null
+    ]
+   ],
+   "211": [
+    [
+     "1936,364",
+     "1936, 364",
+     null
+    ]
+   ],
+   "192": [
+    [
+     "..",
+     "",
+     null
+    ]
+   ],
+   "172": [
+    [
+     "itself.119",
+     "itself. 119",
+     null,
+     null,
+     10.53
+    ]
+   ],
+   "189": [
+    [
+     "Seealsopp.195-197.",
+     "See also pp. 195-197.",
+     null
+    ]
+   ]
+  },
+  "force": {
+   "continuing appropriations bills for the purpose of Rule XVI,": "text",
+   "are considered as general appropriations bills. 3 7": "text",
+   "[Committee on Appropriations-Hearings and": "label",
+   "Meetings]": "label",
+   "Amendments to General Appropriation Bills-": "major",
+   "Amendments to Special Appropriation Bills": "major"
+  },
+  "subhead_h": [
+   9.55,
+   9.79
+  ],
+  "toc": "heads",
+  "law_targets": {
+   "1": [
+    "cba-3"
+   ],
+   "55": [
+    "cba-401"
+   ]
+  },
+  "halves": {
+   "split": "legislation-on-a-general-appropriation-bill-not-in-order",
+   "split_title": "Legislation on a General Appropriation Bill Not in Order",
+   "parts": [
+    {
+     "url": "https://claude.ai/artifact/EX7W7RRCy4vSf7bKoepY9K",
+     "slug": "6d7b1f64-40a6-4bdd-86a4-1da2bc68a026",
+     "first": 150,
+     "last": 197
+    },
+    {
+     "url": "https://claude.ai/artifact/Lo6KerKMKjjmTbpLz97tTT",
+     "slug": "a04d20a4-8058-4cee-baf8-67713abe647a",
+     "first": 197,
+     "last": 213
+    }
+   ]
+  }
+ },
+ "footnote_pages": {
+  "160": [
+   [
+    44,
+    "Mar. 5, 1924, 68-1, Record, p. 3607."
+   ],
+   [
+    45,
+    "June 27, 1939, 76-1, Record, p. 7960."
+   ],
+   [
+    46,
+    "See June 11, 1942, 77-2, Record, p. 5148."
+   ],
+   [
+    47,
+    "Mar. 19, 1935, 74-1, Journal, p. 207."
+   ],
+   [
+    48,
+    "May 21, 1937, 75-1, Record, p. 4936."
+   ],
+   [
+    49,
+    "See Apr. 19, 1938, 75-3, Record, p. 5510."
+   ],
+   [
+    50,
+    "July 10, 1918, 65-2, Journal, p. 309, Record, pp. 8941-58."
+   ],
+   [
+    51,
+    "Jan. 5, 1931, 71-3, Journal, p. 74, Record, pp. 1366-69."
+   ],
+   [
+    52,
+    "Jan. 25, 1932, 72-1, Journal, p. 180, Record, pp. 2632-34."
+   ]
+  ]
+ },
+ "markers": {
+  "37": {
+   "page": 159,
+   "replace": [
+    "3",
+    "7"
+   ]
+  },
+  "45": {
+   "page": 160,
+   "replace": "45"
+  },
+  "103": {
+   "page": 169,
+   "replace": "loa"
+  },
+  "163": {
+   "page": 182,
+   "replace": "163"
+  },
+  "189": {
+   "page": 185,
+   "replace": [
+    "18",
+    "!]"
+   ]
+  },
+  "191": {
+   "page": 185,
+   "replace": [
+    "19",
+    "1"
+   ]
+  },
+  "258": {
+   "page": 198,
+   "replace": [
+    "2",
+    "5",
+    "8"
+   ]
+  },
+  "259": {
+   "page": 198,
+   "replace": "259"
+  },
+  "364": {
+   "page": 211,
+   "replace": "364"
+  }
+ },
+ "fn_replace": {
+  "4": [
+   [
+    "Pub\\.\\ Res\\.\\ No\\.\\ S;",
+    "Pub. Res. No. 8;"
+   ]
+  ],
+  "12": [
+   [
+    "Sees\\.\\ 1105",
+    "Secs. 1105"
+   ]
+  ],
+  "55": [
+   [
+    "ofthe\\ United",
+    "of the United"
+   ]
+  ],
+  "61": [
+   [
+    "362\\ 1\\-23",
+    "3621-23"
+   ],
+   [
+    "50\\-1,\\ Record\\.\\ p\\.\\ 5675",
+    "50-1, Record, p. 5675"
+   ]
+  ],
+  "62": [
+   [
+    "82\\-1,\\ Record\\.\\ pp\\.\\ 7859\\-62",
+    "82-1, Record, pp. 7859-62"
+   ]
+  ],
+  "67": [
+   [
+    "81\\-1,\\ Record\\.\\ pp\\.\\ 10263",
+    "81-1, Record, pp. 10263"
+   ],
+   [
+    "p\\.\\ 319\\.\\ Record,",
+    "p. 319, Record,"
+   ]
+  ],
+  "105": [
+   [
+    "Aor\\.\\ 27\\.1990,\\ 101\\-2,\\ Record\\.\\ PP\\.\\ S",
+    "Apr. 27, 1990, 101-2, Record, pp. S"
+   ]
+  ],
+  "144": [
+   [
+    "20824·\\-25",
+    "20824-25"
+   ]
+  ],
+  "146": [
+   [
+    "\"Susoension\\ of\\ Rules\\.\"\\ 00\\.1266\\-1272\\.",
+    "\"Suspension of Rules,\" pp. 1266-1272."
+   ]
+  ],
+  "147": [
+   [
+    "lS96,",
+    "1896,"
+   ]
+  ],
+  "153": [
+   [
+    "Feb\\.\\ 26,\\ 1938",
+    "Feb. 25, 1938"
+   ]
+  ],
+  "188": [
+   [
+    "Nov\\.i,\\ 191\\)\\~\\),",
+    "Nov. 4, 1969,"
+   ]
+  ],
+  "189": [
+   [
+    "Record,\\ y\\.\\ 17613",
+    "Record, p. 17613"
+   ]
+  ],
+  "190": [
+   [
+    "32£\\ \\~\\-5!\\),",
+    "3255-59;"
+   ],
+   [
+    "9682\\-·81\\);",
+    "9682-86;"
+   ],
+   [
+    "J\\ ournal\\.p\\.\\ 240,\\ Rec0\\ d,",
+    "Journal, p. 240, Record,"
+   ],
+   [
+    "Alig\\.\\ 23,\\ 1912,\\ 62\\-2,\\ Journal,\\ p\\.\\ 6;\\ \\~1,",
+    "Aug. 23, 1912, 62-2, Journal, p. 621,"
+   ],
+   [
+    "p\\.\\ 99f\\)0;\\ ,",
+    "p. 9950;"
+   ],
+   [
+    "Rec\\ ord,",
+    "Record,"
+   ],
+   [
+    "July\\ I,\\ 1886",
+    "July 1, 1886"
+   ],
+   [
+    "Maj\\ S\\ dnd\\ 15,\\ 1914",
+    "May 6 and 15, 1914"
+   ]
+  ],
+  "198": [
+   [
+    "W04,",
+    "1904,"
+   ]
+  ],
+  "203": [
+   [
+    "June\\ 19,\\ 1880,\\ 51\\-1",
+    "June 19, 1890, 51-1"
+   ]
+  ],
+  "243": [
+   [
+    "584\\-5\\?i5,",
+    "584-585,"
+   ],
+   [
+    "6\\-07;",
+    "6307;"
+   ]
+  ],
+  "249": [
+   [
+    "94\\-·2",
+    "94-2"
+   ],
+   [
+    "13515\\.\\ 13520",
+    "13515, 13520"
+   ],
+   [
+    "Nov\\.\\ 4,\\ 1069",
+    "Nov. 4, 1969"
+   ]
+  ],
+  "252": [
+   [
+    "584\\-85\\.\\ Record",
+    "584-85, Record"
+   ],
+   [
+    "p\\.\\ 153\\.\\ Record",
+    "p. 153, Record"
+   ]
+  ],
+  "257": [
+   [
+    "p\\.p\\.\\ 4196",
+    "pp. 4196"
+   ],
+   [
+    "Oct:\\ 17",
+    "Oct. 17"
+   ],
+   [
+    "p\\.\\ 13331,\\ Oct\\.\\ 8",
+    "p. 13331; Oct. 8"
+   ],
+   [
+    "p\\.\\ 108\\.53;\\ Aug\\.\\ 3,\\ 19·19,",
+    "p. 10853; Aug. 3, 1949,"
+   ],
+   [
+    "6518\\-\\~9;",
+    "6518-19;"
+   ],
+   [
+    "1929,\\ \\)\\ 70\\-:2,",
+    "1929, 70-2,"
+   ],
+   [
+    "pr\\.'\\ 4670\\-71",
+    "pp. 4670-71"
+   ],
+   [
+    "4695!",
+    "4695;"
+   ],
+   [
+    "10\\-2,\\ Record,\\ p\\.\\ \\~060,",
+    "70-2, Record, p. 2060;"
+   ],
+   [
+    "Journa\\ ,\\ p\\.\\ 35",
+    "Journal, p. 35"
+   ],
+   [
+    "p\\.\\ 517,\\ May\\ 24",
+    "p. 517; May 24"
+   ],
+   [
+    "8922,\\ Mar\\.\\ 20,\\ 1922",
+    "8922; Mar. 20, 1922"
+   ],
+   [
+    "Feb\\.\\ 2\\ 2,\\ 1913",
+    "Feb. 22, 1913"
+   ],
+   [
+    "191\\ 2,\\ 62\\-2",
+    "1912, 62-2"
+   ],
+   [
+    "pp\\.\\ 2\\ 624\\-28",
+    "pp. 2624-28"
+   ],
+   [
+    "Record,\\ \\~\\.\\ 4488",
+    "Record, p. 4488"
+   ]
+  ],
+  "259": [
+   [
+    "11\\ ecord,",
+    "Record,"
+   ],
+   [
+    "48\\-2,\\ ,\\ Journal",
+    "48-2, Journal"
+   ]
+  ],
+  "273": [
+   [
+    "74\\-1,\\ ,\\ Journal",
+    "74-1, Journal"
+   ]
+  ],
+  "280": [
+   [
+    "Aug\\.\\ 24,\\ 1905",
+    "Aug. 24, 1935"
+   ]
+  ],
+  "342": [
+   [
+    "D9C\\.\\ 4",
+    "Dec. 4"
+   ]
+  ],
+  "354": [
+   [
+    "Dec\\.n,\\ 1980",
+    "Dec. 11, 1980"
+   ]
+  ],
+  "365": [
+   [
+    "1\\\\\\)34,\\ 73\\-Z,",
+    "1934, 73-2,"
+   ]
+  ],
+  "367": [
+   [
+    "p\\.\\ 2315,\\ Record,\\ p\\.\\ 4693",
+    "p. 238, Record, p. 4693"
+   ],
+   [
+    "1292\\-·93",
+    "1292-93"
+   ],
+   [
+    "pp\\.\\ 15607,\\ 8611\\-19",
+    "pp. 8607, 8611-19"
+   ],
+   [
+    "p\\.\\ Hi3,",
+    "p. 153,"
+   ]
+  ]
+ },
+ "fn_text": {
+  "10": "31 U.S.C. 1105(a).",
+  "11": "31 U.S.C. 1107."
+ },
+ "tokens": {
+  "generallegislation": "general legislation",
+  "to-as": "to—as",
+  "ifit": "if it",
+  "bill-the": "bill—the",
+  "German~ness,": "Germaneness,",
+  "179-18l.": "179-181.",
+  "161-17l.": "161-171.",
+  "carryon": "carry on",
+  "coinage-changing": "coinage—changing",
+  "assi,stance": "assistance",
+  "order-the": "order—the",
+  "payor": "pay or",
+  "bil1.": "bill.",
+  "c0uld": "could",
+  "comrnittee": "committee",
+  "ifthe": "if the",
+  "m?nager": "manager",
+  "lO-percent": "10-percent",
+  "JUly": "July",
+  "bilL": "bill.",
+  "50-5l.": "50-51.",
+  "Bills-When": "Bills—When",
+  "Bills-": "Bills—",
+  "Appropriations-Hearings": "Appropriations—Hearings",
+  "Estimates-Definition": "Estimates—Definition",
+  "Amendment-May": "Amendment—May",
+  "Authorized-From": "Authorized—From",
+  "of-Not": "of—Not",
+  "Items-Passed": "Items—Passed",
+  "Language-Strike": "Language—Strike",
+  "Language-Germaneness": "Language—Germaneness",
+  "Reappropriations-Out": "Reappropriations—Out",
+  "Authorization-Interpretation": "Authorization—Interpretation",
+  "generallegisla-": "general legisla-",
+  "existinglaw.": "existing law."
+ },
+ "seqs": [
+  [
+   [
+    "germane",
+    "ness"
+   ],
+   [
+    "germaneness"
+   ]
+  ],
+  [
+   [
+    "germane",
+    "ness"
+   ],
+   [
+    "germaneness"
+   ]
+  ],
+  [
+   [
+    "germane",
+    "ness"
+   ],
+   [
+    "germaneness"
+   ]
+  ],
+  [
+   [
+    "germane",
+    "ness"
+   ],
+   [
+    "germaneness"
+   ]
+  ],
+  [
+   [
+    "subs",
+    "i-",
+    "dies."
+   ],
+   [
+    "subsidies."
+   ]
+  ],
+  [
+   [
+    "in",
+    "ten",
+    "t."
+   ],
+   [
+    "intent."
+   ]
+  ],
+  [
+   [
+    "i\"uised",
+    "fttS"
+   ],
+   [
+    "raised",
+    "as"
+   ]
+  ],
+  [
+   [
+    "appr",
+    ")priatioLl"
+   ],
+   [
+    "appropriation"
+   ]
+  ],
+  [
+   [
+    "undf",
+    "r"
+   ],
+   [
+    "under"
+   ]
+  ],
+  [
+   [
+    "2",
+    "0'",
+    "clock"
+   ],
+   [
+    "2",
+    "o'clock"
+   ]
+  ],
+  [
+   [
+    "wa'\"'",
+    "'lsserted"
+   ],
+   [
+    "was",
+    "asserted"
+   ]
+  ],
+  [
+   [
+    "instru,",
+    "-ions."
+   ],
+   [
+    "instructions."
+   ]
+  ],
+  [
+   [
+    "increasiL",
+    "6"
+   ],
+   [
+    "increasing"
+   ]
+  ],
+  [
+   [
+    "V",
+    "ote"
+   ],
+   [
+    "Vote"
+   ]
+  ],
+  [
+   [
+    "N",
+    "a-"
+   ],
+   [
+    "Na-"
+   ]
+  ],
+  [
+   [
+    "-",
+    "even"
+   ],
+   [
+    "—",
+    "even"
+   ]
+  ],
+  [
+   [
+    "gener-",
+    "allegislation"
+   ],
+   [
+    "general",
+    "legislation"
+   ]
+  ],
+  [
+   [
+    "order-",
+    "as"
+   ],
+   [
+    "order—as"
+   ]
+  ],
+  [
+   [
+    "Bills-",
+    "When"
+   ],
+   [
+    "Bills—When"
+   ]
+  ],
+  [
+   [
+    "....",
+    "\"",
+    "An"
+   ],
+   [
+    "....\"",
+    "An"
+   ]
+  ]
+ ],
+ "cite_fixes": {
+  "238.21": {
+   "pages": [
+    [
+     7946,
+     7946
+    ]
+   ],
+   "note": "Riddick's prints p. 1946, but the Senate's pages for May 6, 1924 run from 7903 to 7947, so the printed number has lost its first digit. The page shown is p. 7946, where Senator Jones makes the point of order that an amendment proposes an appropriation not estimated for, and the Chair sustains it: what the footnote describes."
+  },
+  "238.34": {
+   "dates": [
+    [
+     1910,
+     6,
+     21
+    ]
+   ],
+   "note": "Riddick's prints “June 21, 1903,” but its session (61-2) is 1910, and Congress was not sitting on June 21, 1903. Page 8616 is in the Senate's proceedings for June 21, 1910, so the year is a misprint."
+  },
+  "243.51": {
+   "dates": [
+    [
+     1908,
+     3,
+     21
+    ]
+   ],
+   "note": "Riddick's prints “Feb. 21, 1908,” but the Senate's pages for that day run from 2271 to 2297. Pages 3699–3709 are in the Senate's proceedings for March 21, 1908 (footnote 262 also cites March 21, 1908, p. 3709), so the month is a misprint."
+  },
+  "243.59": {
+   "dates": [
+    [
+     1896,
+     5,
+     20
+    ],
+    [
+     1896,
+     5,
+     25
+    ]
+   ],
+   "note": "Riddick's prints “1986,” but its session (54-1) is 1896. Page 5459 is in the Senate's proceedings for May 20, 1896 and p. 5682 in those for May 25, 1896, so the year is a misprint."
+  },
+  "243.68": {
+   "pages": [
+    [
+     3089,
+     3089
+    ]
+   ],
+   "note": "Riddick's prints p. 3461, but that page is in the House's proceedings for April 20, 1892. The Senate's pages for April 8, 1892 run from 3074 to 3096; on p. 3089 Senator Allison makes the point of order that an amendment was not estimated for, and the Vice President holds it well taken: what the footnote describes. The page shown is p. 3089; the printed number is probably a misprint."
+  },
+  "257.1": {
+   "pages": [
+    [
+     9299,
+     9299
+    ]
+   ],
+   "note": "Riddick's prints p. 8299, but that page is in the House's proceedings for May 8, 1914. The Senate's pages for May 27, 1914 run from 9278 to 9319, and p. 9299 is among them, so the first digit is probably a misprint; the page shown is p. 9299."
+  },
+  "257.220": {
+   "pages": [
+    [
+     9299,
+     9299
+    ],
+    [
+     9307,
+     9308
+    ],
+    [
+     9309,
+     9310
+    ]
+   ],
+   "note": "Riddick's prints p. 8299, but that page is in the House's proceedings for May 8, 1914. The Senate's pages for May 27, 1914 run from 9278 to 9319, and p. 9299 is among them, so the first digit is probably a misprint; the pages shown are pp. 9299, 9307–08 and 9309–10."
+  },
+  "257.302": {
+   "dates": [
+    [
+     1906,
+     4,
+     24
+    ],
+    [
+     1906,
+     4,
+     25
+    ]
+   ],
+   "note": "Riddick's prints “1905,” but its session (59-1) is 1906, and Congress was not sitting in April 1905. Page 5791 is in the Senate's proceedings for April 24, 1906, and pp. 5810 and 5815 in those for April 25, 1906, so the year is a misprint."
+  },
+  "262.10": {
+   "dates": [
+    [
+     1925,
+     2,
+     28
+    ]
+   ],
+   "note": "Riddick's prints “Jan. 21, 1925,” but this Journal page and the Record pages cited with it (pp. 4974–76) are in the Senate's proceedings for February 28, 1925, where the Senate debates points of order against amendments to an appropriation bill. The date is probably a misprint."
+  },
+  "262.11": {
+   "dates": [
+    [
+     1925,
+     2,
+     28
+    ]
+   ],
+   "note": "Riddick's prints “Jan. 21, 1925,” but the Senate's pages for that day run from 2186 to 2230. Pages 4974–4976 are in the Senate's proceedings for February 28, 1925, where the Senate debates points of order against amendments to an appropriation bill, so the date is probably a misprint."
+  },
+  "324.0": {
+   "dates": [
+    [
+     1958,
+     4,
+     21
+    ]
+   ],
+   "note": "Riddick's prints May 13, 1958, but the Senate's pages for that day run from 8500 to 8583. Pages 6803 and 6808–6809 are in the Senate's proceedings for April 21, 1958, and are shown here as printed; they hold debate on farm programs, not the amendment this item describes (to reduce permanent indefinite appropriations by the interest the Treasury collects on Federal deposits in commercial banks). That amendment was not found on either day, so the citation could not be checked."
+  },
+  "54.2": {
+   "dates": [
+    [
+     1934,
+     5,
+     21
+    ],
+    [
+     1934,
+     5,
+     29
+    ]
+   ],
+   "note": "Riddick's gives no date for this citation, only the bill (H.R. 8617, the legislative branch appropriation bill for 1935) and the session. Pages 9155–9157 are in the House's proceedings for May 21, 1934, where Representative Ludlow calls up the bill with the Senate's amendments, and p. 9861 is in the House's proceedings for May 29, 1934, where he submits the conference report on it. These are House pages, as the footnote's subject (a conflict between the two Houses over salaries) suggests."
+  },
+  "61.0": {
+   "pages": [
+    [
+     21496,
+     21500
+    ]
+   ],
+   "note": "Riddick's prints “pp. 21496-50,” a range that runs backwards; it probably means pp. 21496–500. Those pages are in the Senate's proceedings for June 29, 1977, where a point of order is raised against an amendment to the appropriation bill (p. 21499), and are shown here; the debate on it continues on pp. 21501–21502."
+  },
+  "232.3": {
+   "dates": [
+    [
+     1972,
+     5,
+     1
+    ]
+   ],
+   "note": "Riddick's prints only “see also pp. 15146-54,” with no date: these are the pages around p. 15148 of May 1, 1972, cited just before, and are in the Senate's proceedings for that day (footnote 362 cites the same pages, “May 1, 1972, 92-2, Record, pp. 15146-54”)."
+  },
+  "355.1": {
+   "dates": [
+    [
+     1982,
+     3,
+     31
+    ]
+   ],
+   "note": "Riddick's prints no date here, only “97-2, Record, pp. 6167-70,” but the sentence before it names March 31, 1982, and these pages are in the Senate's proceedings for that day (footnote 67 cites the same pages with that date)."
+  },
+  "26.1": {
+   "why": "govinfo.gov's U.S. Serial Set lists this session's Senate Journal under Serial No. 3724, but that volume's scan is the House Journal for the session"
+  },
+  "190.40": {
+   "why": "govinfo.gov's U.S. Serial Set lists this session's Senate Journal under Serial No. 3724, but that volume's scan is the House Journal for the session"
+  },
+  "309.0": {
+   "why": "govinfo.gov's U.S. Serial Set lists this session's Senate Journal under Serial No. 3724, but that volume's scan is the House Journal for the session"
+  },
+  "311.0": {
+   "why": "govinfo.gov's U.S. Serial Set lists this session's Senate Journal under Serial No. 3724, but that volume's scan is the House Journal for the session"
+  },
+  "280.0": {
+   "sess": "74-1",
+   "note": "Riddick's prints the session as “74-4,” which does not exist: August 24, 1935 fell in the first session of the 74th Congress (74-1), whose Journal this page is from."
+  },
+  "195.2": {
+   "dates": [
+    [
+     1933,
+     2,
+     9
+    ]
+   ],
+   "note": "Riddick's prints “Feb. 5, 1932,” but page 184 of the 72-2 Journal is the Senate's proceedings for February 9, 1933. That page has the ruling the text describes: a point of order against an amendment to the War Department appropriation bill was sustained because the act it would carry out “was not passed during the present session of Congress.” (February 5, 1932 would be in the first session, 72-1, and its Journal page 184 is January 26, 1932, which has no such ruling.) The date is probably a misprint; the session and page are as printed."
+  },
+  "247.1": {
+   "dates": [
+    [
+     1933,
+     2,
+     9
+    ]
+   ],
+   "note": "Riddick's prints “Feb. 5, 1932,” but page 184 of the 72-2 Journal is the Senate's proceedings for February 9, 1933. That page has the ruling the text describes: a point of order against an amendment to the War Department appropriation bill was sustained because the act it would carry out “was not passed during the present session of Congress.” (February 5, 1932 would be in the first session, 72-1, and its Journal page 184 is January 26, 1932, which has no such ruling.) The date is probably a misprint; the session and page are as printed."
+  },
+  "67.15": {
+   "sess": "62-3",
+   "note": "Riddick's prints the session as “63-1,” but February 24, 1913 fell in the third session of the 62d Congress (62-3); pages 214–215 of the 63d Congress's first session are in October 1913. These pages are from the 62d Congress's third-session Journal."
+  },
+  "40.0": {
+   "pages": [
+    [
+     54,
+     54
+    ]
+   ],
+   "note": "Riddick's prints “Journal, p. 1054,” but the Senate Journal for this session (53-3) has only 272 pages. Page 54 is in the Senate's proceedings for January 16, 1895, the last of the three days the footnote names, so the “10” is probably a stray; page 54 is shown."
+  },
+  "259.41": {
+   "pages": [
+    [
+     54,
+     54
+    ]
+   ],
+   "note": "Riddick's prints “Journal, p. 1054,” but the Senate Journal for this session (53-3) has only 272 pages. Page 54 is in the Senate's proceedings for January 16, 1895, the last of the three days the footnote names, so the “10” is probably a stray; page 54 is shown."
+  },
+  "196.1": {
+   "pages": [
+    [
+     243,
+     243
+    ]
+   ],
+   "note": "Riddick's prints “Journal, p. 343,” but the Senate's proceedings in this session's Journal end on page 304 (March 3, 1913); page 343 is in the volume's index. The proceedings for February 27, 1913 run from page 238 to page 245, and page 243 is among them, so the first digit is probably a misprint; page 243 is shown."
+  },
+  "42.1": {
+   "pages": [
+    [
+     469,
+     469
+    ]
+   ],
+   "note": "Riddick's prints “Journal, p. 269,” but page 269 of this session's Journal is in the proceedings for April 29–30, 1890. The proceedings for August 15 and 16, 1890 begin on pages 467 and 468, and page 469 is in those for August 16, the day of the Record pages cited with it (pp. 8680–84), so the first digit is probably a misprint; page 469 is shown."
+  },
+  "257.387": {
+   "pages": [
+    [
+     469,
+     469
+    ]
+   ],
+   "note": "Riddick's prints “Journal, p. 269,” but page 269 of this session's Journal is in the proceedings for April 29–30, 1890. The proceedings for August 15 and 16, 1890 begin on pages 467 and 468, and page 469 is in those for August 16, the day of the Record pages cited with it (pp. 8680–84), so the first digit is probably a misprint; page 469 is shown."
+  },
+  "257.310": {
+   "note": "Page 446 of this Journal is in the Senate's proceedings for April 26 and 27, 1904, not April 25: the proceedings for April 25 end on page 435, and those for April 26 begin on page 436. The Record pages cited with it (pp. 5523–25) are in the proceedings for April 25. The page is shown as printed; it could not be matched to the footnote's date."
+  },
+  "190.24": {
+   "note": "Page 621 of this Journal holds the end of a sitting that ran past midnight into August 25, 1912 and the start of the proceedings for Monday, August 26. The proceedings for August 23, the date Riddick's gives (and the day of the Record pages cited with it, pp. 11656–60), are on the pages around 610–613. The page is shown as printed; it could not be matched to the footnote's date."
+  },
+  "238.36": {
+   "pages": [
+    [
+     3439,
+     3439
+    ]
+   ],
+   "note": "Riddick's prints “Record, p. 3449,” but page 3449 is the end of the day's business (nominations and adjournment) and has no ruling. The ruling is on page 3439: Mr. Hale makes the point of order that an amendment to the naval appropriation bill “proposes an additional appropriation which is not estimated for,” and the Vice President sustains it, as the Journal page cited with it (p. 318) records. The page number is probably a misprint, so page 3439 is shown."
+  }
+ },
+ "page_notes": {
+  "9155": "Page 9155 is in the House's proceedings for May 21, 1934, on the legislative branch appropriation bill (H.R. 8617) as returned from the Senate, so its running head reads “Congressional Record — House.” Riddick's cites it for the disagreement between the Houses over salaries.",
+  "9156": "Page 9156 is in the House's proceedings for May 21, 1934, on the legislative branch appropriation bill (H.R. 8617) as returned from the Senate, so its running head reads “Congressional Record — House.” Riddick's cites it for the disagreement between the Houses over salaries.",
+  "9157": "Page 9157 is in the House's proceedings for May 21, 1934, on the legislative branch appropriation bill (H.R. 8617) as returned from the Senate, so its running head reads “Congressional Record — House.” Riddick's cites it for the disagreement between the Houses over salaries.",
+  "9861": "Page 9861 is in the House's proceedings for May 29, 1934, where the conference report on the legislative branch appropriation bill (H.R. 8617) is submitted, so its running head reads “Congressional Record — House.”",
+  "2022": "Page 2022 is in the House's proceedings for February 28, 1939, so its running head reads “Congressional Record — House.”",
+  "2023": "Page 2023 is in the House's proceedings for February 28, 1939, so its running head reads “Congressional Record — House.”",
+  "6304": "Page 6304 is in the House's proceedings for June 24, 1937, so its running head reads “Congressional Record — House.”",
+  "6305": "Page 6305 is in the House's proceedings for June 24, 1937, so its running head reads “Congressional Record — House.”",
+  "6306": "Page 6306 is in the House's proceedings for June 24, 1937, so its running head reads “Congressional Record — House.”",
+  "6601": "Page 6601 is in the House's proceedings for June 30, 1937, so its running head reads “Congressional Record — House.”",
+  "6602": "Page 6602 is in the House's proceedings for June 30, 1937, so its running head reads “Congressional Record — House.”",
+  "1483": "Page 1483 is in the House's proceedings for March 11, 1880, so its running head reads “Congressional Record — House.”",
+  "1146": "Page 1146 is in the House's proceedings for February 2, 1881, so its running head reads “Congressional Record — House.”",
+  "949": "Page 949 is in the House's proceedings for January 23, 1885, so its running head reads “Congressional Record — House.”",
+  "950": "Page 950 is in the House's proceedings for January 23, 1885, so its running head reads “Congressional Record — House.”",
+  "951": "Page 951 is in the House's proceedings for January 23, 1885, so its running head reads “Congressional Record — House.”",
+  "952": "Page 952 is in the House's proceedings for January 23, 1885, so its running head reads “Congressional Record — House.”",
+  "953": "Page 953 is in the House's proceedings for January 23, 1885, so its running head reads “Congressional Record — House.”",
+  "954": "Page 954 is in the House's proceedings for January 23, 1885, so its running head reads “Congressional Record — House.”",
+  "955": "Page 955 is in the House's proceedings for January 23, 1885, so its running head reads “Congressional Record — House.”",
+  "957": "Page 957 is in the House's proceedings for January 23, 1885, so its running head reads “Congressional Record — House.”",
+  "958": "Page 958 is in the House's proceedings for January 23, 1885, so its running head reads “Congressional Record — House.”",
+  "959": "Page 959 is in the House's proceedings for January 23, 1885, so its running head reads “Congressional Record — House.”",
+  "960": "Page 960 is in the House's proceedings for January 23, 1885, so its running head reads “Congressional Record — House.”",
+  "961": "Page 961 is in the House's proceedings for January 23, 1885, so its running head reads “Congressional Record — House.”",
+  "962": "Page 962 is in the House's proceedings for January 23, 1885, so its running head reads “Congressional Record — House.”",
+  "7535": "Page 7535 is in the House's proceedings for June 27, 1953, so its running head reads “Congressional Record — House.”",
+  "7536": "Page 7536 is in the House's proceedings for June 27, 1953, so its running head reads “Congressional Record — House.”",
+  "15454": "Page 15454 is in the House's proceedings for July 1, 1960, so its running head reads “Congressional Record — House.”",
+  "15455": "Page 15455 is in the House's proceedings for July 1, 1960, so its running head reads “Congressional Record — House.”",
+  "10692": "Page 10692 is in the House's proceedings for July 1, 1957, so its running head reads “Congressional Record — House.”",
+  "11586": "Page 11586 is in the House's proceedings for July 2, 1956, so its running head reads “Congressional Record — House.”",
+  "6611": "Page 6611 is in the House's proceedings for June 30, 1937, so its running head reads “Congressional Record — House.”",
+  "10905": "Page 10905 is in the House's proceedings for September 28, 1918, so its running head reads “Congressional Record — House.”",
+  "10155": "Page 10155 is in the House's proceedings for June 28, 1916, so its running head reads “Congressional Record — House.”",
+  "5515": "Page 5515 is in the House's proceedings for March 4, 1915, so its running head reads “Congressional Record — House.”",
+  "rec/1915-03-04_p5515_5407_5524.pdf#5524": "Page 5524 is in the House's proceedings for March 4, 1915, so its running head reads “Congressional Record — House.”",
+  "rec/1915-03-04_p5515-5516_5407_5524.pdf#5524": "Page 5524 is in the House's proceedings for March 4, 1915, so its running head reads “Congressional Record — House.”",
+  "rec/1943-06-08_p5524-5558.pdf#5524": "Page 5524 is in the House's proceedings for June 8, 1943, so its running head reads “Congressional Record — House.”",
+  "5516": "Page 5516 is in the House's proceedings for March 4, 1915, so its running head reads “Congressional Record — House.”",
+  "11324": "Page 11324 is in the House's proceedings for June 29, 1914, so its running head reads “Congressional Record — House.”",
+  "11325": "Page 11325 is in the House's proceedings for June 29, 1914, so its running head reads “Congressional Record — House.”",
+  "11169": "Page 11169 is in the House's proceedings for August 17, 1912, so its running head reads “Congressional Record — House.”",
+  "10031": "Page 10031 is in the House's proceedings for August 1, 1912, so its running head reads “Congressional Record — House.”",
+  "8532": "Page 8532 is in the House's proceedings for July 1, 1912, so its running head reads “Congressional Record — House.”",
+  "8533": "Page 8533 is in the House's proceedings for July 1, 1912, so its running head reads “Congressional Record — House.”",
+  "5674": "Page 5674 is in the House's proceedings for June 30, 1892, so its running head reads “Congressional Record — House.”",
+  "8898": "Page 8898 is in the House's proceedings for September 24, 1888, so its running head reads “Congressional Record — House.”",
+  "8574": "Page 8574 is in the House's proceedings for September 13, 1888, so its running head reads “Congressional Record — House.”",
+  "8075": "Page 8075 is in the House's proceedings for August 29, 1888, so its running head reads “Congressional Record — House.”",
+  "6875": "Page 6875 is in the House's proceedings for July 26, 1888, so its running head reads “Congressional Record — House.”",
+  "5148": "Page 5148 is in the House's proceedings for June 11, 1942, so its running head reads “Congressional Record — House.”",
+  "4936": "Page 4936 is in the House's proceedings for May 21, 1937, so its running head reads “Congressional Record — House.”",
+  "2880": "Page 2880 is in the House's proceedings for February 8, 1917, so its running head reads “Congressional Record — House.”",
+  "22994": "Page 22994 is in the House's proceedings for July 14, 1977, so its running head reads “Congressional Record — House.”",
+  "22995": "Page 22995 is in the House's proceedings for July 14, 1977, so its running head reads “Congressional Record — House.”",
+  "5525": "Page 5525 is in the House's proceedings for June 8, 1943, so its running head reads “Congressional Record — House.”",
+  "5526": "Page 5526 is in the House's proceedings for June 8, 1943, so its running head reads “Congressional Record — House.”",
+  "5527": "Page 5527 is in the House's proceedings for June 8, 1943, so its running head reads “Congressional Record — House.”",
+  "5528": "Page 5528 is in the House's proceedings for June 8, 1943, so its running head reads “Congressional Record — House.”",
+  "9811": "Page 9811 is in the House's proceedings for June 20, 1935, so its running head reads “Congressional Record — House.”",
+  "11357": "Page 11357 is in the House's proceedings for June 20, 1930, so its running head reads “Congressional Record — House.”",
+  "9559": "Page 9559 is in the House's proceedings for July 22, 1953, so its running head reads “Congressional Record — House.”",
+  "9563": "Page 9563 is in the House's proceedings for July 22, 1953, so its running head reads “Congressional Record — House.”",
+  "12474": "Page 12474 is in the House's proceedings for June 13, 1960, so its running head reads “Congressional Record — House.”",
+  "12475": "Page 12475 is in the House's proceedings for June 13, 1960, so its running head reads “Congressional Record — House.”",
+  "12476": "Page 12476 is in the House's proceedings for June 13, 1960, so its running head reads “Congressional Record — House.”",
+  "12730": "Page 12730 is in the House's proceedings for June 15, 1960, so its running head reads “Congressional Record — House.”",
+  "12738": "Page 12738 is in the House's proceedings for June 15, 1960, so its running head reads “Congressional Record — House.”",
+  "12739": "Page 12739 is in the House's proceedings for June 15, 1960, so its running head reads “Congressional Record — House.”",
+  "4859": "Page 4859 is in the House's proceedings for February 13, 1931, so its running head reads “Congressional Record — House.”",
+  "7028": "Page 7028 is in the House's proceedings for June 18, 1902, so its running head reads “Congressional Record — House.”",
+  "7029": "Page 7029 is in the House's proceedings for June 18, 1902, so its running head reads “Congressional Record — House.”",
+  "7030": "Page 7030 is in the House's proceedings for June 18, 1902, so its running head reads “Congressional Record — House.”",
+  "7035": "Page 7035 is in the House's proceedings for June 18, 1902, so its running head reads “Congressional Record — House.”",
+  "7036": "Page 7036 is in the House's proceedings for June 18, 1902, so its running head reads “Congressional Record — House.”",
+  "7037": "Page 7037 is in the House's proceedings for June 18, 1902, so its running head reads “Congressional Record — House.”"
+ },
+ "jrn_search": {
+  "9.6": {
+   "pieces": [
+    {
+     "day": "1958-07-29",
+     "S": "H\\.\\s*J\\.\\s*Res\\.\\s*672",
+     "pick": 15368,
+     "span": [
+      15368,
+      15368
+     ]
+    },
+    {
+     "day": "1958-07-30",
+     "S": "H\\.\\s*J\\.\\s*Res\\.\\s*672",
+     "pick": 15513,
+     "span": [
+      15513,
+      15513
+     ]
+    },
+    {
+     "day": "1958-07-30",
+     "S": "H\\.\\s*J\\.\\s*Res\\.\\s*672",
+     "pick": 15564,
+     "span": [
+      15564,
+      15564
+     ]
+    }
+   ],
+   "note": "The footnote's Journal pages follow House Joint Resolution 672, amending the joint resolution making temporary appropriations for the fiscal year 1959. In the Record: on July 29, 1958 the House's message announces that it has passed the resolution (p. 15368); on July 30 the Senate takes it up at Senator Hayden's request and passes it (p. 15513), and later that day it is among the enrolled measures signed (p. 15564). Which of these the Journal's pp. 538, 542 and 561 record cannot be told without the Journal, so all are shown."
+  }
+ },
+ "daily_phrases": {
+  "23.0": {
+   "S": "\\braise\\W+a\\W+point\\W+of\\W+order\\W+under\\W+rule\\W+XV\\b"
+  },
+  "112.0": {
+   "S": "\\braise\\W+a\\W+point\\W+of\\W+order\\W+under\\W+rule\\W+XV\\b"
+  },
+  "222.0": {
+   "S": "\\braise\\W+a\\W+point\\W+of\\W+order\\W+under\\W+rule\\W+XV\\b"
+  },
+  "23.1": {
+   "S": "\\bsustain\\W+the\\W+decision\\W+of\\W+the\\W+Chair\\b"
+  },
+  "112.1": {
+   "S": "\\bsustain\\W+the\\W+decision\\W+of\\W+the\\W+Chair\\b"
+  },
+  "222.1": {
+   "S": "\\bsustain\\W+the\\W+decision\\W+of\\W+the\\W+Chair\\b"
+  },
+  "24.0": {
+   "S": "\\bShall\\W+the\\W+decision\\W+of\\W+the\\W+Chair\\W+stand\\b"
+  },
+  "113.0": {
+   "S": "\\bShall\\W+the\\W+decision\\W+of\\W+the\\W+Chair\\W+stand\\b"
+  },
+  "222.2": {
+   "S": "\\bShall\\W+the\\W+decision\\W+of\\W+the\\W+Chair\\W+stand\\b"
+  },
+  "106.0": {
+   "S": "\\bissue\\W+of\\W+germaneness\\W+on\\W+the\\W+Warner\\b"
+  },
+  "105.0": {
+   "S": [
+    "\\bvote\\W+on\\W+germaneness\\b",
+    "\\braise\\W+the\\W+defense\\W+of\\W+germaneness\\b"
+   ]
+  },
+  "349.0": {
+   "S": "\\bapproved\\W+by\\W+joint\\W+resolution\\b"
+  },
+  "350.0": {
+   "S": "\\bIf\\W+a\\W+point\\W+of\\W+order\\W+were\\W+made\\b"
+  }
+ },
+ "daily_pick": {
+  "349.0.S": 15559
+ },
+ "daily_confidence": {
+  "105.0.S.0": "probable",
+  "349.0.S": "probable"
+ },
+ "extra_notes": {
+  "260.8": "Page 146 of the Journal is in the Senate's proceedings for February 27, 1914, not February 24. The footnote cites the Record for both days (pp. 3833–43 are February 24, pp. 4009–11 February 27), so the Journal page goes with the second of them.",
+  "243.60": "Page 272 of the Journal is in the Senate's proceedings for April 30, 1896, not May 2. The footnote cites the Record for both days (pp. 4593–97 are April 30, p. 4715 May 2), so the Journal page goes with the first of them.",
+  "257.170": "The Journal's running head on page 440 reads “June 3.” In 1924 the Senate often kept one legislative day open over several calendar days, and the Journal heads its pages with the legislative day, so this is probably the same sitting as the Record page cited with it (p. 10688), which is in the proceedings for June 5, 1924.",
+  "234.0": "The page number printed at the top of this page reads “29284,” a printer's error: it is the page that follows page 29883 in the August 24, 1970 proceedings, page 29884.",
+  "257.389": "Page 2602 is where Mr. Farwell offers his amendment; the point of order against “the amendment of the Senator from Illinois” is raised on page 2608, later the same day, which is not part of this citation.",
+  "182.47": "No ruling on a point of order appears on page 3737, which is shown as Riddick's cites it. That day's rulings that amendments to the post-office appropriation bill were in order are on pages 3730–3731."
+ }
+}

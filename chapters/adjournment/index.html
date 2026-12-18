@@ -1,0 +1,1166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Riddick's: Adjournment</title>
+<meta name="claude:search" content="A reading edition of the Adjournment chapter of Riddick's Senate Procedure (1992). It opens on a contents page of the chapter's 56 topics; picking one starts the text there, and it runs on from topic to topic. Clicking any sentence shows what its footnote cites (Congressional Record and Senate Journal pages, Senate rules, the Constitution, the U.S. Code, the Statutes at Large) as PDF pages beside the text. It also has a chapter search, a citation index and copy-ready citations.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121418);--ink:light-dark(#17191e,#e8e8e5);--mute:light-dark(#5c616a,#a4a9b0);--line:light-dark(#e4e6ea,#2a2e35);--line2:light-dark(#cdd1d8,#3b4049);--panel:light-dark(#f5f6f8,#1a1d22);--acc:light-dark(#1e44c0,#9cb1ff);--accink:light-dark(#ffffff,#0c1230);--hov:light-dark(#f1f4fc,#1c2234);--sel:light-dark(#e0e8fc,#283359);--warn:light-dark(#9a3412,#fdba74);--warnbg:light-dark(#fdf1e7,#2c1f15);--infobg:light-dark(#eef2fc,#1a2033);--ok:light-dark(#166534,#86efac);--flash:light-dark(#fff0a3,#5a4a00);--serif:"Source Serif 4",Georgia,"Times New Roman",serif;--sans:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;--gut:max(2.2vw,16px)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html{scroll-padding-top:68px;-webkit-text-size-adjust:100%}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 var(--sans);overflow-x:clip}
+button,input{font:inherit;color:inherit}
+a{color:var(--acc)}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+h1{font:600 clamp(34px,5.2vw,52px)/1.05 var(--serif);letter-spacing:-.012em;margin:0 0 20px;text-wrap:balance}
+.src{font:500 15px/1.4 var(--sans);color:var(--mute);margin:0 0 12px}
+.nw{white-space:nowrap}
+.lead{font:17px/1.6 var(--sans);color:var(--mute);max-width:62ch;margin:0 0 28px}
+.lead b{color:var(--ink);font-weight:600}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:8px 20px;border-radius:10px;border:1px solid var(--line2);background:var(--bg);color:var(--ink);font:500 16px/1.25 var(--sans);text-decoration:none;cursor:pointer;text-align:left}
+.btn:hover{background:var(--hov)}
+.btn.primary{background:var(--acc);border-color:var(--acc);color:var(--accink)}
+.btn.primary:hover{filter:brightness(1.1)}
+
+/* top bar */
+.bar{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
+.bar .in{max-width:1480px;margin:0 auto;padding:0 var(--gut);min-height:58px;display:flex;align-items:center;gap:16px}
+.bt{flex:1;display:flex;flex-direction:column;line-height:1.25;overflow:hidden}
+.bt span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#bk{font:500 13px var(--sans);color:var(--mute)}
+#tp{font:600 16px var(--serif)}
+.tabs{display:flex;gap:4px;flex:none}
+.tabs button{position:relative;min-height:44px;padding:0 14px;border:0;border-radius:8px;background:none;color:var(--mute);font:500 15px var(--sans);cursor:pointer;white-space:nowrap}
+.tabs button:hover{color:var(--ink);background:var(--hov)}
+.tabs button[aria-current=true]{color:var(--ink);font-weight:600}
+.tabs button[aria-current=true]::after{content:"";position:absolute;left:12px;right:12px;bottom:-7px;height:2px;border-radius:2px;background:var(--acc)}
+.tabs .sm{display:none}
+.homebtn{flex:none;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 12px 0 10px;margin-left:-10px;border-radius:8px;color:var(--ink);text-decoration:none;font:500 15px var(--sans);white-space:nowrap}
+.homebtn:hover{background:var(--hov)}
+.homebtn svg{width:20px;height:20px;flex:none}
+.homebtn + .bt{border-left:1px solid var(--line);padding-left:16px}
+@media(max-width:639px){.bt{display:none}.tabs{flex:1}.tabs button{flex:1;padding:0 6px}.tabs .lg{display:none}.tabs .sm{display:inline}}
+@media(max-width:639px){.bar .in{gap:6px}.homebtn{padding:0 12px;margin-left:-6px}.homebtn .hl{display:none}}
+
+/* views */
+body[data-view=home] .layout{display:none}
+body:not([data-view=home]) #home{display:none}
+body[data-view=index] #read{display:none}
+body[data-view=read] #ixview{display:none}
+body:not([data-view=read]) #back{display:none}
+
+/* contents page */
+#home{max-width:1000px;margin:0 auto;padding:clamp(32px,6vw,72px) var(--gut) 8px}
+.ctas{display:flex;flex-wrap:wrap;gap:10px;align-items:stretch}
+#cont{flex-direction:column;align-items:flex-start;max-width:100%}
+#cont .k{font-weight:600}
+#cont .v{font-size:14px;font-weight:400;opacity:.9;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#loadstate{font-size:14px;color:var(--mute);margin:12px 0 0}
+.stats{display:flex;flex-wrap:wrap;gap:8px 28px;list-style:none;margin:28px 0 0;padding:20px 0 0;border-top:1px solid var(--line);color:var(--mute);font-size:15px}
+.stats b{font:600 21px var(--serif);color:var(--ink);margin-right:6px}
+.find{margin:44px 0 0}
+.find label{display:block;font:600 16px var(--sans);margin:0 0 8px}
+.qwrap{position:relative}
+.qwrap svg{position:absolute;left:16px;top:50%;width:20px;height:20px;margin-top:-10px;color:var(--mute);pointer-events:none}
+#q{width:100%;min-height:52px;padding:10px 16px 10px 48px;font-size:17px;border:1px solid var(--line2);border-radius:12px;background:var(--bg)}
+#q:focus{border-color:var(--acc)}
+.lh{font:600 clamp(24px,2.6vw,28px)/1.2 var(--serif);margin:48px 0 0;padding:0 0 12px;border-bottom:1px solid var(--ink)}
+#nomatch{color:var(--mute);margin:14px 0 0}
+.az{columns:2 360px;column-gap:56px}
+.grp{break-inside:avoid;padding-top:20px}
+.grp.opening{padding-top:12px}
+.grp h3{font:600 24px/1 var(--serif);margin:0 0 6px;padding:0 0 8px;border-bottom:1px solid var(--line)}
+.tl{list-style:none;margin:0;padding:0}
+.tl a{display:flex;align-items:baseline;gap:16px;min-height:44px;padding:10px;margin:0 -10px;border-radius:8px;text-decoration:none;color:var(--ink)}
+.tl a:hover{background:var(--hov)}
+.tl .t{flex:1;font:17px/1.35 var(--serif)}
+.tl .pg{flex:none;font:500 14px var(--sans);color:var(--mute);font-variant-numeric:tabular-nums}
+.tl a[aria-current=true]{background:var(--sel)}
+.tl a[aria-current=true] .t{font-weight:600}
+.hd .tl li.mj{border-bottom:1px solid var(--line);margin:0 0 6px}
+.hd .tl li.mj .t{font:600 22px/1.25 var(--serif)}
+.hd .tl li.sh a{padding-left:34px}
+.hd .tl li.sh .t{font-size:16px}
+#results{margin:0 0 8px}
+#results .rc{font-size:15px;color:var(--mute);margin:12px 0 4px}
+#results ol{list-style:none;margin:0;padding:0}
+#results li button{display:block;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);padding:12px 8px;cursor:pointer;font:16px/1.5 var(--serif);color:var(--ink)}
+#results li button:hover{background:var(--hov)}
+#results .w{display:block;font:600 13px/1.4 var(--sans);color:var(--mute);margin-bottom:3px}
+mark{background:var(--flash);color:inherit;border-radius:2px;padding:0 1px}
+
+/* reading page and citation index */
+.layout{max-width:1480px;margin:0 auto;padding:0 var(--gut) 56px;display:grid;grid-template-columns:minmax(0,1fr);gap:clamp(28px,4vw,64px);align-items:start}
+@media(min-width:900px){.layout{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}#viewer{position:sticky;top:74px;max-height:calc(100vh - 90px);overflow:auto;margin-top:clamp(24px,4vw,48px)}}
+.chead{padding:clamp(24px,4vw,48px) 0 0;max-width:34em;font-size:18px}
+.chead h1{margin-bottom:32px}
+#text{max-width:34em;font-size:18px}
+#text section.sec+section.sec{margin-top:52px;padding-top:40px;border-top:1px solid var(--line)}
+#text h2{font:600 clamp(23px,2.1vw,27px)/1.2 var(--serif);margin:0 0 .8em;text-wrap:balance}
+#text p{font:1em/1.72 var(--serif);margin:0 0 1em;text-indent:1.5em}
+#text h2+p{text-indent:0}
+#text p.item{text-indent:-1em;padding-left:2.5em;margin-bottom:.5em}
+#text p.see{text-indent:0;font-size:.92em;font-style:italic;color:var(--mute)}
+#text p.form{text-indent:0;padding-left:1.2em;border-left:2px solid var(--line2);font-size:.95em}
+#text p.form.ctr{text-align:center;padding-left:0;border-left:0;font-style:italic;color:var(--mute)}
+#text p.lab{text-indent:0;text-align:center;font-style:italic;color:var(--mute);margin:1.4em 0 .7em}
+#text p.lab.date{text-align:left;font-style:normal;font-weight:600;color:var(--ink);margin:1.3em 0 .5em}
+#text h2.major{font-size:clamp(27px,2.6vw,33px)}
+#text h2.sh{font-size:clamp(20px,1.8vw,22px)}
+#text section.sec+section.lv3{margin-top:2.4em;padding-top:0;border-top:0}
+#text section.gh+section.sec{margin-top:0;padding-top:0;border-top:0}
+hr.formrule{border:0;border-top:1px solid var(--line);margin:1.5em 30%}
+@media(max-width:600px){#text,.chead{font-size:17px}#text p{line-height:1.68}}
+.cl{cursor:pointer;border-radius:3px;padding:1px 0;box-decoration-break:clone;-webkit-box-decoration-break:clone;transition:background-color .12s}
+.cl:hover{background:var(--hov)}
+.cl[aria-pressed=true]{background:var(--sel);box-shadow:0 2px 0 var(--acc)}
+.cl sup{font:500 13px var(--sans);color:var(--mute);padding-left:2px;vertical-align:super;line-height:0}
+.pb{display:inline-block;font:500 13px/1 var(--sans);font-style:normal;color:var(--mute);border:1px solid var(--line2);border-radius:4px;padding:2px 5px;margin:0 4px;vertical-align:2px;text-indent:0}
+h2 .pb{margin:0 10px 0 0;vertical-align:4px}
+.law,.xref{font:inherit;color:var(--acc);background:none;border:0;padding:0;margin:0;cursor:pointer;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px;text-indent:0}
+.law[aria-pressed=true],.xref[aria-pressed=true]{background:var(--sel);color:var(--ink);text-decoration:none;border-radius:3px}
+#text h2 .law{color:inherit;text-decoration-color:var(--acc);text-decoration-thickness:2px;text-underline-offset:6px}
+#text h2 .law:hover{color:var(--acc)}
+a.xref{font-style:normal}
+.flash{animation:fl 2.2s ease-out}
+@keyframes fl{0%,40%{background:var(--flash)}100%{background:transparent}}
+
+/* sources panel */
+#viewer{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px 22px 24px}
+.vtop{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+.quote{font:italic 16px/1.5 var(--serif);margin:0 0 12px;color:var(--mute)}
+.close{flex:none;min-height:44px;padding:0 16px;border-radius:10px;border:1px solid var(--line2);background:var(--bg);font-weight:500;cursor:pointer}
+.fnlabel{font:600 14px var(--sans);color:var(--mute);margin:0 0 6px}
+.mq{font:italic 16px/1.5 var(--serif);margin:0 0 8px}
+.fntext{font:17px/1.85 var(--serif);margin:0 0 18px;padding-bottom:18px;border-bottom:1px solid var(--line2)}
+.ref{font:inherit;color:var(--acc);background:none;border:0;padding:3px 2px;margin:0;cursor:pointer;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px;text-align:left}
+.ref[aria-pressed=true]{color:var(--ink);background:var(--sel);border-radius:3px;text-decoration:none;box-shadow:0 2px 0 var(--acc)}
+.ibid{color:var(--mute)}
+#viewer h2{font:600 24px/1.2 var(--serif);margin:0 0 4px}
+.sub{color:var(--mute);margin:0 0 14px;font-size:15px}
+.flagnote,.infonote{font-size:15px;line-height:1.5;border-radius:8px;padding:10px 14px;margin:0 0 10px}
+.flagnote{color:var(--warn);background:var(--warnbg)}
+.infonote{background:var(--infobg)}
+.acts{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 8px}
+.acts a,.acts button{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:10px;font:500 15px var(--sans);text-decoration:none;border:1px solid var(--line2);color:var(--ink);background:var(--bg);cursor:pointer}
+.acts a:hover,.acts button:hover{background:var(--hov)}
+.acts .primary,.acts .primary:hover{background:var(--acc);border-color:var(--acc);color:var(--accink)}
+.said{font-size:14px;color:var(--mute);margin:0 0 8px;min-height:1.2em;overflow-wrap:anywhere}
+.said .sel{user-select:all;color:var(--ink);background:var(--bg);padding:2px 4px;border-radius:4px}
+.pstate{font-size:14px;color:var(--mute);margin:6px 0}
+.pages{display:grid;gap:16px}
+.pages figure{margin:0;overflow:auto;background:#fff;border-radius:6px;box-shadow:0 1px 2px rgba(0,0,0,.08),0 4px 16px rgba(0,0,0,.08)}
+.sheet{background:#fff;aspect-ratio:8.5/11;width:100%}
+.zoom .sheet{width:220%}
+.sheet canvas{display:block;width:100%;height:100%}
+.pages figcaption{font-size:13px;color:#5b5f66;padding:7px 12px;background:#fff;border-top:1px solid #e6e7ea;position:sticky;left:0}
+details{margin-top:16px;font-size:15px}
+summary{cursor:pointer;min-height:44px;display:flex;align-items:center;color:var(--mute);font-weight:500}
+ul.checks{list-style:none;padding:0;margin:4px 0 0}
+.checks li{padding:3px 0 3px 26px;position:relative}
+.checks li::before{position:absolute;left:0;font-weight:700}
+.checks .y::before{content:"✓";color:var(--ok)}
+.checks .n::before{content:"!";color:var(--warn);left:6px}
+.flaghint{color:var(--mute);margin:10px 0 0}
+.empty{color:var(--mute);margin:0}
+.scrim{display:none}
+@media(max-width:899px){
+ #viewer{position:fixed;left:0;right:0;bottom:0;height:88vh;height:88dvh;overflow:auto;z-index:30;border:0;border-radius:18px 18px 0 0;padding:12px 18px 28px;box-shadow:0 -12px 32px rgba(0,0,0,.25);transform:translateY(105%);transition:transform .25s ease;visibility:hidden}
+ #viewer.open{transform:none;visibility:visible}
+ #viewer::before{content:"";display:block;width:40px;height:4px;border-radius:2px;background:var(--line2);margin:0 auto 12px}
+}
+.scrim.open{display:block;position:fixed;inset:0;background:rgba(0,0,0,.35);z-index:29}
+@media(min-width:900px){.close,.quote{display:none}}
+
+/* back button */
+#back{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);z-index:25;min-height:46px;padding:0 20px;border-radius:23px;border:0;background:var(--ink);color:var(--bg);font:500 15px var(--sans);box-shadow:0 8px 24px rgba(0,0,0,.25);cursor:pointer;max-width:calc(100vw - 32px);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+
+/* citation index */
+#ixview{padding-top:clamp(24px,4vw,48px)}
+#ixview h2{font:600 clamp(32px,4vw,44px)/1.05 var(--serif);margin:0 0 14px}
+.ixfind{display:block;max-width:520px;margin:0 0 16px}
+.ixfind span{display:block;font:600 15px var(--sans);margin:0 0 6px}
+#ixq{width:100%;min-height:48px;font-size:16px;padding:8px 14px;border-radius:10px;border:1px solid var(--line2);background:var(--bg)}
+#ixq:focus{border-color:var(--acc)}
+.ixnav{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 8px;padding:0;list-style:none}
+.ixnav a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:1px solid var(--line2);border-radius:22px;text-decoration:none;color:var(--ink);font-size:15px}
+.ixnav a:hover{background:var(--hov)}
+#ixview h3{font:600 23px/1.2 var(--serif);margin:36px 0 8px;scroll-margin-top:72px}
+#ixview h3 span{color:var(--mute);font:500 14px var(--sans);margin-left:8px}
+table.ix{border-collapse:collapse;width:100%;font-size:15px}
+.ix th{text-align:left;font-size:13px;color:var(--mute);font-weight:600;border-bottom:1px solid var(--ink);padding:8px}
+.ix td{border-bottom:1px solid var(--line);padding:4px 8px;vertical-align:top}
+.ix td:first-child{white-space:nowrap;color:var(--mute);font-variant-numeric:tabular-nums;padding-top:10px}
+.ix .ixc{font:inherit;color:var(--acc);background:none;border:0;padding:6px 0;text-align:left;cursor:pointer;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px;min-height:36px}
+.ix .ixc[aria-pressed=true]{color:var(--ink);background:var(--sel);text-decoration:none}
+.ix .by a{display:inline-block;padding:6px 3px;min-width:24px}
+.ix tr[hidden]{display:none}
+@media(max-width:600px){.ix td:first-child{white-space:normal}table.ix{font-size:14px}}
+
+footer{max-width:1480px;margin:48px auto 0;padding:28px var(--gut) 72px;border-top:1px solid var(--line);color:var(--mute);font-size:14px;line-height:1.6}
+body[data-view=home] footer{max-width:1000px}
+footer p{margin:0 0 10px;max-width:90ch}
+footer a{color:inherit}
+.src a{color:inherit;text-decoration-color:var(--line2);text-underline-offset:3px}
+.src a:hover{color:var(--acc);text-decoration-color:currentColor}
+.endnav{max-width:34em;margin:64px 0 0;padding:28px 0 0;border-top:1px solid var(--line)}
+.endnav p{margin:0 0 16px;font:18px/1.5 var(--serif);color:var(--mute)}
+.endnav p b{color:var(--ink);font-weight:600}
+@media(prefers-reduced-motion:reduce){#viewer,.cl{transition:none}.flash{animation:none;outline:3px solid var(--acc)}}
+</style>
+</head>
+<body data-view="home">
+<header class="bar"><div class="in">
+ <a class="homebtn" href="https://claude.ai/artifact/87hiW6ARzYdRLaLfUNR2H1" aria-label="All chapters" title="All chapters of Riddick's Senate Procedure"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5.5 9v11h4.5v-6h4v6h4.5V9"/></svg><span class="hl">All chapters</span></a>
+ <div class="bt"><span id="bk">Riddick's Senate Procedure (1992)</span><span id="tp">Adjournment</span></div>
+ <nav class="tabs" aria-label="Views"><button id="tab-home" aria-current="true">Contents</button><button id="tab-read" aria-current="false">Read</button><button id="tab-index" aria-current="false"><span class="lg">Citation index</span><span class="sm">Index</span></button></nav>
+</div></header>
+
+<section id="home" aria-label="Contents">
+ <p class="src"><a href="https://claude.ai/artifact/87hiW6ARzYdRLaLfUNR2H1">Riddick's Senate Procedure (1992)</a> · <span class="nw">pages 1–23</span></p>
+ <h1>Adjournment</h1>
+ <p class="lead">Pick a topic to start reading there. The chapter runs on from one topic to the next, so you can keep scrolling. <b>Click any sentence</b> to see what its footnote cites, shown as the original printed pages beside the text.</p>
+ <div class="ctas"><button id="cont" class="btn primary" hidden><span class="k">Continue reading</span><span class="v" id="contv"></span></button><button id="start" class="btn primary">Start reading</button></div>
+ <p id="loadstate" role="status">Loading citations…</p>
+ <ul class="stats"><li><b>56</b>topics</li><li><b>129</b>footnotes</li><li><b>356</b>citations</li><li><b>241</b>source PDFs</li></ul>
+ <div class="find">
+  <label for="q">Search the chapter</label>
+  <div class="qwrap"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg><input id="q" type="search" placeholder="Words in the text or the footnotes" autocomplete="off" spellcheck="false"></div>
+ </div>
+ <h2 class="lh">Topics</h2>
+ <p id="nomatch" hidden>No topic titles match.</p>
+ <div id="toclist">
+<div class="az hd">
+<section class="grp opening" aria-label="Introduction"><ol class="tl"><li><a href="#introduction" data-id="introduction" data-full="Introduction"><span class="t">Introduction</span><span class="pg">1</span></a></li></ol></section>
+<section class="grp" aria-label="Rule XXII, Paragraph 1"><ol class="tl"><li class="mj"><a href="#rule-xxii-paragraph-1" data-id="rule-xxii-paragraph-1" data-full="Rule XXII, Paragraph 1"><span class="t">Rule XXII, Paragraph 1</span><span class="pg">1</span></a></li></ol></section>
+<section class="grp" aria-label="Congressional Adjournment (2 U.S.C. 198)"><ol class="tl"><li class="mj"><a href="#congressional-adjournment-2-u-s-c-198" data-id="congressional-adjournment-2-u-s-c-198" data-full="Congressional Adjournment (2 U.S.C. 198)"><span class="t">Congressional Adjournment (2 U.S.C. 198)</span><span class="pg">2</span></a></li></ol></section>
+<section class="grp" aria-label="Adjourn"><ol class="tl"><li class="mj"><a href="#adjourn" data-id="adjourn" data-full="Adjourn"><span class="t">Adjourn</span><span class="pg">2</span></a></li><li><a href="#adjournment-absence-of-quorum" data-id="adjournment-absence-of-quorum" data-full="Adjourn — Adjournment, Absence of Quorum"><span class="t">Adjournment, Absence of Quorum</span><span class="pg">2</span></a></li><li><a href="#adjournment-is-unconditional" data-id="adjournment-is-unconditional" data-full="Adjourn — Adjournment Is Unconditional"><span class="t">Adjournment Is Unconditional</span><span class="pg">2</span></a></li><li><a href="#adjourn-motion-to" data-id="adjourn-motion-to" data-full="Adjourn — Adjourn, Motion To"><span class="t">Adjourn, Motion To</span><span class="pg">3</span></a></li><li class="sh"><a href="#amendments-out-of-order" data-id="amendments-out-of-order" data-full="Adjourn, Motion To — Amendments Out of Order"><span class="t">Amendments Out of Order</span><span class="pg">3</span></a></li><li class="sh"><a href="#business-must-intervene" data-id="business-must-intervene" data-full="Adjourn, Motion To — Business Must Intervene"><span class="t">Business Must Intervene</span><span class="pg">3</span></a></li><li class="sh"><a href="#debate-of-out-of-order" data-id="debate-of-out-of-order" data-full="Adjourn, Motion To — Debate of, Out of Order"><span class="t">Debate of, Out of Order</span><span class="pg">3</span></a></li><li class="sh"><a href="#motions-in-order" data-id="motions-in-order" data-full="Adjourn, Motion To — Motions in Order"><span class="t">Motions in Order</span><span class="pg">3</span></a></li><li class="sh"><a href="#precedence-of-motions" data-id="precedence-of-motions" data-full="Adjourn, Motion To — Precedence of Motions"><span class="t">Precedence of Motions</span><span class="pg">4</span></a></li><li class="sh"><a href="#previous-order" data-id="previous-order" data-full="Adjourn, Motion To — Previous Order"><span class="t">Previous Order</span><span class="pg">5</span></a></li><li class="sh"><a href="#quorum-absence-of" data-id="quorum-absence-of" data-full="Adjourn, Motion To — Quorum, Absence of"><span class="t">Quorum, Absence of</span><span class="pg">5</span></a></li><li class="sh"><a href="#quorum-call-before-voting-on" data-id="quorum-call-before-voting-on" data-full="Adjourn, Motion To — Quorum Call Before Voting on"><span class="t">Quorum Call Before Voting on</span><span class="pg">7</span></a></li><li class="sh"><a href="#recognition-before-moving-to-adjourn" data-id="recognition-before-moving-to-adjourn" data-full="Adjourn, Motion To — Recognition Before Moving To Adjourn"><span class="t">Recognition Before Moving To Adjourn</span><span class="pg">7</span></a></li><li class="sh"><a href="#when-motion-not-in-order" data-id="when-motion-not-in-order" data-full="Adjourn, Motion To — When Motion Not in Order"><span class="t">When Motion Not in Order</span><span class="pg">7</span></a></li><li><a href="#consider-motion-to-dies-with-adjournment" data-id="consider-motion-to-dies-with-adjournment" data-full="Adjourn — Consider, Motion To, Dies With Adjournment"><span class="t">Consider, Motion To, Dies With Adjournment</span><span class="pg">8</span></a></li><li><a href="#senate-adjournment-after-a-joint-session" data-id="senate-adjournment-after-a-joint-session" data-full="Adjourn — Senate Adjournment After a Joint Session"><span class="t">Senate Adjournment After a Joint Session</span><span class="pg">8</span></a></li><li><a href="#table" data-id="table" data-full="Adjourn — Table"><span class="t">Table</span><span class="pg">8</span></a></li><li><a href="#time-to-which-senate-adjourned" data-id="time-to-which-senate-adjourned" data-full="Adjourn — Time to Which Senate Adjourned"><span class="t">Time to Which Senate Adjourned</span><span class="pg">8</span></a></li><li><a href="#unanimous-consent-order-for-adjournment" data-id="unanimous-consent-order-for-adjournment" data-full="Adjourn — Unanimous Consent Order for Adjournment"><span class="t">Unanimous Consent Order for Adjournment</span><span class="pg">8</span></a></li><li><a href="#unanimous-consent-order-to-adjourn" data-id="unanimous-consent-order-to-adjourn" data-full="Adjourn — Unanimous Consent Order To Adjourn"><span class="t">Unanimous Consent Order To Adjourn</span><span class="pg">8</span></a></li><li><a href="#withdrawal-of-motion" data-id="withdrawal-of-motion" data-full="Adjourn — Withdrawal of Motion"><span class="t">Withdrawal of Motion</span><span class="pg">9</span></a></li></ol></section>
+<section class="grp" aria-label="Adjourn to Day (Hour) Certain"><ol class="tl"><li class="mj"><a href="#adjourn-to-day-hour-certain" data-id="adjourn-to-day-hour-certain" data-full="Adjourn to Day (Hour) Certain"><span class="t">Adjourn to Day (Hour) Certain</span><span class="pg">9</span></a></li><li><a href="#amendments-to" data-id="amendments-to" data-full="Adjourn to Day (Hour) Certain — Amendments to"><span class="t">Amendments to</span><span class="pg">9</span></a></li><li><a href="#august-adjournment" data-id="august-adjournment" data-full="Adjourn to Day (Hour) Certain — August Adjournment"><span class="t">August Adjournment</span><span class="pg">9</span></a></li><li><a href="#conditional-adjournment" data-id="conditional-adjournment" data-full="Adjourn to Day (Hour) Certain — Conditional Adjournment"><span class="t">Conditional Adjournment</span><span class="pg">9</span></a></li><li><a href="#debate-not-in-order" data-id="debate-not-in-order" data-full="Adjourn to Day (Hour) Certain — Debate Not in Order"><span class="t">Debate Not in Order</span><span class="pg">14</span></a></li><li><a href="#new-legislative-day" data-id="new-legislative-day" data-full="Adjourn to Day (Hour) Certain — New Legislative Day"><span class="t">New Legislative Day</span><span class="pg">14</span></a></li><li><a href="#orders-to-adjourn" data-id="orders-to-adjourn" data-full="Adjourn to Day (Hour) Certain — Orders To Adjourn"><span class="t">Orders To Adjourn</span><span class="pg">15</span></a></li><li><a href="#periods-of-adjournment" data-id="periods-of-adjournment" data-full="Adjourn to Day (Hour) Certain — Periods of Adjournment"><span class="t">Periods of Adjournment</span><span class="pg">15</span></a></li><li><a href="#postpone-consideration" data-id="postpone-consideration" data-full="Adjourn to Day (Hour) Certain — Postpone Consideration"><span class="t">Postpone Consideration</span><span class="pg">16</span></a></li><li><a href="#precedence-of" data-id="precedence-of" data-full="Adjourn to Day (Hour) Certain — Precedence of"><span class="t">Precedence of</span><span class="pg">16</span></a></li><li><a href="#privileged" data-id="privileged" data-full="Adjourn to Day (Hour) Certain — Privileged"><span class="t">Privileged</span><span class="pg">16</span></a></li><li><a href="#reference-of-adjournment-resolutions" data-id="reference-of-adjournment-resolutions" data-full="Adjourn to Day (Hour) Certain — Reference of Adjournment Resolutions"><span class="t">Reference of Adjournment Resolutions</span><span class="pg">17</span></a></li><li><a href="#rescind-action-on-adjournment" data-id="rescind-action-on-adjournment" data-full="Adjourn to Day (Hour) Certain — Rescind Action on Adjournment"><span class="t">Rescind Action on Adjournment</span><span class="pg">17</span></a></li></ol></section>
+<section class="grp" aria-label="Adjournment, Sine Die"><ol class="tl"><li class="mj"><a href="#adjournment-sine-die" data-id="adjournment-sine-die" data-full="Adjournment, Sine Die"><span class="t">Adjournment, Sine Die</span><span class="pg">17</span></a></li><li><a href="#amendable" data-id="amendable" data-full="Adjournment, Sine Die — Amendable"><span class="t">Amendable</span><span class="pg">17</span></a></li><li><a href="#committee-to-wait-upon-president" data-id="committee-to-wait-upon-president" data-full="Adjournment, Sine Die — Committee To Wait Upon President"><span class="t">Committee To Wait Upon President</span><span class="pg">18</span></a></li><li><a href="#conditional-sine-die-adjournment" data-id="conditional-sine-die-adjournment" data-full="Adjournment, Sine Die — Conditional Sine Die Adjournment"><span class="t">Conditional Sine Die Adjournment</span><span class="pg">18</span></a></li><li><a href="#consideration-privileged" data-id="consideration-privileged" data-full="Adjournment, Sine Die — Consideration Privileged"><span class="t">Consideration Privileged</span><span class="pg">19</span></a></li><li><a href="#debate-of-not-in-order" data-id="debate-of-not-in-order" data-full="Adjournment, Sine Die — Debate of, Not in Order"><span class="t">Debate of, Not in Order</span><span class="pg">19</span></a></li><li><a href="#effect-of-on-other-house" data-id="effect-of-on-other-house" data-full="Adjournment, Sine Die — Effect of, on Other House"><span class="t">Effect of, on Other House</span><span class="pg">20</span></a></li><li><a href="#period-of-adjournment" data-id="period-of-adjournment" data-full="Adjournment, Sine Die — Period of Adjournment"><span class="t">Period of Adjournment</span><span class="pg">20</span></a></li><li><a href="#postpone-consideration-2" data-id="postpone-consideration-2" data-full="Adjournment, Sine Die — Postpone Consideration"><span class="t">Postpone Consideration</span><span class="pg">20</span></a></li><li><a href="#privileged-2" data-id="privileged-2" data-full="Adjournment, Sine Die — Privileged"><span class="t">Privileged</span><span class="pg">20</span></a></li><li><a href="#quorum-required" data-id="quorum-required" data-full="Adjournment, Sine Die — Quorum Required"><span class="t">Quorum Required</span><span class="pg">20</span></a></li><li><a href="#reconsideration-of-resolution" data-id="reconsideration-of-resolution" data-full="Adjournment, Sine Die — Reconsideration of Resolution"><span class="t">Reconsideration of Resolution</span><span class="pg">20</span></a></li><li><a href="#reference-of-resolutions" data-id="reference-of-resolutions" data-full="Adjournment, Sine Die — Reference of Resolutions"><span class="t">Reference of Resolutions</span><span class="pg">21</span></a></li><li><a href="#rescind-action-on" data-id="rescind-action-on" data-full="Adjournment, Sine Die — Rescind Action on"><span class="t">Rescind Action on</span><span class="pg">21</span></a></li><li><a href="#table-2" data-id="table-2" data-full="Adjournment, Sine Die — Table"><span class="t">Table</span><span class="pg">21</span></a></li><li><a href="#time-of-adjournment" data-id="time-of-adjournment" data-full="Adjournment, Sine Die — Time of Adjournment"><span class="t">Time of Adjournment</span><span class="pg">21</span></a></li></ol></section>
+<section class="grp" aria-label="Congressional Adjournment"><ol class="tl"><li class="mj"><a href="#congressional-adjournment" data-id="congressional-adjournment" data-full="Congressional Adjournment"><span class="t">Congressional Adjournment</span><span class="pg">21</span></a></li></ol></section>
+<section class="grp" aria-label="Hour of Daily Meeting"><ol class="tl"><li class="mj"><a href="#hour-of-daily-meeting" data-id="hour-of-daily-meeting" data-full="Hour of Daily Meeting"><span class="t">Hour of Daily Meeting</span><span class="pg">23</span></a></li></ol></section>
+<section class="grp" aria-label="Advisory Opinion"><ol class="tl"><li class="mj"><a href="#advisory-opinion" data-id="advisory-opinion" data-full="Advisory Opinion"><span class="t">Advisory Opinion</span><span class="pg">23</span></a></li></ol></section>
+</div>
+ </div>
+ <div id="results" hidden></div>
+</section>
+
+<div class="layout">
+<div id="read">
+ <header class="chead"><p class="src"><a href="https://claude.ai/artifact/87hiW6ARzYdRLaLfUNR2H1">Riddick's Senate Procedure (1992)</a> · <span class="nw">pages 1–23</span></p><h1>Adjournment</h1></header>
+ <article id="text">
+<section class="sec" id="introduction" aria-label="Introduction">
+<p class="intro"><span class="pb" title="Page 1 of Riddick's begins here">1</span>An adjournment of the Senate concludes 1 legislative day, and when the Senate reconvenes thereafter on the day to which it adjourned, a new legislative day is begun. The rules and precedents of the Senate provide for the general order of business to be utilized at the beginning of each new legislative day, as set forth in <button class="law" data-x="t1">Rules IV (Commencement of Daily Sessions)</button>, <button class="law" data-x="t2">VII (Morning Business)</button>, and <button class="law" data-x="t3">VIII (Order of Business)</button>. For example, on each new legislative day under the rule, there is a Morning Hour which endures for 2 hours and during each Morning Hour there is a period for the transaction of routine morning business which runs for at least 1 hour, if there is enough morning business to consume that much time, since with a few exceptions, morning business cannot be suspended, except by unanimous consent, until after the expiration of 1 hour.</p>
+<p class="intro">Various other rules indirectly touch upon the daily order of business of each new legislative day, but they are not as definitive in spelling out the procedure as the three rules mentioned above.</p>
+<p class="intro">Set forth below are any rules of the Senate and provisions of Legislative Reorganization Acts relative to the above title of this section of Senate Procedure, which are followed by a breakdown of the practices and precedents of the Senate thereon pursuant to its rules which define the daily procedure of the Senate in much more detail.</p>
+</section>
+<section class="sec" id="rule-xxii-paragraph-1">
+<h2 class="major"><button class="law" data-x="t4">Rule XXII, Paragraph 1</button></h2>
+<p class="lab">[Precedence of Motions]</p>
+<p class="form">When a question is pending, no motion shall be received but—</p>
+<p class="form">To adjourn.</p>
+<p class="form">To adjourn to a day certain, or that when the Senate adjourn it shall be to a day certain.</p>
+<p class="form">To take a recess.</p>
+<p class="form">To proceed to the consideration of executive business.</p>
+<p class="form">To lay on the table.</p>
+<p class="form">To postpone indefinitely.</p>
+<p class="form">To postpone to a day certain.</p>
+<p class="form">To commit.</p>
+<p class="form">To amend.</p>
+<p class="form">Which several motions shall have precedence as they stand arranged; and the motions relating to adjournment, to take a recess, to proceed to the consideration of executive business, to lay on the table, shall be decided without debate.</p>
+</section>
+<section class="sec" id="congressional-adjournment-2-u-s-c-198">
+<h2 class="major"><span class="pb" title="Page 2 of Riddick's begins here">2</span>Congressional Adjournment (<button class="law" data-x="t5">2 U.S.C. 198</button>)</h2>
+<p class="form">(a) Unless otherwise provided by the Congress, the two Houses shall—</p>
+<p class="form">(1) adjourn sine die not later than July 31 of each year; or</p>
+<p class="form">(2) in the case of an odd-numbered year, provide, not later than July 31 of such year, by concurrent resolution adopted in each House by roll call vote, for the adjournment of the two Houses from that Friday in August which occurs at least thirty days before the first Monday in September (Labor Day) of such year to the second day after Labor Day.</p>
+<p class="form">(b) This section shall not be applicable in any year if on July 31 of such year a state of war exists pursuant to a declaration of war by the Congress.</p>
+</section>
+<section class="sec" id="adjourn">
+<h2 class="major">Adjourn</h2>
+<p class="lab">[Form of Motion]</p>
+<p class="form">Majority Leader: Mr. President, I move that the Senate adjourn.</p>
+</section>
+<section class="sec" id="adjournment-absence-of-quorum">
+<h2>Adjournment, Absence of Quorum</h2>
+<p class="see">See <a class="xref" href="#quorum-absence-of" data-back="1">“Quorum, Absence of” pp. 5-7</a>; “Adjournment in the Absence of a Quorum,” pp. 1040-1041; “Absence of Quorum,” p. 1081.</p>
+</section>
+<section class="sec" id="adjournment-is-unconditional">
+<h2>Adjournment Is Unconditional</h2>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="1" data-i="0">Once the Chair has announced that the Senate stands in adjournment, there is no recourse available to a Senator seeking recognition until the Senate reconvenes.<sup>1</sup></span></p>
+</section>
+<section class="sec gh" id="adjourn-motion-to">
+<h2><span class="pb" title="Page 3 of Riddick's begins here">3</span>Adjourn, Motion To</h2>
+</section>
+<section class="sec lv3" id="amendments-out-of-order">
+<h2 class="sh">Amendments Out of Order</h2>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="2" data-i="1">A simple motion to adjourn is not amendable;<sup>2</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="3" data-i="2">it cannot be amended by a motion to adjourn to a day certain.<sup>3</sup></span></p>
+</section>
+<section class="sec lv3" id="business-must-intervene">
+<h2 class="sh">Business Must Intervene</h2>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="4" data-i="3">Business must intervene between motions to adjourn when a quorum is present;<sup>4</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="5" data-i="4">likewise in the absence of a quorum, a motion to adjourn is not in order where no business relating to the obtainment of a quorum has been transacted since a previous motion to adjourn was defeated,<sup>5</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="6" data-i="5">unless a reasonable length of time has elapsed.<sup>6</sup></span></p>
+</section>
+<section class="sec lv3" id="debate-of-out-of-order">
+<h2 class="sh">Debate of, Out of Order</h2>
+<p class="see">See also “Adjourn ... ,” pp. 722-723; <a class="xref" href="#debate-not-in-order" data-back="1">“Debate Not in Order,” p. 14</a>.</p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="7" data-i="6">A motion to adjourn is not debatable,<sup>7</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="8" data-i="7">nor are any questions pertaining to adjournment,<sup>8</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="9" data-i="8">including appeals from the decision of the Chair relative to adjournment.<sup>9</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="10" data-i="9">A motion that when the Senate completes its business today it stand in adjournment until an hour certain is not debatable.<sup>10</sup></span></p>
+</section>
+<section class="sec lv3" id="motions-in-order">
+<h2 class="sh">Motions in Order</h2>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="11" data-i="10">A motion that when the Senate concludes its business today, it adjourn until a time certain is in order.<sup>11</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="12" data-i="11">A motion to adjourn is in order after a motion to table has been made, under </span><button class="law" data-x="t6">Rule XXII</button><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="12" data-i="11">, and a quorum call is in order after the motion to adjourn is made, but before the vote starts, or even after a motion to table is made and before a motion to adjourn is made; debate, however, would not be in order.<sup>12</sup></span></p>
+</section>
+<section class="sec lv3" id="precedence-of-motions">
+<h2 class="sh"><span class="pb" title="Page 4 of Riddick's begins here">4</span>Precedence of Motions</h2>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="13" data-i="12">A motion to adjourn takes precedence over all other motions,<sup>13</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="14" data-i="13">including a motion to adjourn sine die.<sup>14</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="15" data-i="14">A motion to adjourn takes precedence over a motion to adjourn to a day certain, even when motion to adjourn to a day certain is the pending question,<sup>15</sup></span> but such a motion is in order at the proper time as set forth in <button class="law" data-x="t7">Rule XXII, paragraph 1</button>.</p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="16" data-i="15">A motion that when the Senate completes its business on Saturday, it stand in adjournment until 10:00 o’clock on Sunday morning is in order.<sup>16</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="17" data-i="16">A motion to adjourn is in order at almost any time,<sup>17</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="18" data-i="17">even in the absence of a quorum,<sup>18</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="19" data-i="18">and has precedence over a call of the absentees after a rollcall to which less than a quorum responded;<sup>19</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="20" data-i="19">but a motion to adjourn would not be in order during a quorum call until the absence of a quorum has been established.<sup>20</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="21" data-i="20">A motion to adjourn after the Chair had announced that a quorum was not present would take precedence over the call of names of the absentees.<sup>21</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="22" data-i="21">However, after a quorum call is in progress, a motion to adjourn is not in order until the quorum is called off or concluded, or the Chair announces that a quorum is not present.<sup>22</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="23" data-i="22">A motion to adjourn has precedence over a call of the absentees;<sup>23</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="24" data-i="23">over a motion to adjourn to a day certain;<sup>24</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="25" data-i="24">pending the election of a President pro tempore of the Senate;<sup>25</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="26" data-i="25">over a motion to recess;<sup>26</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="27" data-i="26">or a motion to direct <span class="pb" title="Page 5 of Riddick's begins here">5</span> the Sergeant at Arms to request the attendance of absent Senators.<sup>27</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="28" data-i="27">If a motion to recess has been made and the yeas and nays ordered, a motion to adjourn would be in order and would supersede the motion to recess; if agreed to, it would in effect vitiate the motion to recess.<sup>28</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="29" data-i="28">“Messages from the President of the United States or from the House of Representatives may be received at any stage of proceedings, except while the Senate is voting or ascertaining the presence of a quorum, or while the Journal is being read, or while a question of order or a motion to adjourn is pending.<sup>29</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="30" data-i="29">A unanimous consent request to adjourn may be entertained even though a motion to recess has been made and the yeas and nays ordered thereon, and even if a Senator has yielded by unanimous consent to another Senator for a parliamentary inquiry, since the Senator yielding could object to such a request.<sup>30</sup></span></p>
+</section>
+<section class="sec lv3" id="previous-order">
+<h2 class="sh">Previous Order</h2>
+<p class="see">See also <a class="xref" href="#unanimous-consent-order-to-adjourn" data-back="1">“Unanimous Consent Order To Adjourn,” pp. 8-9</a>.</p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="31" data-i="30">The Presiding Officer should, under no circumstances, adjourn the Senate under a previous order when any Senator is seeking recognition,<sup>31</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="32" data-i="31">unless the order includes a proviso to adjourn at a time certain.<sup>32</sup></span></p>
+</section>
+<section class="sec lv3" id="quorum-absence-of">
+<h2 class="sh">Quorum, Absence of</h2>
+<p class="see">See also “Call of Quorum May Not Be Interrupted,” pp. 1050-1051; “Adjournment in the Absence of a Quorum,” pp. 1040-1041; “Quorum Call, Debate Out of Order Until Quorum Present,” p. 767; “Business or Debate Out of Order in the Absence of a Quorum ... ,” pp. 1046-1049.</p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="33" data-i="32">The absence of a quorum having been announced by the Chair, a motion to adjourn is in order, and only a motion to adjourn is in order, except for motions to bring absent Senators to the Chamber.<sup>33</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="34" data-i="33"><span class="pb" title="Page 6 of Riddick's begins here">6</span> Less than a quorum may adjourn or refuse to adjourn,<sup>34</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="35" data-i="34">even if no business has intervened<sup>35</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="36" data-i="35">after it has been established that a quorum is not present, but the Senate, in the absence of a quorum, may not adjourn to an hour different from that fixed as the regular hour of meeting of the Senate.<sup>36</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="37" data-i="36">A motion to adjourn to a time certain requires that a quorum be present<sup>37</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="38" data-i="37">unless a previous order was made prior to the time the Senate found itself without a quorum.<sup>38</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="39" data-i="38">When the Senate has a unanimous consent order to adjourn over until Monday from Friday, the Senate will adjourn over pursuant to the order, even when it adjourns without a quorum.<sup>39</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="40" data-i="39">On Tuesday, June 29, 1971, when a quorum failed to show on a roll call, the Senate, under a previous order, in the absence of a quorum, adjourned until 11 a.m. the next day.<sup>40</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="41" data-i="40">Should the last action by the Senate be a vote on a motion to adjourn, which should fail to carry, and that should be followed by a quorum call which discloses the absence of a quorum, it would then be in order to move to adjourn as soon as the Chair announced that a quorum was not present, and a majority of those present would make the decision whether or not that number constituted a quorum.<sup>41</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="42" data-i="41">During the absence of a quorum, the yeas and nays may be demanded on a motion to adjourn,<sup>42</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="43" data-i="42">and less than a quorum by that method may refuse to adjourn, but no business, except relating to obtaining a quorum, may be transacted until a quorum has appeared.<sup>43</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="44" data-i="43"><span class="pb" title="Page 7 of Riddick's begins here">7</span> When a yea and nay vote discloses the absence of a quorum, no motion is in order except a call of the Senate or to adjourn.<sup>44</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="45" data-i="44">A quorum having rejected a motion to adjourn, the suggestion of the absence of a quorum immediately thereafter, no business having intervened, was ruled out of order.<sup>45</sup></span></p>
+</section>
+<section class="sec lv3" id="quorum-call-before-voting-on">
+<h2 class="sh">Quorum Call Before Voting on</h2>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="46" data-i="45">When a motion to adjourn has been made, it is in order to suggest the absence of a quorum before starting to vote on the former.<sup>46</sup></span></p>
+</section>
+<section class="sec lv3" id="recognition-before-moving-to-adjourn">
+<h2 class="sh">Recognition Before Moving To Adjourn</h2>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="47" data-i="46">A Senator should be in possession of the floor to make a motion to adjourn,<sup>47</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="48" data-i="47">and one Senator may not take another off the floor to offer such a motion.<sup>48</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="49" data-i="48">A motion to adjourn is not in order when made by a Senator who has not been recognized.<sup>49</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="50" data-i="49">A Senator loses his right to the floor when he yields for another to make a motion to adjourn.<sup>50</sup></span></p>
+</section>
+<section class="sec lv3" id="when-motion-not-in-order">
+<h2 class="sh">When Motion Not in Order</h2>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="51" data-i="50">While the Journal is being read a motion to adjourn is not in order.<sup>51</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="52" data-i="51">A motion to adjourn may not interrupt a roll call vote,<sup>52</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="53" data-i="52">or a quorum call until the absence of a quorum has been established.<sup>53</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="54" data-i="53">A unanimous consent order to take a recess at the conclusion of the day’s proceedings precludes a motion to adjourn;<sup>54</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="55" data-i="54">even if the motion to adjourn is made in the absence of a quorum.<sup>55</sup></span></p>
+</section>
+<section class="sec" id="consider-motion-to-dies-with-adjournment">
+<h2><span class="pb" title="Page 8 of Riddick's begins here">8</span>Consider, Motion To, Dies With Adjournment</h2>
+<p class="see">See “Adjournment Kills Motion To Consider,” p. 657.</p>
+</section>
+<section class="sec" id="senate-adjournment-after-a-joint-session">
+<h2>Senate Adjournment After a Joint Session</h2>
+<p class="see">See also “Joint Sessions,” p. 892.</p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="56" data-i="55">The Senate by previous order may stand in adjournment (or recess) after a joint session without returning to the Senate Chamber.<sup>56</sup></span></p>
+</section>
+<section class="sec" id="table">
+<h2>Table</h2>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="57" data-i="56">A motion to adjourn is in order after a motion to table has been made but before a vote thereon begins.<sup>57</sup></span></p>
+</section>
+<section class="sec" id="time-to-which-senate-adjourned">
+<h2>Time to Which Senate Adjourned</h2>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="58" data-i="57">The official reporters in 1886 were directed to insert at the close of the daily proceedings of the Senate the time to which it had adjourned.<sup>58</sup></span></p>
+</section>
+<section class="sec" id="unanimous-consent-order-for-adjournment">
+<h2>Unanimous Consent Order for Adjournment</h2>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="59" data-i="58">In 1918, it was held on one occasion that a Senator was not entitled to recognition after the announcement of the close of morning business, under a unanimous consent agreement providing for adjournment at the close of the morning business.<sup>59</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="60" data-i="59">If the Senate adopts an order that when it adjourns on that day it be to meet at an hour certain the next day, and it is still in session when that hour arrives, the order is thereby annulled, and the legislative day would remain the same until adjournment.<sup>60</sup></span></p>
+</section>
+<section class="sec" id="unanimous-consent-order-to-adjourn">
+<h2>Unanimous Consent Order To Adjourn</h2>
+<p class="see">See also <a class="xref" href="#previous-order" data-back="1">“Previous Order,” p. 5</a>; <a class="xref" href="#when-motion-not-in-order" data-back="1">“When Motion Not in Order,” p. 7</a>.</p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="61" data-i="60"><span class="pb" title="Page 9 of Riddick's begins here">9</span> Under the authority of an order of the Senate, the Presiding Officer may and has declared an adjournment of the Senate at the conclusion of the day’s business.<sup>61</sup></span></p>
+</section>
+<section class="sec" id="withdrawal-of-motion">
+<h2>Withdrawal of Motion</h2>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="62" data-i="61">A motion to adjourn upon which the yeas and nays have been ordered cannot be withdrawn except by unanimous consent.<sup>62</sup></span></p>
+</section>
+<section class="sec" id="adjourn-to-day-hour-certain">
+<h2 class="major">Adjourn to Day (Hour) Certain</h2>
+<p class="lab">[Form of Motion]</p>
+<p class="form">Majority Leader: Mr. President, I move that the Senate do now adjourn until _ _ next (or _ _ a.m. tomorrow).</p>
+<p class="form ctr">or in the case of more than 3 days</p>
+<p class="form">Majority Leader: Mr. President, I send to the desk a concurrent resolution, providing for an adjournment of the two Houses of Congress for _ _ days (or until ___ ) and I ask for its immediate consideration.</p>
+</section>
+<section class="sec" id="amendments-to">
+<h2>Amendments to</h2>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="63" data-i="62">A motion<sup>63</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="64" data-i="63">or resolution that when the Senate adjourn it shall be to a day and hour certain is subject to amendment.<sup>64</sup></span></p>
+</section>
+<section class="sec" id="august-adjournment">
+<h2>August Adjournment</h2>
+<p class="see">See <a class="xref" href="#congressional-adjournment" data-back="1">“Congressional Adjournment,” pp. 21-23</a>.</p>
+</section>
+<section class="sec" id="conditional-adjournment">
+<h2>Conditional Adjournment</h2>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="65" data-i="64">The Congress on various occasions, by concurrent resolution, has adjourned the two Houses for a period of more than 3 days until a date definite with a proviso that both bodies may be reconvened at an earlier date if an emergency <span class="pb" title="Page 10 of Riddick's begins here">10</span> arose, and after a proper notice from specified officials of the two Houses.<sup>65</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="66" data-i="65">On other occasions, by concurrent resolution, the two Houses have adjourned for more than 3 days with each House adjourning for a different period of time with a proviso that both bodies may be reconvened at an earlier date if an emergency arose and after proper notice from specified officials of the two Houses.<sup>66</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="67" data-i="66">On one occasion, the two Houses adjourned pursuant to a concurrent resolution that authorized the Senate to recess or adjourn on either of two days until a date certain at a time to be specified in the motion to recess or adjourn.<sup>67</sup></span></p>
+<p class="body">Note the following concurrent resolutions of conditional adjournments of Congress:</p>
+<p class="lab">[Adopted by the Senate on]</p>
+<p class="lab date">July 8, 1943:</p>
+<p class="form">Resolved by the Senate (the House of Representatives concurring), That when the two Houses adjourn on Thursday, July 8, 1943, they shall stand adjourned until 12 o’clock meridian on Tuesday, September 14, 1943, or until 12 o’clock meridian on the third day after their respective Members are notified to reassemble in accordance with section 2 of this resolution, whichever event first occurs.</p>
+<p class="form">SEC. 2. The President of the Senate and the Speaker of the House of Representatives shall notify the Members of the Senate and the House, respectively, to reassemble whenever in their opinion legislative expediency shall warrant it or whenever the majority leader of the Senate and the majority leader of the House, acting jointly, or the minority leader of the Senate and the minority leader of the House, acting jointly, file a written request with the Secretary of the Senate and the Clerk of the House that the Congress reassemble for the consideration of legislation.</p>
+<p class="lab date"><span class="pb" title="Page 11 of Riddick's begins here">11</span> July 21, 1945:</p>
+<p class="form">Resolved by the House of Representatives (the Senate concurring), That when the House adjourns on Saturday, July 21, 1945, it stand adjourned until 12 o’clock meridian on Monday, October 8, 1945, or until 12 o’clock meridian on the third day after Members are notified to reassemble in accordance with section 3 of this concurrent resolution, whichever occurs first.</p>
+<p class="form">SEC. 2. That the consent of the House of Representatives is hereby given to an adjournment of the Senate at any time during the month of August or September 1945, until 12 o’clock meridian On Monday, October 8, 1945, or until 12 o’clock meridian on the third day after Members are notified to reassemble in accordance with section 3 of this concurrent resolution, whichever occurs first.</p>
+<p class="form">SEC. 3. The President pro tempore of the Senate and the Speaker of the House of Representatives shall notify the Members of the Senate and the House, respectively, to reassemble whenever in their opinion legislative expediency shall warrant it or whenever the majority leader of the Senate and the majority leader of the House, acting jointly, or the minority leader of the Senate and the minority leader of the House, acting jointly, file a written request with the Secretary of the Senate and the Clerk of the House that the Congress reassemble for the consideration of legislation.</p>
+<p class="lab date">July 26, 1947:</p>
+<p class="form">Resolved by the Senate (the House of Representatives concurring), That when the two Houses adjourn on Saturday, July 26, 1947, they will stand adjourned until 12 o’clock meridian on Friday, January 2, 1948, or until 12 o’clock meridian on the third day after their respective Members are notified to reassemble in accordance with section 2 of this resolution, whichever event first occurs.</p>
+<p class="form">SEC. 2. The President pro tempore of the Senate, the Speaker of the House of Representatives, the majority leader of the Senate and the majority leader of the House of Representatives, all acting jointly, shall notify the Members of the Senate and the House, respectively, to reassemble whenever in their opinion the public interest shall warrant it.</p>
+<p class="lab date">July 28, 1973:</p>
+<p class="form">Resolved by the Senate (the House of Representatives concurring), That when the two Houses adjourn on Friday, August 3, 1973, they shall stand adjourned until 12 noon on Wednesday, September 5, 1973, or until 12 noon on the second day after their respective Members are notified to reassemble in accordance with section 2 of this resolution, whichever event first occurs.</p>
+<p class="form"><span class="pb" title="Page 12 of Riddick's begins here">12</span> SEC. 2. The President pro tempore of the Senate and the Speaker of the House of Representatives shall notify the Members of the Senate and the House, respectively, to reassemble whenever in their opinion legislative expediency shall warrant it or whenever the majority leader of the Senate and the majority leader of the House, acting jointly, or the minority leader of the Senate and the minority leader of the House, acting jointly, file a written request with the Secretary of the Senate and the Clerk of the House that the Congress reassemble for the consideration of legislation.</p>
+<p class="lab date">December 22, 1973:</p>
+<p class="form">Resolved by the House of Representatives (the Senate concurring), That when the two Houses adjourn on Saturday, December 22, 1973, they shall stand adjourned sine die or until 12 noon on the second day after their respective Members are notified to reassemble in accordance with section 2 of this resolution, whichever event first occurs.</p>
+<p class="form">SEC. 2. The Speaker of the House of Representatives and the President pro tempore of the Senate shall notify the Members of the House and the Senate, respectively, to reassemble whenever, in their opinion, the public interest shall warrant it, or whenever the majority leader of the Senate and the majority leader of the House, acting jointly, or the minority leader of the Senate and the minority leader of the House, acting jointly, file a written request with the Secretary of the Senate and the Clerk of the House that the Congress reassemble for the consideration of legislation.</p>
+<p class="lab date">October 17, 1974:</p>
+<p class="form">Resolved by the Senate (the House of Representatives concurring), That when the two Houses adjourn on Thursday, October 17, 1974, they stand adjourned until 12 o’clock noon on Monday, November 18, 1974, or until 12 o’clock noon on the second day after their respective Members are notified to reassemble in accordance with section 2 of this resolution, whichever event first occurs.</p>
+<p class="form">SEC. 2. The Speaker of the House of Representatives and the President pro tempore of the Senate shall notify the Members of the House and the Senate, respectively, to reassemble whenever in their opinion the public interest shall warrant it or whenever the majority leader of the House and the majority leader of the Senate, acting jointly, or the minority leader of the House and the minority leader of the Senate, acting jointly, file a written request with the Clerk of the House and the Secretary of the Senate that the Congress reassemble for the consideration of legislation.</p>
+<p class="form">SEC. 3. Ordered, That during the adjournment of both Houses of Congress as provided in sec. 1, the Secretary of the Senate and <span class="pb" title="Page 13 of Riddick's begins here">13</span> the Clerk of the House, respectively, be authorized to receive messages including veto messages from the President of the United States.</p>
+<p class="lab date">August 17, 1978:</p>
+<p class="form">Resolved by the House of Representatives (the Senate concurring), That when the House adjourns on Thursday, August 17, 1978, it stands adjourned until 12 o’clock meridian on Wednesday, September 6, 1978, and that when the Senate recesses on Friday, August 25, Saturday, August 26, Monday, August 28, or Tuesday, August 29, 1978, pursuant to a motion made by the Majority Leader in accordance with this resolution, it stand in recess until 10 o’clock a.m., on Wednesday, September 6, 1978.</p>
+<p class="lab date">December 20, 1979:</p>
+<p class="form">Resolved by the House of Representatives (the Senate concurring), That when the Senate completes action on the conference report on the Act providing loan guarantees for the benefit of the Chrysler Corporation, and any other matter the majority leader (after consultation with the minority leader) deems necessary, on Thursday, December 20, 1979, or Friday, December 21, 1979, or Saturday, December 22, 1979, or Thursday, December 27, 1979, or Friday, December 28, 1979, or Saturday, December 29, 1979, or Monday, December 31, 1979, or Wednesday, January 2, 1980, it stand in adjournment sine die.</p>
+<p class="form">SEC. 2. That when the Congress convenes on January 3, 1980, for the second session of the 96th Congress, neither the House nor the Senate shall conduct organizational or legislative business until Tuesday, January 22, 1980, except as provided in section 4 of this resolution.</p>
+<p class="form">SEC. 3. That when the House adjourns on January 3, 1980, it shall meet at 12 o’clock meridian only on Thursdays and Mondays, and that when the Senate recesses on January 3, 1980, it stand in recess until 12 o’clock meridian on January 10, 1980, followed by a recess until 12 o’clock meridian on Thursday, January 17, 1980, and that when the House adjourns on January 17, 1980, and when the Senate recesses on that date, they stand in adjournment and recess, respectively, until 12 o’clock meridian on January 22, 1980.</p>
+<p class="form">SEC. 4. Notwithstanding any other provision of this resolution, on any day before January 22, 1980, the two Houses, or either of them, shall convene upon twenty-four hours’ notice to the Members of the Senate and the House, respectively, by the majority leader of the Senate (acting after consultation with the minority leader of the Senate), and by the Speaker of the House (acting after consultation with the minority leader of the House).</p>
+</section>
+<section class="sec" id="debate-not-in-order">
+<h2><span class="pb" title="Page 14 of Riddick's begins here">14</span>Debate Not in Order</h2>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="68" data-i="67">A motion<sup>68</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="69" data-i="68">or resolution providing that when the Senate adjourn it shall be to a day certain is not debatable<sup>69</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="70" data-i="69">except by unanimous consent;<sup>70</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="71" data-i="70">nor is an amendment thereto debatable.<sup>71</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="72" data-i="71">Likewise, an appeal from the decision of the Chair relative to an adjournment resolution has been held not debatable.<sup>72</sup></span></p>
+</section>
+<section class="sec" id="new-legislative-day">
+<h2>New Legislative Day</h2>
+<p class="see">See also <a class="xref" href="#periods-of-adjournment" data-back="1">“Periods of Adjournment,” below</a>; and “Legislative Day,” pp. 15-16, 712-715.</p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="73" data-i="72">When the Senate adjourns for any period of time to a time certain on the same day when the legislative day and the calendar day are different, the legislative day automatically catches up with the calendar day and the Senate immediately proceeds with the morning business.<sup>73</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="74" data-i="73">The Senate adjourned on one occasion when it had been recessing for several days in order to make a bill eligible for consideration, since reported bills must lie over one legislative day under the rules before they are eligible for consideration.<sup>74</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="75" data-i="74">On various occasions when the Senate has been recessing from day to day it has adjourned for very short periods of time to get into a new legislative day in order that legislation which had been previously reported, perhaps for a number of days, would be in order for consideration. The Senate has adjourned to accomplish such ends for as short a time as 2 seconds.<sup>75</sup></span></p>
+</section>
+<section class="sec" id="orders-to-adjourn">
+<h2><span class="pb" title="Page 15 of Riddick's begins here">15</span>Orders To Adjourn</h2>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="76" data-i="75">In one instance in 1888, when the Senate on motion agreed to an order for an adjournment from Friday to Monday, a subsequent motion to adjourn until 11 o’clock the next day was entertained;<sup>76</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="77" data-i="76">under recent practice where the Senate has by unanimous consent adopted an order to recess at the close of the day’s business until the succeeding day, a motion to adjourn to an hour certain is not then in order,<sup>77</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="78" data-i="77">except by unanimous consent, and if such consent, notwithstanding the order previously entered, were given and the motion to adjourn were then rejected, the previous order for a recess would stand.<sup>78</sup></span></p>
+</section>
+<section class="sec" id="periods-of-adjournment">
+<h2>Periods of Adjournment</h2>
+<p class="see">See also “Brief Sessions of the Senate,” p. 251; “Legislative Day,” pp. 712-715.</p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="79" data-i="78">Under the Constitution, the Senate may not adjourn for more than 3 days without the consent of the House of Representatives,<sup>79</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="80" data-i="79">but with its consent the Senate has adjourned for varying periods in excess of 3 days “to a day certain.”<sup>80</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="81" data-i="80">The Senate can always adjourn for varying periods, including a few minutes only, within the 3-day limitation without the consent of the House;<sup>81</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="82" data-i="81">in one instance the Senate adjourned for more than 3 days from Saturday, June 3, 1916 until Thursday, June 8, by unanimous consent, without the concurrence of the House of Representatives, and it was called to the attention of the House membership but nothing further was ever done about it.<sup>82</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="83" data-i="82">The Senate on the legislative day of July 1 (Saturday), 1939, adjourned at 1:53 a.m. (calendar day July 2) until <span class="pb" title="Page 16 of Riddick's begins here">16</span> noon Wednesday, July 5; on the legislative day of Wednesday, April 5, the Senate recessed at 2:06 a.m. (calendar day, April 6) until noon Monday, April 10, 1950.<sup>83</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="84" data-i="83">The Senate on various occasions has adjourned for very short periods of time. On October 5, 1977, and September 28, 1978, it adjourned for 10 seconds; on September 26, 1978, and June 12, 1980, the Senate adjourned for 2 seconds.<sup>84</sup></span></p>
+</section>
+<section class="sec" id="postpone-consideration">
+<h2>Postpone Consideration</h2>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="85" data-i="84">A motion to postpone a concurrent resolution providing for adjournment over a holiday may be to a day certain or indefinitely.<sup>85</sup></span></p>
+</section>
+<section class="sec" id="precedence-of">
+<h2>Precedence of</h2>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="86" data-i="85">A motion that when the Senate adjourn it be to an hour different from that fixed in the order for the hour of daily meeting is in order,<sup>86</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="87" data-i="86">and has precedence over a motion for a recess;<sup>87</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="88" data-i="87">such a motion is in order pending the election of a President pro tempore of the Senate.<sup>88</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="89" data-i="88">In the absence of a quorum a motion to adjourn to an hour different from that fixed as the regular hour of meeting is not in order;<sup>89</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="90" data-i="89">as it is not in order under such circumstances to move to adjourn to any other hour.<sup>90</sup></span></p>
+</section>
+<section class="sec" id="privileged">
+<h2>Privileged</h2>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="91" data-i="90">A concurrent resolution providing for the adjournment of the two Houses of Congress to a day certain is privileged;<sup>91</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="92" data-i="91">and a House amendment to such a resolution is a privileged matter.<sup>92</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="93" data-i="92"><span class="pb" title="Page 17 of Riddick's begins here">17</span> A concurrent resolution for an adjournment over a holiday is privileged and need not lie over 1 day.<sup>93</sup></span></p>
+</section>
+<section class="sec" id="reference-of-adjournment-resolutions">
+<h2>Reference of Adjournment Resolutions</h2>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="94" data-i="93">Under the practice of the Senate, concurrent resolutions providing for a holiday recess, if referred, are referred to the Committee on Appropriations.<sup>94</sup></span></p>
+</section>
+<section class="sec" id="rescind-action-on-adjournment">
+<h2>Rescind Action on Adjournment</h2>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="95" data-i="94">On July 28, 1919, both Houses adopted a concurrent resolution providing for a recess of the two Houses from August 2 to September 9, 1919; on August 2 this action was rescinded by the adoption of another concurrent resolution to that effect.<sup>95</sup></span></p>
+</section>
+<section class="sec" id="adjournment-sine-die">
+<h2 class="major">Adjournment, Sine Die</h2>
+<p class="lab">[Form of Presenting Resolution in Senate]</p>
+<p class="form">Majority Leader: Mr. President, I send to the desk a concurrent resolution, providing for the sine die adjournment of the two Houses of Congress and I ask for its immediate consideration.</p>
+<p class="lab">[Form of Concurrent Resolution]</p>
+<p class="form">“Resolved by the Senate (the House of Representatives concurring),</p>
+<p class="form">That the two Houses of Congress shall adjourn on Tuesday, August 2, 1955, and that when they adjourn on said day they stand adjourned sine die.”</p>
+</section>
+<section class="sec" id="amendable">
+<h2>Amendable</h2>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="96" data-i="95">A concurrent resolution providing for a final adjournment is amendable.<sup>96</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="97" data-i="96">On one occasion such amendment prescribed a legislative program upon the reconvening of Congress.<sup>97</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="98" data-i="97">However, such amendment is contrary to current practice as reflected in a related precedent where a motion to recess which provided for a vote on a particular <span class="pb" title="Page 18 of Riddick's begins here">18</span> matter upon reconvening was held out of order by the Chair on its own initiative.<sup>98</sup></span></p>
+</section>
+<section class="sec" id="committee-to-wait-upon-president">
+<h2>Committee To Wait Upon President</h2>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="99" data-i="98">A resolution for the appointment of a committee to wait upon the President of the United States to ascertain if he has any further communication to make to the Congress is not acted upon, under the universal practices of the Senate, until after the two Houses have adopted a concurrent resolution for final adjournment.<sup>99</sup></span></p>
+</section>
+<section class="sec" id="conditional-sine-die-adjournment">
+<h2>Conditional Sine Die Adjournment</h2>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="100" data-i="99">The Congress has on several occasions adopted concurrent resolutions providing for a conditional adjournment sine die. In most of these cases, the adjournment was at the end of the first session of a Congress,<sup>100</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="101" data-i="100">but on other occasions one or both Houses have adopted a concurrent resolution for a conditional sine die adjournment of the second session of a Congress.<sup>101</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="102" data-i="101">Congress has also adopted a concurrent resolution that provided for a sine die adjournment of the Senate after certain contingencies had been satisfied, that provided for recesses and adjournments of both Houses through a date in the second session of that Congress, and that provided that either House could be reassembled upon 24 hours notice by its Majority Leader (upon consultation with the Minority Leader) on any day before a specified date in the second session.<sup>102</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="103" data-i="102">Congress has adopted a concurrent resolution providing for an adjournment of the House sine die, and consent of the House for an adjournment of the Senate sine die at any time before January 3, and pending <span class="pb" title="Page 19 of Riddick's begins here">19</span> such adjournment consent for adjournments or recesses in excess of three days.<sup>103</sup></span></p>
+</section>
+<section class="sec" id="consideration-privileged">
+<h2>Consideration Privileged</h2>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="104" data-i="103">A concurrent resolution providing for a final adjournment of a session of Congress on a specific day is a highly privileged matter,<sup>104</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="105" data-i="104">and does not have to lie over for 1 day, since </span><button class="law" data-x="t8">Rule XIV, paragraph 6</button><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="105" data-i="104"> (requiring all resolutions to lie over 1 day on objection) is not applicable thereto;<sup>105</sup></span> it may be considered when submitted.</p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="106" data-i="105">The consideration of a House amendment to a Senate concurrent resolution for a sine die adjournment is a privileged matter.<sup>106</sup></span></p>
+</section>
+<section class="sec" id="debate-of-not-in-order">
+<h2>Debate of, Not in Order</h2>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="107" data-i="106">A concurrent resolution providing for final adjournment, or adjournment for more than 3 days, is not debatable;<sup>107</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="108" data-i="107">and appeals from the decision of the Chair relative to adjournment resolutions are not debatable.<sup>108</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="109" data-i="108">A motion to refer,<sup>109</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="110" data-i="109">or a motion to recommit,<sup>110</sup></span> such a resolution has been held to be debatable.</p>
+</section>
+<section class="sec" id="effect-of-on-other-house">
+<h2><span class="pb" title="Page 20 of Riddick's begins here">20</span>Effect of, on Other House</h2>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="111" data-i="110">Where the two Houses have agreed to adjourn sine die on a day certain, and the House has adjourned, the Senate would be required to adjourn at not later than midnight of that day.<sup>111</sup></span></p>
+</section>
+<section class="sec" id="period-of-adjournment">
+<h2>Period of Adjournment</h2>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="112" data-i="111">Under provisions of a concurrent resolution for an adjournment of the two Houses, the House of Representatives and the Senate may adjourn to different dates or one House may adjourn sine die and the other to a day certain.<sup>112</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="113" data-i="112">In November 1919, the Senate and the House of Representatives, by separate resolutions, gave their respective consents to the sine die adjournment of the other body at any time prior to December 1.<sup>113</sup></span></p>
+</section>
+<section class="sec" id="postpone-consideration-2">
+<h2>Postpone Consideration</h2>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="114" data-i="113">The consideration of a concurrent resolution providing for final adjournment may be postponed to a day certain or indefinitely.<sup>114</sup></span></p>
+</section>
+<section class="sec" id="privileged-2">
+<h2>Privileged</h2>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="115" data-i="114">A concurrent resolution for final adjournment is privileged.<sup>115</sup></span></p>
+</section>
+<section class="sec" id="quorum-required">
+<h2>Quorum Required</h2>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="116" data-i="115">A motion to adjourn to an hour certain in the absence of a quorum is not in order.<sup>116</sup></span></p>
+</section>
+<section class="sec" id="reconsideration-of-resolution">
+<h2>Reconsideration of Resolution</h2>
+<p class="see">See “Adjournment Resolution,” and “Adoption of Motion,” pp. 1125-1126.</p>
+</section>
+<section class="sec" id="reference-of-resolutions">
+<h2><span class="pb" title="Page 21 of Riddick's begins here">21</span>Reference of Resolutions</h2>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="117" data-i="116">Concurrent resolutions providing for final adjournment, if referred, are referred to the Committee on Appropriations.<sup>117</sup></span></p>
+</section>
+<section class="sec" id="rescind-action-on">
+<h2>Rescind Action on</h2>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="118" data-i="117">Action on an adjournment resolution may be rescinded.<sup>118</sup></span></p>
+</section>
+<section class="sec" id="table-2">
+<h2>Table</h2>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="119" data-i="118">A concurrent resolution providing for final adjournment may be laid on the table.<sup>119</sup></span></p>
+</section>
+<section class="sec" id="time-of-adjournment">
+<h2>Time of Adjournment</h2>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="120" data-i="119">In 1884, when the hour for final adjournment of the two Houses had been fixed, but the business had been concluded before that time, the Senate by unanimous consent regarded the time as having arrived and adjourned prior to the actual arrival of that hour.<sup>120</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="121" data-i="120">In 1934, the final adjournment of a session of the two Houses was made applicable to legislative instead of calendar days.<sup>121</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="122" data-i="121">In 1956, midnight on the day of adjournment having arrived with a Senator speaking, upon a point of order being made, the Vice President stated: “The point of order is well taken. The hour of 12 o’clock midnight having arrived, the Senate, in accordance with the terms of House Concurrent Resolution 277, stands adjourned sine die.”<sup>122</sup></span></p>
+</section>
+<section class="sec" id="congressional-adjournment">
+<h2 class="major">Congressional Adjournment</h2>
+<p class="body"><button class="law" data-x="t9">Title 2 of the United States Code, section 198</button> provides that unless otherwise provided by the Congress, the two Houses shall: “(1) adjourn sine die not later than July 31 of each year; or (2) in the case of an odd-numbered year, provide, not later than July 31 of such year, by concurrent resolution adopted in each House by rollcall vote, for the <span class="pb" title="Page 22 of Riddick's begins here">22</span> adjournment of the two Houses from that Friday in August which occurs at least thirty days before the first Monday in September (Labor Day) of such year to the second day after Labor Day,” but this section of the law “shall not be applicable in any year if on July 31 of such year a state of war exists pursuant to a declaration of war by the Congress.”</p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="123" data-i="122">The above section of the Code, embodied in the “Legislative Reorganization Act of 1970,” was done in the “exercise of the rulemaking power of the Senate and the House of Representatives” with full “recognition of the constitutional right of either House to change such rules” in the “same manner, and to the same extent as in the case of any other rule of such House.”<sup>123</sup></span></p>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="124" data-i="123">Thus on July 30, 1971, the Senate adopted H. Con. Res. 384, pursuant to </span><button class="law" data-x="t10">Sec. 198 of title II of the Code</button><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="124" data-i="123"> but without a roll call vote.<sup>124</sup></span></p>
+<p class="body">Congress not having completed its workload in 1974 by the July 31 adjournment dateline, as established by the law set forth above, the following H. Con. Res. 568 was adopted by both Houses:</p>
+<p class="form">Resolved by the House of Representatives (the Senate concurring),</p>
+<p class="form"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="125" data-i="124">That notwithstanding the provisions of sec. 132(a) of the Legislative Reorganization Act of 1946 (</span><button class="law" data-x="t11">2 U.S.C. 198</button><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="125" data-i="124">), as amended by section 461 of the Legislative Reorganization Act of 1970 (Public Law 91-510; </span><button class="law" data-x="t12">84 Stat. 1193</button><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="125" data-i="124">), the House of Representatives and the Senate shall not adjourn for a period in excess of three days, or adjourn sine die, until both Houses of Congress have adopted a concurrent resolution providing either for an adjournment (in excess of three days) to a day certain; or for adjournment sine die.<sup>125</sup></span></p>
+<p class="body">On July 25, 1978, the Senate adopted the following S. Con. Res. 98 in order to comply with the requirements of <button class="law" data-x="t13">Sec. 198 of Title II of the Code</button>:</p>
+<p class="form">Resolved by the Senate (the House of Representatives concurring),</p>
+<p class="form"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="126" data-i="125">That notwithstanding the provisions of section 132(a) of the Legislative Reorganization Act of 1946 (</span><button class="law" data-x="t14">2 U.S.C. 198</button><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="126" data-i="125">), as amended by section 461 of the Legislative Reorganization Act of 1970 (Public Law 91-510; </span><button class="law" data-x="t15">84 Stat. 1193</button><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="126" data-i="125">), the Senate and the House of Representatives shall not adjourn for a period in excess of three days, or adjourn sine die, until both Houses of Congress have adopted a concurrent resolution providing <span class="pb" title="Page 23 of Riddick's begins here">23</span> either for an adjournment (in excess of three days) to a day certain, or for adjournment sine die.<sup>126</sup></span></p>
+<p class="body">On July 31, 1989, the Congress not having completed its workload by the July 31 adjournment dateline, both the House and Senate adopted by voice vote H. Con. Res. 179 which was agreed to by the Senate on July 31, 1989, which reads as follows:</p>
+<p class="form"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="127" data-i="126">Resolved by House of Representatives (the Senate concurring), That notwithstanding the provisions of section 132(a) of the Legislative Reorganization Act of 1946 (</span><button class="law" data-x="t16">2 U.S.C. 198</button><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="127" data-i="126">), as amended by section 461 of the Legislative Reorganization Act of 1970 (Public Law 91-510; </span><button class="law" data-x="t17">84 Stat. 1193</button><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="127" data-i="126">), the House of Representatives and the Senate shall not adjourn for a period in excess of three days, or adjourn sine die, until both Houses of Congress have adopted a concurrent resolution providing either for an adjournment (in excess of three days) to a day certain or for adjournment sine die.<sup>127</sup></span></p>
+</section>
+<section class="sec" id="hour-of-daily-meeting">
+<h2 class="major">Hour of Daily Meeting</h2>
+<p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="128" data-i="127">A resolution fixing the hour of daily meeting of the Senate, not being a matter covered by the standing rules, is open to amendment fixing the hour of daily adjournment;<sup>128</sup></span> <span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="129" data-i="128">such a resolution is not subject to amendment by a provision fixing an hour for a final vote on a bill.<sup>129</sup></span></p>
+</section>
+<section class="sec" id="advisory-opinion">
+<h2 class="major">Advisory Opinion</h2>
+<p class="see">See “Appeals Not in Order,” pp. 147-148.</p>
+</section>
+ </article>
+ <nav class="endnav" aria-label="End of the chapter"><p>This is the end of the chapter <b>Adjournment</b>.</p><div class="ctas"><a class="btn" href="#contents">Back to the contents</a><a class="btn" href="https://claude.ai/artifact/87hiW6ARzYdRLaLfUNR2H1">All chapters</a></div></nav>
+</div>
+
+<section id="ixview" aria-label="Citation index"></section>
+
+<aside id="viewer" aria-live="polite" aria-label="Sources"><p class="empty">Click any sentence in the text to see what its footnote cites. The cited pages appear here.</p></aside>
+</div>
+<div class="scrim" id="scrim"></div>
+<button id="back" hidden></button>
+
+<footer>
+<p>Text of Riddick's Senate Procedure, S. Doc. 101-28 (1992), from the scan on <a href="https://www.govinfo.gov/app/details/GPO-RIDDICK-1992" rel="noopener">govinfo.gov</a>, with scanning errors corrected. Boxed numbers mark where each of the book's pages begins; small raised numbers are its footnote numbers.</p>
+<p>Congressional Record and Senate Journal pages are cut from the U.S. Government Publishing Office's scans on govinfo.gov (Congressional Record, permanent edition; U.S. Serial Set). The cut-out PDFs are plain copies; the signed originals are behind each “on govinfo.gov” link. Citations to the daily edition of the Record, which is not online for those years, open the same proceedings in the permanent edition, found by matching the passage's words. The Senate Journals on govinfo.gov stop with 1946; for a later Journal citation the link shows the Record's pages for the same day, and says so.</p>
+<p>Senate rules and the Constitution from the 1995 Senate Manual, U.S. Code sections from the 1994 U.S. Code, and statutes from the Statutes at Large: the closest editions on govinfo.gov to the 1992 book. Where Riddick's misprints a date, page or session, the citation's panel says so in orange and explains which pages the link opens.</p>
+<p>Spot a wrong link? Leave a comment on this page that names the footnote.</p>
+</footer>
+
+<script src="lib/pdf.min.js"></script>
+<script>
+{
+const $ = (s, el = document) => el.querySelector(s);
+const $$ = (s, el = document) => [...el.querySelectorAll(s)];
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const V = $('#viewer'), S = $('#scrim'), TXT = $('#text'), BACK = $('#back'), IX = $('#ixview'), BK = $('#bk'), TP = $('#tp');
+const wide = () => matchMedia('(min-width: 900px)').matches;
+const LS = "riddick-adj-last-section";
+const CH = "Adjournment";
+const kb = n => n < 1024 * 1024 ? Math.max(1, Math.round(n / 1024)) + ' KB' : (n / 1048576).toFixed(1) + ' MB';
+const secTitle = Object.create(null);
+for (const a of $$('#toclist a')) secTitle[a.dataset.id] = a.dataset.full || a.querySelector('.t').textContent;
+const secEls = $$('section.sec', TXT);
+let D = null, pending = null, cur = null, zoom = false, downloads = null, view = null, backEl = null, curSec = null;
+let rtoken = 0, io = null;
+let scan = recall('riddick-scan') === '1';     /* true: show the original scans, not the retyped copies of Record pages */
+if (window.pdfjsLib) pdfjsLib.GlobalWorkerOptions.workerSrc = 'lib/pdf.worker.min.js';
+
+function store(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+function recall(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
+
+async function readAll(r, onProg) {
+  const total = +r.headers.get('Content-Length') || 0;
+  if (!r.body || !r.body.getReader) return new Uint8Array(await r.arrayBuffer());
+  const rd = r.body.getReader(), chunks = [];
+  let got = 0;
+  for (;;) {
+    const { done, value } = await rd.read();
+    if (done) break;
+    chunks.push(value); got += value.length;
+    if (onProg) onProg(got, total);
+  }
+  return new Uint8Array(await new Blob(chunks).arrayBuffer());
+}
+
+/* ---------- data ---------- */
+const LABEL = {};
+async function loadData() {
+  const st = $('#loadstate');
+  try {
+    const r = await fetch('data.json');
+    if (!r.ok) throw new Error(r.status);
+    const bytes = await readAll(r, got => { st.textContent = `Loading citations… ${kb(got)}`; });
+    const arr = JSON.parse(new TextDecoder().decode(bytes));
+    D = { fns: new Map(), ctx: new Map(), cites: new Map() };
+    for (const x of arr) {
+      if (x.type === 'fn') D.fns.set(x.n, x);
+      else if (x.type === 'ctx') D.ctx.set(x.id, x);
+      else if (x.type === 'cite') D.cites.set(x.id, x);
+    }
+    for (const x of [...D.fns.values(), ...D.ctx.values()])
+      for (const p of x.parts) if (p.c && !LABEL[p.c]) LABEL[p.c] = p.t;
+    st.hidden = true;
+    if (pending) { const f = pending; pending = null; f(); }
+    else if (wide() && !cur && view === 'read') autoSelect();
+    if (view === 'index') renderIndex();
+    if ($('#q').value.trim()) runSearch();
+  } catch (e) {
+    st.textContent = 'The citations could not be loaded. Reload the page to try again.';
+    if (pending) { pending = null; V.innerHTML = '<p class="empty">The citations could not be loaded. Reload the page to try again.</p>'; }
+  }
+}
+
+/* ---------- viewer ---------- */
+function ctxRec(c) { return !c ? null : c.type === 'fn' ? D.fns.get(c.n) : D.ctx.get(c.id); }
+function firstCite(parts) { for (const p of parts) { if (p.c) return p.c; if (p.cs && p.cs.length) return p.cs[0]; } return null; }
+function quoteOf(el) {
+  if (!el) return '';
+  let t;
+  if (el.classList.contains('cl')) t = $$(`.cl[data-i="${el.dataset.i}"]`, TXT).map(textOf).join(' ');
+  else t = el.textContent;
+  t = t.replace(/\s+/g, ' ').trim();
+  const w = t.split(' ');
+  return w.length <= 22 ? t : w.slice(0, 9).join(' ') + ' … ' + w.slice(-9).join(' ');
+}
+function textOf(el) {
+  let s = '';
+  const tw = document.createTreeWalker(el, NodeFilter.SHOW_TEXT, { acceptNode: n => n.parentElement.closest('sup, .pb') ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT });
+  while (tw.nextNode()) s += tw.currentNode.nodeValue;
+  return s;
+}
+
+function openCtx(ctx, citeId, el) {
+  if (!D) {
+    pending = () => openCtx(ctx, citeId, el);
+    V.innerHTML = '<p class="empty">Loading citations…</p>';
+    showSheet(); return;
+  }
+  const x = ctxRec(ctx);
+  cur = { ctx, c: citeId || (x ? firstCite(x.parts) : null), el };
+  draw(true);
+  showSheet();
+}
+function partHtml(p) {
+  if (p.c) return `<button class="ref" data-c="${esc(p.c)}" aria-pressed="${p.c === cur.c}">${esc(p.t)}</button>`;
+  if (p.sec) return `<a class="ref" href="#${esc(p.sec)}" data-jump="1">${esc(p.t)}</a>`;
+  if (p.ibid) return `${esc(p.t)} <span class="ibid">(the same source as footnote ${esc(p.ibid)}: ${p.cs.map(c => `<button class="ref" data-c="${esc(c)}" aria-pressed="${c === cur.c}">${esc(LABEL[c] || c)}</button>`).join('; ')})</span>`;
+  return esc(p.t);
+}
+function draw(top) {
+  const x = ctxRec(cur.ctx), c = cur.c ? D.cites.get(cur.c) : null;
+  const quote = cur.el && !wide() ? quoteOf(cur.el) : '';
+  let head = '';
+  if (x && cur.ctx.type === 'fn') head = `<p class="fnlabel">Riddick's footnote ${esc(x.n)} · page ${esc(x.page)}</p><p class="fntext">${x.parts.map(partHtml).join('')}</p>`;
+  else if (x) head = `<p class="fnlabel">${esc(x.label)}</p>${x.quote ? `<p class="mq">“${esc(x.quote)}”</p>` : ''}<p class="fntext">${x.parts.map(partHtml).join('')}</p>`;
+  const only = !c && x && x.parts.some(p => p.sec) ? '<p class="infonote">This footnote points to another part of this chapter. Click the link to go there; a Back button will bring you back.</p>' : '';
+  V.innerHTML = `<div class="vtop">${quote ? `<p class="quote">“${esc(quote)}”</p>` : '<span></span>'}<button class="close" id="close">Close</button></div>${head}${c ? citeHtml(c) : only}`;
+  V.classList.toggle('zoom', zoom);
+  if (c && c.file) renderPdf(c);
+  else { ++rtoken; if (io) { io.disconnect(); io = null; } }      /* stop a PDF still loading for the last citation */
+  if (top) V.scrollTop = 0;
+}
+function citeHtml(c) {
+  const rt = hasRt(c), all = rt && c.rt.every(Boolean), many = c.cap.length > 1;
+  const rtnote = rt && !scan ? `<p class="infonote">${all ? (many ? 'These pages are' : 'This page is') : 'The pages marked “retyped” are'} retyped for easier reading: typed afresh from the scan, line for line, and checked word for word against it. The scan is the official copy: “Show original scan” switches to it${all ? '' : '. The other pages are shown as scanned'}.</p>` : '';
+  return `<h2>${esc(c.h)}</h2><p class="sub">${esc(c.sub)}</p>
+  ${c.notes.map(n => `<p class="${n.w ? 'flagnote' : 'infonote'}">${esc(n.t)}</p>`).join('')}${rtnote}
+  <div class="acts">${c.file ? '<button id="save" class="primary" hidden>Save PDF</button>' : ''}<button id="copy">Copy citation</button>
+  ${c.links.filter(l => /^https:\/\//.test(l.href)).map(l => `<a href="${esc(l.href)}" target="_blank" rel="noopener">${esc(l.t)}</a>`).join('')}
+  ${rt ? `<button id="rtmode">${scan ? (c.rt.filter(Boolean).length > 1 ? 'Show retyped pages' : 'Show retyped page') : 'Show original scan'}</button>` : ''}
+  ${c.file ? `<button id="zoom" aria-pressed="${zoom}">${zoom ? 'Fit to width' : 'Enlarge'}</button>` : ''}</div>
+  <p class="said" id="said" role="status"></p>
+  ${c.file ? '<p class="pstate" id="pstate" role="status">Loading the PDF…</p><div class="pages" id="pages"></div>' : ''}
+  <details><summary>How this link was checked</summary><ul class="checks">${c.checks.map(k => `<li class="${k.ok ? 'y' : 'n'}">${esc(k.t)}</li>`).join('')}${rt ? `<li class="y">${all && !many ? 'The retyped page' : 'Each retyped page'}: every line read three ways (by eye, and by two reading programs); wherever the eye reading and govinfo’s text did not agree exactly, and for any number all three did not agree on, the word looked at again in the enlarged scan; the new page then checked by machine for any word left out, and its text checked word for word against that reading.</li>` : ''}</ul>
+  <p class="flaghint">Spot a wrong link? Leave a comment on this page that names the footnote.</p></details>`;
+}
+
+/* ---------- PDF pages ---------- */
+/* A Record page that has been retyped has a clean new copy: "rt" lists, beside the captions, [file, page] of each
+   page's retyped copy (or null). The retyped copies are shown unless the reader chose the original scans. */
+function hasRt(c) { return !!(c.file && c.rt && c.rt.some(Boolean)); }
+function shown(c) {
+  const idx = c.pg || c.cap.map((_, i) => i);
+  return idx.map((p, i) => !scan && c.rt && c.rt[i] ? { file: c.rt[i][0], p: c.rt[i][1], rt: true } : { file: c.file, p, rt: false });
+}
+function capOf(c, i, s) {
+  const base = c.cap[i] || `Page ${i + 1} of ${c.cap.length}`;
+  if (scan || !hasRt(c)) return base;
+  return base + (s.rt ? ' · retyped from the scan' : ' · original scan (not retyped yet)');
+}
+const pdfCache = new Map();
+function loadPdf(file, onProg) {
+  if (pdfCache.has(file)) { const p = pdfCache.get(file); pdfCache.delete(file); pdfCache.set(file, p); return p; }
+  const p = (async () => {
+    const r = await fetch(file);
+    if (!r.ok) throw new Error('HTTP ' + r.status);
+    const bytes = await readAll(r, onProg);
+    const doc = await pdfjsLib.getDocument({ data: bytes.slice(), isEvalSupported: false }).promise;
+    return { bytes, doc };
+  })();
+  pdfCache.set(file, p);
+  p.catch(() => pdfCache.delete(file));
+  while (pdfCache.size > 6) {
+    const k = pdfCache.keys().next().value, old = pdfCache.get(k);
+    pdfCache.delete(k);
+    old.then(o => o.doc.destroy()).catch(() => {});
+  }
+  return p;
+}
+async function renderPdf(c) {
+  const tok = ++rtoken, st = $('#pstate'), box = $('#pages');
+  if (io) { io.disconnect(); io = null; }
+  if (!window.pdfjsLib) { st.textContent = 'The page viewer did not load. Reload the page to try again.'; return; }
+  const list = shown(c), files = [...new Set(list.map(s => s.file))], got = {};
+  const prog = () => {
+    if (tok !== rtoken) return;
+    let g = 0, t = 0, whole = true;
+    for (const f of files) { const q = got[f]; g += q ? q[0] : 0; if (q && q[1]) t += q[1]; else whole = false; }
+    st.textContent = `Loading the PDF… ${kb(g)}${whole ? ' of ' + kb(t) : ''}`;
+  };
+  let docs;
+  try {
+    docs = await Promise.all(files.map(f => loadPdf(f, (g, t) => { got[f] = [g, t]; prog(); })));
+  } catch (e) {
+    if (tok === rtoken) st.textContent = 'This PDF could not be loaded. Check the connection, then click the citation again.';
+    return;
+  }
+  if (tok !== rtoken) return;
+  const docOf = new Map(files.map((f, i) => [f, docs[i].doc]));
+  st.hidden = true;
+  const sb = $('#save');
+  if (downloads && sb) sb.hidden = false;
+  if (downloads && (c.pg || list.some(s => s.rt))) pdfLib().catch(() => {});
+  box.innerHTML = list.map((s, i) => `<figure><div class="sheet" data-p="${s.p}"${s.rt ? ' data-rt="1"' : ''}><canvas></canvas></div><figcaption>${esc(capOf(c, i, s))}</figcaption></figure>`).join('');
+  const sheets = $$('.sheet', box);
+  for (const [i, sh] of sheets.entries()) {
+    const pg = await docOf.get(list[i].file).getPage(list[i].p + 1);
+    if (tok !== rtoken) return;
+    const vp = pg.getViewport({ scale: 1 });
+    sh.style.aspectRatio = `${vp.width} / ${vp.height}`;
+    sh._pg = pg;
+  }
+  io = new IntersectionObserver(es => {
+    for (const e of es) if (e.isIntersecting) { io.unobserve(e.target); paint(e.target, tok); }
+  }, { root: V, rootMargin: '800px 0px' });
+  sheets.forEach(sh => io.observe(sh));
+}
+async function paint(sh, tok) {
+  if (tok !== rtoken || !sh._pg) return;
+  const w = sh.clientWidth;
+  if (!w) return;
+  const pg = sh._pg, cv = $('canvas', sh);
+  const dpr = Math.min(window.devicePixelRatio || 1, 2);
+  const vp = pg.getViewport({ scale: w * dpr / pg.getViewport({ scale: 1 }).width });
+  cv.width = Math.round(vp.width); cv.height = Math.round(vp.height);
+  try { await pg.render({ canvasContext: cv.getContext('2d'), viewport: vp }).promise; } catch (e) {}
+}
+
+/* ---------- copy and save ---------- */
+async function copyCite() {
+  const c = D.cites.get(cur.c), out = $('#said');
+  try { await navigator.clipboard.writeText(c.copy); out.textContent = 'Copied: ' + c.copy; }
+  catch (e) {
+    out.innerHTML = `Copy this text: <span class="sel">${esc(c.copy)}</span>`;
+    const r = document.createRange(); r.selectNodeContents($('.sel', out));
+    const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+  }
+}
+/* Several citations can share one PDF file; "pg" lists the pages that are this citation's. */
+let pdfLibP = null;
+function pdfLib() {
+  if (window.PDFLib) return Promise.resolve(window.PDFLib);
+  if (!pdfLibP) pdfLibP = new Promise((res, rej) => {
+    const s = document.createElement('script');
+    s.src = 'lib/pdf-lib.min.js';
+    s.onload = () => (window.PDFLib ? res(window.PDFLib) : rej(new Error('pdf-lib missing')));
+    s.onerror = () => { pdfLibP = null; s.remove(); rej(new Error('pdf-lib did not load')); };
+    document.head.appendChild(s);
+  });
+  return pdfLibP;
+}
+/* Save PDF saves the pages as shown: a citation's own whole file as it is, otherwise its pages (or their retyped
+   copies) cut out with pdf-lib, in order. */
+async function citeBytes(c) {
+  const list = shown(c);
+  if (!c.pg && !list.some(s => s.rt)) return (await loadPdf(c.file)).bytes;
+  const L = await pdfLib();
+  const doc = await L.PDFDocument.create(), copies = new Map();
+  for (const f of new Set(list.map(s => s.file))) {
+    const src = await L.PDFDocument.load((await loadPdf(f)).bytes);
+    copies.set(f, await doc.copyPages(src, list.filter(s => s.file === f).map(s => s.p)));
+  }
+  for (const s of list) doc.addPage(copies.get(s.file).shift());
+  return doc.save();
+}
+function saveName(c) { return shown(c).some(s => s.rt) ? c.save.replace(/\.pdf$/i, '-retyped.pdf') : c.save; }
+async function savePdf() {
+  const c = D.cites.get(cur.c), out = $('#said');
+  if (!downloads) return;
+  let bytes;
+  try { bytes = await citeBytes(c); }
+  catch (e) { out.textContent = 'This PDF could not be prepared for saving. Check the connection, then try again.'; return; }
+  try {
+    const name = saveName(c);
+    const res = await downloads.save({ filename: name, data: new Blob([bytes], { type: 'application/pdf' }) });
+    out.textContent = res && res.status === 'saved' ? 'Saved ' + name : '';
+  } catch (err) {
+    const code = err && err.code;
+    if (code === 'declined') out.textContent = 'Not saved.';
+    else if (code === 'rate_limited') out.textContent = 'A save is already waiting for an answer.';
+    else if (code === 'host_unavailable') { out.textContent = 'This app cannot save files. Open the page in a browser or on a computer to save it.'; }
+    else { out.textContent = 'Saving is not available here.'; }
+    if (['unavailable', 'not_granted', 'capability_disabled', 'capability_removed', 'host_unavailable'].includes(code)) { downloads = null; const b = $('#save'); if (b) b.hidden = true; }
+  }
+}
+(async () => {
+  try {
+    if (window.claude && typeof window.claude.use === 'function') {
+      downloads = await window.claude.use('downloads');
+      const b = $('#save');
+      if (downloads && b && $('#pstate') && $('#pstate').hidden) b.hidden = false;
+    }
+  } catch (e) { downloads = null; }
+})();
+
+/* ---------- sheet and back ---------- */
+function showSheet() { if (!wide()) { V.classList.add('open'); S.classList.add('open'); const b = $('#close'); if (b) b.focus({ preventScroll: true }); } }
+function closeSheet() { V.classList.remove('open'); S.classList.remove('open'); }
+function flash(el) { el.classList.remove('flash'); void el.offsetWidth; el.classList.add('flash'); }
+function setBack(el) {
+  if (!el) return;
+  backEl = el;
+  const fn = el.closest('.cl') ? el.closest('.cl').dataset.fn : null;
+  const sec = el.closest('section.sec');
+  BACK.textContent = '← Back to ' + (fn ? `footnote ${fn}` : sec ? `“${secTitle[sec.id] || 'the text'}”` : 'where you were');
+  BACK.hidden = false;
+}
+function press(el) {
+  for (const x of $$('[aria-pressed="true"]', TXT)) x.setAttribute('aria-pressed', 'false');
+  if (!el) return;
+  if (el.classList.contains('cl')) for (const x of $$(`.cl[data-i="${el.dataset.i}"]`, TXT)) x.setAttribute('aria-pressed', 'true');
+  else el.setAttribute('aria-pressed', 'true');
+}
+function selectClause(el, sheet = true) {
+  press(el);
+  if (sheet) openCtx({ type: 'fn', n: +el.dataset.fn }, null, el);
+  else if (D) { const x = D.fns.get(+el.dataset.fn); cur = { ctx: { type: 'fn', n: x.n }, c: firstCite(x.parts), el }; draw(true); }
+}
+function firstClauseIn(id) { const s = id && document.getElementById(id); return s ? $('.cl', s) : null; }
+function autoSelect() { const el = firstClauseIn(curSec) || $('.cl', TXT); if (el) selectClause(el, false); }
+
+TXT.addEventListener('click', e => {
+  const law = e.target.closest('.law');
+  if (law) { press(law); openCtx({ type: 'ctx', id: law.dataset.x }, null, law); return; }
+  const xr = e.target.closest('.xref');
+  if (xr) {
+    if (xr.dataset.c) { press(xr); openCtx({ type: 'ctx', id: xr.dataset.x }, xr.dataset.c, xr); }
+    else setBack(xr);
+    return;
+  }
+  const cl = e.target.closest('.cl');
+  if (cl) selectClause(cl);
+});
+TXT.addEventListener('keydown', e => {
+  const el = e.target.closest && e.target.closest('.cl');
+  if (el && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); selectClause(el); }
+});
+V.addEventListener('click', e => {
+  const r = e.target.closest('.ref');
+  if (r && r.dataset.c) { cur.c = r.dataset.c; draw(true); return; }
+  if (r && r.dataset.jump) { e.preventDefault(); setBack(cur.el && TXT.contains(cur.el) ? cur.el : null); closeSheet(); goTo(r.getAttribute('href').slice(1)); return; }
+  if (e.target.closest('#zoom')) { zoom = !zoom; draw(false); return; }
+  if (e.target.closest('#rtmode')) {
+    scan = !scan; store('riddick-scan', scan ? '1' : '0'); draw(false);
+    const b = $('#rtmode'); if (b) b.focus({ preventScroll: true });
+    return;
+  }
+  if (e.target.closest('#close')) { closeSheet(); return; }
+  if (e.target.closest('#copy')) { copyCite(); return; }
+  if (e.target.closest('#save')) { savePdf(); return; }
+});
+S.addEventListener('click', closeSheet);
+document.addEventListener('keydown', e => { if (e.key === 'Escape') closeSheet(); });
+BACK.addEventListener('click', () => {
+  const el = backEl;
+  BACK.hidden = true; backEl = null;
+  if (el) goTo(el.closest('section.sec').id, () => { el.scrollIntoView({ block: 'center' }); flash(el); });
+});
+
+/* ---------- views: contents page, reading, citation index ----------
+   #contents (or no hash) is the contents page, #index the citation index,
+   and a topic's id is the reading page, scrolled to that topic. */
+const pos = { home: 0, read: 0, index: 0 };
+let readHash = null, readPos = null, after = null;
+function show(v) {
+  const from = view;
+  if (from === v) return from;
+  if (from) pos[from] = scrollY;
+  if (from === 'read') readPos = { hash: readHash, y: scrollY };
+  view = v;
+  document.body.dataset.view = v;
+  $('#tab-home').setAttribute('aria-current', v === 'home');
+  $('#tab-read').setAttribute('aria-current', v === 'read');
+  $('#tab-index').setAttribute('aria-current', v === 'index');
+  closeSheet();
+  TP.dataset.id = '';
+  if (v === 'home') { BK.textContent = "Riddick's Senate Procedure (1992)"; TP.textContent = CH; }
+  else if (v === 'index') { BK.textContent = CH; TP.textContent = 'Citation index'; }
+  else BK.textContent = CH;
+  return from;
+}
+function toSection(t) { if (t === secEls[0]) scrollTo(0, 0); else t.scrollIntoView(); }
+function route() {
+  const h = decodeURIComponent(location.hash.slice(1));
+  const t = h && document.getElementById(h);
+  if (t && t.classList.contains('sec')) {
+    const from = show('read'), f = after;
+    after = null;
+    readHash = h;
+    if (f) f();
+    else if (from !== 'read' && readPos && readPos.hash === h) scrollTo(0, readPos.y);
+    else toSection(t);
+    trackSection();
+    if (D && wide() && !cur) autoSelect();
+    return;
+  }
+  after = null;
+  if (h === 'index') {
+    if (show('index') !== 'index') { if (D) renderIndex(); scrollTo(0, pos.index); }
+    return;
+  }
+  if (h && h !== 'contents' && view) return;
+  const from = show('home');
+  if (from !== 'home') { refreshHome(); scrollTo(0, pos.home); if (from) keepRowInView(); }
+}
+addEventListener('hashchange', route);
+/* Open the reading page at a topic; fn, if given, does the scrolling instead. */
+function goTo(id, fn) {
+  const t = document.getElementById(id);
+  if (!t) return;
+  after = fn || (() => toSection(t));
+  if (decodeURIComponent(location.hash.slice(1)) === id) route(); else location.hash = id;
+}
+/* Back to the exact spot last read, or the topic remembered from an earlier visit. */
+function resume() {
+  if (view === 'read') return;
+  if (readPos) { location.hash = readPos.hash; return; }
+  const s = recall(LS);
+  goTo(s && secTitle[s] ? s : secEls[0].id);
+}
+function refreshHome() {
+  const id = curSec || recall(LS), ok = !!(id && secTitle[id]);
+  for (const a of $$('#toclist a[aria-current]')) a.removeAttribute('aria-current');
+  if (ok) $(`#toclist a[data-id="${id}"]`).setAttribute('aria-current', 'true');
+  const more = ok && (!!readPos || id !== secEls[0].id), s = $('#start');
+  $('#cont').hidden = !more;
+  if (more) $('#contv').textContent = secTitle[id];
+  s.textContent = more ? 'Start from the beginning' : 'Start reading';
+  s.classList.toggle('primary', !more);
+}
+function keepRowInView() {
+  if ($('#q').value.trim()) return;
+  const a = $('#toclist a[aria-current="true"]');
+  if (!a) return;
+  const r = a.getBoundingClientRect();
+  if (r.top < 80 || r.bottom > innerHeight - 24) a.scrollIntoView({ block: 'center' });
+}
+$('#tab-home').addEventListener('click', () => { if (view === 'home') scrollTo(0, 0); else location.hash = 'contents'; });
+$('#tab-read').addEventListener('click', resume);
+$('#tab-index').addEventListener('click', () => { if (view === 'index') scrollTo(0, 0); else location.hash = 'index'; });
+$('#cont').addEventListener('click', resume);
+$('#start').addEventListener('click', () => goTo(secEls[0].id));
+$('#toclist').addEventListener('click', e => { const a = e.target.closest('a[data-id]'); if (!a) return; e.preventDefault(); goTo(a.dataset.id); });
+
+let ticking = false;
+function trackSection() {
+  ticking = false;
+  if (view !== 'read') return;
+  let id = secEls[0].id;
+  for (const s of secEls) { if (s.getBoundingClientRect().top <= 140) id = s.id; else break; }
+  if (TP.dataset.id !== id) { TP.dataset.id = id; TP.textContent = secTitle[id] || CH; }
+  if (id === curSec) return;
+  curSec = id;
+  store(LS, id);
+}
+addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(trackSection); } }, { passive: true });
+
+/* ---------- search ---------- */
+let paras = null;
+const norm = s => s.toLowerCase().replace(/[­]/g, '').replace(/[’‘]/g, "'").replace(/[“”]/g, '"').replace(/\s+/g, ' ');
+function fnText(f) { return f.parts.map(p => p.t + (p.ibid ? ` (footnote ${p.ibid})` : '')).join(''); }
+function snippet(raw, words) {
+  const low = norm(raw);
+  let i = low.indexOf(words[0]);
+  if (i < 0) i = 0;
+  const a = Math.max(0, i - 70), b = Math.min(raw.length, i + 130);
+  let s = esc((a > 0 ? '…' : '') + raw.slice(a, b) + (b < raw.length ? '…' : ''));
+  for (const w of words) {
+    if (w.length < 2) continue;
+    const re = new RegExp(esc(w).replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'gi');
+    s = s.replace(re, m => `<mark>${m}</mark>`);
+  }
+  return s;
+}
+function runSearch() {
+  const q = $('#q').value, words = norm(q).trim().split(' ').filter(Boolean), res = $('#results');
+  let shown = 0;
+  for (const li of $$('#toclist li')) {
+    const a = $('a', li), t = norm((a && a.dataset.full ? a.dataset.full + ' ' : '') + li.textContent);
+    li.hidden = words.length > 0 && !words.every(w => t.includes(w));
+    if (!li.hidden) shown++;
+  }
+  /* a matching subheading keeps its topic in view, and any match its group's main heading */
+  let topic = null;
+  for (const li of $$('#toclist li')) {
+    if (li.classList.contains('mj')) topic = null;
+    else if (!li.classList.contains('sh')) topic = li;
+    else if (!li.hidden && topic) topic.hidden = false;
+  }
+  for (const g of $$('#toclist .grp')) {
+    const any = $('li:not([hidden])', g), mj = $('li.mj', g);
+    g.hidden = !any;
+    if (mj && any) mj.hidden = false;
+  }
+  $('#nomatch').hidden = shown > 0;
+  if (q.trim().length < 2) { res.hidden = true; res.innerHTML = ''; return; }
+  if (!paras) paras = $$('#text p, #text h2').map(el => { const raw = textOf(el).replace(/\s+/g, ' ').trim(); return { el, raw, t: norm(raw), sec: el.closest('section.sec').id }; });
+  const hits = [];
+  for (const p of paras) if (words.every(w => p.t.includes(w))) hits.push(p);
+  const fh = [];
+  if (D) for (const f of D.fns.values()) { const raw = fnText(f), t = norm(raw); if (words.every(w => t.includes(w))) fh.push({ f, raw }); }
+  const total = hits.length + fh.length, cut = hits.length > 60 || fh.length > 40;
+  const li = [];
+  for (const p of hits.slice(0, 60)) li.push(`<li><button data-p="${paras.indexOf(p)}"><span class="w">${esc(secTitle[p.sec] || '')}</span>${snippet(p.raw, words)}</button></li>`);
+  for (const h of fh.slice(0, 40)) li.push(`<li><button data-f="${h.f.n}"><span class="w">Footnote ${h.f.n} · ${esc(secTitle[h.f.sec] || '')}</span>${snippet(h.raw, words)}</button></li>`);
+  res.innerHTML = `<h2 class="lh">In the text and footnotes</h2><p class="rc">${total ? `${hits.length} in the text, ${fh.length} in footnotes${cut ? ' (the first ones are listed)' : ''}` : 'No matches in the text or footnotes'}${!D ? ' (footnotes still loading)' : ''}</p><ol>${li.join('')}</ol>`;
+  res.hidden = false;
+}
+let st;
+$('#q').addEventListener('input', () => { clearTimeout(st); st = setTimeout(runSearch, 160); });
+$('#results').addEventListener('click', e => {
+  const b = e.target.closest('button');
+  if (!b) return;
+  if (b.dataset.p) { const p = paras[+b.dataset.p]; goTo(p.sec, () => { p.el.scrollIntoView({ block: 'center' }); flash(p.el); }); }
+  else if (b.dataset.f) goFootnote(+b.dataset.f);
+});
+function goFootnote(n) {
+  const el = $(`.cl[data-fn="${n}"]`, TXT);
+  if (!el) return;
+  goTo(el.closest('section.sec').id, () => { el.scrollIntoView({ block: 'center' }); flash(el); selectClause(el); });
+}
+
+/* ---------- citation index ---------- */
+let ixDone = false;
+const GROUPS = [["rec", "Congressional Record"], ["jrn", "Senate Journal"], ["rule", "Senate rules"], ["const", "Constitution"], ["usc", "U.S. Code"], ["stat", "Statutes at Large"]];
+function renderIndex() {
+  if (ixDone) return;
+  ixDone = true;
+  const rows = new Map();
+  for (const c of D.cites.values()) {
+    const g = c.ix.g;
+    const key = g + '|' + (c.file ? c.file + '#' + (c.pg ? c.pg.join(',') : '') : c.id);
+    if (!rows.has(key)) rows.set(key, { c, g, by: [] });
+    const r = rows.get(key);
+    for (const b of c.by) if (!r.by.includes(b)) r.by.push(b);
+  }
+  const all = [...rows.values()];
+  const byLink = b => typeof b === 'number' ? `<a href="#" data-fn="${b}">${b}</a>` : `<a href="#" data-x="${esc(b)}">text</a>`;
+  let html = `<h2>Citation index</h2><p class="lead">Every source this chapter cites, oldest first within each kind. Click a citation to see its pages; the numbers on the right are the footnotes that cite it, and jump to the text.</p>
+  <label class="ixfind" for="ixq"><span>Filter the index</span><input id="ixq" type="search" placeholder="A year, a page, a rule…" autocomplete="off"></label>
+  <ul class="ixnav">${GROUPS.map(([g, t]) => `<li><a href="#" data-g="${g}">${esc(t)} (${all.filter(r => r.g === g).length})</a></li>`).join('')}</ul>`;
+  for (const [g, title] of GROUPS) {
+    const rs = all.filter(r => r.g === g).sort((a, b) => a.c.ix.sort < b.c.ix.sort ? -1 : 1);
+    if (!rs.length) continue;
+    const dated = g === 'rec' || g === 'jrn';
+    html += `<h3 id="ix-${g}">${esc(title)}<span>${rs.length}</span></h3><table class="ix"><thead><tr>${dated ? '<th>Date</th>' : ''}<th>Citation</th><th>Footnotes</th></tr></thead><tbody>`;
+    for (const r of rs) html += `<tr>${dated ? `<td>${esc(r.c.ix.date)}</td>` : ''}<td><button class="ixc" data-c="${esc(r.c.id)}">${esc(r.c.ix.c)}</button></td><td class="by">${r.by.map(byLink).join(' ')}</td></tr>`;
+    html += '</tbody></table>';
+  }
+  IX.innerHTML = html;
+  $('#ixq').addEventListener('input', e => {
+    const q = norm(e.target.value).trim().split(' ').filter(Boolean);
+    for (const tr of $$('tbody tr', IX)) { const t = norm(tr.textContent); tr.hidden = q.length > 0 && !q.every(w => t.includes(w)); }
+  });
+}
+IX.addEventListener('click', e => {
+  const g = e.target.closest('[data-g]');
+  if (g) { e.preventDefault(); const h = $('#ix-' + g.dataset.g); if (h) h.scrollIntoView(); return; }
+  const b = e.target.closest('.ixc');
+  if (b) {
+    for (const x of $$('.ixc[aria-pressed="true"]', IX)) x.setAttribute('aria-pressed', 'false');
+    b.setAttribute('aria-pressed', 'true');
+    const c = D.cites.get(b.dataset.c), first = c.by[0];
+    const ctx = typeof first === 'number' ? { type: 'fn', n: first } : first ? { type: 'ctx', id: first } : null;
+    openCtx(ctx, c.id, null);
+    return;
+  }
+  const a = e.target.closest('.by a');
+  if (a) {
+    e.preventDefault();
+    if (a.dataset.fn) goFootnote(+a.dataset.fn);
+    else {
+      const el = $(`[data-x="${a.dataset.x}"]`, TXT);
+      if (el) goTo(el.closest('section.sec').id, () => { el.scrollIntoView({ block: 'center' }); flash(el); press(el); openCtx({ type: 'ctx', id: a.dataset.x }, null, el); });
+    }
+  }
+});
+
+/* ---------- start ---------- */
+route();
+loadData();
+}
+</script>
+</body>
+</html>

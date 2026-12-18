@@ -1,0 +1,99 @@
+{
+ "config": {
+  "running_head": [
+   "BRIEF SESSIONS OF THE SENATE"
+  ],
+  "page_start": {
+   "251": 300
+  },
+  "kw_main": "recess",
+  "keywords": [
+   [
+    "recess",
+    "[Rr]ecess"
+   ],
+   [
+    "adjourn",
+    "[Aa]djourn"
+   ],
+   [
+    "order",
+    "previous order|order previously entered|under the order"
+   ]
+  ],
+  "word_fixes": {
+   "251": [
+    [
+     "seconds,l",
+     "seconds,"
+    ]
+   ]
+  }
+ },
+ "markers": {
+  "1": {
+   "page": 251,
+   "after": "40 seconds,"
+  }
+ },
+ "fn_replace": {
+  "1": [
+   [
+    "citations; Sept",
+    "citations: Sept"
+   ]
+  ]
+ },
+ "daily_phrases": {
+  "3.0": {
+   "S": "12:00:17:6"
+  }
+ },
+ "cite_fixes": {
+  "1.0": {
+   "note": "The text says the Senate “was in session for only 40 seconds” on August 31, 1949, and this footnote cites that day’s p. 12586. But August 31, 1949 was a full day of business (the Senate met at 11 a.m.; its proceedings run from p. 12527 to p. 12598). What p. 12586 has is the order for the brief session: Senator Myers asks unanimous consent that at the conclusion of business that day the Senate adjourn until Saturday, September 3, 1949, and that immediately after convening the Presiding Officer, “without the transaction of any business,” declare the Senate in recess until noon on Wednesday, September 7, and it is so ordered. The 40-second session itself was on Saturday, September 3, 1949: on p. 12600 (the next citation in this footnote) the Senate meets at noon and recesses “at 12 o’clock and 40 seconds p. m.” So the date in the text is the day the session was ordered, not the day it was held. The page shown is p. 12586, as printed."
+  },
+  "2.0": {
+   "dates": [
+    [
+     1977,
+     10,
+     20
+    ],
+    [
+     1977,
+     10,
+     21
+    ]
+   ],
+   "pages": [
+    [
+     34659,
+     34659
+    ],
+    [
+     34768,
+     34768
+    ]
+   ],
+   "note": "The text says the Senate was in session “for only 30 seconds” on October 20, 1977, and this footnote cites that day’s p. 34659. But October 20, 1977 was a full day of business (pp. 34538–34667). What p. 34659 has is the order for the brief session: Senator Robert C. Byrd asks unanimous consent that when the Senate completes its business that day it stand in adjournment until 11 a.m. the next day, and that it “convene only for no more than 30 seconds, with no transaction of business,” and it is so ordered. The 30-second session itself was on Friday, October 21, 1977, on p. 34768: the Senate meets at 11 a.m. and, “at 11 o’clock and 30 seconds a.m.,” recesses “under the order of Thursday, October 20, 1977” until Tuesday, October 25. So the date in the text is the day the session was ordered, not the day it was held. Both pages are shown: p. 34659 as printed, then p. 34768."
+  }
+ },
+ "extra_notes": {
+  "1.2": "Page 7769 is in the Senate’s proceedings for Friday, May 26, 1950. It has the order for a brief session (“Order for Recess to Monday”): at the conclusion of business that day the Senate is to recess until Monday, May 29, and on convening that day the Presiding Officer is to declare it in recess, without the transaction of any business, until Wednesday, May 31. The brief session itself is on p. 7821 (May 29), the next citation.",
+  "1.4": "Page 16980 is in the Senate’s proceedings for Friday, December 22, 1950. It has the order for the brief sessions that follow: the Senate is to meet at noon on Tuesday, December 26, and Friday, December 29, 1950, and on each day the Presiding Officer is to declare it in recess at once. The brief sessions themselves are on p. 17020 (December 26) and p. 17022 (December 29), the next two citations.",
+  "1.7": "Page 2835 is in the Senate’s proceedings for Thursday, March 22, 1951. It has the order for a brief session (“Order for Adjournment to Monday and for Recess on That Day”): the Senate is to adjourn until noon on Monday, March 26, and on that day the Presiding Officer is to declare it in recess, without the transaction of any business, until Tuesday, March 27. The brief session itself is on p. 2898 (March 26), the next citation.",
+  "1.9": "Page 10956 holds the end of the Senate’s proceedings for Friday, August 31, 1951, and the start of those for Tuesday, September 4, 1951. The August 31 part has the order for the brief session (“Order for Adjournment”: the Senate is to adjourn until noon on Tuesday, September 4, and on convening be declared in recess until Wednesday, September 5); the September 4 part has the session itself, which ends “at 12 o’clock and 5 seconds.” That is why Riddick’s gives the same page for both dates.",
+  "1.10": "Page 10956 holds the end of the Senate’s proceedings for Friday, August 31, 1951, and the start of those for Tuesday, September 4, 1951. The September 4 part has the brief session: under the order of “Friday last” the Senate stands in recess, “at 12 o’clock and 5 seconds,” until Wednesday, September 5. The order itself is in the August 31 part of the same page.",
+  "1.12": "Page 4293 is the whole of the Senate’s proceedings for Monday, April 4, 1955: “Under the order of Friday last” the Senate stands adjourned until Wednesday, April 13, and adjourns “at 12 o’clock and 12 seconds,” the adjournment “being under the order of Friday, April 1, 1955.” So April 1 is the day the order was made (in the proceedings of that day, pp. 4177–4290, not shown) and April 4 the day of the brief session.",
+  "1.13": "Page 10913 is the whole of the Senate’s proceedings for Friday, July 5, 1957: “Pursuant to the order of Tuesday” (July 2) the Senate recesses “at 12 o’clock and 12 seconds” until Monday, July 8. So July 2 is the day the order was made (in the proceedings of that day, pp. 10756–10833, not shown) and July 5 the day of the brief session.",
+  "3.0": "The Senate’s proceedings for Monday, February 27, 1989 are this one page, p. 2791 (so no other page is shown): the Senate meets “at 12:00:17 o’clock p.m.” and recesses “at 12:00:17:6 o’clock p.m.” until February 28, a session of six-tenths of a second."
+ },
+ "page_notes": {
+  "rec/1950-05-29_p7821.pdf#7821": "The Senate’s proceedings for Monday, May 29, 1950 are so short that they were printed on a page of the House’s proceedings, so its running head reads “Congressional Record — House.” The Senate part is headed “Senate, Monday, May 29, 1950”: the Senate meets and, under the order of May 26, stands in recess “at 12 o’clock and 15 seconds” until Wednesday, May 31.",
+  "rec/1949-09-03_p12600.pdf#12600": "The Senate’s proceedings for Saturday, September 3, 1949 are so short that they were printed on a page of the House’s proceedings (for September 6, 1949), so its running head reads “Congressional Record — House, September 6.” The Senate part, headed “Senate, Saturday, September 3, 1949,” is in the right-hand column: the Senate meets at noon and takes a recess “at 12 o’clock and 40 seconds p. m.” until Wednesday, September 7.",
+  "rec/1950-12-29_p17022.pdf#17022": "The Senate’s proceedings for Friday, December 29, 1950 are so short that they were printed on a page of the House’s proceedings (for January 1, 1951), so its running head reads “Congressional Record — House, January 1.” The Senate part is headed “Senate, Friday, December 29, 1950”: under the previous order the Senate stands in recess “at 12 o’clock, and 9 seconds,” until Tuesday, January 2, 1951.",
+  "rec/1957-07-05_p10913.pdf#10913": "The Senate’s proceedings for Friday, July 5, 1957 are so short that they were printed on a page of the House’s proceedings, so its running head reads “Congressional Record — House.” The Senate part is headed “Senate, Friday, July 5, 1957,” in the left-hand column.",
+  "rec/1977-10-20_p34659_34768.pdf#34768": "The Senate’s proceedings for Friday, October 21, 1977 are so short that they were printed on a page of the Extensions of Remarks, so its running head reads “Extensions of Remarks.” The Senate part is headed “Senate — Friday, October 21, 1977,” across the top of the page."
+ }
+}

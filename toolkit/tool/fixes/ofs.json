@@ -1,0 +1,99 @@
+{
+ "config": {
+  "running_head": [
+   "OFFICERS OF THE SENATE",
+   "SENATE PROCEDURE"
+  ],
+  "part": 90,
+  "title": "Officers of the Senate",
+  "kw_main": "officer",
+  "keywords": [
+   [
+    "officer",
+    "[Oo]fficer|OFFICER|[Ee]lect|[Oo]ath|[Ss]ecretary"
+   ]
+  ],
+  "page_cut": {
+   "955": [
+    [
+     530,
+     600
+    ],
+    [
+     659,
+     700
+    ]
+   ]
+  }
+ },
+ "tokens": {
+  "ofthe": "of the"
+ },
+ "footnote_pages": {
+  "955": [
+   [
+    1,
+    "Mar. 6, 1917, 65-Special Session, Record, pp. 3, 5; see Jan. 5, 1955, 84-1, Record, pp. 6-7. The Chaplain was not reelected but continued in office."
+   ],
+   [
+    2,
+    "Dec. 19, 1883, 48-1, Record, p. 168."
+   ],
+   [
+    3,
+    "See May 11, 1911, 62-1, Journal, p. 62, Record, pp. 1183, 1188."
+   ],
+   [
+    4,
+    "Dec. 18, 1883, 48-1, Record, p. 156."
+   ],
+   [
+    5,
+    "Feb. 16, 1953, 83-1, Record, pp. 1077-78."
+   ],
+   [
+    6,
+    "Dec. 18, 1883, 48-1, Record, p. 156."
+   ]
+  ]
+ },
+ "cite_fixes": {
+  "1.1": {
+   "pages": [
+    [
+     3,
+     5
+    ]
+   ],
+   "note": "Riddick cites pp. 3 and 5; p. 4 is added, because the question is argued there. Page 3 opens the special session of March 6, 1917: the Chaplain, Rev. Forrest J. Prettyman, offers the prayer, and Mr. Owen objects that the Senate “is not a continuing body as a legislative body.” On p. 4 Mr. Walsh asks: “Do the officers of the Senate, the Sergeant at Arms and the officers, hold now by virtue of their election during a preceding session of the Senate?” and the Vice President answers that “they are at least de facto officers of the Senate, whether they be de jure or not.” On p. 5 Mr. Owen says “the continuation of the services of the stenographers and all the officers of the Senate is granted by unanimous consent.”"
+  },
+  "2.0": {
+   "pages": [
+    [
+     168,
+     171
+    ]
+   ],
+   "note": "Riddick cites p. 168; pp. 169–171 are added. On p. 168 the Senate, revising its rules, takes up the Committee on Rules’ proposed Rule II, “Election of Officers” (“The Senate may elect a Secretary, a Chief Clerk, a Principal Executive Clerk, a Chaplain …”), and the debate begins (Mr. Frye: “This is a new rule, but it simply formulates a custom of the Senate”; Mr. Garland would leave it “to be brought up by a resolution or motion to elect the officers”). The debate runs over pp. 169–170, and the vote is on p. 171: “The question is on the adoption of Rule II. The proposed rule was rejected.”"
+  },
+  "6.0": {
+   "pages": [
+    [
+     156,
+     157
+    ]
+   ],
+   "note": "Riddick cites p. 156; p. 157 is added, because the ruling is there. Page 156 shows the Senate proceeding, on December 18, 1883, to elect its officers. On p. 157, after the Secretary has been sworn at the desk, the President pro tempore states “in respect to this officer and all the others named in the order of the Senate that the taking of the oath in the presence of the Senate is not required. It can be taken in the Secretary’s Office.”"
+  }
+ },
+ "extra_notes": {
+  "1.0": "On these pages of January 5, 1955, the opening day of the 84th Congress, the Senate elects by resolution its Secretary (Felton M. Johnston, p. 6), its Sergeant at Arms and Doorkeeper, and secretaries for the majority and the minority (p. 7). No resolution re-electing the Chaplain appears, which is Riddick’s point: “The Chaplain was not reelected but continued in office.”",
+  "3.0": "On this Journal page of May 11, 1911, the ballot for President pro tempore gives no one a majority (“There was consequently no choice”). Mr. Stone’s question of order, “that a Senator having received a plurality vote should be declared elected,” is overruled: “under the Constitution of the United States, in the absence of any provision to the contrary, all officers of both Houses must be elected by a majority.”",
+  "3.1": "On p. 1183 the first ballot for President pro tempore gives no choice; Mr. Stone remarks, “Out in my country a plurality elects,” and the Presiding Officer answers that it does not “under the practice of Congress and the Constitution of the United States.” On p. 1188 Mr. Stone asks whether the Chair rules that a President pro tempore cannot be elected by a plurality, and the Chair is “very clearly of opinion” that “all officers of both Houses must be elected by a majority.”",
+  "4.0": "On this page of December 18, 1883, the Senate proceeds to elect its officers. When Mr. Sherman says “I believe the rule requires it to be done by ballot,” the President pro tempore rules that “the rule as to a ballot … only applies to the formation of committees, and a resolution or order therefore will suffice,” and Anson G. McCook is chosen Secretary of the Senate by resolution.",
+  "5.0": "On these pages of February 16, 1953, Mr. Jenner reports from the Committee on Rules and Administration four resolutions for death gratuities, “in accordance with the policy adopted by that committee last summer,” and the committee’s summary of that policy is printed: a month’s salary for each year served up to six, then half a month’s for each further year, never more than a year’s salary. Note that “last summer” was 1952, in the 82d Congress; the policy was reported to the Senate here, in the 83d Congress, First Session, as Riddick’s text puts it."
+ },
+ "page_notes": {
+  "7": "Page 7 of January 5, 1955 is headed “House” because the House’s proceedings begin in its last column; the Senate’s proceedings of that day end in its first two columns."
+ }
+}

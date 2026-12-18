@@ -1,0 +1,112 @@
+{
+ "config": {
+  "running_head": [
+   "SENATE PROCEDURE",
+   "CONTRIBUTIONS FOR SENATORIAL CANDIDATES"
+  ],
+  "part": 41,
+  "kw_main": "contribution",
+  "keywords": [
+   [
+    "contribution",
+    "[Cc]ontribution|[Cc]ampaign|assistants"
+   ],
+   [
+    "rule XLI",
+    "XLI|[Rr]ule 41"
+   ]
+  ],
+  "page_start": {
+   "692": 470
+  },
+  "page_cut": {
+   "692": [
+    [
+     620,
+     700
+    ]
+   ]
+  },
+  "page_end": {
+   "694": 370
+  },
+  "text_links": [
+   [
+    "Title I of Ethics in Government Act of 1978 \\(Pub\\. L\\. 95-521\\)",
+    [
+     "stat-92-1824"
+    ]
+   ]
+  ],
+  "law_notes": {
+   "rule-XLI": "Riddick’s quotes the whole of Rule XLI. Read side by side with this 1995 text, it differs in three places. In paragraph 6(d) Riddick’s prints “paragraph 11 of rule XXVII”; the Manual reads “rule XXXVII” (the conflict-of-interest rule, whose paragraph 11 defines who an individual’s supervisor is; Rule XXVII has no paragraph 11), and Riddick’s own chapter “Campaign Expenditures” prints “XXXVII,” so “XXVII” here is a misprint. Paragraph 1 in the Manual has one more sentence, “The Majority Leader and the Minority Leader may each designate an employee of their respective leadership office staff as one of the 3 designees referred to in the second sentence,” added by S. Res. 236 on January 30, 1990 (the Manual’s footnote 40), which Riddick’s leaves out here though “Campaign Expenditures” prints it. And Riddick’s has a comma after “$10,000”. The Manual’s footnotes 39 and 41 match this chapter’s footnotes 1 and 2, except that footnote 41 names the resolution correctly as S. Res. 192."
+  }
+ },
+ "tokens": {
+  "Conduct-": "Conduct—",
+  "individual-": "individual—",
+  "indiyidual.": "individual."
+ },
+ "seqs": [
+  [
+   [
+    "95-",
+    "521)."
+   ],
+   [
+    "95-521)."
+   ]
+  ],
+  [
+   [
+    "individ-",
+    "ual-"
+   ],
+   [
+    "individual—"
+   ]
+  ]
+ ],
+ "day_cites": {
+  "1": [
+   "Oct. 1, 1987"
+  ],
+  "2": [
+   "Oct. 31, 1991"
+  ]
+ },
+ "cite_fixes": {
+  "1.0": {
+   "pages": [
+    [
+     26138,
+     26138
+    ]
+   ],
+   "note": "Riddick’s gives only the day, October 1, 1987, with no page. On p. 26138 the Senate took up S. Res. 258 (“to require documentation for payments and reimbursements from the contingent fund of the Senate”), adopted an amendment adding a section 2 that amends paragraph 1 of Rule XLI by striking “two assistants” and inserting “three assistants” (the word this footnote marks), and agreed to the resolution as amended. The page shown is p. 26138 of October 1, 1987."
+  },
+  "2.0": {
+   "pages": [
+    [
+     29567,
+     29568
+    ]
+   ],
+   "note": "Riddick’s gives only the day, October 31, 1991, with no page, and prints the resolution’s number as “S. Res. 198.” No S. Res. 198 appears in the Senate’s proceedings for that day. The resolution the Senate agreed to that day that makes this change is S. Res. 192 (p. 29567). Its section 5, on p. 29568, amends paragraph 3 of Rule XLI by striking “paragraph 2(d)” and inserting “paragraph 4”: the words “paragraph 4 of rule XXVII” that this footnote marks. The 1995 Senate Manual’s own footnote to those words in Rule XLI reads “Reference corrected by S. Res. 192, 102–1, Oct. 31, 1991.” So “198” is a misprint for 192; Riddick’s chapters “Campaign Expenditures” and “Committee on Ethics” have the same misprint. The pages shown are pp. 29567–29568 of October 31, 1991."
+  }
+ },
+ "markers": {
+  "2": {
+   "page": 693,
+   "replace": "2"
+  }
+ },
+ "fn_replace": {
+  "1": [
+   [
+    "Oct\\.!,",
+    "Oct. 1,"
+   ]
+  ]
+ }
+}

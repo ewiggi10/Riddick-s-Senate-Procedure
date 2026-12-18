@@ -1,0 +1,102 @@
+{
+ "config": {
+  "running_head": [
+   "SENATE PROCEDURE",
+   "FLOOR PRIVILEGES"
+  ],
+  "part": 61,
+  "kw_main": "floor",
+  "keywords": [
+   [
+    "floor",
+    "[Ff]loor|FLOOR|privilege"
+   ]
+  ],
+  "toc_opening": [
+   "Rule "
+  ],
+  "page_start": {
+   "844": 225
+  },
+  "page_cut": {
+   "848": [
+    [
+     430,
+     600
+    ],
+    [
+     652,
+     700
+    ]
+   ]
+  },
+  "word_fixes": {
+   "845": [
+    [
+     "XXIII,l",
+     "XXIII,1",
+     null
+    ]
+   ]
+  },
+  "law_notes": {
+   "rule-XXIII": "Riddick’s quotes the whole of Rule XXIII. Read side by side with this 1995 text, the list of persons admitted to the floor is the same, in the same order; the only difference is that Riddick’s prints “The President elect and vice President elect” with a small “v,” where the Manual has “Vice President elect.”",
+   "rule-XXXIII": "Riddick’s quotes paragraph 2 of Rule XXXIII. It matches this 1995 text word for word, except that Riddick’s has a semicolon after “such parts of the Capitol” where the Manual has a comma."
+  }
+ },
+ "tokens": {},
+ "seqs": [],
+ "cite_fixes": {
+  "7.4": {
+   "sess": "52-1",
+   "note": "Riddick’s prints the session as “52-2,” but February 25, 1892 fell in the first session of the 52d Congress (52-1); the second session ran from December 1892 to March 1893, and page 127 of its Journal is February 1893. The Record page the same footnote cites, p. 1432 of February 25, 1892, is in the first session. This page is from the 52d Congress’s first-session Journal."
+  },
+  "16.16": {
+   "pages": [
+    [
+     539,
+     539
+    ]
+   ],
+   "note": "Riddick’s prints the Journal page as “529,” but page 529 of the 1937 Journal is August 17 (legislative day of August 16) and holds nothing on the privilege of the floor. The entry for August 18, 1937 is on page 539: Mr. McKellar calls attention to two experts from the Interstate Commerce Commission on the floor and raises a point of order under the rule. Footnote 9 cites the same day as “Journal, p. 539.” Page 539 is shown."
+  }
+ },
+ "markers": {},
+ "para_split": [
+  "Ex-Presidents and ex-Vice Presidents"
+ ],
+ "fn_replace": {
+  "7": [
+   [
+    "\\(111\\.\\)",
+    "(Ill.)"
+   ]
+  ]
+ },
+ "joins": [
+  [
+   "Senator-",
+   "elect"
+  ]
+ ],
+ "jrn_search": {
+  "17.1": {
+   "S": "duration of the 96th Congress",
+   "pick": 714,
+   "span": [
+    714,
+    714
+   ],
+   "note": "The Senate Journal of the 96th Congress is not on govinfo.gov, so the Record of the same day is shown. On January 23, 1979, at the majority leader’s request, the Senate ordered that “for the duration of the 96th Congress, Senators be allowed to leave at the desk with the Journal Clerk a list of no more than two staff members who will be granted the privilege of the floor during the consideration of the specific matter noted on the list,” the order Riddick’s quotes (Record, p. 714)."
+  }
+ },
+ "extra_notes": {
+  "1.1": "The Journal heads its pages by legislative day: the Senate’s session of May 22, 1929 was part of the legislative day of Thursday, May 16, so this page is headed “May 16.” Near the top of the right-hand column Mr. La Follette raises the question of order that Mr. Fraser Edwards, of the Universal News Service, “was on the floor of the Senate without authority of the rules of the Senate,” and the Vice President rules that “the only persons entitled to the floor are those specifically named” in the rule.",
+  "10.0": "The Journal heads its pages by legislative day: the Senate’s session of May 22, 1929 was part of the legislative day of Thursday, May 16, so this page is headed “May 16.” Near the top of the right-hand column Mr. La Follette raises the question of order that Mr. Fraser Edwards, of the Universal News Service, “was on the floor of the Senate without authority of the rules of the Senate,” and the Vice President rules that “the only persons entitled to the floor are those specifically named” in the rule.",
+  "16.0": "The page is headed “May 9” because the entries of May 9, 1916 begin lower in its right-hand column; the top of the page ends the entries of May 8, with the resolution that on May 16 the Senate adjourn at 5:15 p.m. and that “immediately thereafter the envoys from the said women’s convention shall be permitted to enter the Senate Chamber and present from the floor the message which they are to bring from the western women voters.” Riddick’s cites one Journal page for both days.",
+  "7.5": "Near the foot of the left-hand column Mr. Mitchell gives notice that, after Mr. Vest’s speech, he will move “to take up the contested-election case of Clagett vs. Dubois,” the contest for the Idaho seat; the Journal page the same footnote cites records the Senate resuming that case the same day."
+ },
+ "page_notes": {
+  "8877": "The last page of the Senate’s proceedings for April 25, 1932: the Senate’s roll call ends in the left-hand column, and the House of Representatives’ proceedings for the day begin at the top of the right-hand column, so the page carries the House’s running head."
+ }
+}

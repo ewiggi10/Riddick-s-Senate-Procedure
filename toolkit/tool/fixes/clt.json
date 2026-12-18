@@ -1,0 +1,1242 @@
+{
+ "config": {
+  "running_head": [
+   "CLOTURE PROCEDURE",
+   "SEN ATE PROCEDURE"
+  ],
+  "kw_main": "cloture",
+  "keywords": [
+   [
+    "cloture",
+    "[Cc]loture"
+   ],
+   [
+    "debate",
+    "[Dd]ebate"
+   ]
+  ],
+  "toc_opening": [
+   "Rule "
+  ],
+  "word_fixes": {
+   "282": [
+    [
+     "2H2",
+     ""
+    ]
+   ],
+   "284": [
+    [
+     "consent,l",
+     "consent,"
+    ]
+   ],
+   "286": [
+    [
+     "places\".lo",
+     "places\"."
+    ]
+   ],
+   "308": [
+    [
+     "amendment.l",
+     "amendment."
+    ],
+    [
+     "so",
+     "180"
+    ]
+   ],
+   "316": [
+    [
+     "11.246",
+     "11."
+    ]
+   ],
+   "322": [
+    [
+     "flo0r,30o",
+     "floor,"
+    ]
+   ],
+   "327": [
+    [
+     "2.345",
+     "2."
+    ],
+    [
+     "2.347",
+     "2."
+    ]
+   ],
+   "330": [
+    [
+     "12.369",
+     "12."
+    ]
+   ],
+   "331": [
+    [
+     "cloture",
+     "A cloture",
+     167.0,
+     227.4
+    ],
+    [
+     "on",
+     "voted on",
+     156.7,
+     238.9
+    ],
+    [
+     "3",
+     "373",
+     null,
+     246.8
+    ],
+    [
+     "'When",
+     "When"
+    ],
+    [
+     "would",
+     "would ripen for a vote on",
+     null,
+     272.7
+    ],
+    [
+     "the",
+     "session thereafter, because the",
+     156.7,
+     283.8
+    ],
+    [
+     "not",
+     "calendar day when filed, and not",
+     156.7,
+     295.1
+    ],
+    [
+     "9.",
+     "began. Therefore, when a cloture",
+     156.7,
+     308.7
+    ],
+    [
+     "vote",
+     "Saturday morning, the vote",
+     156.7,
+     317.6
+    ],
+    [
+     ".",
+     "Monday only if the Senate",
+     156.7,
+     328.6
+    ],
+    [
+     "'0Tere",
+     "were"
+    ]
+   ],
+   "298": [
+    [
+     "l04",
+     "104"
+    ]
+   ],
+   "329": [
+    [
+     "35g",
+     "359"
+    ]
+   ]
+  },
+  "subhead_h": [
+   9.4,
+   9.9
+  ],
+  "subhead_kinds": [
+   "small",
+   "body"
+  ],
+  "force": {
+   "Yielding:": "topic",
+   "Germaneness of Amendments Under Cloture-General": "subhead",
+   "Appropriations Bills:": "subhead"
+  },
+  "law_targets": {
+   "141": [
+    "rule-V"
+   ],
+   "142": [],
+   "143": [
+    "cba-301"
+   ]
+  },
+  "law_notes": {
+   "rule-V": "The text says the 1959 resolution \u201camended Rule XXXII to state that the rules of the Senate continue from one Congress to the next.\u201d That provision was then in Rule XXXII; after the Senate renumbered its rules in 1979 it stands in Rule V, paragraph 2 (\u201cThe rules of the Senate shall continue from one Congress to the next Congress unless they are changed as provided in these rules\u201d). Rule XXXII of the 1995 Manual is a different rule, so the link goes to Rule V, which is shown here."
+  }
+ },
+ "footnote_pages": {
+  "296": [
+   [
+    87,
+    "See Feb. 28, 1968, 90-2, Record, pp. 4569-70."
+   ],
+   [
+    88,
+    "See Mar. 5, 1968, 90-2, Record, pp. 5200-14."
+   ],
+   [
+    89,
+    "Feb. 26, 1927, 69-2, Record, p. 4900."
+   ],
+   [
+    90,
+    "Nov. 19, 1919, 66-1, Record, pp. 8786-89."
+   ],
+   [
+    91,
+    "Rule XXII, para. 2."
+   ],
+   [
+    92,
+    "See Sept. 29, 1977, 95-1, Record, pp. 31588-89."
+   ],
+   [
+    93,
+    "Nov. 30, 1982, 97-2, Record, pp. 28026-27."
+   ],
+   [
+    94,
+    "See 1974 edition of Senate Procedure, at pp. 218-19; also Senate Manual, 95th Cong. (S. Doc. 95-1), p. 24."
+   ]
+  ],
+  "314": [
+   [
+    225,
+    "Dec. 20, 1982, 97-2, Record, pp. 32675-76."
+   ],
+   [
+    226,
+    "Sept. 30, 1977, 95-1, Record, p. 31751."
+   ],
+   [
+    227,
+    "June 10, 1976, 94-2, Record, pp. 17432-34."
+   ],
+   [
+    228,
+    "Dec. 20, 1982, 97-2, Record, p. 32669."
+   ],
+   [
+    229,
+    "Dec. 20, 1982, 97-2, Record, pp. 32676-77."
+   ],
+   [
+    230,
+    "Dec. 10, 1982, 97-2, Record, p. 29938."
+   ],
+   [
+    231,
+    "Feb. 24, 1982, 97-2, Record, pp. 2341-42."
+   ],
+   [
+    232,
+    "Sept. 25, 1986, 99-2, Record, p. 26137."
+   ]
+  ],
+  "329": [
+   [
+    355,
+    "Sept. 27, 1984, 98-2, Record, p. 27452."
+   ],
+   [
+    356,
+    "See Feb. 26, 1927, 69-2, Record, p. 4901."
+   ],
+   [
+    357,
+    "See Feb. 24, 1927, 69-2, Record, pp. 4661-62."
+   ],
+   [
+    358,
+    "Feb. 26, 1927, 69-2, Journal, pp. 237-238, Record, p. 4900; Feb. 28, 1927, 69-2, Journal, p. 247, Record, p. 4985."
+   ],
+   [
+    359,
+    "See July 28, 1975, 91-1, Record, pp. 25363, 25368, 25463; July 30, 1975, 94-1, Record, p. 26004."
+   ],
+   [
+    360,
+    "Oct. 17, 1986, 99-2, Record, p. 33181."
+   ],
+   [
+    361,
+    "Rule XXII, para. 2. Mar. 8, 1960, 86-2, Record, pp. 4575-76; Mar. 10, 1960, 86-2, Record, 5117."
+   ],
+   [
+    362,
+    "For examples, see Dec. 17, 1974, 93-2, Record, pp. 40330-31, 40358; Dec. 16, 1974, 93-2, Record, pp. 40057-58; Sept. 19, 1974, 93-2, Record, p. 31904; Aug. 20, 1974, 93-2, Record, pp. 29162-63; Aug. 1, 1974, 93-2, Record, p. 26327; July 30, 1974, 93-2, Record, pp. 25876-77; June 26, 1974, 93-2, Record, p. 21195; June 19, 1974, 93-2, Record, p. 20105; June 18, 1974, 93-2, Record, pp. 19652, 19659; April 9, 1974, 93-2, Record, pp. 10353-54; Jan. 28, 1974, 93-2, Record, pp. 961, 1382; Feb. 22, 1972, 92-2, Record, p. 4912; Feb. 1, 1972, 92-2, Record, p. 1972; Dec. 10, 1971, 92-1, Record, p. 46117; June 23, 1971, 92-1, Record, p. 21584."
+   ]
+  ],
+  "331": [
+   [
+    371,
+    "See Dec. 12, 1979, 96-1, Record, p. 35673."
+   ],
+   [
+    372,
+    "See June 9, 1964, 88-2, Record, pp. 13098-100; and Mar. 1, 1929, 70-2, Record, pp. 4851-52, Journal, p. 254. On June 9, 1964, unanimous consent was obtained for the cloture proceedings to begin at 11 a.m. On March 1, 1929, the cloture motion was rendered moot, since the Senate passed the bill to which the motion applied on the same day the motion was filed, Journal, p. 256."
+   ],
+   [
+    373,
+    "June 29, 1945, 79-1, Record, pp. 6927-28."
+   ],
+   [
+    374,
+    "See Nov. 23, 1985, 99-1, Record, p. 33365."
+   ],
+   [
+    375,
+    "See Nov. 23, 1985, 99-1, Record, p. 33365."
+   ],
+   [
+    376,
+    "See Feb. 12, 1927, 69-2, Journal, p. 170, Record, p. 3573."
+   ],
+   [
+    377,
+    "Mar. 1, 1929, 70-2, Journal, p. 254, Record, pp. 4851-52."
+   ],
+   [
+    378,
+    "Feb. 26, 1927, 69-2, Record, p. 4903; see Monday, Feb. 28, 1927, 69-2, Journal, p. 247, when the Vice President laid before the Senate the cloture motion filed on Saturday, Feb. 26, the Senate having been in session on Sunday, Feb. 27, for the sole purpose of delivering eulogies."
+   ],
+   [
+    379,
+    "See Feb. 28, 1929, 69-2, Journal, p. 246, which displays the laying before the Senate a cloture motion which was filed on Friday, Feb. 25, 1929, Journal, p. 232. The Senate had been in session on both Saturday and Sunday, Feb. 26 and 27, but only for eulogies on the latter day."
+   ]
+  ],
+  "311": [
+   [
+    204,
+    "Sept. 29, 1977, 95-1, Record, p. 31590."
+   ],
+   [
+    205,
+    "Oct. 3, 1977, 95-1, Record, pp. 31923-27."
+   ],
+   [
+    206,
+    "Feb. 9, 1982, 97-2, Record, pp. 1176-77."
+   ],
+   [
+    207,
+    "June 10, 1980, 96-2, Record, pp. 13903-04."
+   ],
+   [
+    208,
+    "May 24, 1988, 100-2, Record, p. S 6505."
+   ],
+   [
+    209,
+    "Oct. 14, 1978, 95-2, Record, pp. 37409-410."
+   ]
+  ]
+ },
+ "tokens": {
+  "secDnd": "second",
+  "threefifths": "three-fifths",
+  "sworn-except": "sworn\u2014except",
+  "voting-then": "voting\u2014then",
+  "oppor~unity": "opportunity",
+  "Places-Out": "Places\u2014Out",
+  "offemales": "of females",
+  "tne": "the",
+  "Cloture-General": "Cloture\u2014General",
+  "Amendment-No": "Amendment\u2014No",
+  "a~mendments": "amendments",
+  "Exhausted-Call": "Exhausted\u2014Call",
+  "Table-May": "Table\u2014May",
+  "Tabled-Reoffer": "Tabled\u2014Reoffer",
+  "Motion-Pending": "Motion\u2014Pending",
+  "measure-the": "measure\u2014the",
+  "l(a)": "1(a)",
+  "Senator-the": "Senator\u2014the",
+  "Senators-the": "Senators\u2014the",
+  "Debate-Time": "Debate\u2014Time",
+  ".::loture": "cloture",
+  "thatjudgment.": "that judgment.",
+  "Motions-Signing": "Motions\u2014Signing",
+  "Amendments-Requirement": "Amendments\u2014Requirement",
+  "Agreement-Effect": "Agreement\u2014Effect",
+  "\"Recess-Effect": "\"Recess\u2014Effect",
+  "sessIon": "session",
+  "bilD,": "bill),",
+  "socalled": "so-called"
+ },
+ "markers": {
+  "1": {
+   "page": 284,
+   "after": "unanimous consent,"
+  },
+  "10": {
+   "page": 286,
+   "after": "two places\"."
+  },
+  "106": {
+   "page": 298,
+   "replace": [
+    "1",
+    "\u00b0",
+    "6"
+   ]
+  },
+  "108": {
+   "page": 298,
+   "replace": "lOS"
+  },
+  "246": {
+   "page": 316,
+   "after": "54 to 11."
+  },
+  "300": {
+   "page": 322,
+   "after": "has the floor,"
+  },
+  "345": {
+   "page": 327,
+   "after": "paragraph 2."
+  },
+  "347": {
+   "page": 327,
+   "after": "the second motion, without another quorum call pursuant to Rule XXII, paragraph 2."
+  },
+  "369": {
+   "page": 330,
+   "after": "December 12."
+  }
+ },
+ "seqs": [
+  [
+   [
+    "anyone",
+    "calendar"
+   ],
+   [
+    "any",
+    "one",
+    "calendar"
+   ]
+  ],
+  [
+   [
+    "anyone",
+    "question"
+   ],
+   [
+    "any",
+    "one",
+    "question"
+   ]
+  ],
+  [
+   [
+    "also\"",
+    "Amends"
+   ],
+   [
+    "also",
+    "\"Amends"
+   ]
+  ],
+  [
+   [
+    "germane",
+    "ness"
+   ],
+   [
+    "germaneness"
+   ]
+  ],
+  [
+   [
+    "mayan",
+    "amendment"
+   ],
+   [
+    "may",
+    "an",
+    "amendment"
+   ]
+  ],
+  [
+   [
+    "non",
+    "debatable"
+   ],
+   [
+    "nondebatable"
+   ]
+  ],
+  [
+   [
+    "considera",
+    "tion"
+   ],
+   [
+    "consideration"
+   ]
+  ],
+  [
+   [
+    "Senator'",
+    "s"
+   ],
+   [
+    "Senator's"
+   ]
+  ],
+  [
+   [
+    "sub",
+    "limit"
+   ],
+   [
+    "sublimit"
+   ]
+  ],
+  [
+   [
+    "agreemen",
+    "t"
+   ],
+   [
+    "agreement"
+   ]
+  ],
+  [
+   [
+    "motion",
+    "on",
+    "another",
+    "bill,"
+   ],
+   [
+    "motion",
+    "on",
+    "another",
+    "bill."
+   ]
+  ],
+  [
+   [
+    "V",
+    "ote"
+   ],
+   [
+    "Vote"
+   ]
+  ],
+  [
+   [
+    "V",
+    "oting-Change"
+   ],
+   [
+    "Voting\u2014Change"
+   ]
+  ],
+  [
+   [
+    "sale",
+    "purpose"
+   ],
+   [
+    "sole",
+    "purpose"
+   ]
+  ],
+  [
+   [
+    "n",
+    "uga",
+    "tory."
+   ],
+   [
+    "nugatory."
+   ]
+  ],
+  [
+   [
+    "145-",
+    "149."
+   ],
+   [
+    "145-149."
+   ]
+  ],
+  [
+   [
+    "1053-",
+    "1054;"
+   ],
+   [
+    "1053-1054;"
+   ]
+  ],
+  [
+   [
+    "308-",
+    "309."
+   ],
+   [
+    "308-309."
+   ]
+  ],
+  [
+   [
+    "See",
+    "\"Two",
+    "Cloture",
+    "Motions",
+    "Pending-Order"
+   ],
+   [
+    "See",
+    "\"Two",
+    "Cloture",
+    "Motions",
+    "Pending\u2014Order"
+   ]
+  ],
+  [
+   [
+    "Two",
+    "Cloture",
+    "Motions",
+    "Pending-Order"
+   ],
+   [
+    "Two",
+    "Cloture",
+    "Motions",
+    "Pending\u2014Order"
+   ]
+  ]
+ ],
+ "fn_replace": {
+  "2": [
+   [
+    "vote on cloture occurred;",
+    "vote on cloture occurred:"
+   ]
+  ],
+  "4": [
+   [
+    "the following citations;",
+    "the following citations:"
+   ]
+  ],
+  "78": [
+   [
+    "95-i,",
+    "95-1,"
+   ]
+  ],
+  "86": [
+   [
+    "90-2, Record, pp. 4844",
+    "90-2. Record, pp. 4844"
+   ]
+  ],
+  "97": [
+   [
+    "Oct\\. 1, 1977, 95-1",
+    "Oct. 1, 1977; 95-1"
+   ]
+  ],
+  "113": [
+   [
+    "See oct\\.",
+    "See Oct."
+   ]
+  ],
+  "146": [
+   [
+    "understanding of the and Leaders",
+    "understanding of the Majority and Minority Leaders"
+   ],
+   [
+    "See Aug\\. 4, 1948,\\s*$",
+    "See Aug. 4, 1948, 80-2, Record, p. 9736-38."
+   ]
+  ],
+  "167": [
+   [
+    "ofthe",
+    "of the"
+   ]
+  ],
+  "168": [
+   [
+    "Rule XXII\\. para",
+    "Rule XXII, para"
+   ]
+  ],
+  "196": [
+   [
+    "14571-$",
+    "14571."
+   ]
+  ],
+  "257": [
+   [
+    "^oct\\.",
+    "Oct."
+   ]
+  ],
+  "264": [
+   [
+    "95\u00b7\u00b72",
+    "95-2"
+   ]
+  ],
+  "305": [
+   [
+    "4575\u00b7-76",
+    "4575-76"
+   ],
+   [
+    ":'\\\\lIar\\.",
+    "Mar."
+   ]
+  ],
+  "348": [
+   [
+    "Mar\\. 2-\\\\, 1986",
+    "Mar. 24, 1986"
+   ]
+  ],
+  "380": [
+   [
+    "S, Res, ",
+    "S. Res. "
+   ],
+   [
+    ",$",
+    "."
+   ]
+  ],
+  "381": [
+   [
+    "S, Res, ",
+    "S. Res. "
+   ],
+   [
+    ",$",
+    "."
+   ],
+   [
+    "p, S",
+    "p. S"
+   ]
+  ],
+  "382": [
+   [
+    "S, Res, ",
+    "S. Res. "
+   ],
+   [
+    ",$",
+    "."
+   ]
+  ],
+  "383": [
+   [
+    "S, Res, ",
+    "S. Res. "
+   ],
+   [
+    ",$",
+    "."
+   ]
+  ],
+  "384": [
+   [
+    "S, Res, ",
+    "S. Res. "
+   ],
+   [
+    ",$",
+    "."
+   ]
+  ],
+  "385": [
+   [
+    "S, Res, ",
+    "S. Res. "
+   ],
+   [
+    ",$",
+    "."
+   ]
+  ],
+  "386": [
+   [
+    "S, Res, ",
+    "S. Res. "
+   ],
+   [
+    ",$",
+    "."
+   ]
+  ],
+  "387": [
+   [
+    "19', ?5",
+    "1975"
+   ]
+  ],
+  "390": [
+   [
+    "Aug\\. a,",
+    "Aug. 3,"
+   ]
+  ],
+  "391": [
+   [
+    "1982, 9, -2",
+    "1982, 97-2"
+   ]
+  ],
+  "392": [
+   [
+    "Journal, p\\. 2a3,",
+    "Journal, p. 233,"
+   ],
+   [
+    "p\\. 185; June 27",
+    "p. 185: June 27"
+   ],
+   [
+    "Record\\. 24251",
+    "Record, 24251"
+   ],
+   [
+    "July 21, 1975, 94-1, Record, pp\\. 23744",
+    "July 21, 1975, 94-1, Record. pp. 23744"
+   ],
+   [
+    "197 ?\\.\\. ?, 93-2",
+    "1974, 93-2"
+   ],
+   [
+    "p\\. 5535; Jan\\. 29",
+    "p. 5535: Jan. 29"
+   ]
+  ],
+  "393": [
+   [
+    "SpeciaJ",
+    "Special"
+   ]
+  ],
+  "10": [
+   [
+    "Record, pp\\. 31860",
+    "Record, pp 31860"
+   ]
+  ]
+ },
+ "day_cites": {
+  "4": [
+   {
+    "span": "Record for Sept. 27, and 30, and for Oct. 3, 6, 9, 10, 11, and 12, 1972",
+    "kind": "record",
+    "dates": "Sept. 27, 30, Oct. 3, 6, 9, 10, 11, 12, 1972",
+    "sess": "92-2",
+    "pages": ""
+   }
+  ],
+  "10": [
+   {
+    "span": "Oct. 1, 1977, 95-1, Record, pp 31860-62",
+    "kind": "record",
+    "dates": "Oct. 1, 1977",
+    "sess": "95-1",
+    "pages": "pp. 31860-62"
+   }
+  ],
+  "42": [
+   {
+    "span": "Nov. 19, 1979, 96-1, Record., pp. 33076-79",
+    "kind": "record",
+    "dates": "Nov. 19, 1979",
+    "sess": "96-1",
+    "pages": "pp. 33076-79"
+   }
+  ],
+  "86": [
+   {
+    "span": "Mar. 1, 1968, 90-2. Record, pp. 4844-45",
+    "kind": "record",
+    "dates": "Mar. 1, 1968",
+    "sess": "90-2",
+    "pages": "pp. 4844-45"
+   }
+  ],
+  "97": [
+   {
+    "span": "Oct. 1, 1977; 95-1, Record, pp. 31860-61",
+    "kind": "record",
+    "dates": "Oct. 1, 1977",
+    "sess": "95-1",
+    "pages": "pp. 31860-61"
+   }
+  ],
+  "167": [
+   "Feb. 22, 1979",
+   "Feb. 27, 1986",
+   "July 29, 1986"
+  ],
+  "250": [
+   {
+    "span": "June 10-11, 1980, 96-2, Record, pp. 13903-04",
+    "kind": "record",
+    "dates": "June 10 and 11, 1980",
+    "sess": "96-2",
+    "pages": "pp. 13903-04"
+   }
+  ],
+  "278": [
+   {
+    "span": "Nov. 17, 1919, 6619, Record, p. 8617",
+    "kind": "record",
+    "dates": "Nov. 17, 1919",
+    "sess": "66-1",
+    "pages": "p. 8617"
+   }
+  ],
+  "372": [
+   {
+    "span": "Journal, p. 256",
+    "kind": "journal",
+    "dates": "Mar. 1, 1929",
+    "sess": "70-2",
+    "pages": "p. 256"
+   }
+  ],
+  "379": [
+   {
+    "span": "Feb. 25, 1929, Journal, p. 232",
+    "kind": "journal",
+    "dates": "Feb. 25, 1929",
+    "sess": "69-2",
+    "pages": "p. 232"
+   }
+  ],
+  "383": [
+   "Mar. 7, 1975",
+   {
+    "span": "proceedings of the Senate for Jan. 3, 1969 through Jan. 29, 1969, 91-1",
+    "kind": "record",
+    "dates": "Jan. 3, 28, 29, 1969",
+    "sess": "91-1",
+    "pages": ""
+   }
+  ],
+  "392": [
+   {
+    "span": "July 21, 1975, 94-1, Record. pp. 23744-45",
+    "kind": "record",
+    "dates": "July 21, 1975",
+    "sess": "94-1",
+    "pages": "pp. 23744-45"
+   }
+  ]
+ },
+ "cite_fixes": {
+  "4.20": {
+   "pages": [
+    [
+     32528,
+     32529
+    ],
+    [
+     32982,
+     32982
+    ],
+    [
+     33465,
+     33465
+    ],
+    [
+     34286,
+     34286
+    ],
+    [
+     34447,
+     34447
+    ],
+    [
+     34526,
+     34526
+    ],
+    [
+     34911,
+     34911
+    ],
+    [
+     35329,
+     35330
+    ]
+   ],
+   "note": "Riddick\u2019s names only the days (\u201csee also proceedings in Senate in the Record for Sept. 27, and 30, and for Oct. 3, 6, 9, 10, 11, and 12, 1972\u201d), with no pages. The pages shown are, for each of those days, the one where the cloture proceedings of the day stand: Sept. 27, p. 32528 (a cloture motion on S. 3970, the consumer protection agency bill, is filed); Sept. 30, p. 32982 and Oct. 3, p. 33465 (amendments at the desk are ordered to be considered as having met the reading requirements of Rule XXII for the coming cloture vote); Oct. 6, p. 34286 (amendments to H.R. 13915, the equal educational opportunities bill, are presented to be read for the purposes of Rule XXII); Oct. 9, p. 34447 (the order for the debate on the next day\u2019s cloture motion); Oct. 10, p. 34526 (a request that goes \u201conly to the reading requirement and not to the germane requirement\u201d); Oct. 11, p. 34911 (amendments considered as having met the reading requirements of Rule XXII); Oct. 12, pp. 35329\u201335330 (the cloture vote on H.R. 13915)."
+  },
+  "167.0": {
+   "pages": [
+    [
+     3036,
+     3037
+    ]
+   ],
+   "note": "Riddick\u2019s gives only the day S. Res. 61 was adopted, February 22, 1979, with no page. On p. 3036 the vote ends \u201cSo the resolution (S. Res. 61), as amended, was agreed to\u201d, and p. 3037 prints the resolution as agreed to, amending paragraph 2 of Rule XXII."
+  },
+  "167.1": {
+   "pages": [
+    [
+     3156,
+     3156
+    ]
+   ],
+   "note": "Riddick\u2019s gives only the day, February 27, 1986, with no page. On p. 3156 the vote ends \u201cSo the resolution (S. Res. 28) as amended, was agreed to\u201d, and the resolution follows (television and radio coverage of the Senate, with the rules changes that cut the time under cloture to 30 hours)."
+  },
+  "167.2": {
+   "pages": [
+    [
+     17905,
+     17906
+    ]
+   ],
+   "note": "Riddick\u2019s gives only the day, July 29, 1986, with no page. On p. 17905 the question is put: \u201cShall radio and television coverage continue after this date, and shall the rules changes contained in Senate Resolution 28 continue?\u201d, and the roll call on it follows."
+  },
+  "383.7": {
+   "pages": [
+    [
+     5651,
+     5652
+    ]
+   ],
+   "note": "Riddick\u2019s gives only the day, March 7, 1975, with no page. The pages shown are the ones footnote 387 cites for the adoption of S. Res. 4 that day."
+  },
+  "383.8": {
+   "pages": [
+    [
+     9,
+     9
+    ],
+    [
+     1937,
+     1938
+    ],
+    [
+     2187,
+     2187
+    ]
+   ],
+   "note": "Riddick\u2019s points to the proceedings of a whole month (January 3 through January 29, 1969) with no pages. The pages shown are the start and the end of the effort to change Rule XXII that month: January 3, p. 9 (by unanimous consent the rights of those seeking to change Rule XXII are reserved at the opening of the 91st Congress); January 28, pp. 1937\u20131938 (the cloture motion on the motion to proceed to S. Res. 11 is laid before the Senate and the vote on it); January 29, p. 2187 (the motion to proceed to S. Res. 11 is again before the Senate)."
+  },
+  "166.0": {
+   "dates": [
+    [
+     1979,
+     2,
+     21
+    ],
+    [
+     1979,
+     2,
+     22
+    ]
+   ],
+   "note": "Riddick\u2019s prints \u201cFeb. 21 and 22, 96-1, Record, pp. 2840-55, 3008-10\u201d without the year. The 96th Congress\u2019s first session is 1979, as the footnote\u2019s own text says (\u201cto S. Res. 61 on February 21, 1979\u201d), so these are the pages of February 21 and 22, 1979."
+  },
+  "350.0": {
+   "pages": [
+    [
+     31754,
+     31754
+    ]
+   ],
+   "note": "Riddick\u2019s prints \u201cpp. 3175-970\u201d, which is not a page range. On September 15, 1970, p. 31754 is where the majority leader sends a cloture motion on the joint resolution for direct popular election of the President to the desk and the clerk reads it; the vote on it is on Sept. 17, p. 32357, the next page this footnote cites. P. 31754 is shown as the likely page meant."
+  },
+  "383.0": {
+   "dates": [
+    [
+     1975,
+     7,
+     8
+    ]
+   ],
+   "note": "Riddick\u2019s prints \u201cJune 25, 1975, 94-1, Record, pp. 21433-34\u201d. Those pages are in the Senate\u2019s proceedings for July 8, 1975, not June 25: they hold a cloture vote in the New Hampshire Senate election contest (57 yeas, 38 nays), which fails because \u201cthree-fifths of those duly chosen and sworn\u201d did not vote in the affirmative, under the rule as amended in 1975. They are shown here. June 25, 1975\u2019s own pages on the same contest are the next citation (pp. 20720\u201321)."
+  },
+  "383.4": {
+   "dates": [
+    [
+     1963,
+     2,
+     7
+    ]
+   ],
+   "note": "Riddick\u2019s prints \u201cJan. 15, 1963, 88-1, Record, p. 1972\u201d. In the 1963 Record, p. 1972 is a page of the House of Representatives for February 7, 1963, with nothing on cloture; January 15, 1963\u2019s Senate pages are 310\u2013396, where the debate on changing Rule XXII at the start of the 88th Congress opens. No page of that day can be matched to the citation, so the printed page is shown as printed. The next citation, February 7, 1963, pp. 2057\u201358, is the Senate\u2019s cloture vote of that day."
+  },
+  "333.0": {
+   "sess": "67-2",
+   "note": "Riddick\u2019s prints \u201cJuly 7, 1922, 67-1, Journal, p. 335\u201d. The 67th Congress\u2019s first session ended in November 1921; July 7, 1922 is in the second session (67-2), and p. 335 of the first session\u2019s Journal is in the proceedings of November 15, 1921. The page shown is p. 335 of the second session\u2019s Journal, the day the citation names."
+  },
+  "379.0": {
+   "note": "Riddick\u2019s prints \u201cFeb. 28, 1929, 69-2\u201d. The 69th Congress\u2019s second session sat in 1926\u201327, so the year meant is 1927: p. 246 of that session\u2019s Journal is in the proceedings of Monday, February 28, 1927, where the cloture motion filed on Friday, February 25 is laid before the Senate. That page is shown."
+  },
+  "379.1": {
+   "note": "Riddick\u2019s prints \u201cFriday, Feb. 25, 1929\u201d. February 25, 1929 was a Monday; the day meant is Friday, February 25, 1927 (69th Congress, 2d session, the session of the citation before it). P. 232 of that session\u2019s Journal, shown here, is in the proceedings of that day: a cloture motion on the public buildings bill is presented and read."
+  },
+  "380.0": {
+   "note": "Riddick\u2019s prints \u201cJuly 10, 1950\u201d. Pages 9982 and 10003 are in the Senate\u2019s proceedings for July 12, 1950: the Senate takes up the general appropriation bill (H.R. 7786) while the motion of the Senator from Illinois to proceed to another measure waits, and the Vice President answers inquiries on what becomes pending after the appropriation bill and on a call for the regular order. The pages are shown as printed."
+  },
+  "278.1": {
+   "note": "Riddick\u2019s prints the session as \u201c6619\u201d, a misprint for 66-1: November 17, 1919 is in the 66th Congress, 1st session, as the Record shows. The date and page are right, so this is the cited page."
+  },
+  "151.0": {
+   "pages": [
+    [
+     494,
+     495
+    ]
+   ],
+   "note": "Riddick\u2019s prints \u201cp. 495\u201d. On January 12, 1959, the vote on S. Res. 5 (yeas 72, nays 22) and the words \u201cSo the resolution (S. Res. 5) was agreed to\u201d are on p. 494; p. 495 goes on to other business. Both pages are shown."
+  },
+  "386.0": {
+   "pages": [
+    [
+     494,
+     495
+    ]
+   ],
+   "note": "Riddick\u2019s prints \u201cp. 495\u201d. On January 12, 1959, the vote on S. Res. 5 (yeas 72, nays 22) and the words \u201cSo the resolution (S. Res. 5) was agreed to\u201d are on p. 494; p. 495 goes on to other business. Both pages are shown."
+  },
+  "305.1": {
+   "pages": [
+    [
+     4932,
+     4933
+    ]
+   ],
+   "note": "Riddick\u2019s prints \u201cMar. 8, 1960, 86-2, Record, pp. 4575-76\u201d. Pages 4575\u20134576 are in the Senate\u2019s proceedings for March 5, 1960 (debate on voting referees), with no cloture motion on them. On March 8, 1960, the date Riddick\u2019s gives, the cloture motion on the civil rights bill is presented on pp. 4932\u20134933: the names of its signers are read, and the majority leader says the vote will come one hour after the Senate convenes on Thursday. Those pages are shown."
+  },
+  "361.0": {
+   "pages": [
+    [
+     4932,
+     4933
+    ]
+   ],
+   "note": "Riddick\u2019s prints \u201cMar. 8, 1960, 86-2, Record, pp. 4575-76\u201d. Pages 4575\u20134576 are in the Senate\u2019s proceedings for March 5, 1960 (debate on voting referees), with no cloture motion on them. On March 8, 1960, the date Riddick\u2019s gives, the cloture motion on the civil rights bill is presented on pp. 4932\u20134933: the names of its signers are read, and the majority leader says the vote will come one hour after the Senate convenes on Thursday. Those pages are shown."
+  },
+  "392.18": {
+   "note": "P. 21207 of June 26, 1974 holds the end-of-day orders and the next day\u2019s program, with no cloture motion withdrawn or vitiated. That day\u2019s cloture matter is a failed cloture vote (48 to 50) on the tax amendment to the debt-limit bill, on pp. 21188\u201321195; no withdrawn or vitiated cloture motion was found on June 25, 26 or 27, 1974. The page is shown as printed."
+  }
+ },
+ "page_notes": {
+  "1067": "This page carries the running head \u201cCongressional Record\u2014House\u201d because the House\u2019s proceedings for February 7, 1946 begin on it, but its first column or columns finish the Senate\u2019s proceedings for that day, which hold the passage cited.",
+  "32529": "This page carries the running head \u201cCongressional Record\u2014House\u201d because the House\u2019s proceedings for September 27, 1972 begin on it, but its first column or columns finish the Senate\u2019s proceedings for that day, which hold the passage cited.",
+  "2510": "This page carries the running head \u201cCongressional Record\u2014House\u201d because the House\u2019s proceedings for March 15, 1949 begin on it, but its first column or columns finish the Senate\u2019s proceedings for that day, which hold the passage cited.",
+  "9738": "This page carries the running head \u201cCongressional Record\u2014House\u201d because the House\u2019s proceedings for August 4, 1948 begin on it, but its first column or columns finish the Senate\u2019s proceedings for that day, which hold the passage cited.",
+  "19659": "This page carries the running head \u201cCongressional Record\u2014House\u201d because the House\u2019s proceedings for June 18, 1974 begin on it, but its first column or columns finish the Senate\u2019s proceedings for that day, which hold the passage cited.",
+  "6464": "This page carries the running head \u201cCongressional Record\u2014House\u201d because the House\u2019s proceedings for August 30, 1917 begin on it, but its first column or columns finish the Senate\u2019s proceedings for that day, which hold the passage cited.",
+  "39939": "This page carries the running head \u201cCongressional Record\u2014House\u201d because the House\u2019s proceedings for December 14, 1974 begin on it, but its first column or columns finish the Senate\u2019s proceedings for that day, which hold the passage cited.",
+  "rec/1963-02-07_p1972.pdf#1972": "This is a page of the House of Representatives\u2019 proceedings for February 7, 1963, shown because Riddick\u2019s cites it; see the orange note above."
+ },
+ "daily_phrases": {
+  "37.0": {
+   "S": "underlying"
+  },
+  "52.0": {
+   "S": "falls"
+  },
+  "54.0": {
+   "S": "germane"
+  },
+  "81.0": {
+   "S": "germaneness"
+  },
+  "114.0": {
+   "S": "desk"
+  },
+  "123.0": {
+   "S": "killer"
+  },
+  "159.0": {
+   "S": "two-speech"
+  },
+  "194.0": {
+   "S": "manager"
+  },
+  "288.0": {
+   "S": "manager"
+  },
+  "196.0": {
+   "S": "germane"
+  },
+  "201.0": {
+   "S": "dilatory"
+  },
+  "201.1": {
+   "S": "dilatory"
+  },
+  "208.0": {
+   "S": "nondilatory"
+  },
+  "291.0": {
+   "S": "amendents pending|modify"
+  },
+  "309.0": {
+   "S": "debatable"
+  },
+  "354.0": {
+   "S": "postpone"
+  },
+  "381.0": {
+   "S": "vitiated"
+  }
+ },
+ "daily_pick": {
+  "37.0.S": 26119,
+  "52.0.S": 8715,
+  "54.0.S": 11129,
+  "81.0.S": 20457,
+  "114.0.S": 3877,
+  "123.0.S": 8452,
+  "159.0.S": 17981,
+  "194.0.S": 28006,
+  "288.0.S": 28006,
+  "196.0.S": 28387,
+  "201.0.S": 3002,
+  "201.1.S": 12252,
+  "208.0.S": 12079,
+  "291.0.S": 4844,
+  "309.0.S": 22439,
+  "354.0.S": 26892,
+  "381.0.S": 23950
+ },
+ "daily_confidence": {
+  "291.0.S": "probable",
+  "54.0.S": "probable",
+  "123.0.S": "probable"
+ },
+ "extra_notes": {
+  "392.25": "P. 185 of March 12, 1925 (the Senate\u2019s special session) holds the unanimous consent agreement to vote on the Isle of Pines treaty, which overtook the cloture motion filed on the treaty that day (p. 156, cited in footnote 393). No page of March 12 or 13 says in so many words that the motion was withdrawn or vitiated; it was left unacted on, as the text\u2019s next clause describes."
+ }
+}
