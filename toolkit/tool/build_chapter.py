@@ -778,7 +778,7 @@ def law_button(label, mid, targets, quote):
     mctx = mentions[int(mid[1:]) - 1]
     mctx["parts"] = law_parts(label, targets)
     mctx["quote"] = re.sub(r"\x00\d+\x00 ?", "", quote).replace("\x02", "").strip()
-    return f'<button class="law" data-x="{mid}">{esc(label)}</button>'
+    return f'<span class="law" role="button" tabindex="0" data-x="{mid}">{esc(label)}</span>'
 
 
 def emit_para(bi, b, cls):
@@ -949,7 +949,7 @@ for bi, b in enumerate(BLOCKS):
                 ctx["parts"].append(dict(t=label, sec=ph))
             elif RID_PDFS:
                 cid = rid_cite(x["title"], x["pages_list"])
-                h.append(f'<button class="xref ext" data-x="{cid_ctx}" data-c="{cid}">{esc(label)}</button>')
+                h.append(f'<span class="xref ext" role="button" tabindex="0" data-x="{cid_ctx}" data-c="{cid}">{esc(label)}</span>')
                 ctx["parts"].append(dict(t=label, c=cid))
             else:                   # another chapter: plain text (RID_PDFS above)
                 h.append(esc(label)); ctx["parts"].append(dict(t=label))

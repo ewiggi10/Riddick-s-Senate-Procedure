@@ -1,0 +1,8 @@
+[
+{"type": "sec", "id": "half-title", "title": "Half title", "page": "I", "lvl": "topic", "full": "Half title"},
+{"type": "sec", "id": "portrait-of-floyd-m-riddick", "title": "Portrait of Floyd M. Riddick", "page": "II", "lvl": "topic", "full": "Portrait of Floyd M. Riddick"},
+{"type": "sec", "id": "title-page", "title": "Title page", "page": "III", "lvl": "topic", "full": "Title page"},
+{"type": "sec", "id": "copyright", "title": "Copyright", "page": "IV", "lvl": "topic", "full": "Copyright"},
+{"type": "sec", "id": "public-law-99-75", "title": "Public Law 99–75", "page": "V", "lvl": "topic", "full": "Public Law 99–75"},
+{"type": "sec", "id": "dedication", "title": "Dedication", "page": "VII", "lvl": "topic", "full": "Dedication"}
+]

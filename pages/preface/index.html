@@ -1,0 +1,953 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Riddick's: Preface</title>
+<meta name="claude:search" content="The two prefaces of Riddick&#x27;s Senate Procedure (1992): Alan S. Frumin&#x27;s preface to this edition and Floyd M. Riddick&#x27;s preface to the 1981 edition, with tables matching the old Senate rule numbers to the new ones.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121418);--ink:light-dark(#17191e,#e8e8e5);--mute:light-dark(#5c616a,#a4a9b0);--line:light-dark(#e4e6ea,#2a2e35);--line2:light-dark(#cdd1d8,#3b4049);--panel:light-dark(#f5f6f8,#1a1d22);--acc:light-dark(#1e44c0,#9cb1ff);--accink:light-dark(#ffffff,#0c1230);--hov:light-dark(#f1f4fc,#1c2234);--sel:light-dark(#e0e8fc,#283359);--warn:light-dark(#9a3412,#fdba74);--warnbg:light-dark(#fdf1e7,#2c1f15);--infobg:light-dark(#eef2fc,#1a2033);--ok:light-dark(#166534,#86efac);--flash:light-dark(#fff0a3,#5a4a00);--serif:"Source Serif 4",Georgia,"Times New Roman",serif;--sans:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;--gut:max(2.2vw,16px)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html{scroll-padding-top:68px;-webkit-text-size-adjust:100%}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 var(--sans);overflow-x:clip}
+button,input{font:inherit;color:inherit}
+a{color:var(--acc)}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+h1{font:600 clamp(34px,5.2vw,52px)/1.05 var(--serif);letter-spacing:-.012em;margin:0 0 20px;text-wrap:balance}
+.src{font:500 15px/1.4 var(--sans);color:var(--mute);margin:0 0 12px}
+.nw{white-space:nowrap}
+.lead{font:17px/1.6 var(--sans);color:var(--mute);max-width:62ch;margin:0 0 28px}
+.lead b{color:var(--ink);font-weight:600}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:8px 20px;border-radius:10px;border:1px solid var(--line2);background:var(--bg);color:var(--ink);font:500 16px/1.25 var(--sans);text-decoration:none;cursor:pointer;text-align:left}
+.btn:hover{background:var(--hov)}
+.btn.primary{background:var(--acc);border-color:var(--acc);color:var(--accink)}
+.btn.primary:hover{filter:brightness(1.1)}
+
+/* top bar */
+.bar{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
+.bar .in{max-width:1480px;margin:0 auto;padding:0 var(--gut);min-height:58px;display:flex;align-items:center;gap:16px}
+.bt{flex:1;display:flex;flex-direction:column;line-height:1.25;overflow:hidden}
+.bt span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#bk{font:500 13px var(--sans);color:var(--mute)}
+#tp{font:600 16px var(--serif)}
+.tabs{display:flex;gap:4px;flex:none}
+.tabs button{position:relative;min-height:44px;padding:0 14px;border:0;border-radius:8px;background:none;color:var(--mute);font:500 15px var(--sans);cursor:pointer;white-space:nowrap}
+.tabs button:hover{color:var(--ink);background:var(--hov)}
+.tabs button[aria-current=true]{color:var(--ink);font-weight:600}
+.tabs button[aria-current=true]::after{content:"";position:absolute;left:12px;right:12px;bottom:-7px;height:2px;border-radius:2px;background:var(--acc)}
+.tabs .sm{display:none}
+.homebtn{flex:none;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 12px 0 10px;margin-left:-10px;border-radius:8px;color:var(--ink);text-decoration:none;font:500 15px var(--sans);white-space:nowrap}
+.homebtn:hover{background:var(--hov)}
+.homebtn svg{width:20px;height:20px;flex:none}
+.homebtn + .bt{border-left:1px solid var(--line);padding-left:16px}
+@media(max-width:639px){.bt{display:none}.tabs{flex:1}.tabs button{flex:1;padding:0 6px}.tabs .lg{display:none}.tabs .sm{display:inline}}
+@media(max-width:639px){.bar .in{gap:6px}.homebtn{padding:0 12px;margin-left:-6px}.homebtn .hl{display:none}}
+
+/* views */
+body[data-view=home] .layout{display:none}
+body:not([data-view=home]) #home{display:none}
+body[data-view=index] #read{display:none}
+body[data-view=read] #ixview{display:none}
+body:not([data-view=read]) #back{display:none}
+
+/* contents page */
+#home{max-width:1000px;margin:0 auto;padding:clamp(32px,6vw,72px) var(--gut) 8px}
+.ctas{display:flex;flex-wrap:wrap;gap:10px;align-items:stretch}
+#cont{flex-direction:column;align-items:flex-start;max-width:100%}
+#cont .k{font-weight:600}
+#cont .v{font-size:14px;font-weight:400;opacity:.9;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#loadstate{font-size:14px;color:var(--mute);margin:12px 0 0}
+.stats{display:flex;flex-wrap:wrap;gap:8px 28px;list-style:none;margin:28px 0 0;padding:20px 0 0;border-top:1px solid var(--line);color:var(--mute);font-size:15px}
+.stats b{font:600 21px var(--serif);color:var(--ink);margin-right:6px}
+.find{margin:44px 0 0}
+.find label{display:block;font:600 16px var(--sans);margin:0 0 8px}
+.qwrap{position:relative}
+.qwrap svg{position:absolute;left:16px;top:50%;width:20px;height:20px;margin-top:-10px;color:var(--mute);pointer-events:none}
+#q{width:100%;min-height:52px;padding:10px 16px 10px 48px;font-size:17px;border:1px solid var(--line2);border-radius:12px;background:var(--bg)}
+#q:focus{border-color:var(--acc)}
+.lh{font:600 clamp(24px,2.6vw,28px)/1.2 var(--serif);margin:48px 0 0;padding:0 0 12px;border-bottom:1px solid var(--ink)}
+#nomatch{color:var(--mute);margin:14px 0 0}
+.az{columns:2 360px;column-gap:56px}
+.grp{break-inside:avoid;padding-top:20px}
+.grp.opening{padding-top:12px}
+.grp h3{font:600 24px/1 var(--serif);margin:0 0 6px;padding:0 0 8px;border-bottom:1px solid var(--line)}
+.tl{list-style:none;margin:0;padding:0}
+.tl a{display:flex;align-items:baseline;gap:16px;min-height:44px;padding:10px;margin:0 -10px;border-radius:8px;text-decoration:none;color:var(--ink)}
+.tl a:hover{background:var(--hov)}
+.tl .t{flex:1;font:17px/1.35 var(--serif)}
+.tl .pg{flex:none;font:500 14px var(--sans);color:var(--mute);font-variant-numeric:tabular-nums}
+.tl a[aria-current=true]{background:var(--sel)}
+.tl a[aria-current=true] .t{font-weight:600}
+.hd .tl li.mj{border-bottom:1px solid var(--line);margin:0 0 6px}
+.hd .tl li.mj .t{font:600 22px/1.25 var(--serif)}
+.tl li.sh a{padding-left:34px}
+.tl li.sh .t{font-size:16px}
+#results{margin:0 0 8px}
+#results .rc{font-size:15px;color:var(--mute);margin:12px 0 4px}
+#results ol{list-style:none;margin:0;padding:0}
+#results li button{display:block;width:100%;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);padding:12px 8px;cursor:pointer;font:16px/1.5 var(--serif);color:var(--ink)}
+#results li button:hover{background:var(--hov)}
+#results .w{display:block;font:600 13px/1.4 var(--sans);color:var(--mute);margin-bottom:3px}
+mark{background:var(--flash);color:inherit;border-radius:2px;padding:0 1px}
+
+/* reading page and citation index */
+.layout{max-width:1480px;margin:0 auto;padding:0 var(--gut) 56px;display:grid;grid-template-columns:minmax(0,1fr);gap:clamp(28px,4vw,64px);align-items:start}
+@media(min-width:900px){.layout{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}#viewer{position:sticky;top:74px;max-height:calc(100vh - 90px);overflow:auto;margin-top:clamp(24px,4vw,48px)}}
+.chead{padding:clamp(24px,4vw,48px) 0 0;max-width:34em;font-size:18px}
+.chead h1{margin-bottom:32px}
+#text{max-width:34em;font-size:18px}
+#text section.sec+section.sec{margin-top:52px;padding-top:40px;border-top:1px solid var(--line)}
+#text h2{font:600 clamp(23px,2.1vw,27px)/1.2 var(--serif);margin:0 0 .8em;text-wrap:balance}
+#text p{font:1em/1.72 var(--serif);margin:0 0 1em;text-indent:1.5em}
+#text h2+p{text-indent:0}
+#text p.item{text-indent:-1em;padding-left:2.5em;margin-bottom:.5em}
+#text p.see{text-indent:0;font-size:.92em;font-style:italic;color:var(--mute)}
+p.cont{font-style:italic;color:var(--mute);margin:0 0 1em}p.cont a{color:var(--acc)}
+#text p.form{text-indent:0;padding-left:1.2em;border-left:2px solid var(--line2);font-size:.95em}
+#text p.form.ctr{text-align:center;padding-left:0;border-left:0;font-style:italic;color:var(--mute)}
+#text p.lab{text-indent:0;text-align:center;font-style:italic;color:var(--mute);margin:1.4em 0 .7em}
+#text p.lab.date{text-align:left;font-style:normal;font-weight:600;color:var(--ink);margin:1.3em 0 .5em}
+#text h2.major{font-size:clamp(27px,2.6vw,33px)}
+#text h2.sh{font-size:clamp(20px,1.8vw,22px)}
+#text section.sec+section.lv3{margin-top:2.4em;padding-top:0;border-top:0}
+#text section.gh+section.sec{margin-top:0;padding-top:0;border-top:0}
+#text figure.chart{margin:2em 0 2.2em;text-align:center}
+#text figure.chart img{display:block;width:100%;max-width:520px;height:auto;margin:0 auto;background:#fff;border-radius:6px;box-shadow:0 1px 2px rgba(0,0,0,.08),0 4px 16px rgba(0,0,0,.08)}
+#text figure.chart.wide img{max-width:100%}
+#text figure.chart figcaption{font:500 15px/1.4 var(--sans);color:var(--mute);margin:12px 0 0}
+#text figure.chart .fp{white-space:nowrap}
+hr.formrule{border:0;border-top:1px solid var(--line);margin:1.5em 30%}
+@media(max-width:600px){#text,.chead{font-size:17px}#text p{line-height:1.68}}
+.cl{cursor:pointer;border-radius:3px;padding:1px 0;box-decoration-break:clone;-webkit-box-decoration-break:clone;transition:background-color .12s}
+.cl:hover{background:var(--hov)}
+.cl[aria-pressed=true]{background:var(--sel);box-shadow:0 2px 0 var(--acc)}
+.cl sup{font:500 13px var(--sans);color:var(--mute);padding-left:2px;vertical-align:super;line-height:0}
+.pb{display:inline-block;font:500 13px/1 var(--sans);font-style:normal;color:var(--mute);border:1px solid var(--line2);border-radius:4px;padding:2px 5px;margin:0 4px;vertical-align:2px;text-indent:0}
+h2 .pb{margin:0 10px 0 0;vertical-align:4px}
+.law,.xref{font:inherit;color:var(--acc);background:none;border:0;padding:0;margin:0;cursor:pointer;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px;text-indent:0}
+.law[aria-pressed=true],.xref[aria-pressed=true]{background:var(--sel);color:var(--ink);text-decoration:none;border-radius:3px}
+#text h2 .law{color:inherit;text-decoration-color:var(--acc);text-decoration-thickness:2px;text-underline-offset:6px}
+#text h2 .law:hover{color:var(--acc)}
+a.xref{font-style:normal}
+.flash{animation:fl 2.2s ease-out}
+@keyframes fl{0%,40%{background:var(--flash)}100%{background:transparent}}
+
+/* sources panel */
+#viewer{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px 22px 24px}
+.vtop{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+.quote{font:italic 16px/1.5 var(--serif);margin:0 0 12px;color:var(--mute)}
+.close{flex:none;min-height:44px;padding:0 16px;border-radius:10px;border:1px solid var(--line2);background:var(--bg);font-weight:500;cursor:pointer}
+.fnlabel{font:600 14px var(--sans);color:var(--mute);margin:0 0 6px}
+.mq{font:italic 16px/1.5 var(--serif);margin:0 0 8px}
+.fntext{font:17px/1.85 var(--serif);margin:0 0 18px;padding-bottom:18px;border-bottom:1px solid var(--line2)}
+.ref{font:inherit;color:var(--acc);background:none;border:0;padding:3px 2px;margin:0;cursor:pointer;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px;text-align:left}
+.ref[aria-pressed=true]{color:var(--ink);background:var(--sel);border-radius:3px;text-decoration:none;box-shadow:0 2px 0 var(--acc)}
+.ibid{color:var(--mute)}
+#viewer h2{font:600 24px/1.2 var(--serif);margin:0 0 4px}
+.sub{color:var(--mute);margin:0 0 14px;font-size:15px}
+.flagnote,.infonote{font-size:15px;line-height:1.5;border-radius:8px;padding:10px 14px;margin:0 0 10px}
+.flagnote{color:var(--warn);background:var(--warnbg)}
+.infonote{background:var(--infobg)}
+.acts{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 8px}
+.acts a,.acts button{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:10px;font:500 15px var(--sans);text-decoration:none;border:1px solid var(--line2);color:var(--ink);background:var(--bg);cursor:pointer}
+.acts a:hover,.acts button:hover{background:var(--hov)}
+.acts .primary,.acts .primary:hover{background:var(--acc);border-color:var(--acc);color:var(--accink)}
+.said{font-size:14px;color:var(--mute);margin:0 0 8px;min-height:1.2em;overflow-wrap:anywhere}
+.said .sel{user-select:all;color:var(--ink);background:var(--bg);padding:2px 4px;border-radius:4px}
+.pstate{font-size:14px;color:var(--mute);margin:6px 0}
+.pages{display:grid;gap:16px}
+.pages figure{margin:0;overflow:auto;background:#fff;border-radius:6px;box-shadow:0 1px 2px rgba(0,0,0,.08),0 4px 16px rgba(0,0,0,.08)}
+.sheet{background:#fff;aspect-ratio:8.5/11;width:100%}
+.zoom .sheet{width:220%}
+.sheet canvas{display:block;width:100%;height:100%}
+.pages figcaption{font-size:13px;color:#5b5f66;padding:7px 12px;background:#fff;border-top:1px solid #e6e7ea;position:sticky;left:0}
+details{margin-top:16px;font-size:15px}
+summary{cursor:pointer;min-height:44px;display:flex;align-items:center;color:var(--mute);font-weight:500}
+ul.checks{list-style:none;padding:0;margin:4px 0 0}
+.checks li{padding:3px 0 3px 26px;position:relative}
+.checks li::before{position:absolute;left:0;font-weight:700}
+.checks .y::before{content:"✓";color:var(--ok)}
+.checks .n::before{content:"!";color:var(--warn);left:6px}
+.flaghint{color:var(--mute);margin:10px 0 0}
+.empty{color:var(--mute);margin:0}
+.scrim{display:none}
+@media(max-width:899px){
+ #viewer{position:fixed;left:0;right:0;bottom:0;height:88vh;height:88dvh;overflow:auto;z-index:30;border:0;border-radius:18px 18px 0 0;padding:12px 18px 28px;box-shadow:0 -12px 32px rgba(0,0,0,.25);transform:translateY(105%);transition:transform .25s ease;visibility:hidden}
+ #viewer.open{transform:none;visibility:visible}
+ #viewer::before{content:"";display:block;width:40px;height:4px;border-radius:2px;background:var(--line2);margin:0 auto 12px}
+}
+.scrim.open{display:block;position:fixed;inset:0;background:rgba(0,0,0,.35);z-index:29}
+@media(min-width:900px){.close,.quote{display:none}}
+
+/* back button */
+#back{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);z-index:25;min-height:46px;padding:0 20px;border-radius:23px;border:0;background:var(--ink);color:var(--bg);font:500 15px var(--sans);box-shadow:0 8px 24px rgba(0,0,0,.25);cursor:pointer;max-width:calc(100vw - 32px);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+
+/* citation index */
+#ixview{padding-top:clamp(24px,4vw,48px)}
+#ixview h2{font:600 clamp(32px,4vw,44px)/1.05 var(--serif);margin:0 0 14px}
+.ixfind{display:block;max-width:520px;margin:0 0 16px}
+.ixfind span{display:block;font:600 15px var(--sans);margin:0 0 6px}
+#ixq{width:100%;min-height:48px;font-size:16px;padding:8px 14px;border-radius:10px;border:1px solid var(--line2);background:var(--bg)}
+#ixq:focus{border-color:var(--acc)}
+.ixnav{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 8px;padding:0;list-style:none}
+.ixnav a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:1px solid var(--line2);border-radius:22px;text-decoration:none;color:var(--ink);font-size:15px}
+.ixnav a:hover{background:var(--hov)}
+#ixview h3{font:600 23px/1.2 var(--serif);margin:36px 0 8px;scroll-margin-top:72px}
+#ixview h3 span{color:var(--mute);font:500 14px var(--sans);margin-left:8px}
+table.ix{border-collapse:collapse;width:100%;font-size:15px}
+.ix th{text-align:left;font-size:13px;color:var(--mute);font-weight:600;border-bottom:1px solid var(--ink);padding:8px}
+.ix td{border-bottom:1px solid var(--line);padding:4px 8px;vertical-align:top}
+.ix td.d{white-space:nowrap;color:var(--mute);font-variant-numeric:tabular-nums;padding-top:10px}
+.ix .ixc{font:inherit;color:var(--acc);background:none;border:0;padding:6px 0;text-align:left;cursor:pointer;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px;min-height:36px}
+.ix .ixc[aria-pressed=true]{color:var(--ink);background:var(--sel);text-decoration:none}
+.ix .by a{display:inline-block;padding:6px 3px;min-width:24px}
+.ix tr[hidden]{display:none}
+@media(max-width:600px){.ix td.d{white-space:normal}table.ix{font-size:14px}}
+
+footer{max-width:1480px;margin:48px auto 0;padding:28px var(--gut) 72px;border-top:1px solid var(--line);color:var(--mute);font-size:14px;line-height:1.6}
+body[data-view=home] footer{max-width:1000px}
+footer p{margin:0 0 10px;max-width:90ch}
+footer a{color:inherit}
+.src a{color:inherit;text-decoration-color:var(--line2);text-underline-offset:3px}
+.src a:hover{color:var(--acc);text-decoration-color:currentColor}
+.endnav{max-width:34em;margin:64px 0 0;padding:28px 0 0;border-top:1px solid var(--line)}
+.endnav p{margin:0 0 16px;font:18px/1.5 var(--serif);color:var(--mute)}
+.endnav p b{color:var(--ink);font-weight:600}
+@media(prefers-reduced-motion:reduce){#viewer,.cl{transition:none}.flash{animation:none;outline:3px solid var(--acc)}}
+
+/* pages of the book without footnotes: one column, no source panel */
+.plain #tab-index,.plain #viewer,.plain #scrim,.plain #loadstate{display:none}
+@media(min-width:900px){.plain .layout{grid-template-columns:minmax(0,1fr)}.plain #read{width:100%;max-width:40em;margin:0 auto}}
+#text .sp{font-variant-caps:all-small-caps;font-size:1.12em;letter-spacing:.02em}
+#text p.nt{text-indent:0;font-size:.86em;line-height:1.6;padding-left:1.6em;color:var(--mute)}
+#text p.or{text-indent:0;text-align:center;font-weight:600;font-size:.88em;margin:.2em 0 1em}
+#text p.nt.or{font-weight:400;padding-left:0}
+#text p.i1{text-indent:-1em;padding-left:2.4em;margin-bottom:.45em}
+#text p.i2{text-indent:-1em;padding-left:4em;margin-bottom:.45em}
+#text p.fl{text-indent:0;margin:0;padding-left:1.6em}
+#text p.fl+p:not(.fl){margin-top:1em}
+#text hr.r{border:0;border-top:1px solid var(--line2);width:5em;margin:1.6em auto}
+#text .bl{display:inline-block;width:5.5em;border-bottom:1px solid var(--mute);height:1em;vertical-align:baseline}
+#text .bl.s{width:2.6em}
+#text h3.sub{font:600 1.1em/1.3 var(--serif);margin:1.8em 0 .7em;text-align:center}
+#text p.tt{text-indent:0;text-align:center;font:600 1.7em/1.25 var(--serif);margin:.4em 0}
+#text p.ce{text-indent:0;text-align:center}
+#text table.bt{border-collapse:collapse;width:100%;font:16px/1.45 var(--serif);margin:1em 0 2em}
+#text table.bt th{font:600 14px/1.35 var(--sans);text-align:left;color:var(--mute);border-bottom:1px solid var(--line2);padding:8px 10px 8px 0;vertical-align:bottom}
+#text table.bt td{border-bottom:1px solid var(--line);padding:8px 10px 8px 0;vertical-align:top}
+#text p.e0,#text p.e1,#text p.e2,#text p.e3{text-indent:-1.4em;padding-left:1.4em;margin:0;font-size:.95em;line-height:1.6;overflow-wrap:break-word}
+#text p.e0{margin-top:.5em}
+#text p.e1{padding-left:2.8em}#text p.e2{padding-left:4.2em}#text p.e3{padding-left:5.6em}
+#text p.e0 a,#text p.e1 a,#text p.e2 a,#text p.e3 a{text-decoration:none;font-variant-numeric:tabular-nums;padding:3px 1px;white-space:nowrap}
+#text p.e0 a:hover,#text p.e1 a:hover,#text p.e2 a:hover,#text p.e3 a:hover{text-decoration:underline}
+#text p.tr{text-indent:0;margin:0}
+#text p.tr a{display:flex;align-items:baseline;gap:16px;min-height:44px;padding:9px 0;border-bottom:1px solid var(--line);text-decoration:none;color:var(--acc);font:17px/1.35 var(--serif)}
+#text p.tr a:hover{background:var(--hov)}#text p.tr .t{flex:1}#text p.tr .n{flex:none;font:500 14px var(--sans);color:var(--mute)}
+.solo .tabs,.solo .endnav a[href="#contents"],.solo #text h2:first-child{display:none}
+@media(max-width:639px){.solo .bt{display:flex}}
+.plain .homebtn .hl{display:inline}
+</style>
+</head>
+<body class="plain" data-view="home">
+<header class="bar"><div class="in">
+ <a class="homebtn" href="https://claude.ai/artifact/87hiW6ARzYdRLaLfUNR2H1" aria-label="All chapters" title="All chapters of Riddick's Senate Procedure"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5.5 9v11h4.5v-6h4v6h4.5V9"/></svg><span class="hl">All chapters</span></a>
+ <div class="bt"><span id="bk">Riddick's Senate Procedure (1992)</span><span id="tp">Preface</span></div>
+ <nav class="tabs" aria-label="Views"><button id="tab-home" aria-current="true">Contents</button><button id="tab-read" aria-current="false">Read</button><button id="tab-index" aria-current="false"><span class="lg">Citation index</span><span class="sm">Index</span></button></nav>
+</div></header>
+
+<section id="home" aria-label="Contents">
+ <p class="src"><a href="https://claude.ai/artifact/87hiW6ARzYdRLaLfUNR2H1">Riddick's Senate Procedure (1992)</a> · <span class="nw">pages XIII–XVIII</span></p>
+ <h1>Preface</h1>
+ <p class="lead">Alan S. Frumin explains how this edition was made and how the book is laid out. Floyd Riddick’s own preface to the 1981 edition follows, with his tables showing where each old Senate rule went when the rules were renumbered in 1979.</p>
+ <div class="ctas"><button id="cont" class="btn primary" hidden><span class="k">Continue reading</span><span class="v" id="contv"></span></button><button id="start" class="btn primary">Start reading</button></div>
+ <p id="loadstate" role="status">Loading citations…</p>
+ <div class="find">
+  <label for="q">Search this page</label>
+  <div class="qwrap"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg><input id="q" type="search" placeholder="Words in the text" autocomplete="off" spellcheck="false"></div>
+ </div>
+ <h2 class="lh">Parts</h2>
+ <p id="nomatch" hidden>No topic titles match.</p>
+ <div id="toclist">
+<div class="one">
+<section class="grp"><ol class="tl"><li><a href="#preface-to-riddicks-senate-procedure" data-id="preface-to-riddicks-senate-procedure" data-full="Preface to Riddick’s Senate Procedure"><span class="t">Preface to Riddick’s Senate Procedure</span><span class="pg">XIII</span></a></li><li><a href="#preface-to-1981-edition" data-id="preface-to-1981-edition" data-full="Preface to 1981 Edition"><span class="t">Preface to 1981 Edition</span><span class="pg">XV</span></a></li></ol></section>
+</div>
+ </div>
+ <div id="results" hidden></div>
+</section>
+
+<div class="layout">
+<div id="read">
+ <header class="chead"><p class="src"><a href="https://claude.ai/artifact/87hiW6ARzYdRLaLfUNR2H1">Riddick's Senate Procedure (1992)</a> · <span class="nw">pages XIII–XVIII</span></p><h1>Preface</h1></header>
+ <article id="text">
+<section class="sec" id="preface-to-riddicks-senate-procedure">
+<h2>Preface to Riddick’s Senate Procedure</h2>
+<p class="body"><span class="pb" title="Page XIII of Riddick's begins here">XIII</span><i>Riddick’s Senate Procedure—Precedents and Practices</i> is the revised edition of <i>Senate Procedure—Precedents and Practices,</i> which was last published in 1981. More than one thousand precedents have been researched, analyzed, and incorporated into the previous edition to produce this volume. This edition contains all current precedents, and related Standing Rules and statutory provisions, through the end of the 101st Congress. In addition to this material, changes which were made at the end of the first session of the 102nd Congress to the following Standing Rules of the Senate have been included: Rule XXXV (Gifts); Rule XXXVII (Conflict of Interest); Rule XXXVIII (Prohibition of Unofficial Office Accounts); Rule XLI (Political Fund Activity; Definitions); and Rule XLII (Employment Practices). Also at that time, a new Rule XXXVI (Outside Earned Income) was added to replace an earlier version of that rule, which had been repealed in 1983. The new rule is included in this edition. Note however, that a new Rule XLIII (Representation by Members) was adopted in July, 1992, too late to be included in the text of this volume.</p>
+<p class="body">This edition retains the organizational scheme of the earlier editions. Subject matter is presented in chapters arranged alphabetically by subject matter. These chapters in turn are divided alphabetically into sections, subsections and in some instances sub-subsections. As in the earlier editions, most chapters begin with a brief summary of the material to be covered by that chapter. Many of these chapter summaries have been revised to provide additional information and to reflect current Senate practice. The summaries are followed by excerpts from the Constitution, the Standing Rules of the Senate, or provisions of public law, when such are relevant to the precedents in the ensuing text. The precedents are then set forth with corresponding citations to the <i>Congressional Record</i> or the <i>Senate Journal,</i> as well as to the sources mentioned above. The citations from the 100th and 101st Congresses are to the daily pages of the <i>Congressional Record,</i> and are preceded by the letter “S”.</p>
+<p class="body">Numerous precedents contained in the 1981 edition were corrected as the necessity for such corrections became apparent. In some cases presentation of earlier precedents was modified to more readily incorporate new material into the existing text. Otherwise, precedents from the 1981 edition have been retained except in those infrequent cases where the relevant rule or practice has been so substantially changed as to render a precedent meaningless. Most notable in this category are precedents involving consideration of treaties in the committee of the whole, the authority for which was stricken from Rule XXX in 1986. Note also that the <span class="pb" title="Page XIV of Riddick's begins here">XIV</span>chapter on “Congressional Disapprovals” has been given the new title of “Congressional Approvals and Disapprovals” as Senate practices have conformed to relevant Supreme Court rulings.</p>
+<p class="body">In the chapter on “Amendments,” the four charts that illustrate the amendment process have undergone slight visual and stylistic modifications. The fourth chart has been redesigned to reflect the complexity of the amendment process when a motion to strike is proposed to a complete substitute for a measure.</p>
+<p class="body">Substantial revisions have been made in the chapter on “Appropriations,” particularly in the section on “Germaneness of Amendments.” These changes reflect current precedents and set out previously unpublished precedents of historical significance. Likewise, substantial revisions have occurred in the chapter on “Cloture Procedure,” to provide a more detailed historical context, and to set forth previously unpublished precedents. Some reorganization of that chapter has also occurred, although the basic outline from the 1981 edition remains in place.</p>
+<p class="body">The greatest changes can be found in the chapter on “Congressional Budget.” These reflect the numerous amendments that have been enacted to the Congressional Budget Act through November, 1990, as well as the promulgation of the Balanced Budget and Emergency Deficit Control Acts (known as the Gramm-Rudman-Hollings Acts), and the Budget Enforcement Act of 1990. Over 150 new precedents have been added to the 1981 edition, and many of the precedents set out in that edition have been modified for clarity.</p>
+<p class="body">Finally, a new chapter on “Germaneness of Amendments” has been added to set forth previously unpublished material reflecting the range of precedents in this area.</p>
+<p class="fl">ALAN S. FRUMIN</p>
+</section>
+<section class="sec" id="preface-to-1981-edition">
+<h2>Preface to 1981 Edition</h2>
+<p class="body"><span class="pb" title="Page XV of Riddick's begins here">XV</span><i>Senate Procedure—Precedents and Practices</i>—is a compilation of the rules of the Senate, portions of laws affecting Senate procedure, rulings by the Presiding Officer, and established practices of the Senate. This information has been organized into chapters and arranged alphabetically; likewise, each chapter has been broken down under sideheads and some under subsideheads, according to the nature of the subject matter, which have also been arranged alphabetically—the purpose being, with the use of the index, to make any sought-for information on Senate procedure available with the least possible effort and with the greatest dispatch.</p>
+<p class="body">Each chapter, with certain exceptions, is introduced by a capsule explanation of the subject or procedure to which that section is devoted. Each explanation is followed by: (1) Any provisions of the Constitution specifically authorizing the same, (2) any law on that specific question, and, (3) any rules and orders of the Senate defining that subject or regulating that procedure. Lastly, each chapter sets forth all of the significant practices and precedents of the Senate covering that aspect of Senate operations.</p>
+<p class="body">The sources of information to which most of the footnotes refer are the <i>Journal</i> and the <i>Congressional Record.</i> The information for the formulation of Senate Procedure, in addition to the Standing Rules and orders adopted by the Senate, is based on rulings by the Presiding Officer on points of order made by Senators, or on his own initiative that the procedure was in conflict with the Rules; decisions by vote of the Senate; or responses by the Presiding Officer to parliamentary inquiries. Such responses to inquiries selected for use here include only those which are in keeping with the long-established practices of the Senate.</p>
+<p class="body">It will be observed that the footnotes divide themselves into two classes: those without, and those with the word “See” and “See also.” Those without are rulings by the Presiding Officer or decisions by the Senate, and those with “See” are responses by the Chair to parliamentary inquiries in cases where the opinions expressed are in keeping with the practices of the Senate, even though in such cases an appeal from an opinion expressed by the Presiding Officer in reply to a parliamentary inquiry is not in order.</p>
+<p class="body">These rulings and opinions extend over a long period of time and were made by many different Presiding Officers—some going back almost to the very first session of the Senate. The Senate portions of the <i>Congressional Record</i> and the <i>Senate Journal,</i> for the period from December 3, 1883, to date, have been perused for rulings by Presiding Officers and practices which relate to Senate procedure. This span of time was selected because it covers the period during which most of the currently used precedents were established and <span class="pb" title="Page XVI of Riddick's begins here">XVI</span>these precedents were based principally on procedures defined by the standing rules of the Senate still in use.</p>
+<p class="body">Any precedents set forth in this volume making references to specific rules by number have been renumbered or corrected so as to cite the appropriate language of the present rule or rules to which the Chair directed his ruling. This change in the number of the rule has not been noted in each instance or in each appropriate footnote. Thus this caution is necessary because the precedents were established mostly under a set of rules adopted in 1884, as amended in various specifics, and under the appropriate provisions of the Legislative Reorganization Acts of 1946 and 1970.</p>
+<p class="body">In 1979, however, a general revision of the rules was accomplished by the adoption of Senate Resolution 274 on November 14, 1979, a resolution submitted by Mr. Robert C. Byrd for himself and Mr. Howard Baker. The general revision of the rules set forth in Senate Resolution 274 was somewhat altered, with numerous changes in the rule numbers but no alteration in the contents of the rules themselves, by the adoption of Senate Resolution 389 on March 25, 1980, to consolidate and renumber certain standing rules of the Senate.</p>
+<p class="body">Thus the contents of the rules have been greatly shifted around to different rule numbers from where they were previously to be found. To accommodate one in locating any or all of these changes, a table is set forth below, giving the old and new rule numbers, and by showing where the language of the old rules are now to be found in the new rules as presently numbered. The second part of the table discloses in which of the present rules the provisions of the Legislative Reorganization Acts of 1946 and 1970 are to be found:</p>
+<p class="nt or">PART 1</p>
+<table class="bt"><thead><tr><th><i>Old rule</i></th><th><i>New rule</i></th></tr></thead><tbody><tr><td>I</td><td>I.</td></tr><tr><td>II</td><td>III.</td></tr><tr><td>III, 1</td><td>IV, 1(a) and (b).</td></tr><tr><td>III, 2</td><td>VI, 1 and IV, 2.</td></tr><tr><td>IV</td><td>IV, 1(c) and (d).</td></tr><tr><td>V</td><td>VI, 2, 3, 4.</td></tr><tr><td>VI</td><td>II.</td></tr><tr><td>VII</td><td>VII.</td></tr><tr><td>VIII, 1, 2</td><td>VIII, 1, 2.</td></tr><tr><td>VIII, 3</td><td>XIX, 1(b).</td></tr><tr><td>IX</td><td>Struck.</td></tr><tr><td>X</td><td>X, 1, 2, (first part of 2 struck).</td></tr><tr><td>XI</td><td>XI, 3.</td></tr><tr><td>XII, 1, 2, 3</td><td>XII, 1, 2, 4.</td></tr><tr><td>XIII</td><td>XIII.</td></tr><tr><td>XIV</td><td>XIV, 1–6.</td></tr><tr><td>XV, 1, 2</td><td>XIV, 7, 9.</td></tr><tr><td>XVI</td><td>XVI, 1–7.</td></tr><tr><td>XVII</td><td>XV, 4.</td></tr><tr><td>XVIII</td><td>XV, 3.</td></tr><tr><td>XIX</td><td>XIX, 1(a), 2–8.</td></tr><tr><td>XX</td><td>XX.</td></tr><tr><td>XXI</td><td>XV, 1, 2.</td></tr><tr><td>XXII</td><td>XXII.</td></tr><tr><td><span class="pb" title="Page XVII of Riddick's begins here">XVII</span>XXII, 3</td><td>VIII, 2.</td></tr><tr><td>XXIII</td><td>XIV, 8.</td></tr><tr><td>XXIV, 1</td><td>XXIV, 1, 2, 3.</td></tr><tr><td>XXIV, 2</td><td>XXIV, 4.</td></tr><tr><td>XXV, 1–3</td><td>XXV, 1–3.</td></tr><tr><td>XXV, 4</td><td>XXV, 1.</td></tr><tr><td>XXV, 5 (a) and (b)</td><td>XXVI, 7(a) (1) and (2).</td></tr><tr><td>XXV, 6</td><td>XXV, 4.</td></tr><tr><td>XXV, 7</td><td>XXVI, 5.</td></tr><tr><td>XXV, 8</td><td>Repealed.</td></tr><tr><td>XXV, 9</td><td>XXVI, 6.</td></tr><tr><td>XXVI, 1 (partial strike)</td><td>XVII, 2.</td></tr><tr><td>XXVI, 2</td><td>XVII, 4(a).</td></tr><tr><td>XXVI, 3(a)</td><td>XVII, 1.</td></tr><tr><td>XXVI, 3(b)</td><td>XVII, 3(a)–(e).</td></tr><tr><td>XXVII, 1 and 2</td><td>XXVIII, 1 and 2.</td></tr><tr><td>XXVII, 3</td><td>XXVIII, 6.</td></tr><tr><td>XXVIII</td><td>IX.</td></tr><tr><td>XXIX, 1, 2, 3</td><td>XI, 4, 5, 6.</td></tr><tr><td>XXIX, 4</td><td>XXVI, 12.</td></tr><tr><td>XXIX, 5 (a) and (b)</td><td>XXVI, 11(b) and (c).</td></tr><tr><td>XXX, 1</td><td>XI, 1.</td></tr><tr><td>XXX, 2</td><td>Struck.</td></tr><tr><td>XXXI</td><td>Struck.</td></tr><tr><td>XXXII, 1 (partial strike)</td><td>XVIII.</td></tr><tr><td>XXXII, 2</td><td>V, 2.</td></tr><tr><td>XXXIII</td><td>XXIII.</td></tr><tr><td>XXXIV</td><td>XXXIII.</td></tr><tr><td>XXXV</td><td>XXI, 1.</td></tr><tr><td>XXXVI</td><td>XXIX.</td></tr><tr><td>XXXVII, 1 and 2</td><td>XXX, 1 and 2.</td></tr><tr><td>XXXVII, 3</td><td>Struck.</td></tr><tr><td>XXXVIII</td><td>XXXI.</td></tr><tr><td>XXXIX</td><td>XXXII.</td></tr><tr><td>XL</td><td>V, 1.</td></tr><tr><td>XLI</td><td>XV, 5.</td></tr><tr><td>XLII</td><td>XXXIV.</td></tr><tr><td>XLIII</td><td>XXXV.</td></tr><tr><td>XLIV</td><td>XXXVI.</td></tr><tr><td>XLV</td><td>XXXVII.</td></tr><tr><td>XLV</td><td>XII, 3.</td></tr><tr><td>XLVI</td><td>XXXVIII.</td></tr><tr><td>XLVII</td><td>XXXIX.</td></tr><tr><td>XLVIII</td><td>XL.</td></tr><tr><td>XLIX</td><td>XLI.</td></tr><tr><td>L</td><td>XLII.</td></tr></tbody></table>
+<p class="nt or">PART 2</p>
+<p class="nt">LRA 1946:</p>
+<table class="bt"><thead><tr><th>Section:</th><th><i>New rule</i></th></tr></thead><tbody><tr><td>131</td><td>XIV, 10.</td></tr><tr><td>133(a)</td><td>XXVI, 3.</td></tr><tr><td>133(b)</td><td>XXVI, 7(b).</td></tr><tr><td>133(c)</td><td>XXVI, 10(b).</td></tr><tr><td>133(d)</td><td>XXVI, 7(a) (3) and 7(c).</td></tr><tr><td>133(e)</td><td>XXVI, 10(c).</td></tr><tr><td>133(f)</td><td>XVII, 5.</td></tr><tr><td>133(g)</td><td>XXVI, 9.</td></tr><tr><td>133(h)</td><td>XXVI, last 2 lines of 9 and 10(b).</td></tr><tr><td><span class="pb" title="Page XVIII of Riddick's begins here">XVIII</span>133A(a)</td><td>XXVI, 4(a).</td></tr><tr><td>133A(b)</td><td>Repealed 1975.</td></tr><tr><td>133A(c)</td><td>XXVI, 4(b).</td></tr><tr><td>133A(d)</td><td>XXVI, 4(c).</td></tr><tr><td>133A(e)</td><td>XXVI, 4(d).</td></tr><tr><td>133A(f)</td><td>XVII, 4(b).</td></tr><tr><td>133B</td><td>XXVI, 2.</td></tr><tr><td>134(a)</td><td>XXVI, 1.</td></tr><tr><td>135(a)–(d)</td><td>XXVIII, 3–6.</td></tr><tr><td>136(a) and (b)</td><td>XXVI, 8(a) and (b).</td></tr><tr><td>136(c)</td><td>XXVI, 8(a).</td></tr><tr><td>139</td><td>XVI, 8.</td></tr><tr><td>202(a)–(c)</td><td>XXVII, 1(a)–(c).</td></tr><tr><td>202(d)</td><td>XXVI, 10(a).</td></tr><tr><td>202(e)</td><td>Repealed.</td></tr><tr><td>202(f)</td><td>XXVII, 2(d).</td></tr><tr><td>202(g)</td><td>XXVII, 1(d).</td></tr><tr><td>202(h)</td><td>XXVII, 2(a).</td></tr><tr><td>202(i), (j)</td><td>Omitted.</td></tr></tbody></table>
+<p class="nt">LRA 1970:</p>
+<table class="bt"><thead><tr><th>Section:</th><th></th></tr></thead><tbody><tr><td>243</td><td>XXVI, 7(a) (3) and (7)(c).</td></tr><tr><td>252(a) (1)</td><td>XXVI, 11(a).</td></tr><tr><td>252(a) (2)</td><td>XXVI, 11(c).</td></tr><tr><td>253(a) and (b)</td><td>XXVI, 13(a) and (b).</td></tr></tbody></table>
+<p class="body">It should also be noted that certain language in some precedents has been modified in various instances to make the rulings of the Chair jibe with the rules as presently written. To illustrate: the use of “1 o’clock” and “2 o’clock” as stated in previous years by the Chair will now read “one hour after the Senate convenes” or “two hours after the Senate convenes.” These changes in the standing rules of the Senate have been necessary in order to make the daily procedure of the Senate literally accurate in the definition of morning business and Morning Hour. Likewise, the language of the precedents cited in Senate Procedure have been so corrected.</p>
+<p class="fl">FLOYD M. RIDDICK</p>
+</section>
+ </article>
+ <nav class="endnav" aria-label="End of the page"><p>This is the end of <b>Preface</b>.</p><div class="ctas"><a class="btn" href="#contents">Back to the contents</a><a class="btn" href="https://claude.ai/artifact/87hiW6ARzYdRLaLfUNR2H1">All chapters</a></div></nav>
+</div>
+
+<section id="ixview" aria-label="Citation index"></section>
+
+<aside id="viewer" aria-live="polite" aria-label="Sources"><p class="empty">Click any sentence in the text to see what its footnote cites. The cited pages appear here.</p></aside>
+</div>
+<div class="scrim" id="scrim"></div>
+<button id="back" hidden></button>
+
+<footer>
+<p>Text of Riddick's Senate Procedure, S. Doc. 101-28 (1992), from the scan on <a href="https://www.govinfo.gov/app/details/GPO-RIDDICK-1992" rel="noopener">govinfo.gov</a>, with scanning errors corrected. Boxed numbers mark where each of the book's pages begins.</p>
+<p>Spot a mistake? Leave a comment on this page.</p>
+</footer>
+
+<script src="lib/pdf.min.js"></script>
+<script id="blobs" type="application/json">{}</script>
+<script>
+{
+// PDFs kept as the artifact's stored files (assets) when the chapter is too big for its own files: path -> /_blob/ url
+const BLOB = (() => { try { return JSON.parse(document.getElementById('blobs').textContent || '{}'); } catch (e) { return {}; } })();
+const $ = (s, el = document) => el.querySelector(s);
+const $$ = (s, el = document) => [...el.querySelectorAll(s)];
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const V = $('#viewer'), S = $('#scrim'), TXT = $('#text'), BACK = $('#back'), IX = $('#ixview'), BK = $('#bk'), TP = $('#tp');
+const wide = () => matchMedia('(min-width: 900px)').matches;
+const LS = "riddick-preface-last-section";
+const CH = "Preface";
+const kb = n => n < 1024 * 1024 ? Math.max(1, Math.round(n / 1024)) + ' KB' : (n / 1048576).toFixed(1) + ' MB';
+const secTitle = Object.create(null);
+for (const a of $$('#toclist a[data-id]')) secTitle[a.dataset.id] = a.dataset.full || a.querySelector('.t').textContent;
+const secEls = $$('section.sec', TXT);
+for (const e of $$('.pb', TXT)) if (!e.id) e.id = 'p-' + e.textContent.trim();
+let D = null, pending = null, cur = null, zoom = false, downloads = null, view = null, backEl = null, curSec = null;
+let rtoken = 0, io = null;
+let scan = recall('riddick-scan') === '1';     /* true: show the original scans, not the retyped copies of Record pages */
+if (window.pdfjsLib) pdfjsLib.GlobalWorkerOptions.workerSrc = 'lib/pdf.worker.min.js';
+
+function store(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+function recall(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
+
+async function readAll(r, onProg) {
+  const total = +r.headers.get('Content-Length') || 0;
+  if (!r.body || !r.body.getReader) return new Uint8Array(await r.arrayBuffer());
+  const rd = r.body.getReader(), chunks = [];
+  let got = 0;
+  for (;;) {
+    const { done, value } = await rd.read();
+    if (done) break;
+    chunks.push(value); got += value.length;
+    if (onProg) onProg(got, total);
+  }
+  return new Uint8Array(await new Blob(chunks).arrayBuffer());
+}
+
+/* ---------- data ---------- */
+const LABEL = {};
+async function loadData() {
+  const st = $('#loadstate');
+  try {
+    const r = await fetch('data.json');
+    if (!r.ok) throw new Error(r.status);
+    const bytes = await readAll(r, got => { st.textContent = `Loading citations… ${kb(got)}`; });
+    const arr = JSON.parse(new TextDecoder().decode(bytes));
+    D = { fns: new Map(), ctx: new Map(), cites: new Map() };
+    for (const x of arr) {
+      if (x.type === 'fn') D.fns.set(x.n, x);
+      else if (x.type === 'ctx') D.ctx.set(x.id, x);
+      else if (x.type === 'cite') D.cites.set(x.id, x);
+    }
+    for (const x of [...D.fns.values(), ...D.ctx.values()])
+      for (const p of x.parts) if (p.c && !LABEL[p.c]) LABEL[p.c] = p.t;
+    st.hidden = true;
+    if (pending) { const f = pending; pending = null; f(); }
+    else if (wide() && !cur && view === 'read') autoSelect();
+    if (view === 'index') renderIndex();
+    if ($('#q').value.trim()) runSearch();
+  } catch (e) {
+    st.textContent = 'The citations could not be loaded. Reload the page to try again.';
+    if (pending) { pending = null; V.innerHTML = '<p class="empty">The citations could not be loaded. Reload the page to try again.</p>'; }
+  }
+}
+
+/* ---------- viewer ---------- */
+function ctxRec(c) { return !c ? null : c.type === 'fn' ? D.fns.get(c.n) : D.ctx.get(c.id); }
+function firstCite(parts) { for (const p of parts) { if (p.c) return p.c; if (p.cs && p.cs.length) return p.cs[0]; } return null; }
+function quoteOf(el) {
+  if (!el) return '';
+  let t;
+  if (el.classList.contains('cl')) {
+    // a clause split by an in-text link button (Legislative Reorganization Act, 2026-12-17): keep the button's words in the quote
+    const cls = $$(`.cl[data-i="${el.dataset.i}"]`, TXT), last = cls[cls.length - 1];
+    t = '';
+    if (cls.every(x => x.parentNode === cls[0].parentNode)) {
+      for (let n = cls[0]; n; n = n.nextSibling) { t += n.nodeType === 3 ? n.nodeValue : textOf(n); if (n === last) break; }
+    } else t = cls.map(textOf).join(' ');
+  }
+  else t = el.textContent;
+  t = t.replace(/\s+/g, ' ').trim();
+  const w = t.split(' ');
+  return w.length <= 22 ? t : w.slice(0, 9).join(' ') + ' … ' + w.slice(-9).join(' ');
+}
+function textOf(el) {
+  let s = '';
+  const tw = document.createTreeWalker(el, NodeFilter.SHOW_TEXT, { acceptNode: n => n.parentElement.closest('sup, .pb') ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT });
+  while (tw.nextNode()) s += tw.currentNode.nodeValue;
+  return s;
+}
+
+function openCtx(ctx, citeId, el) {
+  if (!D) {
+    pending = () => openCtx(ctx, citeId, el);
+    V.innerHTML = '<p class="empty">Loading citations…</p>';
+    showSheet(); return;
+  }
+  const x = ctxRec(ctx);
+  cur = { ctx, c: citeId || (x ? firstCite(x.parts) : null), el };
+  draw(true);
+  showSheet();
+}
+function partHtml(p) {
+  if (p.c) return `<button class="ref" data-c="${esc(p.c)}" aria-pressed="${p.c === cur.c}">${esc(p.t)}</button>`;
+  if (p.url) return `<a class="ref" href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.t)}</a>`;   // the chapter's other part (a chapter in two halves)
+  if (p.sec) return `<a class="ref" href="#${esc(p.sec)}" data-jump="1">${esc(p.t)}</a>`;
+  if (p.ibid) return `${esc(p.t)} <span class="ibid">(the same source as footnote ${esc(p.ibid)}: ${p.cs.map(c => `<button class="ref" data-c="${esc(c)}" aria-pressed="${c === cur.c}">${esc(LABEL[c] || c)}</button>`).join('; ')})</span>`;
+  if (p.fns) return `${esc(p.t)} <span class="ibid">(${p.fns.length > 1 ? `footnotes ${esc(p.fns[0])}–${esc(p.fns[p.fns.length - 1])} cite` : `footnote ${esc(p.fns[0])} cites`}: ${p.cs.map(c => `<button class="ref" data-c="${esc(c)}" aria-pressed="${c === cur.c}">${esc(LABEL[c] || c)}</button>`).join('; ')})</span>`;
+  return esc(p.t);
+}
+function draw(top) {
+  const x = ctxRec(cur.ctx), c = cur.c ? D.cites.get(cur.c) : null;
+  const quote = cur.el && !wide() ? quoteOf(cur.el) : '';
+  let head = '';
+  if (x && cur.ctx.type === 'fn') head = `<p class="fnlabel">Riddick's footnote ${esc(x.n)} · page ${esc(x.page)}</p><p class="fntext">${x.parts.map(partHtml).join('')}</p>`;
+  else if (x) head = `<p class="fnlabel">${esc(x.label)}</p>${x.quote ? `<p class="mq">“${esc(x.quote)}”</p>` : ''}<p class="fntext">${x.parts.map(partHtml).join('')}</p>`;
+  const only = c || !x ? '' : x.parts.some(p => p.sec) ? '<p class="infonote">This footnote points to another part of this chapter. Click the link to go there; a Back button will bring you back.</p>'
+    : x.parts.some(p => p.url) ? '<p class="infonote">This footnote points to another chapter. Click the link to open it.</p>' : '';
+  V.innerHTML = `<div class="vtop">${quote ? `<p class="quote">“${esc(quote)}”</p>` : '<span></span>'}<button class="close" id="close">Close</button></div>${head}${c ? citeHtml(c) : only}`;
+  V.classList.toggle('zoom', zoom);
+  if (c && c.file) renderPdf(c);
+  else { ++rtoken; if (io) { io.disconnect(); io = null; } }      /* stop a PDF still loading for the last citation */
+  if (top) V.scrollTop = 0;
+}
+function citeHtml(c) {
+  const rt = hasRt(c), all = rt && c.rt.every(Boolean), many = c.cap.length > 1;
+  const rtnote = rt && !scan ? `<p class="infonote">${all ? (many ? 'These pages are' : 'This page is') : 'The pages marked “retyped” are'} retyped for easier reading: typed afresh from the scan, line for line, and checked word for word against it. The scan is the official copy: “Show original scan” switches to it${all ? '' : '. The other pages are shown as scanned'}.</p>` : '';
+  return `<h2>${esc(c.h)}</h2><p class="sub">${esc(c.sub)}</p>
+  ${c.notes.map(n => `<p class="${n.w ? 'flagnote' : 'infonote'}">${esc(n.t)}</p>`).join('')}${rtnote}
+  <div class="acts">${c.file ? '<button id="save" class="primary" hidden>Save PDF</button>' : ''}<button id="copy">Copy citation</button>
+  ${c.links.filter(l => /^https:\/\//.test(l.href)).map(l => `<a href="${esc(l.href)}" target="_blank" rel="noopener">${esc(l.t)}</a>`).join('')}
+  ${rt ? `<button id="rtmode">${scan ? (c.rt.filter(Boolean).length > 1 ? 'Show retyped pages' : 'Show retyped page') : 'Show original scan'}</button>` : ''}
+  ${c.file ? `<button id="zoom" aria-pressed="${zoom}">${zoom ? 'Fit to width' : 'Enlarge'}</button>` : ''}</div>
+  <p class="said" id="said" role="status"></p>
+  ${c.file ? '<p class="pstate" id="pstate" role="status">Loading the PDF…</p><div class="pages" id="pages"></div>' : ''}
+  <details><summary>How this link was checked</summary><ul class="checks">${c.checks.map(k => `<li class="${k.ok ? 'y' : 'n'}">${esc(k.t)}</li>`).join('')}${rt ? `<li class="y">${all && !many ? 'The retyped page' : 'Each retyped page'}: every line read three ways (by eye, and by two reading programs); wherever the eye reading and govinfo’s text did not agree exactly, and for any number all three did not agree on, the word looked at again in the enlarged scan; the new page then checked by machine for any word left out, and its text checked word for word against that reading.</li>` : ''}</ul>
+  <p class="flaghint">Spot a wrong link? Leave a comment on this page that names the footnote.</p></details>`;
+}
+
+/* ---------- PDF pages ---------- */
+/* A Record page that has been retyped has a clean new copy: "rt" lists, beside the captions, [file, page] of each
+   page's retyped copy (or null). The retyped copies are shown unless the reader chose the original scans. */
+function hasRt(c) { return !!(c.file && c.rt && c.rt.some(Boolean)); }
+function shown(c) {
+  if (c.fp) return c.fp.map(([file, p]) => ({ file, p, rt: false }));   // a citation too long for one file (pack.py)
+  const idx = c.pg || c.cap.map((_, i) => i);
+  return idx.map((p, i) => !scan && c.rt && c.rt[i] ? { file: c.rt[i][0], p: c.rt[i][1], rt: true } : { file: c.file, p, rt: false });
+}
+function capOf(c, i, s) {
+  const base = c.cap[i] || `Page ${i + 1} of ${c.cap.length}`;
+  if (scan || !hasRt(c)) return base;
+  return base + (s.rt ? ' · retyped from the scan' : ' · original scan (not retyped yet)');
+}
+const pdfCache = new Map();
+let held = new Set();     /* the files of the citation on show: never dropped, however many it needs */
+function loadPdf(file, onProg) {
+  if (pdfCache.has(file)) { const p = pdfCache.get(file); pdfCache.delete(file); pdfCache.set(file, p); return p; }
+  const p = (async () => {
+    const r = await fetch(BLOB[file] || file);
+    if (!r.ok) throw new Error('HTTP ' + r.status);
+    const bytes = await readAll(r, onProg);
+    const doc = await pdfjsLib.getDocument({ data: bytes.slice(), isEvalSupported: false }).promise;
+    return { bytes, doc };
+  })();
+  pdfCache.set(file, p);
+  p.catch(() => pdfCache.delete(file));
+  while (pdfCache.size > 6) {
+    const k = [...pdfCache.keys()].find(f => f !== file && !held.has(f));
+    if (k === undefined) break;
+    const old = pdfCache.get(k);
+    pdfCache.delete(k);
+    old.then(o => o.doc.destroy()).catch(() => {});
+  }
+  return p;
+}
+async function renderPdf(c) {
+  const tok = ++rtoken, st = $('#pstate'), box = $('#pages');
+  if (io) { io.disconnect(); io = null; }
+  if (!window.pdfjsLib) { st.textContent = 'The page viewer did not load. Reload the page to try again.'; return; }
+  const list = shown(c), files = [...new Set(list.map(s => s.file))], got = {};
+  held = new Set(files);
+  const prog = () => {
+    if (tok !== rtoken) return;
+    let g = 0, t = 0, whole = true;
+    for (const f of files) { const q = got[f]; g += q ? q[0] : 0; if (q && q[1]) t += q[1]; else whole = false; }
+    st.textContent = `Loading the PDF… ${kb(g)}${whole ? ' of ' + kb(t) : ''}`;
+  };
+  let docs;
+  try {
+    docs = await Promise.all(files.map(f => loadPdf(f, (g, t) => { got[f] = [g, t]; prog(); })));
+  } catch (e) {
+    if (tok === rtoken) st.textContent = 'This PDF could not be loaded. Check the connection, then click the citation again.';
+    return;
+  }
+  if (tok !== rtoken) return;
+  const docOf = new Map(files.map((f, i) => [f, docs[i].doc]));
+  st.hidden = true;
+  const sb = $('#save');
+  if (downloads && sb) sb.hidden = false;
+  if (downloads && (c.pg || list.some(s => s.rt))) pdfLib().catch(() => {});
+  box.innerHTML = list.map((s, i) => `<figure><div class="sheet" data-p="${s.p}"${s.rt ? ' data-rt="1"' : ''}><canvas></canvas></div><figcaption>${esc(capOf(c, i, s))}</figcaption></figure>`).join('');
+  const sheets = $$('.sheet', box);
+  for (const [i, sh] of sheets.entries()) {
+    const pg = await docOf.get(list[i].file).getPage(list[i].p + 1);
+    if (tok !== rtoken) return;
+    const vp = pg.getViewport({ scale: 1 });
+    sh.style.aspectRatio = `${vp.width} / ${vp.height}`;
+    sh._pg = pg;
+  }
+  io = new IntersectionObserver(es => {
+    for (const e of es) if (e.isIntersecting) { io.unobserve(e.target); paint(e.target, tok); }
+  }, { root: V, rootMargin: '800px 0px' });
+  sheets.forEach(sh => io.observe(sh));
+}
+async function paint(sh, tok) {
+  if (tok !== rtoken || !sh._pg) return;
+  const w = sh.clientWidth;
+  if (!w) return;
+  const pg = sh._pg, cv = $('canvas', sh);
+  const dpr = Math.min(window.devicePixelRatio || 1, 2);
+  const vp = pg.getViewport({ scale: w * dpr / pg.getViewport({ scale: 1 }).width });
+  cv.width = Math.round(vp.width); cv.height = Math.round(vp.height);
+  try { await pg.render({ canvasContext: cv.getContext('2d'), viewport: vp }).promise; } catch (e) {}
+}
+
+/* ---------- copy and save ---------- */
+async function copyCite() {
+  const c = D.cites.get(cur.c), out = $('#said');
+  try { await navigator.clipboard.writeText(c.copy); out.textContent = 'Copied: ' + c.copy; }
+  catch (e) {
+    out.innerHTML = `Copy this text: <span class="sel">${esc(c.copy)}</span>`;
+    const r = document.createRange(); r.selectNodeContents($('.sel', out));
+    const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+  }
+}
+/* Several citations can share one PDF file; "pg" lists the pages that are this citation's. */
+let pdfLibP = null;
+function pdfLib() {
+  if (window.PDFLib) return Promise.resolve(window.PDFLib);
+  if (!pdfLibP) pdfLibP = new Promise((res, rej) => {
+    const s = document.createElement('script');
+    s.src = 'lib/pdf-lib.min.js';
+    s.onload = () => (window.PDFLib ? res(window.PDFLib) : rej(new Error('pdf-lib missing')));
+    s.onerror = () => { pdfLibP = null; s.remove(); rej(new Error('pdf-lib did not load')); };
+    document.head.appendChild(s);
+  });
+  return pdfLibP;
+}
+/* Save PDF saves the pages as shown: a citation's own whole file as it is, otherwise its pages (or their retyped
+   copies) cut out with pdf-lib, in order. */
+async function citeBytes(c) {
+  const list = shown(c);
+  if (!c.pg && !c.fp && !list.some(s => s.rt)) return (await loadPdf(c.file)).bytes;
+  const L = await pdfLib();
+  const doc = await L.PDFDocument.create(), copies = new Map();
+  for (const f of new Set(list.map(s => s.file))) {
+    const src = await L.PDFDocument.load((await loadPdf(f)).bytes);
+    copies.set(f, await doc.copyPages(src, list.filter(s => s.file === f).map(s => s.p)));
+  }
+  for (const s of list) doc.addPage(copies.get(s.file).shift());
+  return doc.save();
+}
+function saveName(c) { return shown(c).some(s => s.rt) ? c.save.replace(/\.pdf$/i, '-retyped.pdf') : c.save; }
+async function savePdf() {
+  const c = D.cites.get(cur.c), out = $('#said');
+  if (!downloads) return;
+  let bytes;
+  try { bytes = await citeBytes(c); }
+  catch (e) { out.textContent = 'This PDF could not be prepared for saving. Check the connection, then try again.'; return; }
+  try {
+    const name = saveName(c);
+    const res = await downloads.save({ filename: name, data: new Blob([bytes], { type: 'application/pdf' }) });
+    out.textContent = res && res.status === 'saved' ? 'Saved ' + name : '';
+  } catch (err) {
+    const code = err && err.code;
+    if (code === 'declined') out.textContent = 'Not saved.';
+    else if (code === 'rate_limited') out.textContent = 'A save is already waiting for an answer.';
+    else if (code === 'host_unavailable') { out.textContent = 'This app cannot save files. Open the page in a browser or on a computer to save it.'; }
+    else { out.textContent = 'Saving is not available here.'; }
+    if (['unavailable', 'not_granted', 'capability_disabled', 'capability_removed', 'host_unavailable'].includes(code)) { downloads = null; const b = $('#save'); if (b) b.hidden = true; }
+  }
+}
+(async () => {
+  try {
+    if (window.claude && typeof window.claude.use === 'function') {
+      downloads = await window.claude.use('downloads');
+      const b = $('#save');
+      if (downloads && b && $('#pstate') && $('#pstate').hidden) b.hidden = false;
+    }
+  } catch (e) { downloads = null; }
+})();
+
+/* ---------- sheet and back ---------- */
+/* On a phone the sources open over the text. Opening them adds a step to the browser's history, so the phone's
+   Back button closes them and stays on the page. */
+let sheetTop = false;
+function showSheet() {
+  if (wide()) return;
+  V.classList.add('open'); S.classList.add('open');
+  const b = $('#close'); if (b) b.focus({ preventScroll: true });
+  if (!sheetTop) try {
+    history.scrollRestoration = 'manual';     /* closing it must not move the text */
+    history.pushState({ sheet: 1 }, ''); sheetTop = true;
+  } catch (e) {}
+}
+function closeSheet(nav) {
+  V.classList.remove('open'); S.classList.remove('open');
+  if (sheetTop && nav !== true) { sheetTop = false; try { history.back(); } catch (e) {} }
+}
+addEventListener('popstate', e => { sheetTop = !!(e.state && e.state.sheet); if (!sheetTop) { closeSheet(true); setTimeout(() => { if (!sheetTop) try { history.scrollRestoration = 'auto'; } catch (e) {} }, 300); } });
+function flash(el) { el.classList.remove('flash'); void el.offsetWidth; el.classList.add('flash'); }
+function setBack(el) {
+  if (!el) return;
+  backEl = el;
+  const fn = el.closest('.cl') ? el.closest('.cl').dataset.fn : null;
+  const sec = el.closest('section.sec');
+  BACK.textContent = '← Back to ' + (fn ? `footnote ${fn}` : sec ? `“${secTitle[sec.id] || 'the text'}”` : 'where you were');
+  BACK.hidden = false;
+}
+function press(el) {
+  for (const x of $$('[aria-pressed="true"]', TXT)) x.setAttribute('aria-pressed', 'false');
+  if (!el) return;
+  if (el.classList.contains('cl')) for (const x of $$(`.cl[data-i="${el.dataset.i}"]`, TXT)) x.setAttribute('aria-pressed', 'true');
+  else el.setAttribute('aria-pressed', 'true');
+}
+function selectClause(el, sheet = true) {
+  press(el);
+  if (sheet) openCtx({ type: 'fn', n: +el.dataset.fn }, null, el);
+  else if (D) { const x = D.fns.get(+el.dataset.fn); cur = { ctx: { type: 'fn', n: x.n }, c: firstCite(x.parts), el }; draw(true); }
+}
+function firstClauseIn(id) { const s = id && document.getElementById(id); return s ? $('.cl', s) : null; }
+function autoSelect() { const el = firstClauseIn(curSec) || $('.cl', TXT); if (el) selectClause(el, false); }
+
+TXT.addEventListener('click', e => {
+  const law = e.target.closest('.law');
+  if (law) { press(law); openCtx({ type: 'ctx', id: law.dataset.x }, null, law); return; }
+  const xr = e.target.closest('.xref');
+  if (xr) {
+    if (xr.dataset.c) { press(xr); openCtx({ type: 'ctx', id: xr.dataset.x }, xr.dataset.c, xr); }
+    else if (xr.getAttribute('href')[0] === '#') setBack(xr);
+    return;
+  }
+  const cl = e.target.closest('.cl');
+  if (cl) selectClause(cl);
+});
+TXT.addEventListener('keydown', e => {
+  const b = e.target.closest && e.target.closest('span.law, span.xref');
+  if (b && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); b.click(); return; }
+  const el = e.target.closest && e.target.closest('.cl');
+  if (el && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); selectClause(el); }
+});
+V.addEventListener('click', e => {
+  const r = e.target.closest('.ref');
+  if (r && r.dataset.c) { cur.c = r.dataset.c; draw(true); return; }
+  if (r && r.dataset.jump) { e.preventDefault(); setBack(cur.el && TXT.contains(cur.el) ? cur.el : null); closeSheet(true); goTo(r.getAttribute('href').slice(1)); return; }
+  if (e.target.closest('#zoom')) { zoom = !zoom; draw(false); return; }
+  if (e.target.closest('#rtmode')) {
+    scan = !scan; store('riddick-scan', scan ? '1' : '0'); draw(false);
+    const b = $('#rtmode'); if (b) b.focus({ preventScroll: true });
+    return;
+  }
+  if (e.target.closest('#close')) { closeSheet(); return; }
+  if (e.target.closest('#copy')) { copyCite(); return; }
+  if (e.target.closest('#save')) { savePdf(); return; }
+});
+S.addEventListener('click', closeSheet);
+document.addEventListener('keydown', e => { if (e.key === 'Escape') closeSheet(); });
+BACK.addEventListener('click', () => {
+  const el = backEl;
+  BACK.hidden = true; backEl = null;
+  if (el) goTo(el.closest('section.sec').id, () => { el.scrollIntoView({ block: 'center' }); flash(el); });
+});
+
+/* ---------- views: contents page, reading, citation index ----------
+   #contents (or no hash) is the contents page, #index the citation index,
+   and a topic's id is the reading page, scrolled to that topic. */
+const pos = { home: 0, read: 0, index: 0 };
+let readHash = null, readPos = null, after = null;
+function show(v) {
+  const from = view;
+  if (from === v) return from;
+  if (from) pos[from] = scrollY;
+  if (from === 'read') readPos = { hash: readHash, y: scrollY };
+  view = v;
+  document.body.dataset.view = v;
+  $('#tab-home').setAttribute('aria-current', v === 'home');
+  $('#tab-read').setAttribute('aria-current', v === 'read');
+  $('#tab-index').setAttribute('aria-current', v === 'index');
+  closeSheet(true);
+  TP.dataset.id = '';
+  if (v === 'home') { BK.textContent = "Riddick's Senate Procedure (1992)"; TP.textContent = CH; }
+  else if (v === 'index') { BK.textContent = CH; TP.textContent = 'Citation index'; }
+  else BK.textContent = CH;
+  return from;
+}
+function toSection(t) {
+  if (t === secEls[0]) scrollTo(0, 0);
+  else if (t.classList.contains('pb')) { t.scrollIntoView({ block: 'center' }); flash(t); }
+  else t.scrollIntoView();
+}
+function route() {
+  const h = decodeURIComponent(location.hash.slice(1));
+  /* the home page's search links straight to a footnote (#fn-12) or to one paragraph (#t-34, counted down the page) */
+  const spot = /^(fn|t)-(\d+)$/.exec(h);
+  if (spot) {
+    const el = spot[1] === 't' ? $$('#text p, #text h2, #text h3')[+spot[2]] : $(`.cl[data-fn="${spot[2]}"]`, TXT);
+    const sec = el && el.closest('section.sec');
+    if (sec) {
+      const go = () => el.scrollIntoView({ block: 'center' });
+      after = () => { go(); flash(el); if (spot[1] === 'fn') selectClause(el); if (document.readyState !== 'complete') addEventListener('load', () => setTimeout(go), { once: true }); };
+      location.replace('#' + sec.id); return;
+    }
+  }
+  /* a link can point at a topic (#topic-name) or at a page of the book (#p-1046) */
+  const t = h && document.getElementById(h);
+  if (t && TXT.contains(t) && (t.classList.contains('sec') || t.classList.contains('pb'))) {
+    const from = show('read'), f = after;
+    after = null;
+    readHash = h;
+    if (f) f();
+    else if (from !== 'read' && readPos && readPos.hash === h) scrollTo(0, readPos.y);
+    else toSection(t);
+    trackSection();
+    if (D && wide() && !cur) autoSelect();
+    return;
+  }
+  after = null;
+  if (h === 'index') {
+    if (show('index') !== 'index') { if (D) renderIndex(); scrollTo(0, pos.index); }
+    return;
+  }
+  if (h && h !== 'contents' && view) return;
+  const from = show('home');
+  if (from !== 'home') { refreshHome(); scrollTo(0, pos.home); if (from) keepRowInView(); }
+}
+addEventListener('hashchange', route);
+/* Open the reading page at a topic; fn, if given, does the scrolling instead. */
+function goTo(id, fn) {
+  const t = document.getElementById(id);
+  if (!t) return;
+  after = fn || (() => toSection(t));
+  if (decodeURIComponent(location.hash.slice(1)) === id) route();
+  else if (sheetTop) { sheetTop = false; location.replace('#' + id); }
+  else location.hash = id;
+}
+/* Back to the exact spot last read, or the topic remembered from an earlier visit. */
+function resume() {
+  if (view === 'read') return;
+  if (readPos) { location.hash = readPos.hash; return; }
+  const s = recall(LS);
+  goTo(s && secTitle[s] ? s : secEls[0].id);
+}
+function refreshHome() {
+  const id = curSec || recall(LS), ok = !!(id && secTitle[id]);
+  for (const a of $$('#toclist a[aria-current]')) a.removeAttribute('aria-current');
+  if (ok) $(`#toclist a[data-id="${id}"]`).setAttribute('aria-current', 'true');
+  const more = ok && (!!readPos || id !== secEls[0].id), s = $('#start');
+  $('#cont').hidden = !more;
+  if (more) $('#contv').textContent = secTitle[id];
+  s.textContent = more ? 'Start from the beginning' : 'Start reading';
+  s.classList.toggle('primary', !more);
+}
+function keepRowInView() {
+  if ($('#q').value.trim()) return;
+  const a = $('#toclist a[aria-current="true"]');
+  if (!a) return;
+  const r = a.getBoundingClientRect();
+  if (r.top < 80 || r.bottom > innerHeight - 24) a.scrollIntoView({ block: 'center' });
+}
+$('#tab-home').addEventListener('click', () => { if (view === 'home') scrollTo(0, 0); else location.hash = 'contents'; });
+$('#tab-read').addEventListener('click', resume);
+$('#tab-index').addEventListener('click', () => { if (view === 'index') scrollTo(0, 0); else location.hash = 'index'; });
+$('#cont').addEventListener('click', resume);
+$('#start').addEventListener('click', () => goTo(secEls[0].id));
+$('#toclist').addEventListener('click', e => { const a = e.target.closest('a[data-id]'); if (!a) return; e.preventDefault(); goTo(a.dataset.id); });
+
+let ticking = false;
+function trackSection() {
+  ticking = false;
+  if (view !== 'read') return;
+  let id = secEls[0].id;
+  for (const s of secEls) { if (s.getBoundingClientRect().top <= 140) id = s.id; else break; }
+  if (TP.dataset.id !== id) { TP.dataset.id = id; TP.textContent = secTitle[id] || CH; }
+  if (id === curSec) return;
+  curSec = id;
+  store(LS, id);
+}
+addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(trackSection); } }, { passive: true });
+
+/* ---------- search ---------- */
+let paras = null;
+const norm = s => s.toLowerCase().replace(/[­]/g, '').replace(/[’‘]/g, "'").replace(/[“”]/g, '"').replace(/\s+/g, ' ');
+function fnText(f) { return f.parts.map(p => p.t + (p.ibid ? ` (footnote ${p.ibid})` : '')).join(''); }
+function snippet(raw, words) {
+  const low = norm(raw);
+  let i = low.indexOf(words[0]);
+  if (i < 0) i = 0;
+  const a = Math.max(0, i - 70), b = Math.min(raw.length, i + 130);
+  const s = (a > 0 ? '…' : '') + raw.slice(a, b) + (b < raw.length ? '…' : '');
+  /* all the words in one go, longest first, so a word is never looked for inside another word's mark */
+  const ws = [...new Set(words)].filter(w => w.length > 1).sort((x, y) => y.length - x.length)
+    .map(w => w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/'/g, "['’‘]").replace(/"/g, '["“”]'));
+  if (!ws.length) return esc(s);
+  return s.split(new RegExp('(' + ws.join('|') + ')', 'gi')).map((t, k) => k % 2 ? `<mark>${esc(t)}</mark>` : esc(t)).join('');
+}
+function runSearch() {
+  const q = $('#q').value, words = norm(q).trim().split(' ').filter(Boolean), res = $('#results');
+  let shown = 0;
+  for (const li of $$('#toclist li')) {
+    const a = $('a', li), t = norm((a && a.dataset.full ? a.dataset.full + ' ' : '') + li.textContent);
+    li.hidden = words.length > 0 && !words.every(w => t.includes(w));
+    if (!li.hidden) shown++;
+  }
+  /* a matching subheading keeps its topic in view, and any match its group's main heading */
+  let topic = null;
+  for (const li of $$('#toclist li')) {
+    if (li.classList.contains('mj')) topic = null;
+    else if (!li.classList.contains('sh')) topic = li;
+    else if (!li.hidden && topic) topic.hidden = false;
+  }
+  for (const g of $$('#toclist .grp')) {
+    const any = $('li:not([hidden])', g), mj = $('li.mj', g);
+    g.hidden = !any;
+    if (mj && any) mj.hidden = false;
+  }
+  $('#nomatch').hidden = shown > 0;
+  if (q.trim().length < 2) { res.hidden = true; res.innerHTML = ''; return; }
+  if (!paras) paras = $$('#text p, #text h2, #text h3').map(el => { const raw = textOf(el).replace(/\s+/g, ' ').trim(); return { el, raw, t: norm(raw), sec: el.closest('section.sec').id }; });
+  const hits = [];
+  for (const p of paras) if (words.every(w => p.t.includes(w))) hits.push(p);
+  const fh = [];
+  if (D) for (const f of D.fns.values()) { const raw = fnText(f), t = norm(raw); if (words.every(w => t.includes(w))) fh.push({ f, raw }); }
+  const total = hits.length + fh.length, cut = hits.length > 60 || fh.length > 40;
+  const li = [];
+  for (const p of hits.slice(0, 60)) li.push(`<li><button data-p="${paras.indexOf(p)}"><span class="w">${esc(secTitle[p.sec] || '')}</span>${snippet(p.raw, words)}</button></li>`);
+  for (const h of fh.slice(0, 40)) li.push(`<li><button data-f="${h.f.n}"><span class="w">Footnote ${h.f.n} · ${esc(secTitle[h.f.sec] || '')}</span>${snippet(h.raw, words)}</button></li>`);
+  res.innerHTML = `<h2 class="lh">In the text</h2><p class="rc">${total ? `${hits.length} in the text${cut ? ' (the first 60 are listed)' : ''}` : 'No matches in the text'}${!D ? '' : ''}</p><ol>${li.join('')}</ol>`;
+  res.hidden = false;
+}
+let st;
+$('#q').addEventListener('input', () => { clearTimeout(st); st = setTimeout(runSearch, 160); });
+$('#results').addEventListener('click', e => {
+  const b = e.target.closest('button');
+  if (!b) return;
+  if (b.dataset.p) { const p = paras[+b.dataset.p]; goTo(p.sec, () => { p.el.scrollIntoView({ block: 'center' }); flash(p.el); }); }
+  else if (b.dataset.f) goFootnote(+b.dataset.f);
+});
+function goFootnote(n) {
+  const el = $(`.cl[data-fn="${n}"]`, TXT);
+  if (!el) return;
+  goTo(el.closest('section.sec').id, () => { el.scrollIntoView({ block: 'center' }); flash(el); selectClause(el); });
+}
+
+/* ---------- citation index ---------- */
+let ixDone = false;
+const GROUPS = [];
+function renderIndex() {
+  if (ixDone) return;
+  ixDone = true;
+  const rows = new Map();
+  for (const c of D.cites.values()) {
+    const g = c.ix.g;
+    const key = g + '|' + (c.file ? c.file + '#' + (c.pg ? c.pg.join(',') : '') : c.id);
+    if (!rows.has(key)) rows.set(key, { c, g, by: [] });
+    const r = rows.get(key);
+    for (const b of c.by) if (!r.by.includes(b)) r.by.push(b);
+  }
+  const all = [...rows.values()];
+  if (!all.length) { IX.innerHTML = '<h2>Citation index</h2><p class="lead">This chapter cites no sources: it has no footnotes and names no rule or law.</p>'; return; }   // Commissions and Committees
+  const byLink = b => typeof b === 'number' ? `<a href="#" data-fn="${b}">${b}</a>` : `<a href="#" data-x="${esc(b)}">text</a>`;
+  let html = `<h2>Citation index</h2><p class="lead">Every source this chapter cites, oldest first within each kind. Click a citation to see its pages; the numbers on the right are the footnotes that cite it, and jump to the text.</p>
+  <label class="ixfind" for="ixq"><span>Filter the index</span><input id="ixq" type="search" placeholder="A year, a page, a rule…" autocomplete="off"></label>
+  <ul class="ixnav">${GROUPS.map(([g, t]) => `<li><a href="#" data-g="${g}">${esc(t)} (${all.filter(r => r.g === g).length})</a></li>`).join('')}</ul>`;
+  for (const [g, title] of GROUPS) {
+    const rs = all.filter(r => r.g === g).sort((a, b) => a.c.ix.sort < b.c.ix.sort ? -1 : 1);
+    if (!rs.length) continue;
+    const dated = g === 'rec' || g === 'jrn';
+    html += `<h3 id="ix-${g}">${esc(title)}<span>${rs.length}</span></h3><table class="ix"><thead><tr>${dated ? '<th>Date</th>' : ''}<th>Citation</th><th>Footnotes</th></tr></thead><tbody>`;
+    for (const r of rs) html += `<tr>${dated ? `<td class="d">${esc(r.c.ix.date)}</td>` : ''}<td><button class="ixc" data-c="${esc(r.c.id)}">${esc(r.c.ix.c)}</button></td><td class="by">${r.by.map(byLink).join(' ')}</td></tr>`;
+    html += '</tbody></table>';
+  }
+  IX.innerHTML = html;
+  $('#ixq').addEventListener('input', e => {
+    const q = norm(e.target.value).trim().split(' ').filter(Boolean);
+    for (const tr of $$('tbody tr', IX)) { const t = norm(tr.textContent); tr.hidden = q.length > 0 && !q.every(w => t.includes(w)); }
+  });
+}
+IX.addEventListener('click', e => {
+  const g = e.target.closest('[data-g]');
+  if (g) { e.preventDefault(); const h = $('#ix-' + g.dataset.g); if (h) h.scrollIntoView(); return; }
+  const b = e.target.closest('.ixc');
+  if (b) {
+    for (const x of $$('.ixc[aria-pressed="true"]', IX)) x.setAttribute('aria-pressed', 'false');
+    b.setAttribute('aria-pressed', 'true');
+    const c = D.cites.get(b.dataset.c), first = c.by[0];
+    const ctx = typeof first === 'number' ? { type: 'fn', n: first } : first ? { type: 'ctx', id: first } : null;
+    openCtx(ctx, c.id, null);
+    return;
+  }
+  const a = e.target.closest('.by a');
+  if (a) {
+    e.preventDefault();
+    if (a.dataset.fn) goFootnote(+a.dataset.fn);
+    else {
+      const el = $(`[data-x="${a.dataset.x}"]`, TXT);
+      if (el) goTo(el.closest('section.sec').id, () => { el.scrollIntoView({ block: 'center' }); flash(el); press(el); openCtx({ type: 'ctx', id: a.dataset.x }, null, el); });
+    }
+  }
+});
+
+/* ---------- start ---------- */
+route();
+loadData();
+}
+</script>
+</body>
+</html>

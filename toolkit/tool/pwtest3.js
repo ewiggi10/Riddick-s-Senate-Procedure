@@ -49,7 +49,7 @@ const BASE = 'http://127.0.0.1:' + (process.env.RPORT || 8792) + '/index.html';
       await page.click(`#viewer button.ref[data-c="${t.id}"]`);
     } else {
       const b = t.by[0];
-      const sel = String(b).startsWith('x') ? `#text button.xref[data-x="${b}"][data-c="${t.id}"]` : `#text button.law[data-x="${b}"]`;
+      const sel = String(b).startsWith('x') ? `#text .xref[data-x="${b}"][data-c="${t.id}"]` : `#text .law[data-x="${b}"]`;
       await page.click(sel);
       if (await page.$(`#viewer button.ref[data-c="${t.id}"]`)) await page.click(`#viewer button.ref[data-c="${t.id}"]`);
     }

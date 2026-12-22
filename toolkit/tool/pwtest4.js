@@ -245,11 +245,11 @@ const noSideways = p => p.evaluate(() => document.documentElement.scrollWidth <=
   await pp.click(`#toclist a[data-id="${T3.id}"]`); await pp.waitForFunction(() => document.body.dataset.view === 'read'); await pp.waitForTimeout(300);
   ok(await noSideways(pp), 'no sideways scroll on a phone (reading)');
   if (CITES.length) {   // Commissions and Committees: nothing to tap, no sheet
-  await pp.click(NOFN ? '#text button.law' : `#text section[id="${T3.id}"] .cl`); await pp.waitForTimeout(2500);   // Senate Legal Counsel: [id=…] (an id that starts with a digit, "4-advice-…", is not a valid #selector)
+  await pp.click(NOFN ? '#text .law' : `#text section[id="${T3.id}"] .cl`); await pp.waitForTimeout(2500);   // Senate Legal Counsel: [id=…] (an id that starts with a digit, "4-advice-…", is not a valid #selector)
   ok(await pp.evaluate(() => document.querySelector('#viewer').classList.contains('open')), 'tapping a sentence opens the sources sheet');
   await pp.screenshot({ path: OUT + 'sheet-phone.png' });
   await pp.click('#close'); await pp.waitForTimeout(400);
-  } else { ok(await pp.$$eval('#text .cl, #text button.law', x => x.length) === 0, 'phone: nothing in the text opens the sources sheet (no citations)'); await pp.screenshot({ path: OUT + 'read-phone.png' }); }
+  } else { ok(await pp.$$eval('#text .cl, #text .law', x => x.length) === 0, 'phone: nothing in the text opens the sources sheet (no citations)'); await pp.screenshot({ path: OUT + 'read-phone.png' }); }
   await realClick(pp, '#tab-home'); await pp.waitForFunction(() => document.body.dataset.view === 'home'); await pp.waitForTimeout(200);
   ok(await pp.isVisible('#toclist a[aria-current="true"]'), 'phone: back on contents with the topic in view');
   await pp.screenshot({ path: OUT + 'home-back-phone.png' });

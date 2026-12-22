@@ -1,11 +1,12 @@
 # Riddick's Senate Procedure
 
-Source code and data for the *Riddick's Senate Procedure* web pages, copied from the original claude.ai artifacts (December 18, 2026).
+Source code and data for the *Riddick's Senate Procedure* web pages, copied from the original claude.ai artifacts (December 18, 2026; updated to match the live pages on December 22, 2026).
 
 ## Layout
 
-- `home/`: the main index page
+- `home/`: the main page, with its search data (`search.json`) and picture
 - `chapters/<name>/`: one folder per chapter, holding `index.html`, `data.json`, and the PDF viewer libraries in `lib/`
+- `pages/<name>/`: the book's front matter, Appendix and Index, built like chapters
 - `toolkit/`: the build scripts (`tool/`), per-chapter working data (`riddick/`) and notes (`README.md`, `HELPERS.md`, …)
 
 ## Not included
@@ -18,6 +19,13 @@ The source scans (the Congressional Record, Senate Journal and law PDFs under ea
 |---|---|---|
 | [`home/`](home/) | Riddick's Senate Procedure | `399f866b-fccf-44b1-a490-99534fc292b4` |
 | [`toolkit/`](toolkit/) | Riddick's toolkit | `f534fa09-b0c8-4e91-82ca-ebff5b52d2c9` |
+| [`pages/title-pages/`](pages/title-pages/) | Riddick's: Title Pages | `f8e3a192-89c8-4698-b26e-4eea2df233fd` |
+| [`pages/foreword/`](pages/foreword/) | Riddick's: Foreword | `50633289-a3dc-44b1-a192-88b30a34fd1f` |
+| [`pages/preface/`](pages/preface/) | Riddick's: Preface | `fee4ff26-f588-4b55-aee9-b83ef05e76da` |
+| [`pages/acknowledgments/`](pages/acknowledgments/) | Riddick's: Acknowledgments | `df2aa62f-5919-4b60-8237-24e3bbfb3bdf` |
+| [`pages/contents/`](pages/contents/) | Riddick's: Contents | `b21b512a-0c9d-41ad-8625-27c6e8778455` |
+| [`pages/appendix/`](pages/appendix/) | Riddick's: Appendix | `0cc728c9-08e8-4750-b6a2-af6a8dbe3cfc` |
+| [`pages/index-of-the-book/`](pages/index-of-the-book/) | Riddick's: Index of the Book | `52349835-95dc-4152-bf76-c0c5eeaa6c1c` |
 | [`chapters/adjournment/`](chapters/adjournment/) | Riddick's: Adjournment | `2dcd3dbb-ec84-4d51-ac5e-7f65dad4f308` |
 | [`chapters/amendments/`](chapters/amendments/) | Riddick's: Amendments | `1a08dc41-510a-423b-923c-f1e93f8c2b96` |
 | [`chapters/amendments-between-houses/`](chapters/amendments-between-houses/) | Riddick's: Amendments Between Houses | `af4893b9-f07e-49ea-995a-59a628fa1723` |

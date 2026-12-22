@@ -2,6 +2,14 @@
 
 This saves the tools that build the Riddick's Senate Procedure chapter pages, so the next chapter does not start from scratch. The owner does not code and does not want to learn: talk to them in plain words, never ask them to run anything, and don't set up anything that could cost money beyond their Claude plan.
 
+- UPDATE 2026-12-22 (all 139 chapters done; bug check, new pages, new home page):
+  - The book's other pages are now pages of their own, listed in `riddick/home.json` under `extras`: Title Pages, Foreword, Preface, Acknowledgments, Contents, Appendix (pp. 1441-1564) and Index of the Book (pp. 1565-1608). Their checked text is in `riddick/book_extras.json` (one entry per printed page). Write each entry back to `final/<page>.txt`, then `tool/extras/pages.py appendix front index` builds them. The paths at the top of `tool/extras/*.py` point at that session's scratch folder: change them first. A new page starts private and only the owner can share it.
+  - Home page: `tool/home.py <out> <repo> <slugs.json>` now writes `index.html` and `search.json` (every section title, paragraph and footnote of the book, for Advanced search). Publish both, with `img/riddick.jpg`. `slugs.json` is chapter folder -> slug. Rebuild it after any change to a chapter's text.
+  - Links that open a chapter at a spot: `#<section id>`, `#p-<book page>`, `#fn-<footnote>`, `#t-<n>` (the nth paragraph or heading of the text). The phone app may drop the part after #; the link then opens the chapter's contents.
+  - Links to other chapters are real links now (`a.xref`, new tab). Links inside a chapter carry `data-back="1"` and show a Back button.
+  - No draft wording on any page. A page number the scan's text misreads is checked by eye, or by the pages on both sides of it, and the check says which. `tool/extras/integ.py` looks for leftover draft wording. `tool/extras/applyc.py` replaces a cited page from a list of decisions.
+  - Six Voting citations stay uncertain, and their notes say so: 7.20, 10.0, 17.0, 19.0, 20.0, 125.0.
+
 The plan: one interactive page per chapter of Riddick's Senate Procedure (1992 edition, on govinfo.gov), and later one front page linking them all. Each new chapter must work and look exactly like the finished ones.
 
 - Finished chapter pages (the reference builds):
