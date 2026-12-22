@@ -219,6 +219,22 @@ footer a{color:inherit}
 .endnav p{margin:0 0 16px;font:18px/1.5 var(--serif);color:var(--mute)}
 .endnav p b{color:var(--ink);font-weight:600}
 @media(prefers-reduced-motion:reduce){#viewer,.cl{transition:none}.flash{animation:none;outline:3px solid var(--acc)}}
+/* since1992 */
+.since{display:block;background:var(--warnbg);color:var(--ink);border-radius:10px;padding:16px 18px;margin:0 0 28px;font:16px/1.55 var(--sans);max-width:62ch}
+.since b,.since summary{color:var(--ink);font-weight:600}
+.since .own{color:var(--mute);font-size:15px;margin:0 0 12px}
+.since .it{margin:12px 0 0}
+.since .so{display:block;font-size:15px;margin-top:2px}
+.since .so a{display:inline-block;padding:4px 0;color:var(--acc)}
+.since summary{cursor:pointer;color:var(--warn);min-height:44px;padding:9px 0 9px 24px;position:relative;list-style:none}
+.since summary::-webkit-details-marker{display:none}
+.since summary::before{content:"";position:absolute;left:4px;top:17px;width:8px;height:8px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(-45deg)}
+.since[open] summary::before{transform:rotate(45deg);top:14px}
+details.since{margin:28px 0 0;padding:4px 18px}
+details.since[open]{padding-bottom:16px}
+.chead+details.since,.chead+*+details.since{margin:0 0 32px}
+.since.spot{font-size:15px;padding:10px 14px;margin:0 0 20px}
+/* /since1992 */
 </style>
 </head>
 <body data-view="home">
@@ -234,7 +250,7 @@ footer a{color:inherit}
  <p class="lead">Pick a topic to start reading there. The chapter runs on from one topic to the next, so you can keep scrolling. <b>Click any sentence</b> to see what its footnote cites, shown as the original printed pages beside the text.</p>
  <div class="ctas"><button id="cont" class="btn primary" hidden><span class="k">Continue reading</span><span class="v" id="contv"></span></button><button id="start" class="btn primary">Start reading</button></div>
  <p id="loadstate" role="status">Loading citations…</p>
- <ul class="stats"><li><b>41</b>topics</li><li><b>277</b>footnotes</li><li><b>367</b>citations</li><li><b>275</b>source PDFs</li></ul>
+ <ul class="stats"><li><b>41</b>topics</li><li><b>277</b>footnotes</li><li><b>367</b>citations</li><li><b>275</b>source PDFs</li></ul><!--since--><details class="since"><summary>Changed since 1992: budget laws amended many times</summary><div class="own">This note was added for this website and checked in December 2026. It is not part of Riddick's book. The chapter itself is shown as printed in 1992.</div><div class="it"><b>The budget laws.</b> Congress has amended the laws this chapter describes many times since 1992, including in 1997 and 2011. Check any deadline, point of order or vote requirement given here against the law as it stands today.<span class="so">Source: <a href="https://www.govinfo.gov/app/details/SMAN-118" target="_blank" rel="noopener">Budget laws in the Senate Manual</a></span></div></details><!--/since-->
  <div class="find">
   <label for="q">Search the chapter</label>
   <div class="qwrap"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg><input id="q" type="search" placeholder="Words in the text or the footnotes" autocomplete="off" spellcheck="false"></div>
@@ -266,7 +282,7 @@ footer a{color:inherit}
 
 <div class="layout">
 <div id="read">
- <header class="chead"><p class="src"><a href="https://claude.ai/artifact/87hiW6ARzYdRLaLfUNR2H1">Riddick's Senate Procedure (1992)</a> · <span class="nw">pages 502–642</span></p><h1>Congressional Budget</h1></header>
+ <header class="chead"><p class="src"><a href="https://claude.ai/artifact/87hiW6ARzYdRLaLfUNR2H1">Riddick's Senate Procedure (1992)</a> · <span class="nw">pages 502–642</span></p><h1>Congressional Budget</h1></header><!--since--><details class="since"><summary>Changed since 1992: budget laws amended many times</summary><div class="own">This note was added for this website and checked in December 2026. It is not part of Riddick's book. The chapter itself is shown as printed in 1992.</div><div class="it"><b>The budget laws.</b> Congress has amended the laws this chapter describes many times since 1992, including in 1997 and 2011. Check any deadline, point of order or vote requirement given here against the law as it stands today.<span class="so">Source: <a href="https://www.govinfo.gov/app/details/SMAN-118" target="_blank" rel="noopener">Budget laws in the Senate Manual</a></span></div></details><!--/since-->
  <article id="text">
 <section class="sec" id="introduction" aria-label="Introduction">
 <p class="intro"><span class="pb" title="Page 502 of Riddick's begins here">502</span>The Congressional Budget and Impoundment Control Act of 1974 was enacted to establish a congressional budget process for the determination of national budget priorities, the appropriate level of total revenues, expenditures and debt for each year, and for legislation review of impoundments proposed by the President.</p>

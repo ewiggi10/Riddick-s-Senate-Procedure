@@ -64,7 +64,7 @@ def build(chlist=()):
     az = grp("Before the chapters", "front") + az + grp("After the chapters", "back")
     fw = next((x for x in ex if x["title"] == "Foreword"), None)
     fw = f'<li><a href="{esc(fw["url"])}">The foreword to this book</a><span>Senator Robert C. Byrd on Riddick\'s career · on this site</span></li>\n' if fw else ""
-    page = TEMPLATE.replace("{{AZ}}", az).replace("{{FOREWORD}}", fw).replace("{{CHLIST}}", json.dumps(chlist, ensure_ascii=False).replace("<", "\\u003c"))
+    page = TEMPLATE.replace("{{SINCE}}", since()).replace("{{AZ}}", az).replace("{{FOREWORD}}", fw).replace("{{CHLIST}}", json.dumps(chlist, ensure_ascii=False).replace("<", "\\u003c"))
     return page
 
 
@@ -101,6 +101,12 @@ input[type=search]:focus,select:focus{border-color:var(--acc)}
 #hits{margin:8px 0 0;padding:4px 14px;border:1px solid var(--line);border-radius:12px}
 #hits .moreh{padding:10px 0;color:var(--mute);font-size:15px}
 #none{color:var(--mute);margin:16px 0 0}
+.lucky{margin:12px 0 0}.btn.lk{background:none;color:var(--acc);border-color:var(--line2)}
+.since{background:light-dark(#fdf1e7,#2c1f15);border-radius:12px;padding:14px 20px 6px;margin:0 0 28px;max-width:76ch}
+.since h2{font:600 18px/1.35 var(--sans);color:light-dark(#9a3412,#fdba74);margin:0 0 6px;padding:0;border:0}
+.since p{margin:0 0 6px}.since ul{list-style:none;margin:0 0 6px;padding:0}
+.since li{padding:2px 0}.since li a{display:inline-block;padding:6px 0;font-weight:600}
+.since summary{cursor:pointer;min-height:44px;line-height:44px;font-weight:600;color:var(--acc)}
 .jump{display:flex;flex-wrap:wrap;gap:4px 24px;margin:16px 0 0}
 .jump a{display:inline-flex;align-items:center;min-height:44px;font-weight:500}
 [hidden]{display:none!important}
@@ -154,10 +160,12 @@ footer{margin-top:56px;padding-top:16px;border-top:1px solid var(--line);color:v
 <p class="src">Floyd M. Riddick and Alan S. Frumin · 1992 edition</p>
 <h1>Riddick's Senate Procedure</h1>
 <p class="lead">The Senate's precedents and practices, chapter by chapter. In a chapter, <b>click any sentence</b> to see what its footnote cites, with the cited pages of the Congressional Record, the Senate Journal, the rules and the laws shown right in the page.</p>
+{{SINCE}}
 <div class="find"><label for="q">Find a chapter</label>
 <div class="qw"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg><input id="q" type="search" autocomplete="off" placeholder="Type part of a chapter's name"></div>
 <ul id="hits" class="tl" hidden></ul>
-<p id="none" hidden>No chapter has that in its name. <a href="#search" id="tryadv">Look for it inside the chapters</a></p></div>
+<p id="none" hidden>No chapter has that in its name. <a href="#search" id="tryadv">Look for it inside the chapters</a></p>
+<div class="lucky"><button id="lucky" class="btn lk" type="button">Surprise me</button></div></div>
 <nav class="jump" aria-label="On this page"><a href="#search">Advanced search</a><a href="#chapters">All chapters</a><a href="#about">About Floyd Riddick</a></nav>
 
 <section id="search" aria-labelledby="hs">
@@ -219,6 +227,14 @@ $('q').addEventListener('input', () => {
   h.hidden = !m.length; $('none').hidden = !v.length || m.length > 0;
 });
 $('q').addEventListener('keydown', e => { if (e.key === 'Enter') { const a = $('hits').querySelector('a'); if (a) a.click(); } });
+/* a random chapter: any but the pages before and after the chapters, and not the same one twice running */
+let lastPick = null;
+$('lucky').addEventListener('click', () => {
+  const all = [...document.querySelectorAll('#az .grp')].filter(g => g.querySelector('h3').textContent.length === 1).flatMap(g => [...g.querySelectorAll('a')]);
+  const from = all.filter(a => a !== lastPick);
+  lastPick = from[Math.floor(Math.random() * from.length)];
+  lastPick.click();
+});
 $('tryadv').addEventListener('click', () => { $('aw').value = $('q').value; run(); });
 
 /* advanced search: search.json holds every section title, paragraph and footnote; it loads on the first search */
@@ -265,6 +281,18 @@ $('ac').insertAdjacentHTML('beforeend', {{CHLIST}}.map((t, i) => `<option value=
 </body>
 </html>
 """
+
+def since():
+    """the notice that the book is from 1992, with the chapters that carry a note (riddick/since1992.json, tool/since.py)"""
+    J = json.load(open(os.path.join(R, "since1992.json"), encoding="utf-8")); H = json.load(open(os.path.join(R, "home.json"), encoding="utf-8")); e = html.escape
+    slug = lambda t: re.sub(r"[^a-z0-9]+", "-", t.lower().replace("'", "")).strip("-")
+    li = [f'<li><a href="{e(H["chapters"][str(c["n"])]["url"])}">{e(c["title"])}</a>: {e(x["home"][0].lower() + x["home"][1:])}</li>' for c in chapters() for k, x in J["chapters"].items() if slug(c["title"]) == k]
+    assert len(li) == len(J["chapters"]), (len(li), len(J["chapters"]))
+    return f'''<aside class="since" aria-labelledby="hy"><h2 id="hy">This book is from 1992</h2>
+<p>It is shown as printed, but some Senate practice has changed since. The biggest change: a simple majority can now end debate on a nomination. Bills still need three-fifths.</p>
+<details><summary>What changed, by chapter</summary><p>These {len(li)} chapters have a note on what changed:</p><ul>{"".join(li)}</ul>
+<p>Those are the main changes, not all of them. For the rules as they stand today, see <a href="https://www.senate.gov/about/powers-procedures/rules-procedures.htm" target="_blank" rel="noopener">the Senate's own page</a>.</p></details></aside>'''
+
 
 def words(h):
     """the plain text of a piece of a page, without footnote numbers and page markers"""

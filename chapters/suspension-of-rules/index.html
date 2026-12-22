@@ -219,6 +219,22 @@ footer a{color:inherit}
 .endnav p{margin:0 0 16px;font:18px/1.5 var(--serif);color:var(--mute)}
 .endnav p b{color:var(--ink);font-weight:600}
 @media(prefers-reduced-motion:reduce){#viewer,.cl{transition:none}.flash{animation:none;outline:3px solid var(--acc)}}
+/* since1992 */
+.since{display:block;background:var(--warnbg);color:var(--ink);border-radius:10px;padding:16px 18px;margin:0 0 28px;font:16px/1.55 var(--sans);max-width:62ch}
+.since b,.since summary{color:var(--ink);font-weight:600}
+.since .own{color:var(--mute);font-size:15px;margin:0 0 12px}
+.since .it{margin:12px 0 0}
+.since .so{display:block;font-size:15px;margin-top:2px}
+.since .so a{display:inline-block;padding:4px 0;color:var(--acc)}
+.since summary{cursor:pointer;color:var(--warn);min-height:44px;padding:9px 0 9px 24px;position:relative;list-style:none}
+.since summary::-webkit-details-marker{display:none}
+.since summary::before{content:"";position:absolute;left:4px;top:17px;width:8px;height:8px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(-45deg)}
+.since[open] summary::before{transform:rotate(45deg);top:14px}
+details.since{margin:28px 0 0;padding:4px 18px}
+details.since[open]{padding-bottom:16px}
+.chead+details.since,.chead+*+details.since{margin:0 0 32px}
+.since.spot{font-size:15px;padding:10px 14px;margin:0 0 20px}
+/* /since1992 */
 </style>
 </head>
 <body data-view="home">
@@ -234,7 +250,7 @@ footer a{color:inherit}
  <p class="lead">Pick a topic to start reading there. The chapter runs on from one topic to the next, so you can keep scrolling. <b>Click any sentence</b> to see what its footnote cites, shown as the original printed pages beside the text.</p>
  <div class="ctas"><button id="cont" class="btn primary" hidden><span class="k">Continue reading</span><span class="v" id="contv"></span></button><button id="start" class="btn primary">Start reading</button></div>
  <p id="loadstate" role="status">Loading citations…</p>
- <ul class="stats"><li><b>20</b>topics</li><li><b>37</b>footnotes</li><li><b>102</b>citations</li><li><b>86</b>source PDFs</li></ul>
+ <ul class="stats"><li><b>20</b>topics</li><li><b>37</b>footnotes</li><li><b>102</b>citations</li><li><b>86</b>source PDFs</li></ul><!--since--><details class="since"><summary>Changed since 1992: suspending the rules after cloture</summary><div class="own">This note was added for this website and checked in December 2026. It is not part of Riddick's book. The chapter itself is shown as printed in 1992.</div><div class="it"><b>After cloture.</b> On October 6, 2011, the Senate decided that a motion to suspend the rules so as to offer an amendment is dilatory, and so out of order, once cloture has been invoked.<span class="so">Source: <a href="https://www.congress.gov/112/crec/2011/10/06/CREC-2011-10-06-senate.pdf" target="_blank" rel="noopener">Congressional Record, October 6, 2011, page S6315</a></span></div></details><!--/since-->
  <div class="find">
   <label for="q">Search the chapter</label>
   <div class="qwrap"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg><input id="q" type="search" placeholder="Words in the text or the footnotes" autocomplete="off" spellcheck="false"></div>
@@ -260,7 +276,7 @@ footer a{color:inherit}
 
 <div class="layout">
 <div id="read">
- <header class="chead"><p class="src"><a href="https://claude.ai/artifact/87hiW6ARzYdRLaLfUNR2H1">Riddick's Senate Procedure (1992)</a> · <span class="nw">pages 1266–1272</span></p><h1>Suspension of Rules</h1></header>
+ <header class="chead"><p class="src"><a href="https://claude.ai/artifact/87hiW6ARzYdRLaLfUNR2H1">Riddick's Senate Procedure (1992)</a> · <span class="nw">pages 1266–1272</span></p><h1>Suspension of Rules</h1></header><!--since--><details class="since"><summary>Changed since 1992: suspending the rules after cloture</summary><div class="own">This note was added for this website and checked in December 2026. It is not part of Riddick's book. The chapter itself is shown as printed in 1992.</div><div class="it"><b>After cloture.</b> On October 6, 2011, the Senate decided that a motion to suspend the rules so as to offer an amendment is dilatory, and so out of order, once cloture has been invoked.<span class="so">Source: <a href="https://www.congress.gov/112/crec/2011/10/06/CREC-2011-10-06-senate.pdf" target="_blank" rel="noopener">Congressional Record, October 6, 2011, page S6315</a></span></div></details><!--/since-->
  <article id="text">
 <section class="sec" id="introduction" aria-label="Introduction">
 <p class="form ctr"><span class="pb" title="Page 1266 of Riddick's begins here">1266</span>Any rule of the Senate may be suspended at any time after a day’s notice in writing by a two-thirds vote. This procedure has been used primarily to make it in order to offer amendments, legislative in nature, to appropriation bills, which otherwise under <span class="law" role="button" tabindex="0" data-x="t1">Rule XVI</span> would be out of order.</p>
@@ -319,7 +335,7 @@ footer a{color:inherit}
 <p class="see">See <a class="xref" href="https://claude.ai/artifact/A4jHt76bV2SV2oYzMUzAPb#suspension-of-the-rules-debate-of-motion-for" target="_blank" rel="noopener">“Suspension of Rules, Debate of Motion for,” p. 785</a>.</p>
 </section>
 <section class="sec" id="entering-of-motion">
-<h2>Entering of Motion</h2>
+<h2>Entering of Motion</h2><!--since--><aside class="since spot" aria-label="Changed since 1992">Since 1992: on October 6, 2011, the Senate decided that such a motion is out of order after cloture. <span class="own">(Not Riddick's text.)</span></aside><!--/since-->
 <p class="body"><span class="cl" role="button" tabindex="0" aria-pressed="false" data-fn="26" data-i="25">A point of order or objection does not lie against entering a motion to suspend the rules and offer an amendment against provisions of rule XXII while a bill is being considered under the cloture rule, but debate on any such proposed suspension of the rule would still come under the cloture rule.<sup>26</sup></span></p>
 </section>
 <section class="sec" id="notice-required">

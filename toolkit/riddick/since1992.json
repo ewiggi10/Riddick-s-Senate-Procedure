@@ -1,0 +1,76 @@
+{
+ "checked": "December 2026",
+ "chapters": {
+  "cloture-procedure": {
+   "home": "How debate on nominations is ended",
+   "items": [
+    ["Nominations", "Debate on a nomination can now be ended by a simple majority of the Senators voting, not three-fifths of the whole Senate. The Senate decided this by precedent on November 21, 2013, for every nomination except those to the Supreme Court, and on April 6, 2017, for the Supreme Court too.", [["CRS report RL31980", "https://www.congress.gov/crs-product/RL31980"]]],
+    ["Time after cloture", "Since April 3, 2019, most nominations get at most 2 more hours after cloture, not 30. The 30 hours still apply to the Supreme Court, the circuit courts of appeals and 21 top executive posts.", [["CRS report RL31980", "https://www.congress.gov/crs-product/RL31980"]]],
+    ["Groups of nominations", "Since September 2025, a simple majority can also end debate on taking up and confirming certain executive-branch nominations as a group. Judges on the federal courts and the 21 top executive posts are left out.", [["CRS report R48729", "https://www.congress.gov/crs-product/R48729"]]],
+    ["Motions to proceed", "On January 24, 2013, the Senate added a faster path to Rule XXII. If 16 Senators sign the cloture motion, including both party leaders and 7 more Senators from each side, the vote comes one hour after the Senate meets the next day. If cloture is invoked, the motion to proceed gets no further debate.", [["Senate Manual, Rule XXII, paragraph 3", "https://www.govinfo.gov/app/details/SMAN-118"]]],
+    ["Suspending the rules", "On October 6, 2011, the Senate decided that a motion to suspend the rules so as to offer an amendment is dilatory, and so out of order, once cloture has been invoked.", [["Congressional Record, October 6, 2011, page S6315", "https://www.congress.gov/112/crec/2011/10/06/CREC-2011-10-06-senate.pdf"]]],
+    ["Not changed", "Ending debate on a bill still takes three-fifths of the whole Senate, and on a change to the Senate's rules two-thirds of the Senators voting.", []]
+   ],
+   "spots": {
+    "vote-required": "Since 1992: a simple majority of the Senators voting can now end debate on a nomination. The three-fifths vote still applies to bills.",
+    "suspension-of-cloture-rule": "Since 1992: on October 6, 2011, the Senate decided that a motion to suspend the rules so as to offer an amendment is out of order after cloture."
+   }
+  },
+  "nominations": {
+   "home": "How nominations are debated and grouped",
+   "items": [
+    ["Ending debate", "Debate on a nomination can now be ended by a simple majority of the Senators voting. The Senate decided this by precedent on November 21, 2013, for every nomination except those to the Supreme Court, and on April 6, 2017, for the Supreme Court too.", [["CRS report RL31980", "https://www.congress.gov/crs-product/RL31980"]]],
+    ["Time after cloture", "Since April 3, 2019, most nominations get at most 2 more hours after cloture, not 30. The 30 hours still apply to the Supreme Court, the circuit courts of appeals and 21 top executive posts.", [["CRS report RL31980", "https://www.congress.gov/crs-product/RL31980"]]],
+    ["Groups of nominations", "Since September 2025, the Senate can take up and confirm certain executive-branch nominations as a group, with a simple majority able to end debate at each step. Before that, acting on a group needed unanimous consent. Judges on the federal courts and the 21 top executive posts are left out.", [["CRS report R48729", "https://www.congress.gov/crs-product/R48729"]]],
+    ["Privileged nominations", "Nominations to certain posts are no longer sent to a committee unless a Senator asks for it. The Senate set this up in 2011.", [["S. Res. 116, 112th Congress", "https://www.congress.gov/112/bills/sres116/BILLS-112sres116ats.pdf"]]]
+   ],
+   "spots": {
+    "reference-of": "Since 1992: nominations to certain posts, called “privileged,” now go to a committee only if a Senator asks for it."
+   }
+  },
+  "conferences-and-conference-reports": {
+   "home": "Going to conference, and new matter in reports",
+   "items": [
+    ["Going to conference", "Since January 24, 2013, one motion can do all three steps: disagree with the House (or insist on the Senate's amendment), ask for or agree to a conference, and have conferees appointed. If a cloture motion is filed on it, debate before the cloture vote is limited to 2 hours.", [["Senate Manual, Rule XXVIII, paragraph 2", "https://www.govinfo.gov/app/details/SMAN-118"]]],
+    ["New matter in a report", "Since September 14, 2007, a point of order against new matter can remove just that part, and the Senate goes on with the rest. The point of order can be waived by three-fifths of the whole Senate.", [["Senate Manual, Rule XXVIII, paragraphs 3 to 6", "https://www.govinfo.gov/app/details/SMAN-118"]]],
+    ["Time to read a report", "Since September 14, 2007, a conference report must be available to Senators and the public for at least 48 hours before the vote on it, unless this is waived.", [["Senate Manual, Rule XXVIII, paragraph 10", "https://www.govinfo.gov/app/details/SMAN-118"]]]
+   ],
+   "spots": {
+    "when-senate-asks-for-a-conference": "Since 1992: one motion can now do all the steps of going to conference (Rule XXVIII, paragraph 2, added in 2013).",
+    "points-of-order-against-a-conference-report": "Since 1992: a point of order against new matter can now remove just that part of a report, and three-fifths of the whole Senate can waive it (Rule XXVIII, as changed in 2007)."
+   }
+  },
+  "electoral-vote": {
+   "home": "Objections, and the Vice President's part",
+   "items": [
+    ["Objections", "A new law of December 29, 2022, changed the count. An objection must now be signed by at least one-fifth of the Senators and one-fifth of the Members of the House. Before, one of each was enough. The law also lists the only two grounds for an objection.", [["3 U.S.C. 15, in the Senate Manual", "https://www.govinfo.gov/app/details/SMAN-118"]]],
+    ["The presiding officer", "The same law says the role of the President of the Senate (the Vice President) at the count is only ministerial, with no power to decide disputes over electors or their votes.", [["3 U.S.C. 15, in the Senate Manual", "https://www.govinfo.gov/app/details/SMAN-118"]]]
+   ],
+   "spots": {}
+  },
+  "floor-privileges": {
+   "home": "Babies on the floor, and lobbyists",
+   "items": [
+    ["Young children", "Since April 18, 2018, a Senator may bring a son or daughter under 1 year old onto the floor during votes.", [["S. Res. 463, 115th Congress", "https://www.congress.gov/115/bills/sres463/BILLS-115sres463ats.pdf"]]],
+    ["Lobbyists", "Since September 14, 2007, people who otherwise have floor privileges, such as former Senators, lose them while the Senate is in session if they are registered lobbyists, agents of a foreign principal, or working to influence federal legislation.", [["Senate Manual, Rule XXIII, paragraph 2", "https://www.govinfo.gov/app/details/SMAN-118"]]]
+   ],
+   "spots": {}
+  },
+  "suspension-of-rules": {
+   "home": "Suspending the rules after cloture",
+   "items": [
+    ["After cloture", "On October 6, 2011, the Senate decided that a motion to suspend the rules so as to offer an amendment is dilatory, and so out of order, once cloture has been invoked.", [["Congressional Record, October 6, 2011, page S6315", "https://www.congress.gov/112/crec/2011/10/06/CREC-2011-10-06-senate.pdf"]]]
+   ],
+   "spots": {
+    "entering-of-motion": "Since 1992: on October 6, 2011, the Senate decided that such a motion is out of order after cloture."
+   }
+  },
+  "congressional-budget": {
+   "home": "Budget laws amended many times",
+   "items": [
+    ["The budget laws", "Congress has amended the laws this chapter describes many times since 1992, including in 1997 and 2011. Check any deadline, point of order or vote requirement given here against the law as it stands today.", [["Budget laws in the Senate Manual", "https://www.govinfo.gov/app/details/SMAN-118"]]]
+   ],
+   "spots": {}
+  }
+ }
+}
